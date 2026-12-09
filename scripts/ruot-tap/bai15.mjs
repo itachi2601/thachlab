@@ -26,30 +26,33 @@ ${hinh.lucHatNhan('Hai prôtôn cách ~10<sup>−15</sup> m đẩy nhau (nét đ
 ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 ${h3(4, 'II.1 · Lực hạt nhân', '1·4')}
+<div class="kw">${f(12)} rất ${f(12)} · ${f(12)} phụ thuộc điện tích · Tầm cỡ ${nw(`10${exp}&nbsp;m`)}</div>
 <div class="card" style="padding:1.2mm 3mm">
-<div>Lực hạt nhân là lực ${f(14)} giữa các ${f(16)}; ${f(12)} phụ thuộc điện tích (p–p, p–n, n–n hút ${f(12)}).</div>
-<div>Rất ${f(12)} nhưng tầm rất ngắn, cỡ ${nw(`10${exp}&nbsp;m`)}; không phải lực ${f(16)} hay lực ${f(16)}.</div></div>
+<div>Mọi cặp ${f(16)} hút ${f(14)} (p–p, p–n, n–n); không phải lực ${f(16)}, lực ${f(16)}.</div></div>
 ${h3(5, 'II.2 · Đo khối lượng hạt nhân', '1·5')}
+<div class="kw">Đo khối lượng ${f(18)}, chính xác tới phần ${f(12)} u</div>
 <div class="card" style="padding:1.2mm 3mm">
-<div>Không cân được hạt nhân: đo khối lượng ${f(18)} (gồm cả ${f(14)}) rồi suy ra, chính xác tới phần ${f(12)}.</div>
-<div>${m('1\\ \\mathrm{u}=')} ${nw(`${f(20)}&nbsp;kg`)} ≈ ${nw(`${f(12)}&nbsp;${m('\\mathrm{MeV}/c^2')}`)}</div>
+<div>Phổ kế không cân được hạt nhân; nguyên tử gồm cả ${f(14)}.</div>
+<div class="fx" style="margin:1.4mm 0 .8mm">${m('1\\ \\mathrm{u}=')} ${nw(`${f(20)}&nbsp;kg`)} ≈ ${nw(`${f(12)}&nbsp;${m('\\mathrm{MeV}/c^2')}`)}</div>
 <div>${m('m_p=')} ${f(20)} u &nbsp;·&nbsp; ${m('m_n=')} ${f(20)} u &nbsp;·&nbsp; ${m('m_e=')} ${f(16)} u</div></div>
 ${foot(1)}</section>`;
 
 const p2 = `<section class="page">
 ${head('KHỐI LƯỢNG – NĂNG LƯỢNG · ĐỘ HỤT KHỐI')}
 ${h3(1, 'II.3 · Hệ thức Einstein', '2·1')}
+<div class="kw">Vật có khối lượng thì có năng lượng</div>
 <div class="card" style="padding:1.2mm 3mm">
-<div>${m('E=')} ${f(10)} · ${f(10)}<span class="nw"><sup>2</sup></span> &nbsp;→&nbsp; ${m('1\\ \\mathrm{u}\\cdot c^2=')} ${nw(`${f(14)}&nbsp;MeV`)}</div>
+<div class="fx" style="margin:1.4mm 0 .8mm">${m('E=')} ${f(10)} · ${f(10)}<span class="nw"><sup>2</sup></span> &nbsp;→&nbsp; ${m('1\\ \\mathrm{u}\\cdot c^2=')} ${nw(`${f(14)}&nbsp;MeV`)}</div>
 <div>Năng lượng nghỉ một prôtôn: ${m('1{,}007276\\times931{,}5=')} ${nw(`${f(16)}&nbsp;MeV`)}</div></div>
 ${h3(2, 'II.4 · Độ hụt khối, năng lượng liên kết', '2·2')}
-<div class="card fig-side" style="${fs('', 52)};padding:1.2mm 3mm"><div>
-<div>${m('\\Delta m=Z\\cdot')} ${f(8)} ${m('+(A-Z)\\cdot')} ${f(8)} ${m('-')} ${f(8)}</div>
-<div>Đề cho khối lượng <b>nguyên tử</b> → cộng thêm ${f(8)}·${m('m_e')} vào tổng hạt rời.</div>
-<div>${m('E_{lk}=')} ${f(10)} ${m('\\cdot c^2=\\Delta m(\\mathrm{u})\\times')} ${f(12)} MeV</div>
-<div>${m('E_{lkr}=')} ${f(10)} / ${f(10)} (MeV/nuclôn); càng ${f(10)} càng bền.</div>
-<div>Tách hạt nhân thành nuclôn rời: ${f(12)} năng lượng; tạo thành: ${f(12)}.</div></div>
+<div class="kw">Tạo thành ${f(12)} năng lượng · tách ra ${f(12)} năng lượng</div>
+<div class="card fig-side" style="${fs('', 52)};padding:.4mm 3mm 1.2mm"><div>
+<div class="fx" style="margin:2.4mm 0 .6mm"><div class="ten">Độ hụt khối</div>${m('\\Delta m=Z\\cdot')}${f(7)}${m('+(A-Z)\\cdot')}${f(7)}${m('-')}${f(7)}</div>
+<div>Đề cho khối lượng <b>nguyên tử</b> → cộng thêm ${f(8)}·${m('m_e')} vào tổng hạt rời.</div></div>
 ${hinh.doHutKhoi('Vẽ phóng đại: hiệu chỉ 0,76 %. Nguyên tử nhẹ hơn tổng hạt rời.')}</div>
+<div class="two" style="gap:3mm">
+<div class="fx" style="margin:1.6mm 0 .6mm">${m('E_{lk}=')}${f(7)}${m('\\cdot c^2=\\Delta m(\\mathrm{u})\\times')}${nw(`${f(7)}&nbsp;MeV`)}</div>
+<div class="fx" style="margin:1.6mm 0 .6mm">${m('E_{lkr}=')} ${f(8)}/${f(8)} (MeV/nuclôn)<br>càng ${f(10)} càng bền</div></div>
 ${h3(3, 'Tính cho bốn hạt nhân (Δm đã cho)', '2·3')}
 <table class="tbl-ct"><tr><th style="width:24mm">Hạt nhân</th><th style="width:33mm">${m('\\Delta m\\ (\\mathrm{u})')}</th><th>${m('E_{lk}\\ (\\mathrm{MeV})')}</th><th>${m('E_{lkr}\\ (\\text{MeV/nuclôn})')}</th></tr>
 <tr><td>${m('{}^{4}_{2}\\mathrm{He}')}</td><td>0,030377</td><td></td><td></td></tr>
@@ -57,10 +60,11 @@ ${h3(3, 'Tính cho bốn hạt nhân (Δm đã cho)', '2·3')}
 <tr><td>${m('{}^{56}_{26}\\mathrm{Fe}')}</td><td>0,528462</td><td></td><td></td></tr>
 <tr><td>${m('{}^{235}_{\\ 92}\\mathrm{U}')}</td><td>1,915057</td><td></td><td></td></tr></table>
 ${h3(4, 'II.5 · Đọc đường cong ' + m('E_{lkr}'), '2·4')}
+<div class="kw">Tăng nhanh · Đỉnh ở ${f(12)} · Giảm dần về uranium</div>
 <div class="card fig-side" style="${fs('', 56)};padding:1.2mm 3mm"><div>
-<div>${m('E_{lkr}')} lớn nhất quanh ${f(12)}, cỡ ${nw(`${f(8)}&nbsp;MeV/nuclôn`)}.</div>
-<div>Hạt nhân nhẹ hợp lại: ${m('E_{lkr}')} ${f(10)} → ${f(10)} năng lượng.</div>
-<div>Hạt nhân nặng vỡ ra: ${m('E_{lkr}')} ${f(10)} → ${f(10)} năng lượng.</div>
+<div>Đỉnh cỡ ${nw(`${f(8)}&nbsp;MeV/nuclôn`)}.</div>
+<div>Nhẹ hợp lại: ${m('E_{lkr}')} ${f(10)} → ${f(10)} năng lượng.</div>
+<div>Nặng vỡ ra: ${m('E_{lkr}')} ${f(10)} → ${f(10)} năng lượng.</div>
 <div>Mẹo nhớ: “bền nhất ở ${f(10)}, hai đầu đều ${f(8)}”.</div></div>
 ${hinh.duongCongLkr('Đỉnh ở giữa (sắt-56): hạt nhân nhẹ hợp lại và nặng vỡ ra đều tiến về đỉnh.')}</div>
 ${foot(2)}</section>`;
@@ -68,9 +72,10 @@ ${foot(2)}</section>`;
 const p3 = `<section class="page">
 ${head('BẪY · TRẢ BÀI · KẾT QUẢ TỰ KIỂM TRA')}
 ${h3(1, 'II.6 · Hoá học và hạt nhân', '3·1')}
-<div class="card" style="padding:1.2mm 3mm">Đốt một phân tử: cỡ ${nw(`${f(8)}&nbsp;eV`)}; tạo một hạt nhân He-4: ${nw(`${f(8)}&nbsp;MeV`)} → hơn nhau cỡ ${nw(`10${exp}&nbsp;lần`)}.</div>
+<div class="kw">Hoá học vài eV, hạt nhân vài MeV</div>
+<div class="card" style="padding:1.2mm 3mm">Đốt một phân tử: cỡ ${nw(`${f(8)}&nbsp;eV`)}; tạo một He-4: ${nw(`${f(8)}&nbsp;MeV`)} → hơn cỡ ${nw(`10${exp}&nbsp;lần`)}.</div>
 ${h3(2, 'III · Ba cái bẫy hay sập (tích khi em đã biết bẫy)', '3·2')}
-<div class="card" style="padding:1mm 3mm">
+<div class="bay" style="padding-top:1mm"><div class="nhan">Bẫy: tích khi em đã biết bẫy</div>
 <div class="trap">${ck}<span><b>“Khối lượng đã mất đi.”</b> Không mất: chuyển thành năng lượng ${m('E=\\Delta m\\,c^2')}.</span></div>
 <div class="trap">${ck}<span><b>“${m('E_{lk}')} lớn là bền.”</b> Phải chia cho ${m('A')}, so bằng ${m('E_{lkr}')}.</span></div>
 <div class="trap">${ck}<span><b>“Hạt nhân càng lớn càng bền.”</b> Qua vùng sắt thì ngược lại.</span></div></div>
@@ -81,7 +86,7 @@ ${box(`<div><b>1.</b> Lực hạt nhân là gì? Ba đặc điểm?<span class="
 <div><b>4.</b> ${m('E_{lkr}')} là gì? Vì sao dùng nó để so độ bền?<span class="ck" style="float:right;margin:0"></span></div>${lines(2)}
 <div><b>5.</b> Xu hướng ${m('E_{lkr}')} hai bên đỉnh sắt?<span class="ck" style="float:right;margin:0"></span></div>${lines(2)}
 <div><b>6.</b> Vì sao tính ${m('E_{lk}')} bằng 931,5 MeV/u không nhân ${m('c^2')} nữa?<span class="ck" style="float:right;margin:0"></span></div>${lines(2)}`)}
-<div class="card soft" style="margin-top:1.5mm;padding:1mm 3mm"><b>Bạn cùng bàn kiểm:</b> nói được ……/6 câu · câu chưa thuộc: ${f(30)} → đọc lại ô Tập ${f(14)}</div>
+<div class="card soft" style="margin-top:1.5mm;padding:1mm 3mm"><b>Bạn cùng bàn kiểm:</b> nói được ……/6 câu · câu chưa thuộc: ${f(20)} → đọc lại ô ${f(10)}</div>
 ${h3(4, 'Kết quả tự kiểm tra (đề chiếu trên lớp)', '3·4')}
 <div class="two">${rkTable([2, 3, 4, 5].map(rkRow).join(''))}${rkTable([6, 7].map(rkRow).join('') + '<tr><td><b>8</b></td><td colspan="3">tự luận · giải ở mục Câu 8, trang Về nhà</td></tr><tr><td colspan="4">Đề cuối tiết: ……… /20 điểm</td></tr>')}</div>
 ${foot(3)}</section>`;

@@ -9,8 +9,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-<style>
-/* Bản chiếu cho TIVI 50 inch: một cột, mỗi màn một ý, cỡ chữ tính theo chiều cao màn (vh)
+<style>/* Bản chiếu cho TIVI 50 inch: một cột, mỗi màn một ý, cỡ chữ tính theo chiều cao màn (vh)
    nên lên 1080p hay 4K chữ vẫn chiếm cùng tỉ lệ. Chữ thường = 5,2% chiều cao màn (~3,2 cm trên tivi 50"). */
 /* Màu = token nền sáng của web (app/globals.css, docs/MAU-NEN-SANG.md): ink/muted/primary/ok/warn/danger.
    Lệch có chủ ý: nền trắng (web #f5f7fa) và đường kẻ đậm hơn (web rgba .10) để rõ trên tivi xa 6–8 m. */
@@ -26,9 +25,6 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro"
 .top{display:flex;align-items:center;gap:.8em;font-size:.62em;color:var(--muted);font-weight:700}
 .top .so{color:var(--accent);text-transform:uppercase;letter-spacing:.03em}
 .top .tap{margin-left:auto}
-/* Đ6.1 (2/12/2026): mốc phút/điểm dừng là việc của thầy — ẩn trên tivi, phím G bật/tắt. Giữ .so (màn) và .tap (ô Tập HS cần ghi). */
-.top>span:not(.so):not(.tap){display:none}
-body.hien-gio .top>span:not(.so):not(.tap){display:inline}
 .tap{display:inline-block;font-weight:800;color:var(--warn);background:var(--warn-bg);border:3px solid #e8b04a;border-radius:999px;padding:.05em .7em;white-space:nowrap;font-size:1.15em}
 h1,h2{margin:0;line-height:1.15}
 h1{font-size:2.4em} h2{font-size:1.3em}
@@ -53,19 +49,6 @@ button.vn.phu{background:#64748b}
 .nho{font-size:.7em;color:var(--muted)}
 .fig{display:flex;justify-content:center;min-height:0}
 .fig svg{height:100%;width:auto;max-width:100%;color:var(--ink)}
-.fa{height:50vh}
-/* nhãn trong hình vẽ cho điện thoại: phóng lên để chữ trong hình ≈ 0,75 cỡ chữ thường.
-   fa, fb (hình Tập, viewBox 320, chữ 20) không cần phóng; f2, f3 (Hình 2, 4 bài web, chữ 14–16; build cắt viewBox còn rộng 300, 390) phóng lên 19, 23. */
-.dapf{flex:none;width:48%;height:100%;display:flex;flex-direction:column;justify-content:center;gap:1vh}
-.dapf svg{flex:1 1 0;min-height:0;width:100%;color:var(--ink)}
-.f2 svg text{font-size:19px} .f2 svg tspan{font-size:16px} .f3 svg text{font-size:23px} .f3 svg tspan{font-size:20px} .fb svg tspan{font-size:18px}
-/* Hình 4: nhãn phóng to thì đè chân/mũi tên → dời nhãn F_msn sang phải mũi tên, nhãn "chân đẩy đất lùi" xuống dưới */
-.f3 svg text:nth-of-type(2){transform:translate(76px,20px)} .f3 svg text:nth-of-type(3){transform:translateY(6px)}
-/* Hình 2, 4 bài web vẽ màu nhạt cho nền tối: đổi sang màu đậm để rõ trên nền trắng tivi */
-.man [fill="#f87171"]{fill:#b91c1c} .man [stroke="#f87171"]{stroke:#b91c1c}
-.man [fill="#38bdf8"]{fill:#0369a1} .man [stroke="#38bdf8"]{stroke:#0369a1}
-.man [fill="#34d399"]{fill:#047857} .man [stroke="#34d399"]{stroke:#047857}
-.man [fill="#fb923c"]{fill:#c2410c} .man [stroke="#fb923c"]{stroke:#c2410c}
 /* chữ gạch chân xanh = đúng chữ của ô trống trong Tập (mục 19 góp ý) */
 .o{color:var(--accent);text-decoration:underline;text-decoration-thickness:.1em;text-underline-offset:.14em}
 .hai{flex:1;min-height:0;display:flex;gap:3vw;align-items:center}
@@ -74,7 +57,24 @@ button.vn.phu{background:#64748b}
 ol.opt.hai-cot{grid-template-columns:1fr 1fr}
 .gian{flex:1;min-height:0} .gian svg{height:100%}
 .f4 svg{height:100%}
-.fx{font-size:1.45em;text-align:center;border:4px solid var(--accent);border-radius:16px;padding:.15em .4em}
+/* Khung "phải nhớ" giống trang bài trên web (app/globals.css .tl-fx/.tl-keep, thầy chốt 21/10/2026): viền màu mực,
+   nền surface-2, huy hiệu tròn 📌 ở góc phải trên. Nét viền 4px thay 2px của web để rõ trên tivi.
+   .fx = công thức (tuỳ chọn .ten tên công thức, ul.dn bảng "trong đó" như .tl-fx-def) · .chot = Chốt mục (.nhan + 🎯 .chot-h)
+   .bay = bẫy ⚠️ (.tl-trap, màu warn) · .kw = dòng 🔑 từ khoá in đậm ngay dưới tiêu đề mục, chép đúng chữ của web. */
+.fx,.chot,.bay{position:relative;border:4px solid var(--ink);border-radius:16px;background:#eef1f6;padding:.12em .6em .1em;margin-top:.32em}
+.fx{padding-left:1em;padding-right:1em}  /* chừa chỗ huy hiệu 📌, công thức vẫn giữa khung */
+.fx::before,.chot::before,.bay::before{content:"📌";position:absolute;top:-.5em;right:.5em;width:1.24em;height:1.24em;display:grid;place-items:center;
+  border-radius:50%;background:#fff;border:4px solid var(--ink);font-size:.82em;line-height:1;transform:rotate(8deg)}
+.bay{border-color:var(--warn);background:#fff8ec} .bay::before{content:"⚠️";border-color:var(--warn)}
+.fx{font-size:1.45em;text-align:center}
+.fx .ten,.chot .nhan,.bay .nhan{font-size:.62em;font-weight:800;text-align:left;padding-right:2em}
+.fx ul.dn{list-style:none;font-size:.62em;margin:.3em 0 0;padding:.3em 0 0;border-top:3px dashed var(--line);display:grid;grid-template-columns:max-content 1fr;gap:.15em .5em;text-align:left}
+.fx ul.dn>li{display:contents} .fx ul.dn .ky{text-align:right;white-space:nowrap} .fx ul.dn .ky::after{content:" :"}
+.chot .chot-h{font-weight:700;margin:.15em 0 .3em}
+.kw{font-weight:800}
+/* Hình lấy từ trang bài (<!--HINHn-->, build.py): ảnh <img> cũng vừa khung như SVG; .hso = "Hình n" đúng số trên web */
+.fig img{height:100%;width:auto;max-width:100%;object-fit:contain}
+.fig{position:relative} .hso{position:absolute;left:0;bottom:0;font-size:.55em;color:var(--muted);font-weight:700}
 table{border-collapse:collapse;width:100%}
 th,td{border:3px solid var(--line);padding:.12em .4em;text-align:left;vertical-align:middle}
 th{background:#eef2f7;font-size:.8em}
@@ -84,6 +84,8 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 /* màn clip: video dọc 9:16 bên trái cao hết màn, cột phải chữ to (câu hỏi ở điểm dừng) — N8, V2, V12 */
 .vg{flex:1;min-height:0;display:flex;gap:3vw}
 .vg video{height:100%;aspect-ratio:9/16;flex:none;background:#000;border-radius:12px;cursor:pointer}
+.vg.ngang{gap:2.5vw}
+.vg.ngang video{height:auto;width:min(60vw,calc(78vh*16/9));aspect-ratio:16/9;align-self:center}
 .ben{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center}
 .buoc{display:none;flex-direction:column;gap:2vh} .buoc.hien{display:flex}
 .nhin{font-weight:800;border-left:10px solid var(--accent);padding-left:.5em}
@@ -94,25 +96,51 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 .qr svg{display:block;height:62vh;width:auto;margin:0 auto}
 .made{font-size:1.5em;text-align:center}
 .made b{color:var(--accent)}
+/* N1, N4: dòng giáo viên + màn dự phòng ẩn trên tivi, phím G bật (khung.js gắn .gv-chi) */
+.top .gv-chi,.man.du-phong{display:none}
+body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
+.dk{display:none} body.gv .dk{display:block}  /* dòng gợi ý phím đè chữ đáy màn → chỉ hiện ở chế độ G */
+.man.du-phong .top .so::before{content:"Dự phòng · "}
 .dk{position:fixed;right:12px;bottom:10px;font-size:14px;color:var(--muted);background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:8px;padding:4px 8px}
 @media (max-width:760px){
   html{scroll-snap-type:none}
   body{font-size:18px}
   .man{height:auto;min-height:0;padding:18px 16px 22px;overflow:visible}
-  .fa,.fb,.f2,.f3,.gian{height:auto;flex:none} .dapf{width:100%} .dapf svg{flex:none;height:auto} .hai{flex-direction:column} .hai>.fig{width:100%;height:auto} .fig svg{width:100%;height:auto}
-  .vg{flex-direction:column} .vg video{height:70vh;align-self:center}
+  .fig,.gian{height:auto!important;flex:none} .hai{flex-direction:column} .hai>.fig{width:100%;height:auto} .fig svg{width:100%;height:auto}
+  .vg{flex-direction:column} .vg video{height:70vh;align-self:center} .vg.ngang video{height:auto;width:100%}
   ol.opt.hang{grid-template-columns:1fr 1fr}
   .qr svg{height:auto;width:100%;max-width:320px}
   .top{flex-wrap:wrap}
   .dk{display:none}
 }
-@media print{html{scroll-snap-type:none}.man{height:auto;page-break-after:always}button.mo,a.mo,.dk,video,.vnut{display:none}.buoc{display:flex}.an[hidden]{display:block}}
+@media print{html{scroll-snap-type:none}.man{height:auto;page-break-after:always}button.mo,a.mo,.dk,video,.vnut{display:none}.buoc{display:flex}.an[hidden]{display:block}.top .gv-chi{display:inline}.man.du-phong{display:flex}}
+
+/* riêng bài (chuyen-khung.py tách từ CSS cũ) */
+.fa{height:50vh}
+.dapf{flex:none;width:48%;height:100%;display:flex;flex-direction:column;justify-content:center;gap:1vh}
+.dapf svg{flex:1 1 0;min-height:0;width:100%;color:var(--ink)}
+.f2 svg text{font-size:19px}
+.f2 svg tspan{font-size:16px}
+.f3 svg text{font-size:23px}
+.f3 svg tspan{font-size:20px}
+.fb svg tspan{font-size:18px}
+.f3 svg text:nth-of-type(2){transform:translate(76px,20px)}
+.f3 svg text:nth-of-type(3){transform:translateY(6px)}
+.man [fill="#f87171"]{fill:#b91c1c}
+.man [stroke="#f87171"]{stroke:#b91c1c}
+.man [fill="#38bdf8"]{fill:#0369a1}
+.man [stroke="#38bdf8"]{stroke:#0369a1}
+.man [fill="#34d399"]{fill:#047857}
+.man [stroke="#34d399"]{stroke:#047857}
+.man [fill="#fb923c"]{fill:#c2410c}
+.man [stroke="#fb923c"]{stroke:#c2410c}
+@media (max-width:760px){.fa,.fb,.f2,.f3,.gian{height:auto;flex:none} .dapf{width:100%} .dapf svg{flex:none;height:auto}}
 #m5b th:first-child{width:36%}
 .truc{font-weight:800;color:var(--accent)}
 .tick{color:var(--ink);font-weight:700}
 </style>
 </head>
-<body>
+<body data-mo-truoc>
 
 <!-- ================= Màn mở ================= -->
 <section class="man" id="m0">
@@ -155,11 +183,12 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m2a">
   <div class="top"><span class="so">2/6 · Ma sát nghỉ</span><span>phút 3–10</span><span class="tap">tr.1 · ô 1·4 · dòng 1–4</span></div>
   <div class="giua">
-    <p>Xuất hiện khi có lực kéo/đẩy mà vật vẫn <b class="o">đứng yên</b> trên mặt tiếp xúc.</p>
-    <p>Phương: <b class="o">song song</b> mặt tiếp xúc. Chiều: ngược <b class="o">xu hướng</b> chuyển động của vật.</p>
-    <p>Độ lớn: $F_{\text{msn}}=$ <b class="o">độ lớn</b> lực gây xu hướng trượt.</p>
+    <h2>Ma sát nghỉ</h2>
+    <p class="kw">🔑 Chưa trượt · cân bằng lực gây trượt · ngược xu hướng trượt</p>
+    <p>Vật <b class="o">đứng yên</b> · phương <b class="o">song song</b> mặt tiếp xúc · ngược <b class="o">xu hướng</b> chuyển động</p>
+    <p>$F_{\text{msn}}=$ <b class="o">độ lớn</b> lực gây trượt</p>
     <div class="fx">$0\le F_{\text{msn}}\le$ <b class="o">$F_{\text{msn max}}$</b></div>
-    <p>Cực đại: $F_{\text{msn max}}=\mu_n N$; $\mu_n$: hệ số ma sát nghỉ, không đơn vị.</p>
+    <p class="nho">Cực đại: $F_{\text{msn max}}=\mu_n N$; $\mu_n$: hệ số ma sát nghỉ, không đơn vị.</p>
   </div>
 </section>
 
@@ -222,7 +251,9 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     </ol>
     <button class="mo" data-mo="a3">Mở đáp án</button>
     <div class="an" id="a3" hidden>
-      <p>Đây là bẫy 1. <b>A.</b> Đứng yên → ma sát nghỉ cân bằng lực đẩy: $120$ N. $200$ N chỉ là "trần".</p>
+      <div class="bay"><p class="nhan">Bẫy 1: ma sát lúc nào cũng bằng $\mu N$</p>
+      <p class="kw">🔑 Nghỉ (đứng yên): dùng cân bằng lực, không dùng $\mu N$</p>
+      <p><b>A.</b> Đứng yên → ma sát nghỉ $=$ lực đẩy $=120$ N. $200$ N chỉ là "trần".</p></div>
       <p class="nho">B: lấy nhầm mức cực đại · C: lấy hiệu $200-120$ · D: quên ma sát nghỉ.</p>
       <p class="nho tick">✔ Ô 4·2 Câu 3: tích «Đúng» nếu em chọn A</p>
     </div>
@@ -233,12 +264,11 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m3a">
   <div class="top"><span class="so">3/6 · Ma sát trượt</span><span>phút 10–17</span><span class="tap">tr.2 · ô 2·1 · dòng 1–2</span></div>
   <div class="giua">
-    <p>Xuất hiện khi vật <b class="o">trượt</b> trên bề mặt; chiều ngược chiều <b class="o">chuyển động</b> tương đối.</p>
-    <div class="fx">$F_{\text{mst}}=$ <b class="o">$\mu N$</b></div>
-    <ul>
-      <li>$\mu$: hệ số ma sát trượt, đơn vị: <b class="o">không có</b> đơn vị.</li>
-      <li>$N$: <b class="o">áp lực</b>, đơn vị N.</li>
-    </ul>
+    <h2>Ma sát trượt</h2>
+    <p class="kw">🔑 Đang trượt · ngược chiều trượt · $F = \mu N$</p>
+    <p>Vật <b class="o">trượt</b> · ngược chiều <b class="o">chuyển động</b> tương đối</p>
+    <div class="fx">$F_{\text{mst}}=$ <b class="o">$\mu N$</b>
+      <ul class="dn"><li><span class="ky">$\mu$</span><span>hệ số ma sát trượt, <b class="o">không có</b> đơn vị</span></li><li><span class="ky">$N$</span><span><b class="o">áp lực</b> (N)</span></li></ul></div>
   </div>
 </section>
 
@@ -266,18 +296,18 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m3c">
   <div class="top"><span class="so">3/6 · Rút ra</span><span>phút 10–17</span><span class="tap">tr.2 · ô 2·1 dòng 3–4 · ô 2·2 · tr.3 ô 3·2 dòng 1</span></div>
   <div class="giua">
-    <p>Ma sát trượt phụ thuộc: vật liệu, tình trạng bề mặt và <b class="o">áp lực $N$</b>.</p>
-    <p>Không phụ thuộc: <b class="o">diện tích tiếp xúc</b>, <b class="o">tốc độ</b>.</p>
-    <p>Thường <b class="o">nhỏ hơn</b> ma sát nghỉ cực đại: vì thế An thấy nhẹ tay khi thùng đã trượt.</p>
-    <p>Thí nghiệm: ma sát trượt <b class="o">không đổi</b> khi đổi diện tích, đổi tốc độ; ma sát lăn <b class="o">nhỏ hơn</b> ma sát trượt rất nhiều.</p>
-    <p>Ma sát lăn có khi vật <b class="o">lăn</b> trên bề mặt (bánh xe, vòng bi).</p>
+    <p>Trượt phụ thuộc: vật liệu, bề mặt, <b class="o">áp lực $N$</b>. Không phụ thuộc: <b class="o">diện tích tiếp xúc</b>, <b class="o">tốc độ</b>.</p>
+    <p>Thường <b class="o">nhỏ hơn</b> nghỉ cực đại → thùng đã trượt thì An nhẹ tay.</p>
+    <p>Thí nghiệm: trượt <b class="o">không đổi</b> khi đổi diện tích, tốc độ; lăn <b class="o">nhỏ hơn</b> trượt rất nhiều.</p>
+    <p>Ma sát lăn: khi vật <b class="o">lăn</b> (bánh xe, vòng bi).</p>
+    <p class="kw">🔑 Lăn nhẹ hơn trượt · lợi cũng có, hại cũng có</p>
   </div>
 </section>
 
 <section class="man" id="m3d">
   <div class="top"><span class="so">3/6 · Đo hệ số ma sát</span><span>phút 10–17</span><span class="tap">tr.2 · ô 2·3</span></div>
-  <p class="hoi">Hộp gỗ trên bàn gỗ, thêm gia trọng. Tính $F_{\text{trượt}}/N$ ở mỗi lần đo.</p>
-  <p class="nho">Hàng 1 làm mẫu: $0{,}6:1{,}96\approx0{,}31$. Dùng máy tính điện thoại · 40 giây · mỗi dãy một hàng 2–4.</p>
+  <p class="kw">🔑 Kéo đều · đọc lực kế · $\mu = F/N$</p>
+  <p class="nho">Hộp gỗ, thêm gia trọng · hàng 1: $0{,}6:1{,}96\approx0{,}31$ · 40 giây · mỗi dãy một hàng</p>
   <table>
     <thead><tr><th>$N$ (N)</th><th>Nghỉ cực đại (N)</th><th>Trượt (N)</th><th>$F_{\text{trượt}}/N$</th></tr></thead>
     <tbody>
@@ -288,16 +318,16 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     </tbody>
   </table>
   <div class="nut"><button class="mo" data-mo="t3">Mở: tỉ số</button><button class="mo" data-mo="r3">Mở: trung bình</button></div>
-  <div class="an" id="r3" hidden><p>Trung bình $\mu\approx$ <b class="o">$0{,}30$</b>. Trượt tỉ lệ với $N$; mọi lần nghỉ cực đại đều lớn hơn trượt.</p></div>
+  <div class="an" id="r3" hidden><p>Trung bình $\mu\approx$ <b class="o">$0{,}30$</b> · trượt tỉ lệ $N$ · nghỉ cực đại lớn hơn</p></div>
 </section>
 
 <!-- ================= 4. Áp lực N + tấm ván ================= -->
 <section class="man" id="m4a">
   <div class="top"><span class="so">4/6 · Áp lực $N$</span><span>phút 17–21</span><span class="tap">tr.2 · ô 2·4</span></div>
   <div class="hai">
-    <div class="fig f2"><svg viewBox="100 18 300 242" role="img" aria-label="Vật trên sàn ngang bị kéo chếch lên góc alpha: các lực F, P, N, ma sát đặt ở trọng tâm; thành phần F sin alpha đỡ bớt vật"><line x1="30.0" y1="127.0" x2="410.0" y2="127.0" stroke="currentColor" stroke-width="2" opacity="0.6"/><rect x="180" y="93" width="40" height="34" rx="3" fill="rgba(251,146,60,.18)" stroke="currentColor" stroke-width="2"/><line x1="200.0" y1="110.0" x2="269.3" y2="110.0" stroke="#f87171" stroke-width="1.4" stroke-dasharray="4 4" opacity="1"/><line x1="269.3" y1="110.0" x2="269.3" y2="70.0" stroke="#f87171" stroke-width="1.4" stroke-dasharray="4 4" opacity="1"/><line x1="200.0" y1="110.0" x2="269.3" y2="70.0" stroke="#f87171" stroke-width="2.8"/><path d="M257.8,70.0 L269.3,70.0 L263.5,80.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="200.0" y1="110.0" x2="200.0" y2="227.6" stroke="currentColor" stroke-width="2.6"/><path d="M205.4,218.2 L200.0,227.6 L194.6,218.2" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="200.0" y1="110.0" x2="200.0" y2="32.4" stroke="#38bdf8" stroke-width="2.6"/><path d="M194.6,41.8 L200.0,32.4 L205.4,41.8" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="200.0" y1="110.0" x2="161.2" y2="110.0" stroke="#fb923c" stroke-width="2.8"/><path d="M171.2,115.8 L161.2,110.0 L171.2,104.2" fill="none" stroke="#fb923c" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><circle cx="200" cy="110" r="3.5" fill="currentColor"/><path d="M226,110 A26,26 0 0 0 222.5,97.0" fill="none" stroke="currentColor" stroke-width="1.4"/><text x="234.0" y="107.0" fill="currentColor" font-size="15" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">α</text><text x="275.3" y="66.0" fill="#f87171" font-size="16" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">F</text><text x="277.3" y="100.0" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">F sinα</text><text x="208.0" y="223.6" fill="currentColor" font-size="16" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">P</text><text x="208.0" y="42.4" fill="#38bdf8" font-size="16" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">N</text><text x="155.2" y="102.0" fill="#fb923c" font-size="16" font-weight="700" text-anchor="end">F<tspan baseline-shift="sub" font-size="14">ms</tspan></text><text x="200.0" y="252.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">N + F sinα = P</text></svg></div>
+    <div class="fig f2"><svg viewBox="100 18 300 242" role="img" aria-label="Vật trên sàn ngang bị kéo chếch lên góc alpha: các lực F, P, N, ma sát đặt ở trọng tâm; thành phần F sin alpha đỡ bớt vật"><line x1="30.0" y1="127.0" x2="410.0" y2="127.0" stroke="currentColor" stroke-width="2" opacity="0.6"/><rect x="180" y="93" width="40" height="34" rx="3" fill="rgba(251,146,60,.18)" stroke="currentColor" stroke-width="2"/><line x1="200.0" y1="110.0" x2="269.3" y2="110.0" stroke="#f87171" stroke-width="1.4" stroke-dasharray="4 4" opacity="1"/><line x1="269.3" y1="110.0" x2="269.3" y2="70.0" stroke="#f87171" stroke-width="1.4" stroke-dasharray="4 4" opacity="1"/><line x1="200.0" y1="110.0" x2="269.3" y2="70.0" stroke="#f87171" stroke-width="2.8"/><path d="M257.8,70.0 L269.3,70.0 L263.5,80.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="200.0" y1="110.0" x2="200.0" y2="227.6" stroke="currentColor" stroke-width="2.6"/><path d="M205.4,218.2 L200.0,227.6 L194.6,218.2" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="200.0" y1="110.0" x2="200.0" y2="32.4" stroke="#38bdf8" stroke-width="2.6"/><path d="M194.6,41.8 L200.0,32.4 L205.4,41.8" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="200.0" y1="110.0" x2="161.2" y2="110.0" stroke="#fb923c" stroke-width="2.8"/><path d="M171.2,115.8 L161.2,110.0 L171.2,104.2" fill="none" stroke="#fb923c" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><circle cx="200" cy="110" r="3.5" fill="currentColor"/><path d="M226,110 A26,26 0 0 0 222.5,97.0" fill="none" stroke="currentColor" stroke-width="1.4"/><text x="234.0" y="107.0" fill="currentColor" font-size="15" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">α</text><text x="275.3" y="66.0" fill="#f87171" font-size="16" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">F</text><text x="277.3" y="100.0" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">F sinα</text><text x="208.0" y="223.6" fill="currentColor" font-size="16" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">P</text><text x="208.0" y="42.4" fill="#38bdf8" font-size="16" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">N</text><text x="155.2" y="102.0" fill="#fb923c" font-size="16" font-weight="700" text-anchor="end">F<tspan baseline-shift="sub" font-size="14">ms</tspan></text><text x="200.0" y="252.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">N + F sinα = P</text></svg><span class="nho hso">Hình 2</span></div>
     <div class="ben">
-      <p>Lấy $N$ theo phương <b class="o">vuông góc</b> mặt tiếp xúc.</p>
+      <p class="kw">🔑 Chiếu lên phương <span class="o">vuông góc</span> mặt tiếp xúc</p>
       <p class="hoi">Kéo chếch lên góc $\alpha$: $N$ lớn hơn, bằng hay nhỏ hơn $mg$?</p>
       <p class="nho">$F$ có thành phần thẳng đứng $F\sin\alpha$ kéo vật lên → vật đè sàn nhẹ hơn.</p>
       <button class="mo" data-mo="n4">Mở: ba trường hợp</button>
@@ -322,7 +352,9 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     </ol>
     <button class="mo" data-mo="a4">Mở đáp án</button>
     <div class="an" id="a4" hidden>
-      <p>Đây là bẫy 2. <b>D.</b> $N=mg-F\sin30^\circ=29{,}4-10=19{,}4$ N.</p>
+      <div class="bay"><p class="nhan">Bẫy 2: áp lực luôn bằng $mg$</p>
+      <p class="kw">🔑 Chỉ mặt ngang, kéo ngang mới có $N = mg$</p>
+      <p><b>D.</b> $N=mg-F\sin30^\circ=29{,}4-10=19{,}4$ N.</p></div>
       <p class="nho">A: quên $F\sin\alpha$ · B: cộng nhầm · C: dùng $F\cos30^\circ$ thay cho $F\sin30^\circ$.</p>
       <p class="nho tick">✔ Ô 4·2 Câu 2: tích «Đúng» nếu em chọn D</p>
     </div>
@@ -356,12 +388,12 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
         <li data-dung><b>D.</b> Tới trước, cùng chiều em đi</li>
       </ol>
       <button class="mo" data-mo="a5">Mở đáp án</button>
-      <p class="nho tick">✔ Chép Câu 1, 2, 3, 5 từ lề vào ô 4·2</p>
     </div>
     <!-- hình bước đi có mũi tên ma sát tới trước = đáp án, nên chỉ hiện khi mở -->
     <div class="an dapf f3" id="a5" hidden>
       <svg viewBox="30 28 390 214" role="img" aria-label="Người bước đi: chân sau đẩy mặt đất ra sau, mặt đất tác dụng lên chân lực ma sát nghỉ hướng tới trước"><line x1="20.0" y1="190.0" x2="420.0" y2="190.0" stroke="currentColor" stroke-width="2" opacity="0.6"/><rect x="20" y="190" width="400" height="8" fill="rgba(148,163,184,.18)"/><circle cx="220" cy="50" r="14" fill="none" stroke="currentColor" stroke-width="2.6"/><line x1="214.0" y1="110.0" x2="218.0" y2="68.0" stroke="currentColor" stroke-width="2.8" opacity="1"/><polyline points="214,110 196,148 170,180" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><polyline points="214,110 236,146 254,180" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><polyline points="218,76 234,98 246,114" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><polyline points="218,76 202,98 190,114" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><line x1="160.0" y1="187.0" x2="184.0" y2="187.0" stroke="currentColor" stroke-width="5" opacity="1"/><line x1="250.0" y1="185.0" x2="274.0" y2="187.0" stroke="currentColor" stroke-width="5" opacity="1"/><line x1="182.0" y1="178.0" x2="246.0" y2="178.0" stroke="#f87171" stroke-width="2.8"/><path d="M236.0,172.2 L246.0,178.0 L236.0,183.8" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="184.0" y1="206.0" x2="120.0" y2="206.0" stroke="#38bdf8" stroke-width="2.8"/><path d="M130.0,211.8 L120.0,206.0 L130.0,200.2" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="300.0" y1="60.0" x2="380.0" y2="60.0" stroke="#34d399" stroke-width="2.8"/><path d="M370.0,54.2 L380.0,60.0 L370.0,65.8" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="340.0" y="46.0" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">hướng đi</text><text x="216.0" y="162.0" fill="#f87171" font-size="16" font-weight="700" text-anchor="middle">F<tspan baseline-shift="sub" font-size="14">msn</tspan></text><text x="40.0" y="228.0" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">chân đẩy đất lùi</text></svg>
-      <p>Đây là bẫy 3. <b>D.</b> Chân muốn trượt ra sau → ma sát nghỉ hướng tới trước, đẩy em đi.</p>
+      <div class="bay"><p class="nhan">Bẫy 3: ma sát luôn cản chuyển động</p>
+      <p class="kw"><b>D.</b> 🔑 Chân đẩy đất lùi · đất đẩy chân tới</p></div>
     </div>
   </div>
 </section>
@@ -370,7 +402,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
   <div class="top"><span class="so">5/6 · Bài toán mẫu</span><span>phút 21–27</span><span class="tap">tr.4 · ô 4·3 · Phân tích đề</span></div>
   <p>Bạn nhỏ thả không vận tốc đầu từ đỉnh cầu trượt dài $2{,}0$ m, nghiêng $30^\circ$; $\mu=0{,}20$; $g=9{,}8\ \text{m/s}^2$. Tìm gia tốc và tốc độ ở chân cầu trượt.</p>
   <table>
-    <thead><tr><th>Câu trong đề</th><th>Viết ra: con số hoặc công thức</th></tr></thead>
+    <thead><tr><th style="width:46%">Câu trong đề</th><th>Viết ra: con số hoặc công thức</th></tr></thead>
     <tbody>
       <tr><td>"thả không vận tốc đầu"</td><td>$v_0=0$ (dữ kiện ngầm)</td></tr>
       <tr><td>"dài 2,0 m"</td><td class="ns"><span class="an-o" data-o="p5">$s=2{,}0$ m, dọc dốc</span></td></tr>
@@ -389,14 +421,14 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     <button class="mo" data-mo="g5a">Mở: chiếu lên $Oy$, $Ox$</button>
     <div class="an" id="g5a" hidden>
       <p>$Oy$: $N=mg\cos\alpha$</p>
-      <p>$Ox$: $mg\sin\alpha-\mu mg\cos\alpha=ma$ → $m$ có ở cả hai vế, triệt tiêu</p>
+      <p>$Ox$: $mg\sin\alpha-\mu mg\cos\alpha=ma$ → triệt tiêu $m$</p>
       <p>⇒ $a=g(\sin\alpha-\mu\cos\alpha)$; $\sin30^\circ=0{,}5$; $\cos30^\circ\approx0{,}87$</p>
       <p>Thay số: $a=9{,}8(0{,}5-0{,}20\cdot0{,}87)\approx3{,}2\ \text{m/s}^2$</p>
     </div>
     <button class="mo" data-mo="g5b">Mở: tốc độ, kiểm tra</button>
     <div class="an" id="g5b" hidden>
       <p>$v=\sqrt{2as}=\sqrt{2\cdot3{,}2\cdot2{,}0}\approx3{,}6$ m/s</p>
-      <p>Kiểm tra: $a\lt g\sin\alpha=4{,}9\ \text{m/s}^2$ (cầu không ma sát) → hợp lí.</p>
+      <p>Kiểm tra: $a\lt g\sin\alpha=4{,}9\ \text{m/s}^2$ (không ma sát) → hợp lí.</p>
     </div>
   </div>
 </section>
@@ -405,12 +437,13 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m6a">
   <div class="top"><span class="so">6/6 · Trả bài</span><span>phút 27–29 · viết 2 phút rồi mới mở</span><span class="tap">tr.3 · ô 3·3 · câu 1, 4</span></div>
   <div class="giua">
-    <p class="hoi">1. Ma sát nghỉ xuất hiện khi nào? Chiều, độ lớn?</p>
+    <div class="chot"><p class="nhan">Chốt bài</p>
+    <p class="chot-h">🎯 1. Ma sát nghỉ xuất hiện khi nào? Chiều, độ lớn?</p>
     <button class="mo" data-mo="t1">Mở câu 1</button>
     <div class="an" id="t1" hidden><p>Có ngoại lực, vật chưa trượt · ngược xu hướng trượt · bằng lực gây xu hướng trượt, tối đa $F_{\text{msn max}}$.</p></div>
-    <p class="hoi">4. Áp lực $N$ trong ba trường hợp?</p>
+    <p class="chot-h">🎯 4. Áp lực $N$ trong ba trường hợp?</p>
     <button class="mo" data-mo="t4">Mở câu 4</button>
-    <div class="an" id="t4" hidden><p>Ngang: $mg$ · kéo chếch lên: $mg-F\sin\alpha$ · mặt nghiêng: $mg\cos\alpha$.</p></div>
+    <div class="an" id="t4" hidden><p>Ngang: $mg$ · kéo chếch lên: $mg-F\sin\alpha$ · mặt nghiêng: $mg\cos\alpha$.</p></div></div>
   </div>
 </section>
 
@@ -435,7 +468,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
   <p class="nho" style="text-align:center">thachlab → Quét mã, hoặc gõ số đề 1239 · làm một mình, nộp xong mới cất máy</p>
 </section>
 
-<section class="man" id="m6c">
+<section class="man ve-nha" id="m6c">
   <div class="top"><span class="so">Về nhà theo Tập bài 18</span><span class="tap">chụp lại màn này</span></div>
   <ul>
     <li><b>tr.1</b> ô 1·3 dòng "điều em hiểu sai" (nếu chưa xong)</li>
@@ -448,8 +481,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 
 <div class="dk" aria-hidden="true">← → sang màn · Enter mở ô</div>
 
-<script>
-(function(){
+<script>(function(){
   function toggle(btn){
     var id=btn.getAttribute('data-mo'), box=document.getElementById(id), open=btn.getAttribute('aria-expanded')==='true';
     if(box){ box.hidden=open; }
@@ -458,7 +490,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     btn.textContent = open ? btn.dataset.label : btn.dataset.label.replace(/^Mở:?\s*/, 'Ẩn ');
     // mở đáp án của câu biểu quyết thì tô phương án đúng trong cùng màn
     var sec=btn.closest('.man');
-    if(sec && /^(a|r|m5c)/.test(id)){ sec.querySelectorAll('ol.opt li[data-dung]').forEach(function(li){ li.classList.toggle('dung', !open); }); }
+    if(sec && (/^(a|r)/.test(id) || btn.hasAttribute('data-to'))){ sec.querySelectorAll('ol.opt li[data-dung]').forEach(function(li){ li.classList.toggle('dung', !open); }); }
   }
   document.querySelectorAll('[data-chep]').forEach(function(d){ var s=document.querySelector('#'+d.dataset.chep+' .fig svg'); if(s) d.appendChild(s.cloneNode(true)); });
   document.querySelectorAll('button.mo').forEach(function(b){
@@ -467,9 +499,16 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     b.addEventListener('click',function(){toggle(b)});
   });
   document.querySelectorAll('.an-o').forEach(function(s){ s.style.visibility='hidden'; });
-  var mans=[].slice.call(document.querySelectorAll('.man'));
-  function cur(){ var y=window.scrollY+window.innerHeight*0.35, k=0; mans.forEach(function(s,i){ if(s.offsetTop<=y) k=i; }); return k; }
-  function go(d){ var k=Math.max(0,Math.min(mans.length-1,cur()+d)); mans[k].scrollIntoView({behavior:'smooth'}); }
+  // Dòng giáo viên (bước "2/6 · …", phút, ghi chú) và màn .du-phong chỉ hiện khi bấm G — tivi chỉ để mã trang/ô Tập.
+  document.querySelectorAll('.top>span:not(.tap)').forEach(function(x){ if(!x.classList.contains('so') || /^\s*\d+\s*\/\s*\d+\s*·/.test(x.textContent)) x.classList.add('gv-chi'); });
+  try{ if(localStorage.getItem('tren-lop-gv')==='1') document.body.classList.add('gv'); }catch(e){}
+  var tatCa=[].slice.call(document.querySelectorAll('.man'));
+  function ds(){ return tatCa.filter(function(s){ return s.getClientRects().length>0; }); }
+  var mans=tatCa;
+  function cur(){ mans=ds(); var y=window.scrollY+window.innerHeight*0.35, k=0; mans.forEach(function(s,i){ if(s.offsetTop<=y) k=i; }); return k; }
+  function go(d){ var k=Math.max(0,Math.min(ds().length-1,cur()+d)); mans[k].scrollIntoView({behavior:'smooth'}); }
+  function manHien(){ var k=cur(); return mans[k]; }
+  function doiGv(){ var c=manHien(); var on=document.body.classList.toggle('gv'); try{ localStorage.setItem('tren-lop-gv',on?'1':'0'); }catch(e){} if(c && c.getClientRects().length) c.scrollIntoView(); }
   // clip có điểm dừng: bắt đầu từ data-bat, tự dừng ở mỗi .buoc[data-dung] và ở data-het; Enter/Space/bấm video = phát tiếp
   var vgs=[].slice.call(document.querySelectorAll('.vg')).map(function(g){
     var v=g.querySelector('video'), sec=g.closest('.man'), bs=[].slice.call(g.querySelectorAll('.buoc'));
@@ -494,7 +533,8 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     v.addEventListener('play',function(){ o=-1; cancelAnimationFrame(raf); raf=requestAnimationFrame(lap); ve(); });
     v.addEventListener('pause',ve);
     function tiep(){
-      var mo=g.querySelector('.buoc.hien button.mo[aria-expanded="false"]');
+      // <body data-mo-truoc>: clip đang dừng mà bước hiện tại còn nút "Mở" chưa bấm → phím Tiếp mở đáp án trước (bài Lực ma sát)
+      var mo=document.body.hasAttribute('data-mo-truoc') && g.querySelector('.buoc.hien button.mo[aria-expanded="false"]');
       if(v.paused && mo){ toggle(mo); ve(); return; }
       if(qua[qua.length-1]){ go(1); return; }
       if(!chay){ chay=true; v.currentTime=bat; }
@@ -517,12 +557,12 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     var t=e.target;
     if(t.isContentEditable){ if(e.key==='Enter'||e.key==='Escape'){ e.preventDefault(); t.blur(); } return; }
     if(t.closest && (t.closest('button')||t.closest('video')) && (e.key==='Enter'||e.key===' ')) return;
-    var vg=vgs.filter(function(x){return x.sec===mans[cur()]})[0];
+    var vg=vgs.filter(function(x){return x.sec===manHien()})[0];
     if(vg && (e.key==='Enter'||e.key===' ')){ e.preventDefault(); vg.tiep(); return; }
+    if((e.key==='g'||e.key==='G') && !e.ctrlKey && !e.metaKey){ e.preventDefault(); doiGv(); return; }
     if(e.key==='ArrowRight'||e.key==='PageDown'){ e.preventDefault(); go(1); }
     else if(e.key==='ArrowLeft'||e.key==='PageUp'){ e.preventDefault(); go(-1); }
-    else if(e.key==='Enter'){ var b=mans[cur()].querySelector('button.mo[aria-expanded="false"]'); if(b){ e.preventDefault(); toggle(b); } }
-    else if(e.key==='g'||e.key==='G'){ document.body.classList.toggle('hien-gio'); }
+    else if(e.key==='Enter'){ var b=manHien().querySelector('button.mo[aria-expanded="false"]'); if(b){ e.preventDefault(); toggle(b); } }
   });
   // rời màn thì dừng clip đang chạy
   if('IntersectionObserver' in window){

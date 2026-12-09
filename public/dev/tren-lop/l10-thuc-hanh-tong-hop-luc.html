@@ -9,8 +9,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-<style>
-/* Bản chiếu cho TIVI 50 inch: một cột, mỗi màn một ý, cỡ chữ tính theo chiều cao màn (vh)
+<style>/* Bản chiếu cho TIVI 50 inch: một cột, mỗi màn một ý, cỡ chữ tính theo chiều cao màn (vh)
    nên lên 1080p hay 4K chữ vẫn chiếm cùng tỉ lệ. Chữ thường = 5,2% chiều cao màn (~3,2 cm trên tivi 50"). */
 /* Màu = token nền sáng của web (app/globals.css, docs/MAU-NEN-SANG.md): ink/muted/primary/ok/warn/danger.
    Lệch có chủ ý: nền trắng (web #f5f7fa) và đường kẻ đậm hơn (web rgba .10) để rõ trên tivi xa 6–8 m. */
@@ -50,14 +49,6 @@ button.vn.phu{background:#64748b}
 .nho{font-size:.7em;color:var(--muted)}
 .fig{display:flex;justify-content:center;min-height:0}
 .fig svg{height:100%;width:auto;max-width:100%;color:var(--ink)}
-.f1,.f2,.f3,.f4,.fh,.fp{height:58vh} .fd{height:26vh}
-/* nhãn trong hình bài web (viewBox rộng 420, chữ gốc 14–19): phóng lên để chữ trong hình ≈ 0,7 cỡ chữ thường.
-   Hình Tập (viewBox 320, chữ 20) đã đủ to, không phóng. */
-.f1 svg text,.f3 svg text,.f4 svg text{font-size:22px}
-/* chỉ số dưới (tspan có font-size riêng 14–15) cũng phóng, để không nhãn nào dưới 0,7 */
-.f3 svg tspan[font-size],.f4 svg tspan[font-size]{font-size:20px} .fp svg tspan[font-size]{font-size:17px}
-/* hình kéo xiên, hai vật nối dây nhiều nhãn: hình rộng hơn để chỉ số dưới vẫn ≥ 0,7 chữ thường */
-@media (min-width:761px){.hai>.fig.f3,.hai>.fig.f4{width:50%}}
 /* chữ gạch chân xanh = đúng chữ của ô trống trong Tập (mục 19 góp ý) */
 .o{color:var(--accent);text-decoration:underline;text-decoration-thickness:.1em;text-underline-offset:.14em}
 .hai{flex:1;min-height:0;display:flex;gap:3vw;align-items:center}
@@ -66,7 +57,24 @@ button.vn.phu{background:#64748b}
 ol.opt.hai-cot{grid-template-columns:1fr 1fr}
 .gian{flex:1;min-height:0} .gian svg{height:100%}
 .f4 svg{height:100%}
-.fx{font-size:1.45em;text-align:center;border:4px solid var(--accent);border-radius:16px;padding:.15em .4em}
+/* Khung "phải nhớ" giống trang bài trên web (app/globals.css .tl-fx/.tl-keep, thầy chốt 21/10/2026): viền màu mực,
+   nền surface-2, huy hiệu tròn 📌 ở góc phải trên. Nét viền 4px thay 2px của web để rõ trên tivi.
+   .fx = công thức (tuỳ chọn .ten tên công thức, ul.dn bảng "trong đó" như .tl-fx-def) · .chot = Chốt mục (.nhan + 🎯 .chot-h)
+   .bay = bẫy ⚠️ (.tl-trap, màu warn) · .kw = dòng 🔑 từ khoá in đậm ngay dưới tiêu đề mục, chép đúng chữ của web. */
+.fx,.chot,.bay{position:relative;border:4px solid var(--ink);border-radius:16px;background:#eef1f6;padding:.12em .6em .1em;margin-top:.32em}
+.fx{padding-left:1em;padding-right:1em}  /* chừa chỗ huy hiệu 📌, công thức vẫn giữa khung */
+.fx::before,.chot::before,.bay::before{content:"📌";position:absolute;top:-.5em;right:.5em;width:1.24em;height:1.24em;display:grid;place-items:center;
+  border-radius:50%;background:#fff;border:4px solid var(--ink);font-size:.82em;line-height:1;transform:rotate(8deg)}
+.bay{border-color:var(--warn);background:#fff8ec} .bay::before{content:"⚠️";border-color:var(--warn)}
+.fx{font-size:1.45em;text-align:center}
+.fx .ten,.chot .nhan,.bay .nhan{font-size:.62em;font-weight:800;text-align:left;padding-right:2em}
+.fx ul.dn{list-style:none;font-size:.62em;margin:.3em 0 0;padding:.3em 0 0;border-top:3px dashed var(--line);display:grid;grid-template-columns:max-content 1fr;gap:.15em .5em;text-align:left}
+.fx ul.dn>li{display:contents} .fx ul.dn .ky{text-align:right;white-space:nowrap} .fx ul.dn .ky::after{content:" :"}
+.chot .chot-h{font-weight:700;margin:.15em 0 .3em}
+.kw{font-weight:800}
+/* Hình lấy từ trang bài (<!--HINHn-->, build.py): ảnh <img> cũng vừa khung như SVG; .hso = "Hình n" đúng số trên web */
+.fig img{height:100%;width:auto;max-width:100%;object-fit:contain}
+.fig{position:relative} .hso{position:absolute;left:0;bottom:0;font-size:.55em;color:var(--muted);font-weight:700}
 table{border-collapse:collapse;width:100%}
 th,td{border:3px solid var(--line);padding:.12em .4em;text-align:left;vertical-align:middle}
 th{background:#eef2f7;font-size:.8em}
@@ -76,6 +84,8 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 /* màn clip: video dọc 9:16 bên trái cao hết màn, cột phải chữ to (câu hỏi ở điểm dừng) — N8, V2, V12 */
 .vg{flex:1;min-height:0;display:flex;gap:3vw}
 .vg video{height:100%;aspect-ratio:9/16;flex:none;background:#000;border-radius:12px;cursor:pointer}
+.vg.ngang{gap:2.5vw}
+.vg.ngang video{height:auto;width:min(60vw,calc(78vh*16/9));aspect-ratio:16/9;align-self:center}
 .ben{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center}
 .buoc{display:none;flex-direction:column;gap:2vh} .buoc.hien{display:flex}
 .nhin{font-weight:800;border-left:10px solid var(--accent);padding-left:.5em}
@@ -86,20 +96,33 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 .qr svg{display:block;height:62vh;width:auto;margin:0 auto}
 .made{font-size:1.5em;text-align:center}
 .made b{color:var(--accent)}
+/* N1, N4: dòng giáo viên + màn dự phòng ẩn trên tivi, phím G bật (khung.js gắn .gv-chi) */
+.top .gv-chi,.man.du-phong{display:none}
+body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
+.dk{display:none} body.gv .dk{display:block}  /* dòng gợi ý phím đè chữ đáy màn → chỉ hiện ở chế độ G */
+.man.du-phong .top .so::before{content:"Dự phòng · "}
 .dk{position:fixed;right:12px;bottom:10px;font-size:14px;color:var(--muted);background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:8px;padding:4px 8px}
 @media (max-width:760px){
   html{scroll-snap-type:none}
   body{font-size:18px}
   .man{height:auto;min-height:0;padding:18px 16px 22px;overflow:visible}
-  .f1,.f2,.f3,.f4,.gian{height:auto;flex:none} .hai{flex-direction:column} .hai>.fig{width:100%;height:auto} .fig svg{width:100%;height:auto}
-  .vg{flex-direction:column} .vg video{height:70vh;align-self:center}
+  .fig,.gian{height:auto!important;flex:none} .hai{flex-direction:column} .hai>.fig{width:100%;height:auto} .fig svg{width:100%;height:auto}
+  .vg{flex-direction:column} .vg video{height:70vh;align-self:center} .vg.ngang video{height:auto;width:100%}
   ol.opt.hang{grid-template-columns:1fr 1fr}
   .qr svg{height:auto;width:100%;max-width:320px}
   .top{flex-wrap:wrap}
-  .bang{font-size:15px;width:100%} .bang td,.bang th{padding:6px 4px}
   .dk{display:none}
 }
-@media print{html{scroll-snap-type:none}.man{height:auto;page-break-after:always}button.mo,a.mo,.dk,video,.vnut{display:none}.buoc{display:flex}.an[hidden]{display:block}}
+@media print{html{scroll-snap-type:none}.man{height:auto;page-break-after:always}button.mo,a.mo,.dk,video,.vnut{display:none}.buoc{display:flex}.an[hidden]{display:block}.top .gv-chi{display:inline}.man.du-phong{display:flex}}
+
+/* riêng bài (chuyen-khung.py tách từ CSS cũ) */
+.f1,.f2,.f3,.f4,.fh,.fp{height:58vh}
+.fd{height:26vh}
+.f1 svg text,.f3 svg text,.f4 svg text{font-size:22px}
+.f3 svg tspan[font-size],.f4 svg tspan[font-size]{font-size:20px}
+.fp svg tspan[font-size]{font-size:17px}
+@media (min-width:761px){.hai>.fig.f3,.hai>.fig.f4{width:50%}}
+@media (max-width:760px){.f1,.f2,.f3,.f4,.gian{height:auto;flex:none} .bang{font-size:15px;width:100%} .bang td,.bang th{padding:6px 4px}}
 </style>
 </head>
 <body>
@@ -114,9 +137,8 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
       <li>Ba lực kế và một nút dây đo được lực tổng hợp bằng cách nào?</li>
       <li>Khi nào được viết "hợp quy tắc" thay vì "gần bằng"?</li>
     </ul>
-    <p>Đoán trước, giơ tay A/B/C/D, rồi mới mở đáp án.</p>
   </div>
-  <p class="nho">Số liệu trên màn là số liệu minh hoạ của bài web · Phím → ← sang màn · Enter mở ô kế tiếp</p>
+  <p class="nho">Đoán trước, giơ tay A/B/C/D, rồi mới mở đáp án · Số liệu trên màn là số liệu minh hoạ của bài web · Phím → ← sang màn · Enter mở ô kế tiếp</p>
 </section>
 
 <section class="man" id="m1a">
@@ -151,7 +173,8 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     <p>$F=$ ? · $\alpha=0^\circ$: $F=$ ? · $\alpha=90^\circ$: $F=$ ? · $\alpha=180^\circ$: $F=$ ?</p>
     <button class="mo" data-mo="h1">Mở: nhắc lại</button>
     <div class="an" id="h1" hidden>
-      <p>Đường <b class="o">chéo</b> qua O · $F=$ <b class="o">$\sqrt{F_1^2+F_2^2+2F_1F_2\cos\alpha}$</b></p>
+      <p>Đường <b class="o">chéo</b> qua O</p>
+      <div class="fx" style="font-size:1.2em">$F=$ <b class="o">$\sqrt{F_1^2+F_2^2+2F_1F_2\cos\alpha}$</b></div>
       <p>$0^\circ$: <b class="o">$F_1+F_2$</b> · $90^\circ$: <b class="o">$\sqrt{F_1^2+F_2^2}$</b> · $180^\circ$: <b class="o">$|F_1-F_2|$</b></p>
     </div>
   </div>
@@ -171,7 +194,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m2a">
   <div class="top"><span class="so">2/6 · Dụng cụ và bố trí</span><span>phút 4–8</span><span class="tap">tr.2 · ô 2·1</span></div>
   <div class="hai">
-    <div class="fig f1"><svg viewBox="0 0 420 310" role="img" aria-label="Sơ đồ bố trí thí nghiệm tổng hợp lực: hai lực kế 1 và 2 móc vào hai chốt trên giá đỡ, hai dây nghiêng gặp nhau ở nút O; từ nút O một dây thẳng đứng đi xuống qua lực kế 3 tới vật nặng; góc alpha là góc giữa hai dây ở nút O; nền là bảng giấy"><rect x="12" y="48" width="396" height="252" rx="4" fill="rgba(128,128,128,.12)" stroke="currentColor" stroke-width="1.6"/><rect x="80" y="28" width="272" height="8" fill="rgba(128,128,128,.35)" stroke="currentColor" stroke-width="2"/><circle cx="96" cy="40" r="4" fill="currentColor"/><line x1="96" y1="36" x2="96" y2="40" stroke="currentColor" stroke-width="2"/><circle cx="324" cy="40" r="4" fill="currentColor"/><line x1="324" y1="36" x2="324" y2="40" stroke="currentColor" stroke-width="2"/><line x1="96.0" y1="40.0" x2="210.0" y2="176.0" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="324.0" y1="40.0" x2="210.0" y2="176.0" stroke="currentColor" stroke-width="2" opacity="1"/><g transform="rotate(-40.0 141.6 94.4)"><rect x="133.6" y="70.4" width="16" height="48" rx="3" fill="rgba(56,189,248,.25)" stroke="currentColor" stroke-width="2"/><line x1="133.6" y1="94.4" x2="149.6" y2="94.4" stroke="currentColor" stroke-width="1.6"/></g><g transform="rotate(40.0 278.4 94.4)"><rect x="270.4" y="70.4" width="16" height="48" rx="3" fill="rgba(56,189,248,.25)" stroke="currentColor" stroke-width="2"/><line x1="270.4" y1="94.4" x2="286.4" y2="94.4" stroke="currentColor" stroke-width="1.6"/></g><line x1="210.0" y1="176.0" x2="210.0" y2="200.0" stroke="currentColor" stroke-width="2" opacity="1"/><rect x="202" y="200" width="16" height="46" rx="3" fill="rgba(56,189,248,.25)" stroke="currentColor" stroke-width="2"/><line x1="202" y1="223" x2="218" y2="223" stroke="currentColor" stroke-width="1.6"/><line x1="210.0" y1="246.0" x2="210.0" y2="258.0" stroke="currentColor" stroke-width="2" opacity="1"/><rect x="190" y="258" width="40" height="30" rx="3" fill="rgba(251,146,60,.30)" stroke="currentColor" stroke-width="2"/><circle cx="210" cy="176" r="5" fill="#f87171" stroke="currentColor" stroke-width="1.4"/><path d="M186.9,148.4 A36,36 0 0 1 233.1,148.4" fill="none" stroke="#f87171" stroke-width="2.4"/><text x="205.0" y="134.0" fill="currentColor" font-size="18" font-weight="700" text-anchor="middle" font-style="italic" font-family="serif">α</text><text x="12.0" y="40.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">giá đỡ</text><text x="20.0" y="122.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">lực kế 1</text><text x="400.0" y="122.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="end">lực kế 2</text><text x="222.0" y="196.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">nút O</text><text x="192.0" y="232.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="end">lực kế 3</text><text x="238.0" y="280.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">vật nặng</text><text x="20.0" y="292.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">bảng giấy</text></svg></div>
+    <div class="fig f1"><svg viewBox="0 0 420 310" role="img" aria-label="Sơ đồ bố trí thí nghiệm tổng hợp lực: hai lực kế 1 và 2 móc vào hai chốt trên giá đỡ, hai dây nghiêng gặp nhau ở nút O; từ nút O một dây thẳng đứng đi xuống qua lực kế 3 tới vật nặng; góc alpha là góc giữa hai dây ở nút O; nền là bảng giấy"><rect x="12" y="48" width="396" height="252" rx="4" fill="rgba(128,128,128,.12)" stroke="currentColor" stroke-width="1.6"/><rect x="80" y="28" width="272" height="8" fill="rgba(128,128,128,.35)" stroke="currentColor" stroke-width="2"/><circle cx="96" cy="40" r="4" fill="currentColor"/><line x1="96" y1="36" x2="96" y2="40" stroke="currentColor" stroke-width="2"/><circle cx="324" cy="40" r="4" fill="currentColor"/><line x1="324" y1="36" x2="324" y2="40" stroke="currentColor" stroke-width="2"/><line x1="96.0" y1="40.0" x2="210.0" y2="176.0" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="324.0" y1="40.0" x2="210.0" y2="176.0" stroke="currentColor" stroke-width="2" opacity="1"/><g transform="rotate(-40.0 141.6 94.4)"><rect x="133.6" y="70.4" width="16" height="48" rx="3" fill="rgba(56,189,248,.25)" stroke="currentColor" stroke-width="2"/><line x1="133.6" y1="94.4" x2="149.6" y2="94.4" stroke="currentColor" stroke-width="1.6"/></g><g transform="rotate(40.0 278.4 94.4)"><rect x="270.4" y="70.4" width="16" height="48" rx="3" fill="rgba(56,189,248,.25)" stroke="currentColor" stroke-width="2"/><line x1="270.4" y1="94.4" x2="286.4" y2="94.4" stroke="currentColor" stroke-width="1.6"/></g><line x1="210.0" y1="176.0" x2="210.0" y2="200.0" stroke="currentColor" stroke-width="2" opacity="1"/><rect x="202" y="200" width="16" height="46" rx="3" fill="rgba(56,189,248,.25)" stroke="currentColor" stroke-width="2"/><line x1="202" y1="223" x2="218" y2="223" stroke="currentColor" stroke-width="1.6"/><line x1="210.0" y1="246.0" x2="210.0" y2="258.0" stroke="currentColor" stroke-width="2" opacity="1"/><rect x="190" y="258" width="40" height="30" rx="3" fill="rgba(251,146,60,.30)" stroke="currentColor" stroke-width="2"/><circle cx="210" cy="176" r="5" fill="#f87171" stroke="currentColor" stroke-width="1.4"/><path d="M186.9,148.4 A36,36 0 0 1 233.1,148.4" fill="none" stroke="#f87171" stroke-width="2.4"/><text x="205.0" y="134.0" fill="currentColor" font-size="18" font-weight="700" text-anchor="middle" font-style="italic" font-family="serif">α</text><text x="12.0" y="40.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">giá đỡ</text><text x="20.0" y="122.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">lực kế 1</text><text x="400.0" y="122.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="end">lực kế 2</text><text x="222.0" y="196.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">nút O</text><text x="192.0" y="232.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="end">lực kế 3</text><text x="238.0" y="280.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">vật nặng</text><text x="20.0" y="292.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">bảng giấy</text></svg><span class="nho hso">Hình 1</span></div>
     <div class="ben">
       <p>Ba dây gặp nhau ở nút O; vật nặng kéo nút O xuống qua lực kế 3.</p>
       <p class="hoi">Lực kế nào treo vật? Góc $\alpha$ nằm ở đâu?</p>
@@ -199,9 +222,10 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m2b">
   <div class="top"><span class="so">2/6 · Vì sao lực kế 3 đo được lực tổng hợp</span><span>phút 4–8</span><span class="tap">tr.2 · ô 2·2</span></div>
   <div class="giua">
+    <p class="kw">🔑 Hai lực đồng quy · hình bình hành · lực cân bằng đo trực tiếp</p>
     <p>Nút O <b>đứng yên</b>. Hợp lực lên O bằng ? nên $\vec F+\vec F_3=$ ?</p>
     <p>$\vec F_3$ so với $\vec F$: cùng ?, cùng ?, ? chiều.</p>
-    <p>$F_{\text{vẽ}}$: ? từ hình bình hành · $F_3$: số chỉ lực kế ?</p>
+    <p class="nho">$F_{\text{vẽ}}$: ? từ hình bình hành · $F_3$: số chỉ lực kế ?</p>
     <button class="mo" data-mo="c2">Mở: lực cân bằng</button>
     <div class="an" id="c2" hidden>
       <p>Hợp lực lên O bằng <b class="o">0</b> · $\vec F+\vec F_3=$ <b class="o">$\vec 0$</b></p>
@@ -227,12 +251,12 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m3a">
   <div class="top"><span class="so">3/6 · Các bước đo</span><span>phút 8–13</span><span class="tap">tr.3 · ô 3·1</span></div>
   <div class="giua">
+    <p class="kw">🔑 Chấm phương · đọc $F$ · đo $\alpha$ · vẽ hình bình hành</p>
     <ul>
-      <li><b>1.</b> Chỉnh số ? từng lực kế ở đúng tư thế dùng. Buộc ba dây vào nút O, chờ O ?</li>
-      <li><b>2.</b> Chấm hai điểm trên mỗi dây để đánh dấu phương; đọc $F_1,F_2,F_3$ (ghi bảng tr.4).</li>
-      <li><b>3.</b> Lấy giấy ra, nối các chấm qua O, đo góc $\alpha$. Làm ? lần, đổi vị trí hai chốt hoặc đổi vật.</li>
-      <li><b>4.</b> Vẽ hình bình hành (tr.5), đo đường chéo, tính $F_{\text{vẽ}}$; so với $F_3$.</li>
+      <li><b>1.</b> Chỉnh số ? từng lực kế đúng tư thế · chờ nút O ?</li>
+      <li><b>3.</b> Nối các chấm qua O, đo góc $\alpha$ · làm ? lần</li>
     </ul>
+    <p class="nho">1. Buộc ba dây vào nút O · 2. Chấm hai điểm trên mỗi dây để đánh dấu phương; đọc $F_1,F_2,F_3$ (ghi bảng tr.4) · 3. Lấy giấy ra; mỗi lần đổi vị trí hai chốt hoặc đổi vật · 4. Vẽ hình bình hành (tr.5), đo đường chéo, tính $F_{\text{vẽ}}$; so với $F_3$.</p>
     <button class="mo" data-mo="b3">Mở: ba chỗ trống</button>
     <div class="an" id="b3" hidden>
       <p>Chỉnh số <b class="o">0</b> · chờ O <b class="o">đứng yên</b> · làm <b class="o">3</b> lần</p>
@@ -253,14 +277,14 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 </section>
 
 <section class="man" id="m3c">
-  <div class="top"><span class="so">3/6 · Bẫy 1: số 0 của lực kế</span><span>phút 8–13</span><span class="tap">tr.3 · ô 3·2</span></div>
+  <div class="top"><span class="so">3/6 · Chỉnh số 0</span><span>phút 8–13</span><span class="tap">tr.3 · ô 3·2</span></div>
   <div class="giua">
-    <table>
+    <div class="bay"><p class="nhan">Bẫy 1: số 0 của lực kế</p><table>
       <tr><th>Tình huống</th><th>Em làm</th></tr>
       <tr><td>Treo thẳng đứng</td><td class="ns an-o" data-o="s3">chỉnh $0$ lúc treo thẳng, chưa móc vật</td></tr>
       <tr><td>Kéo nghiêng hoặc nằm ngang</td><td class="ns an-o" data-o="s3">chỉnh $0$ lại ở đúng tư thế đó</td></tr>
       <tr><td>Chưa móc gì, kim chỉ $0{,}3\ \text{N}$</td><td class="ns an-o" data-o="s3">chỉnh về $0$, hoặc ghi số lệch để trừ (số lệch cộng vào mọi lần đọc, đo nhiều lần không làm nó biến mất)</td></tr>
-    </table>
+    </table></div>
     <button class="mo" data-mo="s3">Mở: cột "Em làm"</button>
   </div>
 </section>
@@ -276,15 +300,15 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
       <li><b>C.</b> Bằng</li>
     </ol>
     <button class="mo" data-mo="a3">Mở: đáp án</button>
-    <div class="an" id="a3" hidden><p>Cả hai số đọc đều <b class="o">dư</b> $0{,}1\ \text{N}$, hai số lệch cùng dấu nên <b>cộng dồn</b>, không bù trừ: hình vẽ <b class="o">lớn hơn</b>. Phải trừ số lệch trước khi vẽ.</p></div>
+    <div class="an" id="a3" hidden><p class="kw">🔑 Chỉnh $0$ đúng tư thế · số lệch là sai số hệ thống</p><p>Cả hai số đọc đều <b class="o">dư</b> $0{,}1\ \text{N}$, hai số lệch cùng dấu nên <b>cộng dồn</b>, không bù trừ: hình vẽ <b class="o">lớn hơn</b>.</p></div>
   </div>
 </section>
 
 <section class="man" id="m4a">
-  <div class="top"><span class="so">4/6 · Bẫy 2: góc α ở nút O</span><span>phút 13–18</span><span class="tap">tr.3 · ô 3·3</span></div>
+  <div class="top"><span class="so">4/6 · Góc α ở nút O</span><span>phút 13–18</span><span class="tap">tr.3 · ô 3·3</span></div>
   <div class="giua">
-    <p>$F_1=2{,}0\ \text{N}$, $F_2=3{,}0\ \text{N}$, góc giữa hai dây đo <b>ở nút O</b> là $\alpha=120^\circ$.</p>
-    <p class="hoi">Lực tổng hợp có độ lớn gần nhất?</p>
+    <div class="bay"><p class="nhan">Bẫy 2: góc giữa hai lực</p><p>$F_1=2{,}0\ \text{N}$, $F_2=3{,}0\ \text{N}$, góc giữa hai dây đo <b>ở nút O</b> là $\alpha=120^\circ$.</p>
+    <p class="hoi">Lực tổng hợp có độ lớn gần nhất?</p></div>
     <ol class="opt hang">
       <li><b>A.</b> $5{,}0\ \text{N}$</li>
       <li data-dung><b>B.</b> $2{,}6\ \text{N}$</li>
@@ -303,6 +327,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     <p>Vẽ <b>nối đuôi</b> ($\vec F_2$ vẽ từ ngọn $\vec F_1$): góc ở đỉnh (dấu ?) là ? °. Khi dùng công thức vẫn thay góc ?</p>
     <button class="mo" data-mo="g4">Mở: ô 3·3</button>
     <div class="an" id="g4" hidden>
+      <p class="kw">🔑 Chung gốc: góc $\alpha$ · nối đuôi: góc bù</p>
       <p>$\alpha=$ <b class="o">$120$</b>° · $F=$ <b class="o">$2{,}6$</b> N</p>
       <p>Nối đuôi: góc ở đỉnh là <b class="o">$60$</b>° $(180^\circ-\alpha)$ · công thức vẫn thay góc <b class="o">$\alpha=120^\circ$</b> đo ở O</p>
     </div>
@@ -318,7 +343,8 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
       <tr><td>2</td><td>2,0</td><td>2,0</td><td>60</td><td>3,5</td></tr>
       <tr><td>3</td><td>1,4</td><td>1,6</td><td>110</td><td>2,1</td></tr>
     </table>
-    <p>Hôm nay coi đây là số đo của nhóm em: chép cả ba hàng vào Tập. Cột "Số 0 lệch": hàng 1, 2 ghi $0$; hàng 3 chờ tới màn "Vì sao lần 3 lệch". Cột "$F_3$ đúng" $=F_3$ đọc $-$ số $0$ lệch.</p>
+    <p>Coi đây là số đo của nhóm em: chép cả ba hàng vào Tập.</p>
+    <p class="nho">Cột "Số 0 lệch": hàng 1, 2 ghi $0$; hàng 3 chờ tới màn "Vì sao lần 3 lệch". Cột "$F_3$ đúng" $=F_3$ đọc $-$ số $0$ lệch.</p>
     <p class="nho">Hôm nay chỉ làm mẫu hàng 2 (màn kế); hai hàng còn lại làm ở nhà hoặc khi đo thật.</p>
   </div>
 </section>
@@ -326,7 +352,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m4d">
   <div class="top"><span class="so">4/6 · Vẽ hình bình hành lần 2</span><span>phút 13–18</span><span class="tap">tr.4 · ô 4·2</span></div>
   <div class="hai">
-    <div class="fig f3"><svg viewBox="0 0 420 310" role="img" aria-label="Hình bình hành lực của lần 2: từ nút O vẽ hai vectơ F1 và F2 bằng nhau, dài 4,0 xentimet, hợp nhau góc 60 độ về hai phía của phương thẳng đứng; hai đường nét đứt hoàn thành hình thoi; đường chéo hướng lên là lực tổng hợp F; vectơ F3 hướng xuống cùng phương và bằng độ lớn với F"><line x1="174.0" y1="107.6" x2="210.0" y2="45.3" stroke="currentColor" stroke-width="1.8" stroke-dasharray="6 4" opacity="0.7"/><line x1="246.0" y1="107.6" x2="210.0" y2="45.3" stroke="currentColor" stroke-width="1.8" stroke-dasharray="6 4" opacity="0.7"/><line x1="210.0" y1="170.0" x2="174.8" y2="109.1" stroke="#f87171" stroke-width="2.8"/><path d="M174.0,119.6 L174.0,107.6 L184.4,113.6" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="210.0" y1="170.0" x2="245.2" y2="109.1" stroke="#f87171" stroke-width="2.8"/><path d="M235.6,113.6 L246.0,107.6 L246.0,119.6" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="210.0" y1="170.0" x2="210.0" y2="47.0" stroke="#34d399" stroke-width="2.8"/><path d="M204.0,55.7 L210.0,45.3 L216.0,55.7" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="210.0" y1="170.0" x2="210.0" y2="294.3" stroke="#38bdf8" stroke-width="2.8"/><path d="M216.0,285.6 L210.0,296.0 L204.0,285.6" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><circle cx="210" cy="170" r="4" fill="currentColor"/><path d="M196.0,145.8 A28,28 0 0 1 224.0,145.8" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="217.0" y="128.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start" font-style="italic" font-family="serif">α</text><text x="168.0" y="134.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="end"><tspan font-style="italic" font-family="serif">F</tspan><tspan font-size="14" dy="5">1</tspan><tspan dy="-5" font-weight="400"> = 2,0 N</tspan></text><text x="252.0" y="134.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start"><tspan font-style="italic" font-family="serif">F</tspan><tspan font-size="14" dy="5">2</tspan><tspan dy="-5" font-weight="400"> = 2,0 N</tspan></text><text x="210.0" y="30.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="middle"><tspan font-style="italic" font-family="serif">F</tspan><tspan font-weight="400"> = 3,45 N</tspan></text><text x="224.0" y="246.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start"><tspan font-style="italic" font-family="serif">F</tspan><tspan font-size="14" dy="5">3</tspan><tspan dy="-5" font-weight="400"> = 3,5 N</tspan></text></svg></div>
+    <div class="fig f3"><svg viewBox="0 0 420 310" role="img" aria-label="Hình bình hành lực của lần 2: từ nút O vẽ hai vectơ F1 và F2 bằng nhau, dài 4,0 xentimet, hợp nhau góc 60 độ về hai phía của phương thẳng đứng; hai đường nét đứt hoàn thành hình thoi; đường chéo hướng lên là lực tổng hợp F; vectơ F3 hướng xuống cùng phương và bằng độ lớn với F"><line x1="174.0" y1="107.6" x2="210.0" y2="45.3" stroke="currentColor" stroke-width="1.8" stroke-dasharray="6 4" opacity="0.7"/><line x1="246.0" y1="107.6" x2="210.0" y2="45.3" stroke="currentColor" stroke-width="1.8" stroke-dasharray="6 4" opacity="0.7"/><line x1="210.0" y1="170.0" x2="174.8" y2="109.1" stroke="#f87171" stroke-width="2.8"/><path d="M174.0,119.6 L174.0,107.6 L184.4,113.6" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="210.0" y1="170.0" x2="245.2" y2="109.1" stroke="#f87171" stroke-width="2.8"/><path d="M235.6,113.6 L246.0,107.6 L246.0,119.6" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="210.0" y1="170.0" x2="210.0" y2="47.0" stroke="#34d399" stroke-width="2.8"/><path d="M204.0,55.7 L210.0,45.3 L216.0,55.7" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="210.0" y1="170.0" x2="210.0" y2="294.3" stroke="#38bdf8" stroke-width="2.8"/><path d="M216.0,285.6 L210.0,296.0 L204.0,285.6" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><circle cx="210" cy="170" r="4" fill="currentColor"/><path d="M196.0,145.8 A28,28 0 0 1 224.0,145.8" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="217.0" y="128.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start" font-style="italic" font-family="serif">α</text><text x="168.0" y="134.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="end"><tspan font-style="italic" font-family="serif">F</tspan><tspan font-size="14" dy="5">1</tspan><tspan dy="-5" font-weight="400"> = 2,0 N</tspan></text><text x="252.0" y="134.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start"><tspan font-style="italic" font-family="serif">F</tspan><tspan font-size="14" dy="5">2</tspan><tspan dy="-5" font-weight="400"> = 2,0 N</tspan></text><text x="210.0" y="30.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="middle"><tspan font-style="italic" font-family="serif">F</tspan><tspan font-weight="400"> = 3,45 N</tspan></text><text x="224.0" y="246.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start"><tspan font-style="italic" font-family="serif">F</tspan><tspan font-size="14" dy="5">3</tspan><tspan dy="-5" font-weight="400"> = 3,5 N</tspan></text></svg><span class="nho hso">Hình 2</span></div>
     <div class="ben">
       <p>Lần 2: $F_1=F_2=2{,}0$ N, $\alpha=60^\circ$, chéo đo $6{,}9$ cm, $F_3=3{,}5$ N. Xích: $1$ cm ứng $0{,}5$ N.</p>
       <p class="hoi">Cạnh vẽ? $F_{\text{vẽ}}$? $\delta$?</p>
@@ -339,7 +365,9 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m5a">
   <div class="top"><span class="so">5/6 · Sai số Δ của bài này</span><span>phút 18–24</span><span class="tap">tr.4 · ô 4·3</span></div>
   <div class="giua">
-    <p>Mỗi lực kế sai $\Delta F=0{,}1\ \text{N}$. $F_{\text{vẽ}}$ dựng từ $F_1,F_2$, rồi so với $F_3$, nên $\Delta=\Delta F_1+\Delta F_2+\Delta F_3=$ ? N</p>
+    <p class="kw">🔑 Độ lệch $\delta$ · sai số $\Delta$ · $\delta \le \Delta$ thì hợp quy tắc</p>
+    <div class="fx" style="font-size:1.2em">$\delta=|F_{\text{vẽ}}-F_3|$</div>
+    <p>Mỗi lực kế sai $\Delta F=0{,}1\ \text{N}$: $\Delta=\Delta F_1+\Delta F_2+\Delta F_3=$ ? N</p>
     <p>$\delta\le\Delta$: ? · $\delta\gt\Delta$: ?</p>
     <button class="mo" data-mo="s5">Mở: ô 4·3</button>
     <div class="an" id="s5" hidden>
@@ -378,7 +406,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m5c">
   <div class="top"><span class="so">5/6 · Ba lần đo, một lần vượt</span><span>phút 18–24</span><span class="tap">tr.4 · ô 4·4</span></div>
   <div class="hai">
-    <div class="fig f4"><svg viewBox="0 0 420 290" role="img" aria-label="Biểu đồ cột độ lệch delta của ba lần đo: lần 1 và lần 2 là hai cột thấp màu cam cùng 0,05 N, nằm dưới đường nét đứt xanh Delta bằng 0,3 N; lần 3 là cột đỏ cao 0,35 N vượt đường nét đứt; chấm xanh trên cột lần 3 ở 0,05 N là giá trị sau khi trừ số 0 lệch của lực kế 3"><line x1="70.0" y1="238.0" x2="408.9" y2="238.0" stroke="currentColor" stroke-width="1.8"/><path d="M401.3,233.0 L410.0,238.0 L401.3,243.0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="70.0" y1="238.0" x2="70.0" y2="23.1" stroke="currentColor" stroke-width="1.8"/><path d="M65.0,30.7 L70.0,22.0 L75.0,30.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="78.0" y="24.0" fill="currentColor" font-size="18" font-weight="700" text-anchor="start"><tspan font-style="italic" font-family="serif">δ</tspan> (N)</text><line x1="66.0" y1="188.0" x2="74.0" y2="188.0" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="62.0" y="193.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="end">0,1</text><line x1="66.0" y1="138.0" x2="74.0" y2="138.0" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="62.0" y="143.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="end">0,2</text><line x1="66.0" y1="88.0" x2="74.0" y2="88.0" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="62.0" y="93.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="end">0,3</text><line x1="66.0" y1="38.0" x2="74.0" y2="38.0" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="62.0" y="43.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="end">0,4</text><line x1="70.0" y1="88.0" x2="408.0" y2="88.0" stroke="#34d399" stroke-width="2.2" stroke-dasharray="7 5" opacity="1"/><text x="76.0" y="80.0" fill="#34d399" font-size="18" font-weight="700" text-anchor="start">Δ = 0,3 N</text><rect x="100" y="213.0" width="40" height="25.0" fill="#fb923c" fill-opacity=".75" stroke="currentColor" stroke-width="1.6"/><text x="120.0" y="262.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">lần 1</text><rect x="180" y="213.0" width="40" height="25.0" fill="#fb923c" fill-opacity=".75" stroke="currentColor" stroke-width="1.6"/><text x="200.0" y="262.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">lần 2</text><rect x="260" y="63.0" width="40" height="175.0" fill="#f87171" fill-opacity=".75" stroke="currentColor" stroke-width="1.6"/><text x="280.0" y="262.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">lần 3</text><circle cx="280" cy="213.0" r="6" fill="#34d399" stroke="currentColor" stroke-width="1.6"/><line x1="288.0" y1="213.0" x2="304.0" y2="213.0" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="310.0" y="209.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">sau khi</text><text x="310.0" y="227.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">trừ số 0</text></svg></div>
+    <div class="fig f4"><svg viewBox="0 0 420 290" role="img" aria-label="Biểu đồ cột độ lệch delta của ba lần đo: lần 1 và lần 2 là hai cột thấp màu cam cùng 0,05 N, nằm dưới đường nét đứt xanh Delta bằng 0,3 N; lần 3 là cột đỏ cao 0,35 N vượt đường nét đứt; chấm xanh trên cột lần 3 ở 0,05 N là giá trị sau khi trừ số 0 lệch của lực kế 3"><line x1="70.0" y1="238.0" x2="408.9" y2="238.0" stroke="currentColor" stroke-width="1.8"/><path d="M401.3,233.0 L410.0,238.0 L401.3,243.0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="70.0" y1="238.0" x2="70.0" y2="23.1" stroke="currentColor" stroke-width="1.8"/><path d="M65.0,30.7 L70.0,22.0 L75.0,30.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="78.0" y="24.0" fill="currentColor" font-size="18" font-weight="700" text-anchor="start"><tspan font-style="italic" font-family="serif">δ</tspan> (N)</text><line x1="66.0" y1="188.0" x2="74.0" y2="188.0" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="62.0" y="193.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="end">0,1</text><line x1="66.0" y1="138.0" x2="74.0" y2="138.0" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="62.0" y="143.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="end">0,2</text><line x1="66.0" y1="88.0" x2="74.0" y2="88.0" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="62.0" y="93.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="end">0,3</text><line x1="66.0" y1="38.0" x2="74.0" y2="38.0" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="62.0" y="43.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="end">0,4</text><line x1="70.0" y1="88.0" x2="408.0" y2="88.0" stroke="#34d399" stroke-width="2.2" stroke-dasharray="7 5" opacity="1"/><text x="76.0" y="80.0" fill="#34d399" font-size="18" font-weight="700" text-anchor="start">Δ = 0,3 N</text><rect x="100" y="213.0" width="40" height="25.0" fill="#fb923c" fill-opacity=".75" stroke="currentColor" stroke-width="1.6"/><text x="120.0" y="262.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">lần 1</text><rect x="180" y="213.0" width="40" height="25.0" fill="#fb923c" fill-opacity=".75" stroke="currentColor" stroke-width="1.6"/><text x="200.0" y="262.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">lần 2</text><rect x="260" y="63.0" width="40" height="175.0" fill="#f87171" fill-opacity=".75" stroke="currentColor" stroke-width="1.6"/><text x="280.0" y="262.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">lần 3</text><circle cx="280" cy="213.0" r="6" fill="#34d399" stroke="currentColor" stroke-width="1.6"/><line x1="288.0" y1="213.0" x2="304.0" y2="213.0" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="310.0" y="209.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">sau khi</text><text x="310.0" y="227.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">trừ số 0</text></svg><span class="nho hso">Hình 3</span></div>
     <div class="ben">
       <p class="hoi">Lần có $\delta$ lớn nhất là lần nào? Cả ba lần $F_{\text{vẽ}}$ cùng lớn hơn hay cùng nhỏ hơn $F_3$?</p>
       <button class="mo" data-mo="q4">Mở: quan sát</button>
@@ -476,7 +504,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
   <p class="nho" style="text-align:center">thachlab → Quét mã, hoặc gõ số đề 1243 · làm một mình, nộp xong mới cất máy</p>
 </section>
 
-<section class="man" id="m6ve">
+<section class="man ve-nha" id="m6ve">
   <div class="top"><span class="so">Về nhà theo Tập bài 22</span><span></span><span class="tap">chụp lại màn này</span></div>
   <ul>
     <li><b>tr.1</b> ô 1·3 dòng "Điều em hiểu sai hoặc mới biết"</li>
@@ -489,8 +517,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 
 <div class="dk" aria-hidden="true">← → sang màn · Enter mở ô</div>
 
-<script>
-(function(){
+<script>(function(){
   function toggle(btn){
     var id=btn.getAttribute('data-mo'), box=document.getElementById(id), open=btn.getAttribute('aria-expanded')==='true';
     if(box){ box.hidden=open; }
@@ -499,7 +526,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     btn.textContent = open ? btn.dataset.label : btn.dataset.label.replace(/^Mở:?\s*/, 'Ẩn ');
     // mở đáp án của câu biểu quyết thì tô phương án đúng trong cùng màn
     var sec=btn.closest('.man');
-    if(sec && /^(a|r|m5c)/.test(id)){ sec.querySelectorAll('ol.opt li[data-dung]').forEach(function(li){ li.classList.toggle('dung', !open); }); }
+    if(sec && (/^(a|r)/.test(id) || btn.hasAttribute('data-to'))){ sec.querySelectorAll('ol.opt li[data-dung]').forEach(function(li){ li.classList.toggle('dung', !open); }); }
   }
   document.querySelectorAll('[data-chep]').forEach(function(d){ var s=document.querySelector('#'+d.dataset.chep+' .fig svg'); if(s) d.appendChild(s.cloneNode(true)); });
   document.querySelectorAll('button.mo').forEach(function(b){
@@ -508,9 +535,16 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     b.addEventListener('click',function(){toggle(b)});
   });
   document.querySelectorAll('.an-o').forEach(function(s){ s.style.visibility='hidden'; });
-  var mans=[].slice.call(document.querySelectorAll('.man'));
-  function cur(){ var y=window.scrollY+window.innerHeight*0.35, k=0; mans.forEach(function(s,i){ if(s.offsetTop<=y) k=i; }); return k; }
-  function go(d){ var k=Math.max(0,Math.min(mans.length-1,cur()+d)); mans[k].scrollIntoView({behavior:'smooth'}); }
+  // Dòng giáo viên (bước "2/6 · …", phút, ghi chú) và màn .du-phong chỉ hiện khi bấm G — tivi chỉ để mã trang/ô Tập.
+  document.querySelectorAll('.top>span:not(.tap)').forEach(function(x){ if(!x.classList.contains('so') || /^\s*\d+\s*\/\s*\d+\s*·/.test(x.textContent)) x.classList.add('gv-chi'); });
+  try{ if(localStorage.getItem('tren-lop-gv')==='1') document.body.classList.add('gv'); }catch(e){}
+  var tatCa=[].slice.call(document.querySelectorAll('.man'));
+  function ds(){ return tatCa.filter(function(s){ return s.getClientRects().length>0; }); }
+  var mans=tatCa;
+  function cur(){ mans=ds(); var y=window.scrollY+window.innerHeight*0.35, k=0; mans.forEach(function(s,i){ if(s.offsetTop<=y) k=i; }); return k; }
+  function go(d){ var k=Math.max(0,Math.min(ds().length-1,cur()+d)); mans[k].scrollIntoView({behavior:'smooth'}); }
+  function manHien(){ var k=cur(); return mans[k]; }
+  function doiGv(){ var c=manHien(); var on=document.body.classList.toggle('gv'); try{ localStorage.setItem('tren-lop-gv',on?'1':'0'); }catch(e){} if(c && c.getClientRects().length) c.scrollIntoView(); }
   // clip có điểm dừng: bắt đầu từ data-bat, tự dừng ở mỗi .buoc[data-dung] và ở data-het; Enter/Space/bấm video = phát tiếp
   var vgs=[].slice.call(document.querySelectorAll('.vg')).map(function(g){
     var v=g.querySelector('video'), sec=g.closest('.man'), bs=[].slice.call(g.querySelectorAll('.buoc'));
@@ -535,6 +569,9 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     v.addEventListener('play',function(){ o=-1; cancelAnimationFrame(raf); raf=requestAnimationFrame(lap); ve(); });
     v.addEventListener('pause',ve);
     function tiep(){
+      // <body data-mo-truoc>: clip đang dừng mà bước hiện tại còn nút "Mở" chưa bấm → phím Tiếp mở đáp án trước (bài Lực ma sát)
+      var mo=document.body.hasAttribute('data-mo-truoc') && g.querySelector('.buoc.hien button.mo[aria-expanded="false"]');
+      if(v.paused && mo){ toggle(mo); ve(); return; }
       if(qua[qua.length-1]){ go(1); return; }
       if(!chay){ chay=true; v.currentTime=bat; }
       if(v.paused) v.play(); else v.pause();
@@ -556,11 +593,12 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     var t=e.target;
     if(t.isContentEditable){ if(e.key==='Enter'||e.key==='Escape'){ e.preventDefault(); t.blur(); } return; }
     if(t.closest && (t.closest('button')||t.closest('video')) && (e.key==='Enter'||e.key===' ')) return;
-    var vg=vgs.filter(function(x){return x.sec===mans[cur()]})[0];
+    var vg=vgs.filter(function(x){return x.sec===manHien()})[0];
     if(vg && (e.key==='Enter'||e.key===' ')){ e.preventDefault(); vg.tiep(); return; }
+    if((e.key==='g'||e.key==='G') && !e.ctrlKey && !e.metaKey){ e.preventDefault(); doiGv(); return; }
     if(e.key==='ArrowRight'||e.key==='PageDown'){ e.preventDefault(); go(1); }
     else if(e.key==='ArrowLeft'||e.key==='PageUp'){ e.preventDefault(); go(-1); }
-    else if(e.key==='Enter'){ var b=mans[cur()].querySelector('button.mo[aria-expanded="false"]'); if(b){ e.preventDefault(); toggle(b); } }
+    else if(e.key==='Enter'){ var b=manHien().querySelector('button.mo[aria-expanded="false"]'); if(b){ e.preventDefault(); toggle(b); } }
   });
   // rời màn thì dừng clip đang chạy
   if('IntersectionObserver' in window){

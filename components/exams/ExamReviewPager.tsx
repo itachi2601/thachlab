@@ -13,6 +13,7 @@ import {
 import QuestionCard from "@/components/exams/QuestionCard";
 import { chumOf } from "@/features/exams/cau-chum";
 import ReportQuestionButton from "@/components/exams/ReportQuestionButton";
+import { meoChoCauSai } from "@/features/exams/meo-cau-sai";
 
 /** Ô số trong bảng câu hỏi — cùng tông màu với thẻ trạng thái của QuestionCard. */
 const NAV_DOT: Record<QuestionStatus, string> = {
@@ -32,13 +33,15 @@ interface Props {
   examId?: number | null;
   /** Hàng nút đi tiếp đặt ngay dưới nút Câu trước/sau (không để trang kết thúc cụt). */
   footer?: ReactNode;
+  /** Đề để tra "💡 Mẹo nhìn" cho câu chưa đúng (features/exams/meo-cau-sai.ts). Không truyền = không hiện (vd phụ huynh xem). */
+  meoExamId?: number | null;
 }
 
 /**
  * Xem lại bài làm giống lúc làm bài: bảng câu hỏi ghim trên đầu, mỗi lần chỉ
  * hiện 1 câu — dễ lần theo câu sai hơn là cuộn qua một danh sách dài.
  */
-export default function ExamReviewPager({ questions, responses, renderAbove, examId, footer }: Props) {
+export default function ExamReviewPager({ questions, responses, renderAbove, examId, footer, meoExamId }: Props) {
   const firstWrong = questions.findIndex((q, i) => questionStatus(q, responses[i]) !== "correct");
   const [cur, setCur] = useState(firstWrong >= 0 ? firstWrong : 0);
   const [paletteOpen, setPaletteOpen] = useState(true);
@@ -157,6 +160,28 @@ export default function ExamReviewPager({ questions, responses, renderAbove, exa
       <div className="exam-paper">
         <QuestionCard index={cur + 1} question={questions[cur]} response={responses[cur]} review chum={chumOf(questions, cur)} />
       </div>
+
+      {(() => {
+        // Câu chưa đúng (sai, đúng một phần, bỏ qua) thuộc dạng có mẹo: một dòng dẫn sang Bài tập mẫu, mở sẵn mẹo —
+        // đặt SAU lời giải của câu (N6, L4). Lúc chữa bài đáp án câu này đã hiện, nên mở lời giải mẫu cùng dạng không lộ gì.
+        const st = questionStatus(questions[cur], responses[cur]);
+        const q = questions[cur];
+        const meo =
+          st !== "correct" && st !== "manual" && "question" in q ? meoChoCauSai(meoExamId, cur, q.question) : null;
+        return meo ? (
+          // <a> thường, không next/link: chuyển trang client-side làm mất hash `#muc=bai-tap-mau&dang=N&meo=1`
+          // (trang bài đọc hash lúc dựng) nên mở nhầm tab Lý thuyết — đã thử 9/12/2026.
+          <a
+            href={meo.href}
+            className="bt-meo mt-3 flex min-h-11 items-center justify-between gap-3 px-3 py-2 text-[15px] font-semibold text-ink no-underline"
+          >
+            <span>
+              💡 Mẹo nhìn cho dạng này: <span className="whitespace-nowrap">{meo.ten}</span>
+            </span>
+            <span className="shrink-0 text-primary">Xem →</span>
+          </a>
+        ) : null;
+      })()}
 
       {examId != null && (
         <div className="mt-3 flex justify-end">

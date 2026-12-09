@@ -1,0 +1,138 @@
+[
+ {
+  "id": 457665,
+  "ghiChu": "HỎI THẦY · B12 · Hình gắn nhầm: đồ thị p–T của chất khí, không phải thanh MN trên ray; đáp số 1,17 W tự giải khớp (e = 0,765 V, P = e²/R) nhưng cần thầy thay/bỏ hình."
+ },
+ {
+  "id": 457686,
+  "ghiChu": "HỎI THẦY · B10, B11 · Ý d cần góc TOP = 90° nhưng đề không cho (hình không ghi); đề có lỗi \"quanh điểm Q\" (phải là O), \"quanh đều\"; a–c tự giải khớp."
+ },
+ {
+  "id": 574063,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B10 · Tổng nhiệt lượng với B giảm tuyến tính theo x phải tính tích phân ba giai đoạn (đã kiểm ra 3,42 J) — vượt yêu cầu tính 1–2 bước của chương trình."
+ },
+ {
+  "id": 583758,
+  "ghiChu": "HỎI THẦY · B3 · Đề cụt: hỏi cường độ dòng điện khi cạnh BC vào từ trường nhưng không cho số vòng, B, cạnh, v, R (chỉ lời giải có N = 200, B = 0,005 T…); không tự khôi phục."
+ },
+ {
+  "id": 593666,
+  "ghiChu": "VIẾT LẠI · B8, B12 · Ý c ghi Đúng \"e_AB = ωBL²cos(ωt+π)\" nhưng chính lời giải ra e = ωBL²cos(ωt+π/2) cho cả khung (cạnh AB chỉ bằng nửa); đáp án ý c lệch, cần thầy quyết. · 2026-12-06 giải lại: sửa · MÁY BÁO: mất/đổi hình",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Suất điện động do thanh dẫn chuyển động",
+   "question": "Trong quá trình phanh của xe ô tô điện, động cơ có thể được tự động chuyển sang chế độ phát điện. Trong khi tạo ra hiệu ứng phanh, một phần cơ năng xe được chuyển thành điện năng và được tích trữ trong thiết bị tích trữ điện năng, hạn chế sự tỏa nhiệt đồng thời tích trữ thêm điện năng. Trong hình vẽ bên, máy phát điện được đơn giản hóa thành một khung dây dẫn hình vuông một vòng ABCD, có điện trở không đáng kể, đặt trong từ trường đều giữa hai cực nam châm. Chiều dài cạnh của khung là L, cảm ứng từ B, trục OO´ của khung dây vuông góc với các đường sức từ và cách đều các cạnh AB và CD. Khung dây được kết nối với bộ tích trữ năng lượng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045592780-hinh-14.jpg\" alt=\"Hình 14\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Trong hình vẽ, chiều của các đường sức từ là chiều từ phải sang trái.",
+     "answer": false
+    },
+    {
+     "text": "Chiều quay của khung dây được thể hiện ở hình vẽ. Chiều dòng điện chạy trong cạnh CD là chiều từ D đến C.",
+     "answer": true
+    },
+    {
+     "text": "Nếu khung dây quay với tốc độ góc không đổi ω, chọn t = 0 tại thời điểm pháp tuyến của mặt phẳng khung dây cùng phương, ngược chiều với các đường sức từ. Suất điện động cảm ứng do cạnh AB tạo ra tại thời điểm t là e = ωBL2cos(ωt + π).",
+     "answer": false
+    },
+    {
+     "text": "Giả sử thay đổi bộ tích trữ năng lượng bằng điện trở R và tốc độ quay của khung trong vòng quay đầu tiên không đổi và bằng ꞷ0, nhiệt lượng tỏa ra trên R bằng 50% độ giảm động năng của xe. Sau một vòng quay đầu tiên của khung, động năng của xe giảm một lượng bằng  $\\frac{\\pi \\omega_0B^2L^4}{R}$",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Đường sức từ đi ra từ cực N, vào cực S nên có chiều từ trái sang phải.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Lúc đầu mặt khung song song với đường sức, $\\Phi=0$; khung quay theo chiều trên hình làm từ thông tăng, $\\vec B_{cư}$ hướng sang trái, áp dụng quy tắc nắm tay phải được dòng điện trong cạnh CD đi từ D đến C.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\Phi=BL^2\\cos(\\omega t+\\pi)$ nên suất điện động của cả khung $e=-\\Phi'=\\omega BL^2\\cos\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$. Cạnh AB chỉ tạo một nửa: $e_{AB}=\\dfrac{\\omega BL^2}{2}\\cos\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$, khác cả biên độ lẫn pha so với $\\omega BL^2\\cos(\\omega t+\\pi)$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Suất điện động hiệu dụng $E=\\dfrac{\\omega_0BL^2}{\\sqrt2}$; nhiệt lượng trong một vòng $Q=\\dfrac{E^2}{R}\\cdot\\dfrac{2\\pi}{\\omega_0}=\\dfrac{\\pi\\omega_0B^2L^4}{R}$. Vì $Q=50\\%\\,\\Delta W_đ$ nên $\\Delta W_đ=\\dfrac{2\\pi\\omega_0B^2L^4}{R}$, không phải $\\dfrac{\\pi\\omega_0B^2L^4}{R}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 620111,
+  "ghiChu": "SỬA (máy chưa cho qua) · B12 · Đã kiểm hình (khung vào: dòng ngược chiều kim đồng hồ, A→B; ra: I = 0,64 A); lời giải ý a, b chỉ chép lại ý, chưa dạng \"a) Đúng.\". · MÁY BÁO: KaTeX: A^'B^'C^'D^' — KaTeX parse error: Expected group after '^' at position 2: A^̲'B^'C^'D^'",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Suất điện động do thanh dẫn chuyển động",
+   "question": "Một khung dây dẫn kín phẳng hình vuông ABCD cạnh  $a=$  10 cm gồm 200 vòng, có điện trở  $2,5\\Omega$ . Khoảng không gian hình hộp chữ nhật có đáy  $A^'B^'C^'D^'$  là từ trường đều với các đường sức từ nằm ngang, hướng vào, vuông góc với mặt phẳng khung dây và có cảm ứng từ  $0,4 T$  (hình vẽ). Cho khung dây chuyển động tịnh tiến theo phương AB với vận tốc  $v=0,2 m/s$  (vận tốc này luôn không đổi trong suốt quá trình khung chuyển động).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045868075-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Khi khung dây chưa vào từ trường, trong khung dây chưa có dòng điện cảm ứng.",
+     "answer": true
+    },
+    {
+     "text": "Từ thông qua khung dây có độ lớn cực đại khi toàn bộ khung dây trong từ trường.",
+     "answer": true
+    },
+    {
+     "text": "Trong thời gian từ khi cạnh BC trùng với  $A^'D^'$  đến khi cả khung dây vừa vặn nằm hẳn trong từ trường, dòng điện cảm ứng trong khung có chiều từ  $A\\rightarrow B$",
+     "answer": true
+    },
+    {
+     "text": "Trong thời gian từ khi cạnh BC trùng với  $B^'C^'$  đến khi toàn bộ khung ra khỏi từ trường, trong khung dây xuất hiện dòng điện cảm ứng có cường độ  $0,24 A$",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Khung chưa vào từ trường thì từ thông qua khung bằng 0 và không đổi nên chưa có dòng điện cảm ứng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\Phi=NBS$ với $S$ là phần diện tích khung trong từ trường; $S$ lớn nhất khi toàn bộ khung nằm trong từ trường.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Khung đi vào, từ thông hướng vào tăng nên từ trường cảm ứng hướng ra; theo quy tắc nắm tay phải dòng điện ngược chiều kim đồng hồ, trên cạnh $AB$ chạy từ $A$ đến $B$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Khi khung ra khỏi từ trường, chỉ cạnh $AD$ cắt đường sức: $e=NBav=200.0{,}4.0{,}1.0{,}2=1{,}6$ V; $i=\\dfrac{e}{R}=\\dfrac{1{,}6}{2{,}5}=0{,}64$ A, chứ không phải 0,24 A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 665047,
+  "ghiChu": "HỎI THẦY · B3 · Đề cụt: \"Suất điện động cực đại giữa hai đầu của khung dây là\" không có khung, đồ thị hay số liệu (chỉ lời giải có T/2 = 12,5 ms, Φ0 = 50 mWb); không tự khôi phục."
+ },
+ {
+  "id": 669946,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B10 · B giảm tuyến tính theo vị trí, tổng nhiệt lượng phải tích phân ba giai đoạn (đã kiểm 3,42 J) — vượt tính 1–2 bước; cùng dạng #574063 đã ẩn ở lô 02."
+ },
+ {
+  "id": 670476,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1 · Chu kì thanh dao động trên khung nối tụ cần lập $i=C\\,B\\ell a$ và \"khối lượng hiệu dụng\" $m+CB^2\\ell^2$ — kiến thức chuyên, ngoài chương trình GDPT 2018."
+ },
+ {
+  "id": 679607,
+  "ghiChu": "HỎI THẦY · B8, B11 · Ý d) bị cắt (\"có độ lớn được xác định\" — mất biểu thức), đề mất kí hiệu λ (\"Gọi  là điện trở…\"); chỉ lời giải có I = Bv0/λ, không tự khôi phục."
+ },
+ {
+  "id": 1476053,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B10 · Phải lấy đạo hàm Φ theo t (α = ½γt²) và dùng bất đẳng thức Cô-si để tìm I cực đại — vượt yêu cầu tính 1–2 bước của chương trình (đã kiểm γ = 36 rad/s², I ≈ 3,81 A)."
+ },
+ {
+  "id": 1481732,
+  "ghiChu": "VIẾT LẠI · B8 · Khoá ý a) có vẻ sai: thanh MN đi xuống (từ AB tới CD), B hướng vào → theo bàn tay phải dòng trong thanh từ M đến N (chính lời giải cũng kết luận \"M → N\" mà vẫn ghi \"a) đúng\"); nếu sửa a) thành Sai thì hết lỗi 4 ý cùng Đúng. Đề còn chữ thừa \"ABCD AB\", \"Khung MN dây\". b, c, d tính lại đúng (1,5 V; 1,25 V; 1,25 A). · 2026-12-06 giải lại: sửa · MÁY BÁO: mất/đổi hình",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Suất điện động do thanh dẫn chuyển động",
+   "question": "Một thanh dây dẫn MN trượt trên khung dây kim loại kín hình chữ nhật ABCD đặt trong từ trường đều có độ lớn cảm ứng từ B = 0,5 T được mô tả như hình vẽ. Khung dây có tiết diện đều, đồng chất và có điện trở RABCD = 4,0 Ω. Thanh MN trượt đều với tốc độ 15,0 m/s sao cho M tiếp xúc với cạnh AD, N tiếp xúc với cạnh BC và MN song song với AB. Biết điện trở của thanh MN là RMN = 0,2 Ω, MN = AB = CD = 20 cm. Thanh MN chuyển động từ AB tới CD.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224541483-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:130.5px;height:auto\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Dòng điện qua thanh MN có chiều từ N đến M.",
+     "answer": false
+    },
+    {
+     "text": "Suất điện động cảm ứng trong thanh khi nó chuyển động là 1,5 V.",
+     "answer": true
+    },
+    {
+     "text": "Tại thời điểm mà MA = MD thì hiệu điện thế giữa hai đầu thanh MN có độ lớn 1,25 V.",
+     "answer": true
+    },
+    {
+     "text": "Cường độ dòng điện cực tiểu trong mạch là 1,25 A.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. $\\vec B$ hướng vào trong, thanh chuyển động xuống (từ AB tới CD). Theo quy tắc bàn tay phải, dòng điện cảm ứng trong thanh có chiều từ M đến N, không phải từ N đến M.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $e=Blv=0,5\\cdot 0,2\\cdot 15=1,5$ V.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Khi MA = MD, hai nhánh của khung (phía trên và phía dưới thanh) mỗi nhánh $2\\ \\Omega$, mắc song song: $R_N=1\\ \\Omega$. $I=\\dfrac{e}{R_N+r}=\\dfrac{1,5}{1+0,2}=1,25$ A, hiệu điện thế giữa hai đầu thanh có độ lớn $U=IR_N=1,25$ V.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Gọi điện trở nhánh trên là $x$ thì $R_N=\\dfrac{x(4-x)}{4}$, lớn nhất bằng $1\\ \\Omega$ khi $x=2\\ \\Omega$. Khi đó $I$ nhỏ nhất: $I_{min}=\\dfrac{1,5}{1+0,2}=1,25$ A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1496412,
+  "ghiChu": "HỎI THẦY · B11 · Hình đồ thị chỉ có hai trục, không có điểm đo/đường E–f (lời giải đọc 4 điểm 800–1400 vòng/s); cần ảnh đồ thị đầy đủ. Lời giải còn ghi đơn vị k sai (V/Hz thay vì mV)."
+ }
+]

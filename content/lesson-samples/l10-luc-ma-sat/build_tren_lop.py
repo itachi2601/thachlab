@@ -6,9 +6,16 @@ import pathlib, re
 HERE = pathlib.Path(__file__).resolve().parent
 svgs = re.findall(r"<svg.*?</svg>", (HERE / "theory.html").read_text(encoding="utf8"), re.S)
 h = (HERE / "tren-lop.src.html").read_text(encoding="utf8")
+import sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "tren-lop"))
+from build import khung; h = khung(h)   # <!--CSS--> <!--JS--> = khung chung
+from build import hinh_web; h = hinh_web(h, HERE)   # <!--HINHn--> = Hình n trên web (nhãn nhỏ "Hình n")
 # cắt lề trắng của Hình 2, 4 (viewBox 440 rộng, hình vẽ nằm giữa) để hình to ra trong cột 44–48% màn
 CAT = {2: ('viewBox="0 0 440 260"', 'viewBox="100 18 300 242"'), 3: ('viewBox="0 0 440 240"', 'viewBox="30 28 390 214"')}
-for n in (2, 3):
+# Hình 2 (kéo chếch) vào bằng <!--HINH2-->: cắt lề như cũ
+assert h.count(CAT[2][0]) == 1
+h = h.replace(CAT[2][0], CAT[2][1])
+# Hình 4 web (bước đi) là <figure> thứ 5 (ảnh OpenStax xen giữa, không đánh số) nên hinh_web chưa lấy được → vẫn chọn SVG theo viewBox
+for n in (3,):
     assert h.count(f"<!--FIG{n}-->") == 1, n
     cu, moi = CAT[n]
     hinh = [s for s in svgs if cu in s]   # chọn theo viewBox, không theo thứ tự (theory.html có thể thêm SVG)

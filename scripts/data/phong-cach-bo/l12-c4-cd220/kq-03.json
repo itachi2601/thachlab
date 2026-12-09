@@ -1,0 +1,480 @@
+[
+ {
+  "id": 464057,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề viết '$T=0,04$' không có {,}; dòng chốt 'Đáp số: $25$' thiếu đơn vị.",
+  "moi": {
+   "question": "Dòng điện xoay chiều có chu kì $T=0{,}04$ s. Tần số $f$ bằng bao nhiêu Hz?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tần số là nghịch đảo của chu kì: $f=\\dfrac{1}{T}$.</p><p class=\"text-base leading-relaxed my-2\">$f=\\dfrac{1}{0{,}04}=25$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 25 Hz.</p>"
+  }
+ },
+ {
+  "id": 464059,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp số 0,1 s là số đúng, không cần làm tròn; chỉ thiếu đơn vị ở dòng 'Đáp số'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $i=4\\cos(20\\pi t)$: $\\omega=20\\pi$ rad/s; chu kì $T=\\dfrac{2\\pi}{\\omega}$.</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{2\\pi}{20\\pi}=0{,}1$ s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,1 s.</p>"
+  }
+ },
+ {
+  "id": 464060,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Đề không nói suất điện động trong khung dây quay (từ thông nào); dòng chốt thiếu đơn vị.",
+  "moi": {
+   "question": "Một khung dây quay đều trong từ trường đều, suất điện động cảm ứng trong khung có giá trị cực đại $E_0=10$ V. Tại thời điểm từ thông qua khung bằng $0$, độ lớn $|e|$ bằng bao nhiêu V?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông và suất điện động vuông pha: $\\left(\\dfrac{\\Phi}{\\Phi_0}\\right)^2+\\left(\\dfrac{e}{E_0}\\right)^2=1$.</p><p class=\"text-base leading-relaxed my-2\">Khi $\\Phi=0$ thì $\\left(\\dfrac{e}{E_0}\\right)^2=1$ nên $|e|=E_0=10$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 10 V.</p>"
+  }
+ },
+ {
+  "id": 465905,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề thừa S, N, B, R không dùng tới, gọi 1500 vòng/phút là 'tần số f'; lời giải viết 'f = 2f = 50 Hz' sai kí hiệu, mở bằng 'Đáp số'.",
+  "moi": {
+   "question": "Một khung dây dẫn phẳng quay đều với tốc độ 1 500 vòng/phút quanh một trục đối xứng nằm trong mặt phẳng khung, trong từ trường đều có đường sức từ vuông góc với trục quay. Hai đầu khung nối với điện trở $R$ qua hai vành khuyên và hai chổi than (1), (2) như hình vẽ. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260235679-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Dòng điện trong khung dây đổi chiều bao nhiêu lần trong 1 giây?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tần số dòng điện bằng số vòng quay của khung trong 1 s; mỗi chu kì dòng điện đổi chiều 2 lần.</p><p class=\"text-base leading-relaxed my-2\">$f=\\dfrac{1500}{60}=25$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Số lần đổi chiều trong 1 s: $n=2f=2\\cdot25=50$ lần.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 50 lần.</p>"
+  }
+ },
+ {
+  "id": 568867,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #416484 (I0 trong i = I0cos(ωt + φ) gọi là gì, lô 02), giữ #416484."
+ },
+ {
+  "id": 575037,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B10"
+  ],
+  "ly_do": "Đã đọc hình: các điểm i = 0 ghi 1,0; 2,0; 3,0 ms nên T = 2 ms và lần đổi chiều đầu (từ −I0/2 lên 0) là T/12 ≈ 0,17 ms (làm tròn 0,2); đáp số 1,7 lại dùng T = 20 ms — hình hoặc đáp số sai. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": "0,2",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện đổi chiều khi $i=0$. Từ đồ thị, hai lần liên tiếp $i=0$ cách nhau $1,0$ ms nên $\\dfrac{T}{2}=1,0$ ms, $T=2,0$ ms.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0$: $i=-1$ A $=-\\dfrac{I_0}{2}$ và đang tăng. Từ $i=-\\dfrac{I_0}{2}$ đến $i=0$ góc quay trên vòng tròn lượng giác là $\\dfrac{\\pi}{6}$, nên $t=\\dfrac{T}{12}=\\dfrac{2,0}{12}\\approx 0,17$ ms, làm tròn $0,2$ ms.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: lấy $T=20$ ms sẽ ra $1,7$ ms, không khớp các mốc thời gian ghi trên đồ thị.</p>"
+  }
+ },
+ {
+  "id": 579735,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Công thức có ngoặc kép '\\left(\\left(' thừa, ý d thiếu kí hiệu Ω ('44 .'); đáp án đã tự kiểm (u trễ π/3, I = 5 A, Z = 44 Ω).",
+  "moi": {
+   "question": "Đặt điện áp xoay chiều $u=220\\sqrt{2}\\cos(100\\pi t)$ (V) vào hai đầu một đoạn mạch. Cường độ dòng điện tức thời trong mạch là $i=5\\sqrt{2}\\cos\\left(100\\pi t+\\dfrac{\\pi}{3}\\right)$ (A).",
+   "statements": [
+    {
+     "text": "Điện áp đặt vào hai đầu đoạn mạch trễ pha hơn cường độ dòng điện trong mạch một góc $\\dfrac{\\pi}{3}$ rad.",
+     "answer": true
+    },
+    {
+     "text": "Khi mắc nối tiếp một ampe kế lí tưởng vào đoạn mạch trên thì giá trị hiển thị trên ampe kế là 10 A.",
+     "answer": false
+    },
+    {
+     "text": "Khi điện áp tức thời có giá trị 220 V thì cường độ dòng điện tức thời đạt giá trị cực đại.",
+     "answer": false
+    },
+    {
+     "text": "Tổng trở của đoạn mạch có giá trị bằng 44 Ω.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 600329,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đã đọc hình (đỉnh ở vạch lưới 5 A, các điểm 0 cách 2 ms nên T = 4 ms, i(0) = 0 đang tăng), đáp án đúng; ý c viết chữ trơn, lời giải 'a) đúng' tách dòng, '$4.10^{−3}$'.",
+  "moi": {
+   "question": "Dòng điện do một máy phát điện tạo ra có cường độ biến thiên theo thời gian được cho trong hình bên.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045683992-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Dòng điện được tạo ra là dòng điện xoay chiều.",
+     "answer": true
+    },
+    {
+     "text": "Chu kì của dòng điện là 4 s.",
+     "answer": false
+    },
+    {
+     "text": "Biểu thức của dòng điện là $i=5\\cos\\left(500\\pi t-\\dfrac{\\pi}{2}\\right)$ (A).",
+     "answer": true
+    },
+    {
+     "text": "Cho dòng điện này chạy qua một điện trở 10 Ω thì trong 10 phút, nhiệt lượng toả ra trên điện trở là 75 kJ.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đồ thị có dạng hình sin, cường độ đổi chiều tuần hoàn.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Hai lần liên tiếp $i=0$ cách nhau $2$ ms nên $T=4$ ms $=4\\cdot10^{-3}$ s, chứ không phải 4 s.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $I_0=5$ A, $\\omega=\\dfrac{2\\pi}{T}=\\dfrac{2\\pi}{4\\cdot10^{-3}}=500\\pi$ rad/s; tại $t=0$, $i=0$ và đang tăng nên $\\varphi=-\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $Q=I^2Rt=\\left(\\dfrac{5}{\\sqrt{2}}\\right)^2\\cdot10\\cdot600=75\\,000$ J $=75$ kJ.</p>"
+  }
+ },
+ {
+  "id": 605992,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B7"
+  ],
+  "ly_do": "Trùng ý với #2054 (pha ban đầu đọc từ biểu thức i, lô 01), nhiễu '3 rad' bịa; giữ #2054."
+ },
+ {
+  "id": 611065,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #2064 (đọc I0 từ i = I0cos100πt, lô 01), giữ #2064."
+ },
+ {
+  "id": 614488,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề viết 'cos\\omega t( A)', '$0,01 s$' đơn vị trong công thức, 'Hz ?' thừa khoảng; giữ câu này thay cho #673755.",
+  "moi": {
+   "question": "Cường độ dòng điện xoay chiều qua một đoạn mạch có biểu thức $i=4\\cos\\omega t$ (A). Trong thời gian $0{,}01$ s, cường độ dòng điện giảm từ $0$ A đến $-4$ A. Tần số của dòng điện là bao nhiêu Hz?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trên đường tròn pha, $i$ đi từ $0$ (đang giảm) đến $-I_0$ ứng với pha từ $\\dfrac{\\pi}{2}$ đến $\\pi$, tức $\\dfrac{T}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{T}{4}=0{,}01$ s nên $T=0{,}04$ s.</p><p class=\"text-base leading-relaxed my-2\">$f=\\dfrac{1}{T}=\\dfrac{1}{0{,}04}=25$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 25 Hz.</p>"
+  }
+ },
+ {
+  "id": 621418,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B7"
+  ],
+  "ly_do": "Trùng ý với #2054 (pha ban đầu đọc từ biểu thức i), nhiễu '100 rad' bịa; giữ #2054."
+ },
+ {
+  "id": 623847,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B3"
+  ],
+  "ly_do": "Trùng ý với #416484 (I0 gọi là gì), thêm câu dẫn thừa về thiết bị gia dụng; giữ #416484."
+ },
+ {
+  "id": 624851,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Ý c sai chính tả ('số chi', 'xấp xi'), số '2,025 s' và đơn vị nằm trong công thức; 'cos' thiếu \\cos.",
+  "moi": {
+   "question": "Đặt điện áp xoay chiều $u=100\\sqrt{2}\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}\\right)$ (V) vào hai đầu đoạn mạch chỉ có điện trở thuần $R=50$ Ω thì cường độ dòng điện qua mạch là $i=I\\sqrt{2}\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}\\right)$ (A).",
+   "statements": [
+    {
+     "text": "Trong 1 giây, dòng điện này đổi chiều 50 lần.",
+     "answer": false
+    },
+    {
+     "text": "Điện áp $u$ hai đầu đoạn mạch và cường độ dòng điện $i$ chạy qua mạch vuông pha với nhau.",
+     "answer": false
+    },
+    {
+     "text": "Nếu dùng ampe kế lí tưởng mắc nối tiếp với điện trở $R$ thì tại thời điểm $t=2{,}025$ s, số chỉ của ampe kế xấp xỉ 2,83 A.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt lượng tỏa ra trên R trong thời gian 3 phút là 36 kJ.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 633137,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án có ngoặc kép '\\left(\\left(' thừa, '38,4' thiếu {,}; đã tự giải E0 = NBSω = 384π V, φ = −π/2.",
+  "moi": {
+   "options": [
+    "$e=38{,}4\\pi\\cos\\left(40\\pi t-\\dfrac{\\pi}{2}\\right)$ (V).",
+    "$e=384\\pi\\cos(40\\pi t)$ (V).",
+    "$e=38{,}4\\pi\\sin\\left(40\\pi t-\\dfrac{\\pi}{2}\\right)$ (V).",
+    "$e=384\\pi\\cos\\left(40\\pi t-\\dfrac{\\pi}{2}\\right)$ (V)."
+   ]
+  }
+ },
+ {
+  "id": 637353,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "'E_0cos', 'ω', 't = 0' viết ngoài/thiếu \\cos; dòng chốt dùng $120^\\circ$ thay vì đúng định dạng đáp số.",
+  "moi": {
+   "question": "Một máy phát điện xoay chiều mini gồm một khung dây dẫn phẳng quay đều với tốc độ góc $\\omega$ quanh một trục cố định nằm trong mặt phẳng khung, trong từ trường đều có vectơ cảm ứng từ vuông góc với trục quay. Suất điện động cảm ứng trong khung có biểu thức $e=E_0\\cos\\left(\\omega t+\\dfrac{\\pi}{6}\\right)$ ($E_0\\gt0$). Lúc $t=0$, vectơ pháp tuyến của mặt phẳng khung hợp với vectơ cảm ứng từ một góc bằng bao nhiêu độ?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông $\\Phi=\\Phi_0\\cos(\\omega t+\\varphi)$ với $\\varphi$ là góc giữa $\\vec n$ và $\\vec B$ lúc $t=0$; $e=-\\Phi'=\\omega\\Phi_0\\cos\\left(\\omega t+\\varphi-\\dfrac{\\pi}{2}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">Đồng nhất với $e=E_0\\cos\\left(\\omega t+\\dfrac{\\pi}{6}\\right)$: $\\varphi-\\dfrac{\\pi}{2}=\\dfrac{\\pi}{6}$, nên $\\varphi=\\dfrac{2\\pi}{3}=120^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 120 độ.</p>"
+  }
+ },
+ {
+  "id": 638931,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Biểu thức 'u = 50cos (100πt) (V)' viết chữ trơn; dòng chốt có $…$ thừa.",
+  "moi": {
+   "question": "Điện áp giữa hai đầu một đoạn mạch xoay chiều là $u=50\\cos(100\\pi t)$ (V); dòng điện qua mạch cùng pha với điện áp. Tại thời điểm cường độ dòng điện là $\\sqrt{3}$ A thì điện áp giữa hai đầu mạch là $25$ V. Cường độ dòng điện cực đại trong mạch bằng bao nhiêu ampe (làm tròn kết quả đến chữ số hàng phần mười)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện cùng pha với điện áp nên $\\dfrac{i}{I_0}=\\dfrac{u}{U_0}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\sqrt{3}}{I_0}=\\dfrac{25}{50}$, nên $I_0=2\\sqrt{3}\\approx3{,}46$ A.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 3,5 A.</p>"
+  }
+ },
+ {
+  "id": 670442,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đã đọc hình (I0 = √2 A, cực đại tại t = 0, T = 0,02 s), đáp án đúng; 'sin', 'cos' thiếu dấu \\, đề nói 'i ở hai đầu đoạn mạch'.",
+  "moi": {
+   "options": [
+    "$i=\\sqrt{2}\\sin\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (A).",
+    "$i=2\\sin\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (A).",
+    "$i=2\\cos\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (A).",
+    "$i=\\sqrt{2}\\cos\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (A)."
+   ],
+   "question": "Hình bên là đồ thị biểu diễn sự phụ thuộc của cường độ dòng điện xoay chiều $i$ qua một đoạn mạch vào thời gian $t$. Biểu thức cường độ dòng điện là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046679146-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
+  }
+ },
+ {
+  "id": 672169,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Ý c thiếu động từ 'là', 'Wb'/'sin' trong công thức; lời giải lặp hai bản (một bản chữ trơn), có '\\begin{aligned}\\end{aligned}' rỗng.",
+  "moi": {
+   "question": "Suất điện động trong một vòng dây có biểu thức $e=5\\cos\\left(20\\pi t+\\dfrac{\\pi}{2}\\right)$ (V).",
+   "statements": [
+    {
+     "text": "Suất điện động cực đại trong vòng dây bằng 5 V.",
+     "answer": true
+    },
+    {
+     "text": "Chu kì biến đổi của suất điện động là 10 s.",
+     "answer": false
+    },
+    {
+     "text": "Từ thông cực đại qua vòng dây là $\\dfrac{0{,}25}{\\pi}$ Wb.",
+     "answer": true
+    },
+    {
+     "text": "Biểu thức của từ thông qua vòng dây là $\\Phi=\\dfrac{0{,}25}{\\pi}\\sin(100\\pi t+\\pi)$ (Wb).",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Hệ số trước hàm côsin là $E_0=5$ V.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $T=\\dfrac{2\\pi}{\\omega}=\\dfrac{2\\pi}{20\\pi}=0{,}1$ s, chứ không phải 10 s.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $e=-\\Phi'$ nên $E_0=\\omega\\Phi_0$, suy ra $\\Phi_0=\\dfrac{E_0}{\\omega}=\\dfrac{5}{20\\pi}=\\dfrac{0{,}25}{\\pi}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\Phi$ sớm pha $\\dfrac{\\pi}{2}$ so với $e$ nên $\\Phi=\\dfrac{0{,}25}{\\pi}\\cos(20\\pi t+\\pi)$ Wb; biểu thức đề cho sai tần số góc ($100\\pi$ thay vì $20\\pi$).</p>"
+  }
+ },
+ {
+  "id": 672653,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "'cos' thiếu \\cos trong đề, '(A).' dính trong công thức; đáp án đã tự kiểm (i = 5cos(100πt − π/2), f = 50 Hz).",
+  "moi": {
+   "question": "Đặt điện áp xoay chiều $u=220\\sqrt{2}\\cos(100\\pi t)$ (V) vào một đoạn mạch. Khi đó, cường độ dòng điện trong mạch là $i=-5\\cos\\left(100\\pi t-\\dfrac{3\\pi}{2}\\right)$ (A). Nhận định nào sau đây đúng?"
+  }
+ },
+ {
+  "id": 672834,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "'cos' thiếu \\cos trong đề và cả 4 phương án (KaTeX hiển thị c·o·s nghiêng).",
+  "moi": {
+   "options": [
+    "$i=\\dfrac{U_0}{R}\\cos(\\omega t+\\pi)$.",
+    "$i=\\dfrac{U_0}{R}\\cos(\\omega t)$.",
+    "$i=\\dfrac{U_0}{R}\\cos\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$.",
+    "$i=\\dfrac{U_0}{R}\\cos\\left(\\omega t-\\dfrac{\\pi}{2}\\right)$."
+   ],
+   "question": "Điện áp giữa hai đầu một điện trở $R$ là $u=U_0\\cos\\omega t$. Cường độ dòng điện chạy qua điện trở là"
+  }
+ },
+ {
+  "id": 673209,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "'cos', '(mA)' viết trong công thức không \\cos; dòng chốt thiếu đơn vị.",
+  "moi": {
+   "question": "Cường độ dòng điện xoay chiều qua một đoạn mạch có biểu thức $i=\\cos\\left(20\\pi t+\\dfrac{\\pi}{6}\\right)$ (mA). Tại thời điểm ban đầu, cường độ dòng điện có độ lớn bằng bao nhiêu mA (làm tròn kết quả đến chữ số hàng phần trăm)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thay $t=0$ vào biểu thức: $i=\\cos\\dfrac{\\pi}{6}=\\dfrac{\\sqrt{3}}{2}\\approx0{,}87$ mA.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,87 mA.</p>"
+  }
+ },
+ {
+  "id": 673632,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B4",
+   "B11"
+  ],
+  "ly_do": "'cos' thiếu \\cos, phương án B thiếu dấu chấm và có khoảng trắng '3 T/8', dấu chấm cách xa.",
+  "moi": {
+   "options": [
+    "$t=\\dfrac{T}{8}$.",
+    "$t=\\dfrac{3T}{8}$.",
+    "$t=\\dfrac{T}{4}$.",
+    "$t=\\dfrac{T}{2}$."
+   ],
+   "question": "Biểu thức cường độ dòng điện trong mạch là $i=4\\cos\\left(100\\pi t-\\dfrac{\\pi}{4}\\right)$ (A). Dòng điện đổi chiều lần đầu tiên tại thời điểm"
+  }
+ },
+ {
+  "id": 673755,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #614488 (từ 0 đến cực đại mất T/4, suy T hoặc f), giữ #614488."
+ },
+ {
+  "id": 677063,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án dùng dấu chấm nhân '0,5.\\sin', '50\\pi .', '0,5' thiếu {,}; đã tự giải e = 50πcos(100πt − π/3) V.",
+  "moi": {
+   "options": [
+    "$e=0{,}5\\sin\\left(100\\pi t+\\dfrac{\\pi}{6}\\right)$ (V).",
+    "$e=-0{,}5\\cos\\left(100\\pi t+\\dfrac{\\pi}{6}\\right)$ (V).",
+    "$e=-50\\pi\\sin(100\\pi t)$ (V).",
+    "$e=50\\pi\\cos\\left(100\\pi t-\\dfrac{\\pi}{3}\\right)$ (V)."
+   ]
+  }
+ },
+ {
+  "id": 1475714,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Đã đọc hình (I0 = 4 A, T = 0,02 s, i(0) = 0 đang tăng); câu phủ định chưa in đậm 'sai', phương án D có ngoặc kép thừa.",
+  "moi": {
+   "question": "Đồ thị ở hình bên dưới biểu diễn cường độ dòng điện xoay chiều theo thời gian. Phát biểu nào sau đây <b>sai</b>?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045416502-hinh-13.webp\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "options": [
+    "Cường độ dòng điện hiệu dụng bằng $2\\sqrt{2}$ A.",
+    "Chu kì của dòng điện xoay chiều là 0,02 s.",
+    "Tần số góc của dòng điện xoay chiều là 100 rad.",
+    "Biểu thức cường độ dòng điện theo thời gian là $i=4\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}\\right)$ (A)."
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": 1475847,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Đã đọc hình (u(0) = 0 đang tăng, i(0) = I0), đáp án đúng; đề dài lặp chữ, lời giải có hai bản (một bản chữ trơn) và 'Đáp án D'.",
+  "moi": {
+   "question": "Đồ thị biểu diễn điện áp $u$ (hình a) và cường độ dòng điện $i$ (hình b) theo thời gian của một đoạn mạch xoay chiều như hình bên dưới. Khẳng định nào sau đây đúng về độ lệch pha giữa $u$ và $i$?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045469141-hinh-12.webp\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc pha ban đầu từ giá trị và chiều biến thiên tại $t=0$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0$, $u=0$ và đang tăng nên $\\varphi_u=-\\dfrac{\\pi}{2}$; $i=I_0$ nên $\\varphi_i=0$.</p><p class=\"text-base leading-relaxed my-2\">$\\varphi_u-\\varphi_i=-\\dfrac{\\pi}{2}$: điện áp trễ pha $\\dfrac{\\pi}{2}$ so với cường độ dòng điện.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: hai đồ thị không lệch nhau nửa chu kì nên không ngược pha; độ lệch $\\dfrac{\\pi}{3}$ không khớp vì $u$ bắt đầu từ $0$, còn $i$ bắt đầu từ cực đại.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1475858,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đã đọc hình (U0 = 12√2 V, T = 100 ms, u(0) = 0 đang tăng), đáp án đúng; đề thiếu đơn vị 'R = 15 .', ý b có ngoặc kép thừa, lời giải lặp hai bản.",
+  "moi": {
+   "question": "Đặt một điện áp xoay chiều vào hai đầu đoạn mạch chỉ chứa điện trở $R=15$ Ω. Đồ thị biểu diễn sự biến thiên của điện áp $u$ (V) theo thời gian $t$ (ms) như hình vẽ.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045471397-hinh-20.webp\" alt=\"Hình 20\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Điện áp hiệu dụng giữa hai đầu đoạn mạch có giá trị là 12 V.",
+     "answer": true
+    },
+    {
+     "text": "Biểu thức điện áp giữa hai đầu đoạn mạch là $u=12\\sqrt{2}\\cos\\left(20\\pi t+\\dfrac{\\pi}{2}\\right)$ (V).",
+     "answer": false
+    },
+    {
+     "text": "Cường độ dòng điện chạy trong đoạn mạch có giá trị hiệu dụng là 0,8 mA.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt lượng tỏa ra trên điện trở R trong 1 phút là 576 J.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $U=\\dfrac{U_0}{\\sqrt{2}}=\\dfrac{12\\sqrt{2}}{\\sqrt{2}}=12$ V.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $T=100$ ms $=0{,}1$ s nên $\\omega=\\dfrac{2\\pi}{0{,}1}=20\\pi$ rad/s; tại $t=0$, $u=0$ và đang tăng nên $\\varphi_u=-\\dfrac{\\pi}{2}$, chứ không phải $+\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $I=\\dfrac{U}{R}=\\dfrac{12}{15}=0{,}8$ A, chứ không phải 0,8 mA.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $Q=I^2Rt=0{,}8^2\\cdot15\\cdot60=576$ J.</p>"
+  }
+ },
+ {
+  "id": 1475941,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đã đọc hình (I0 = 2 A, các điểm 0 cách 5 ms nên T = 10 ms, i(0) = 0 đang giảm); lời giải kết luận nhầm 'i = 2cos(100πt + π/2)' trái với ý d (200π), có mục 'Phương pháp' thừa.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Dòng điện được tạo ra là dòng điện xoay chiều.",
+     "answer": true
+    },
+    {
+     "text": "Chu kì của dòng điện là 5 s.",
+     "answer": false
+    },
+    {
+     "text": "Cường độ dòng điện hiệu dụng có giá trị $\\sqrt{2}$ A.",
+     "answer": true
+    },
+    {
+     "text": "Biểu thức của dòng điện là $i=2\\cos\\left(200\\pi t+\\dfrac{\\pi}{2}\\right)$ (A).",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đồ thị có dạng hình sin, cường độ đổi chiều tuần hoàn.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Hai lần liên tiếp $i=0$ cách nhau $5$ ms nên $T=10$ ms $=0{,}01$ s, chứ không phải 5 s.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $I_0=2$ A nên $I=\\dfrac{I_0}{\\sqrt{2}}=\\sqrt{2}$ A.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\omega=\\dfrac{2\\pi}{T}=\\dfrac{2\\pi}{0{,}01}=200\\pi$ rad/s; tại $t=0$, $i=0$ và đang giảm nên $\\varphi=\\dfrac{\\pi}{2}$.</p>"
+  }
+ },
+ {
+  "id": 1475987,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đã đo hình: u(0) = −U0, cực đại của i sớm hơn của u khoảng T/3, nên i sớm pha 2π/3; nhiễu π/3 là lẫn với pha ban đầu của i."
+ }
+]

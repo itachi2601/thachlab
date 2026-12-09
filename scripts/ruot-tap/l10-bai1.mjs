@@ -64,6 +64,7 @@ ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 ${h3(4, 'II.1 · Vật lí nghiên cứu gì', '1·4')}
 <div class="card" style="padding:1.2mm 3mm">
+<div class="kw">${f(22)} · vật chất · ${f(22)} · mọi cấp độ</div>
 <div>Vật lí nghiên cứu ${f(25)} của vật chất và ${f(25)} ở mọi cấp độ.</div>
 <div><b>Vi mô:</b> mắt thường ${f(25)} thấy (nguyên tử, phân tử).</div>
 <div><b>Vĩ mô:</b> mắt thường ${f(25)} thấy (Trái Đất, vũ trụ).</div></div>
@@ -73,12 +74,13 @@ ${h3(5, 'Thí nghiệm: giọt mực trong nước nóng và lạnh', '1·5')}
 <div><b>Quan sát:</b> mực loang đều nhanh hơn ở cốc ${f(25)}.</div>
 <div><b>Rút ra:</b> mực loang là hiện tượng ${f(14)} mô; nguyên nhân là ${f(25)} nước (cấp độ ${f(14)} mô): nước càng nóng, chúng chuyển động càng ${f(14)}.</div></div>
 ${H.giotMuc('Hai cốc, nhìn cùng một lúc sau khi nhỏ mực.')}</div>
-<div class="card soft" style="margin-top:1mm;padding:.8mm 3mm"><b>Làm nhanh · Câu 1.</b> Xếp vi mô hay vĩ mô: nguyên tử, phân tử nước, hạt cát, người, Trái Đất.${lines(2)}</div>
+<div class="card soft" style="margin-top:1mm;padding:.8mm 3mm"><b>Làm nhanh · Câu 1.</b> Xếp vi mô hay vĩ mô: nguyên tử, phân tử nước, hạt cát, người, Trái Đất.${lines(1)}</div>
 ${foot(1)}</section>`;
 
 const p2 = `<section class="page">
 ${head('MỤC TIÊU · ẢNH HƯỞNG · HAI PHƯƠNG PHÁP')}
 ${h3(1, 'II.2 · Mục tiêu của môn Vật lí', '2·1')}
+<div class="kw">Quy luật ${f(18)} · ${f(18)} · cơ sở khoa học ${f(18)}</div>
 <div class="card fig-side" style="${fs(40)};padding:1.2mm 3mm"><div>
 <div>Khám phá quy luật ${f(25)} nhất của vận động và tương tác của vật chất, năng lượng, ở cả vi mô lẫn vĩ mô.</div>
 <div>Ở phổ thông: nắm kiến thức, kĩ năng và ${f(25)} vào học tập, đời sống.</div>
@@ -86,18 +88,20 @@ ${h3(1, 'II.2 · Mục tiêu của môn Vật lí', '2·1')}
 <div style="margin-top:.6mm"><b>Ví dụ “tổng quát”:</b> một định luật bảo toàn năng lượng cho cả hai cảnh: xe đạp xuống dốc, thế năng thành ${f(25)} năng; pin hết dần, hoá năng thành ${f(25)} năng.</div></div>
 ${H.thang('Năm đối tượng từ nhỏ đến lớn (không theo tỉ lệ).')}</div>
 ${h3(2, 'II.3 · Vật lí ảnh hưởng tới năm lĩnh vực', '2·2')}
+<div class="kw">Liên lạc · y tế · công nghiệp · nông nghiệp · nghiên cứu</div>
 <div class="hint" style="margin-bottom:.6mm">Ngân hàng ví dụ: internet · chụp MRI · robot tự động hoá · đèn LED trồng cây · kính hiển vi điện tử</div>
 <table><tr><th style="width:42mm">Lĩnh vực</th><th>Ví dụ từ vật lí (chọn trong ngân hàng, hoặc tự thêm)</th></tr>
-<tr><td style="height:6mm">Thông tin liên lạc</td><td></td></tr>
-<tr><td style="height:6mm">Y tế</td><td></td></tr>
-<tr><td style="height:6mm">Công nghiệp</td><td></td></tr>
-<tr><td style="height:6mm">Nông nghiệp</td><td></td></tr>
-<tr><td style="height:6mm">Nghiên cứu</td><td></td></tr></table>
+<tr><td style="height:5.4mm">Thông tin liên lạc</td><td></td></tr>
+<tr><td style="height:5.4mm">Y tế</td><td></td></tr>
+<tr><td style="height:5.4mm">Công nghiệp</td><td></td></tr>
+<tr><td style="height:5.4mm">Nông nghiệp</td><td></td></tr>
+<tr><td style="height:5.4mm">Nghiên cứu</td><td></td></tr></table>
 ${h3(3, 'II.4 · Hai phương pháp nghiên cứu', '2·3')}
+<div class="kw">Thực nghiệm ${f(20)} · lí thuyết ${f(20)} · ${f(22)}</div>
 <table><tr><th style="width:24mm"></th><th>Thực nghiệm</th><th>Lí thuyết</th></tr>
-<tr><td><b>Làm gì</b></td><td style="height:11mm"></td><td></td></tr>
-<tr><td><b>Kết quả cần</b></td><td style="height:11mm"></td><td></td></tr></table>
-<div class="card soft" style="margin-top:1mm;padding:1.2mm 3mm">
+<tr><td><b>Làm gì</b></td><td style="height:8.5mm"></td><td></td></tr>
+<tr><td><b>Kết quả cần</b></td><td style="height:8.5mm"></td><td></td></tr></table>
+<div class="card soft" style="margin-top:.5mm;padding:.8mm 3mm">
 <div><b>Ví dụ:</b> thả sách rơi từ độ cao ${nw(m('h'))} (m); ${nw(m('g\\approx 9{,}8\\ \\mathrm{m/s^2}'))} là gia tốc rơi tự do (học kĩ ở bài Sự rơi tự do).</div>
 <div>Đo thời gian rơi bằng video: phương pháp ${f(25)}. Tính trước ${nw(m('t=\\sqrt{\\dfrac{2h}{g}}'))}: phương pháp ${f(25)}.</div></div>
 ${h3(4, 'Làm nhanh (tiếp)', '2·4')}
@@ -135,10 +139,10 @@ ${foot(3)}</section>`;
 const p4 = `<section class="page">
 ${head('BA CÁI BẪY · TRẢ BÀI · TỰ KIỂM TRA')}
 ${h3(1, 'III · Ba cái bẫy hay sập', '4·1')}
-<div class="card fig-side" style="${fs(40)};padding:1mm 3mm"><div>
-<div class="trap">${ck}<span><b>“Đã có lí thuyết thì khỏi cần đo.”</b> Robot đi ${nw('6 m')} với ${nw('0,2 m/s')}: lí thuyết ${nw(`${m('6:0{,}2=')} ${f(12)} s`)}, đo được ${nw('33 s')}. Lệch ⇒ tìm ${f(25)}, không bỏ bên nào.</span></div>
-<div class="trap">${ck}<span><b>“Giả thuyết bị bác bỏ là thí nghiệm hỏng.”</b> Bác bỏ cũng là kết quả: loại một hướng ${f(14)}, cho biết điều ${f(14)}.</span></div>
-<div class="trap">${ck}<span><b>“Hai số khác nhau là khác thật.”</b> Chênh lệch ${f(25)} sai số thì chưa kết luận được.</span></div></div>
+<div class="fig-side" style="${fs(34)}"><div>
+<div class="bay" style="margin:1.6mm 0 .5mm;padding:.8mm 7mm .6mm 2.5mm"><div class="nhan">${ck}Bẫy 1: “Đã có lí thuyết thì khỏi cần đo.”</div>Robot đi ${nw('6 m')} với ${nw('0,2 m/s')}: lí thuyết ${nw(`${m('6:0{,}2=')} ${f(12)} s`)}, đo được ${nw('33 s')}. Lệch ⇒ tìm ${f(25)}, không bỏ bên nào.</div>
+<div class="bay" style="margin:1.6mm 0 .5mm;padding:.8mm 7mm .6mm 2.5mm"><div class="nhan">${ck}Bẫy 2: “Giả thuyết bị bác bỏ là thí nghiệm thất bại.”</div>Bác bỏ cũng là kết quả: loại một hướng ${f(14)}, cho biết điều ${f(14)}.</div>
+<div class="bay" style="margin:1.6mm 0 .5mm;padding:.8mm 7mm .6mm 2.5mm"><div class="nhan">${ck}Bẫy 3: “Hai số khác nhau là khác thật.”</div>Chênh lệch ${f(25)} sai số thì chưa kết luận được.</div></div>
 ${H.robot('Robot hút bụi đi dọc bốn cạnh ô vuông cạnh 1,5 m.')}</div>
 ${h3(2, 'IV · Trả bài 6 câu', '4·2')}
 ${box(`${tb('1. Vật lí nghiên cứu gì? Vi mô và vĩ mô khác nhau thế nào?')}${lines(2)}

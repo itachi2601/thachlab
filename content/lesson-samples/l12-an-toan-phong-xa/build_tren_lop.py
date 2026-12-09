@@ -1,14 +1,21 @@
-"""Bản "đường trên lớp" (chiếu tivi) bài An toàn phóng xạ: tren-lop.src.html + Hình 1 (xạ trị), Hình 2 (thang liều), Hình 3 (đồ thị suất liều) lấy từ theory.html -> tren-lop.html.
-Hình hai người ở 1 m/3 m và ba tấm chắn chép sẵn trong src từ scripts/ruot-tap/hinh-ch4.mjs. Không đăng DB."""
+"""Bản "đường trên lớp" (chiếu tivi) bài An toàn phóng xạ: tren-lop.src.html + Hình 2 (thang liều) lấy từ theory.html -> tren-lop.html. Hình 1 (xạ trị, 440×172) quá dẹt cho nửa màn
+(chữ 0,43) nên m1, m6c giữ hình hai người 1 m/3 m tự vẽ; Hình 3 (đồ thị suất liều) lộ đáp án câu dự đoán 1/9. Ảnh ba tấm chắn (Wikimedia, CC BY 2.5) chép thẳng <img> trong src. Không đăng DB."""
 import pathlib, re
 HERE = pathlib.Path(__file__).resolve().parent
-svgs = re.findall(r"<svg.*?</svg>", (HERE / "theory.html").read_text(encoding="utf8"), re.S)
-assert len(svgs) == 3, len(svgs)
 h = (HERE / "tren-lop.src.html").read_text(encoding="utf8")
-for n in (1, 2, 3):
-    c = h.count(f"<!--FIG{n}-->")
-    assert c <= 1, n
-    h = h.replace(f"<!--FIG{n}-->", svgs[n - 1])
+import sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "tren-lop"))
+from build import khung; h = khung(h)   # <!--CSS--> <!--JS--> = khung chung
+figs = {}   # <!--HINHn--> ← figure có chú thích "Hình n" trong theory.html (ảnh ba tấm chắn không đánh số nên chép thẳng <img> vào src m4a)
+for f in re.findall(r"<figure\b[^>]*>(.*?)</figure>", (HERE / "theory.html").read_text(encoding="utf8"), re.S):
+    c = re.search(r"<figcaption>\s*Hình\s*(\d+)", f)
+    if c:
+        figs[int(c.group(1))] = f
+for n, so in ((2, 1),):
+    assert h.count(f"<!--HINH{n}-->") == so, n
+    media = re.sub(r"<figcaption>.*?</figcaption>", "", figs[n], flags=re.S).strip()
+    media = re.sub(r'\s(loading|style)="[^"]*"', "", media) if media.startswith("<img") else media
+    h = h.replace(f"<!--HINH{n}-->", media + f'<span class="nho hso">Hình {n}</span>')
+assert not re.search(r"<!--(HINH|FIG)\d", h)
 qr = (HERE / "tren-lop-qr.svg").read_text(encoding="utf8")   # sinh bằng build_qr.mts (đề 1195, mục 150)
 assert h.count("<!--QR-->") == 1
 h = h.replace("<!--QR-->", qr)

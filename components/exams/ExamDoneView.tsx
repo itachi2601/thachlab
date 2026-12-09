@@ -191,6 +191,7 @@ export default function ExamDoneView({
           <ExamReviewPager
             questions={exam.questions}
             responses={responses}
+            meoExamId={exam.id}
             footer={
               <ExamNextSteps
                 // Chỉ mời làm lại khi điểm ở vùng giữa (shouldOfferRetry) — điểm thấp thì ExamAdaptiveFeedback đã khuyên ôn lý thuyết trước.

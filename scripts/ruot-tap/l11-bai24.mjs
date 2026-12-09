@@ -70,6 +70,7 @@ ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Ắc quy ${m('\\mathcal E=12{,}6\\ \\mathrm V')}, ${m('r=0{,}05\\ \\Omega')}, đề lấy 60 A: ${m('U=')} ${f(8)} V. &nbsp; Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(2)}</div>
 ${h3(4, 'II.1 · Nguồn điện duy trì hiệu điện thế', '1·4')}
 <div class="card fig-side" style="${fs(42)};padding:1.2mm 3mm"><div>
+<div class="kw" style="margin-top:0">Tạo và ${f(16)} hiệu điện thế · dòng chạy mãi</div>
 <div>A tích điện ${m('+q')}, B tích điện ${m('-q')}: ${nw(`${m('V_A')} ${f(8)} ${m('V_B')}`)}.</div>
 <div>Nối dây: electron đi ${nw(`${f(7)} → ${f(7)}`)}; dòng điện ${nw(`${f(7)} → ${f(7)}.`)}</div>
 <div>Một lát sau hai quả ${f(16)}, ${nw(`${m('V_A')} ${f(7)} ${m('V_B')}`)}: ${nw(`dòng ${f(10)}.`)}</div>
@@ -89,6 +90,7 @@ ${h3(1, 'Thí nghiệm: tụ điện “giả làm” nguồn', '2·1')}
 <div><b>Rút ra:</b> tụ chỉ chứa sẵn ${f(20)}, xả dần là ${f(12)}; pin ${f(22)} được hiệu điện thế, nên ${f(10)} mới là nguồn điện.</div></div>
 ${H.tuPin()}</div>
 ${h3(2, 'II.2 · Lực lạ và suất điện động', '2·2')}
+<div class="kw" style="margin:0 0 .6mm">Lực lạ đẩy ${f(12)} điện trường · suất điện động = công trên mỗi coulomb</div>
 <div class="card fig-side" style="${fs(42)};padding:1.2mm 3mm"><div>
 <div>Mạch ngoài: dòng điện chạy từ cực ${f(8)} về cực ${f(8)}.</div>
 <div>Trong nguồn: điện tích dương phải đi từ cực ${f(8)} sang cực ${f(8)}, ${f(14)} chiều điện trường; lực điện không làm nổi.</div>
@@ -98,8 +100,8 @@ ${h3(2, 'II.2 · Lực lạ và suất điện động', '2·2')}
 ${H.lucLa()}</div>
 <div class="card" style="padding:1.2mm 3mm">
 <div>Suất điện động đặc trưng cho khả năng ${f(36)} của nguồn điện.</div>
-<div style="margin:1mm 0;display:flex;align-items:flex-end;gap:3mm">${m('\\mathcal E=')} ${oF(24, 11)} <span>đơn vị ${f(10)} ${nw(`(1 V = 1 ${f(8)}/C)`)}</span></div>
-<div>${m('A')}: công của ${f(20)} trong nguồn (J) · ${m('q')}: ${f(26)} (C)</div></div>
+<div class="fx" style="margin:2mm 0 .4mm;padding-top:.6mm;padding-bottom:.6mm"><div style="display:flex;align-items:flex-end;gap:3mm">${m('\\mathcal E=')} ${oF(24, 11)} <span>đơn vị ${f(10)} ${nw(`(1 V = 1 ${f(8)}/C)`)}</span></div>
+<div>${m('A')}: công của ${f(20)} trong nguồn (J) · ${m('q')}: ${f(26)} (C)</div></div></div>
 ${h3(3, 'Làm nhanh', '2·3')}
 ${box(cau(`<b>Câu 1.</b> Vỏ pin ghi “1,5 V”. Con số này cho biết điều gì về công và điện tích?`, 2)
  + cau(`<b>Câu 2.</b> Pin có ${m('\\mathcal E=9{,}0\\ \\mathrm V')}. Lực lạ làm công bao nhiêu khi đưa ${nw(m('20\\ \\mathrm C'))} điện tích dương qua nguồn?`, 2))}
@@ -109,11 +111,11 @@ const p3 = `<section class="page">
 ${head('ĐIỆN TRỞ TRONG · ĐỊNH LUẬT OHM CHO TOÀN MẠCH')}
 ${h3(1, 'II.3 · Điện trở trong và hiệu điện thế hai cực', '3·1')}
 <div class="card" style="padding:1.2mm 3mm">
-<div>Điện tích đi trong nguồn bị ${f(16)} (va chạm với vật chất của nguồn): nguồn có <b>điện trở trong</b> ${r}.</div>
+<div>Điện tích đi trong nguồn bị ${f(7)} (va chạm với vật chất của nguồn): nguồn có <b>điện trở trong</b> ${r}.</div>
 <div>Hở mạch (${nw(m('I=0'))}): ${nw(`${U} ${f(8)} ${E}`)} &nbsp;· mạch kín: ${nw(`${U} ${f(8)} ${E}`)}</div></div>
 <div class="fig-side" style="${fs(46)}"><div>
-<div style="line-height:1.35"><b>Thí nghiệm đo.</b> Pin tiểu đã dùng; hở mạch vôn kế ở hai cực chỉ ${f(8)} V. Mắc hộp điện trở ${R}, ampe kế nối tiếp; đổi ${R}, đọc ${I}, ${U}.</div>
-<table class="tbl-ct" style="margin-top:.6mm"><tr><th>${R} (Ω)</th><th>${I} (A)</th><th>${U} (V)</th><th>${m('\\mathcal E-U')} (V)</th><th>${m('\\dfrac{\\mathcal E-U}{I}')} (Ω)</th></tr>
+<div style="line-height:1.35"><b>Thí nghiệm đo.</b> Pin tiểu đã dùng; hở mạch vôn kế ở hai cực chỉ ${f(6)} V. Mắc hộp điện trở ${R}, ampe kế nối tiếp; đổi ${R}, đọc ${I}, ${U}.</div>
+<style>.tbl-ct.thap td{height:5.2mm}</style><table class="tbl-ct thap" style="margin-top:.6mm"><tr><th>${R} (Ω)</th><th>${I} (A)</th><th>${U} (V)</th><th>${m('\\mathcal E-U')} (V)</th><th>${m('(\\mathcal E-U)/I')} (Ω)</th></tr>
 <tr><td>14</td><td>0,10</td><td>1,40</td><td></td><td></td></tr>
 <tr><td>9</td><td>0,15</td><td>1,35</td><td></td><td></td></tr>
 <tr><td>4</td><td>0,30</td><td>1,20</td><td></td><td></td></tr>
@@ -122,14 +124,15 @@ ${h3(1, 'II.3 · Điện trở trong và hiệu điện thế hai cực', '3·1'
 <div style="margin-top:.6mm"><b>Rút ra:</b> ${m('\\mathcal E-U')} tỉ lệ thuận với ${f(8)}; hệ số là ${nw(`${r} = ${f(10)} Ω`)}</div></div>
 ${H.doThiUI()}</div>
 <div class="card" style="padding:1.2mm 3mm">
-<div style="display:flex;align-items:flex-end;gap:3mm">${m('U=')} ${oF(26, 9)} <span>${m('Ir')}: độ giảm thế trên ${f(10)}, mạch ngoài ${f(22)}.</span></div>
+<div class="kw" style="margin-top:0">Nguồn có điện trở trong ${r} · ${m('U=')} ${f(16)} · dòng tăng, ${U} ${f(10)}</div>
+<div class="fx" style="margin:1.6mm 0 .3mm;padding-top:.3mm;padding-bottom:.3mm;display:flex;align-items:flex-end;gap:3mm">${m('U=')} ${oF(26, 9)} <span>${m('Ir')}: độ giảm thế trên ${f(10)}, mạch ngoài ${f(22)}.</span></div>
 <div>Đồ thị ${m('U')} theo ${m('I')}: đường ${f(16)} đi xuống; cắt trục ${m('U')} tại ${f(8)}; độ dốc bằng ${f(10)}.</div></div>
 ${h3(2, 'II.4 · Định luật Ohm cho toàn mạch · đoản mạch', '3·2')}
 <div class="card" style="padding:1.2mm 3mm">
+<div class="kw" style="margin-top:0">${m('I=')} ${f(18)} · ${m('R')} về 0 là đoản mạch</div>
 <div>Bảo toàn năng lượng: công của nguồn ${nw(m('\\mathcal E It'))} = nhiệt ở ${R} + nhiệt ở ${r} = ${f(14)} + ${f(14)}</div>
-<div style="margin:1mm 0;display:flex;align-items:flex-end;gap:3mm">⇒ ${m('I=')} ${oF(24, 11)} <span>Đoản mạch (${nw(m('R\\to0'))}): ${m('I_{\\text{đm}}=')}</span> ${oF(18, 11)}</div>
-<div>Pin tiểu mới ${nw(`(${V('1{,}5')}, ${Om('0{,}3')})`)}: ${nw(`${m('I_{\\text{đm}}=')} ${f(10)} A`)}</div>
-<div>Ắc quy xe máy ${nw(`(${V('12{,}6')}, ${Om('0{,}02')})`)}: ${nw(`${m('I_{\\text{đm}}=')} ${f(12)} A`)}</div>
+<div class="fx" style="margin:1.6mm 0 .3mm;padding-top:.3mm;padding-bottom:.3mm;display:flex;align-items:flex-end;gap:3mm">⇒ ${m('I=')} ${oF(24, 9.5)} <span>Đoản mạch (${nw(m('R\\to0'))}): ${m('I_{\\text{đm}}=')}</span> ${oF(18, 9.5)}</div>
+<div>Pin tiểu mới ${nw(`(${V('1{,}5')}, ${Om('0{,}3')})`)}: ${nw(`${m('I_{\\text{đm}}=')} ${f(6)} A`)} · Ắc quy xe máy ${nw(`(${V('12{,}6')}, ${Om('0{,}02')})`)}: ${nw(`${m('I_{\\text{đm}}=')} ${f(7)} A`)}</div>
 <div><b>Thí nghiệm nối tắt pin tiểu mới</b> (dây đồng mảnh + ampe kế thang 10 A, đúng 3 giây, đeo kính; cấm làm với ắc quy, pin lithium): dây ${f(14)}; ampe kế chỉ cỡ ${f(10)} A. Pin đã dùng: cỡ ${f(8)} A, ${r} ≈ ${f(8)} Ω.</div>
 <div>${r} càng ${f(10)} thì đoản mạch càng nguy hiểm; cầu chì chặn dòng đoản mạch.</div></div>
 ${h3(3, 'Làm nhanh', '3·3')}
@@ -140,6 +143,7 @@ const p4 = `<section class="page">
 ${head('GHÉP NGUỒN · BA CÁI BẪY · TRẢ BÀI')}
 ${h3(1, 'II.5 · Ghép nguồn thành bộ', '4·1')}
 <div class="fig-side" style="${fs(46)}"><div>
+<div class="kw" style="margin-top:0">Nối tiếp ${f(7)} ${E}, ${f(7)} ${r} · song song ${f(7)} ${E}, ${f(7)} ${r}</div>
 <table><tr><th style="width:40mm">Cách ghép</th><th>${m('\\mathcal E_b')}</th><th>${m('r_b')}</th></tr>
 <tr><td>Nối tiếp</td><td></td><td></td></tr>
 <tr><td>Song song ${m('n')} nguồn giống nhau</td><td><div style="height:9mm"></div></td><td></td></tr>
@@ -148,7 +152,7 @@ ${h3(1, 'II.5 · Ghép nguồn thành bộ', '4·1')}
 <div style="margin-top:.6mm">6 pin ${nw(`(${V('1{,}5')}; ${Om('0{,}6')})`)} như hình: ${nw(`${m('\\mathcal E_b=')} ${f(12)}`)} ${nw(`${m('r_b=')} ${f(12)}`)}</div></div>
 ${H.honHop('2 dãy, mỗi dãy 3 pin.', { n: 2, m: 3 })}</div>
 ${h3(2, 'III · Ba cái bẫy hay sập', '4·2')}
-<div class="card" style="padding:1mm 3mm">
+<div class="bay" style="padding:1mm 7mm 1mm 3mm;margin-top:2.6mm"><div class="nhan">Bẫy: ba cái bẫy hay sập</div>
 <div class="trap">${ck}<span><b>“Suất điện động là hiệu điện thế hai cực.”</b> Có dòng thì ${nw(m('U<\\mathcal E'))}; ${E} không đổi.</span></div>
 <div class="trap">${ck}<span><b>“Trong nguồn dòng cũng chạy từ (+) sang (−).”</b> Lực lạ đẩy dòng từ (−) lên (+), như bơm nước.</span></div>
 <div class="trap">${ck}<span><b>“Vôn kế chỉ 1,5 V thì pin còn tốt.”</b> Hở mạch pin nào cũng ${V('1{,}5')}. Nối ${Om('3')}: pin mới ${nw(`(${Om('0{,}3')})`)} ${nw(`${m('U\\approx1{,}36\\ \\mathrm V')};`)} pin đã dùng ${nw(`(${Om('1{,}0')})`)} ${nw(`${m('U=')} ${f(10)} V`)}</span></div></div>

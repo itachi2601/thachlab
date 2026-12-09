@@ -2,9 +2,8 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { BookOpenCheck, ChevronDown, ChevronRight, ClipboardList, ExternalLink, Target, Users } from "lucide-react";
+import { BookOpenCheck, ChevronDown, ChevronRight, ClipboardList, Target, Users } from "lucide-react";
 import { fetchWeeklySessions, weekRange, type WeeklySession } from "@/services/homeroom-shcn";
-import { GDDD_DOCS_URL, selfStudyItems } from "@/lib/shcn/gddd-topics";
 import { baiDocHref, findBaiDoc } from "@/lib/shcn/bai-doc";
 import ShcnWeekVideo from "@/components/dashboard/ShcnWeekVideo";
 
@@ -45,7 +44,6 @@ export default function ShcnWeekList({ courseId }: { courseId: number }) {
 function WeekCard({ week, defaultOpen }: { week: WeeklySession; defaultOpen: boolean }) {
   const [open, setOpen] = useState(defaultOpen);
   const range = week.met_on ? weekRange(week.met_on) : null;
-  const selfStudy = selfStudyItems(week.ethics_topic, week.ethics_taught);
   const baiDoc = findBaiDoc(week.lesson_key);
 
   return (
@@ -98,7 +96,9 @@ function WeekCard({ week, defaultOpen }: { week: WeeklySession; defaultOpen: boo
         </section>
       )}
 
-      {(week.ethics_topic || week.ethics_taught.length > 0) && (
+      {/* Tuần có bài đọc của chương trình SHCN 3 năm thì nút "Đọc bài tuần này" đã đủ; khối chủ đề
+          chỉ còn cho các tuần cũ dạy theo 12 chủ đề GDĐĐ & PTNN (trước khi đổi chương trình). */}
+      {!baiDoc && (week.ethics_topic || week.ethics_taught.length > 0) && (
         <section className="mt-4">
           <div className="flex items-center gap-2 text-sm font-bold text-white">
             <Target size={16} className="text-violet-300" />GDĐĐ &amp; PTNN{week.ethics_topic && ` — ${week.ethics_topic}`}
@@ -108,14 +108,6 @@ function WeekCard({ week, defaultOpen }: { week: WeeklySession; defaultOpen: boo
               <span className="font-semibold text-slate-400">Đã dạy: </span>{week.ethics_taught.join("; ")}
             </p>
           )}
-          {selfStudy.length > 0 && (
-            <p className="mt-1 text-sm text-slate-300">
-              <span className="font-semibold text-slate-400">Tự đọc thêm: </span>{selfStudy.join("; ")}
-            </p>
-          )}
-          <a href={GDDD_DOCS_URL} target="_blank" rel="noreferrer" className="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-cyan-300 hover:text-cyan-200">
-            <BookOpenCheck size={14} />Xem toàn bộ tài liệu GDĐĐ &amp; PTNN<ExternalLink size={12} />
-          </a>
         </section>
       )}
 

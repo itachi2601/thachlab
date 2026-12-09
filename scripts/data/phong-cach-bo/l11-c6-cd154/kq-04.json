@@ -1,0 +1,468 @@
+[
+ {
+  "id": 684057,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #3523 (tính pha tại thời điểm cho trước, cùng kiểu nhiễu quên φ/lấy φ/lấy ω)."
+ },
+ {
+  "id": 684058,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B7"
+  ],
+  "ly_do": "trùng ý, giữ #93 (tính chu kì từ số dao động và thời gian); câu này nhiễu \"4π rad\" sai đơn vị, 0,4 Hz bịa."
+ },
+ {
+  "id": 684908,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Dấu chấm cách rời sau công thức, đáp án A thiếu dấu chấm; thiếu ghi chú nhiễu, lời giải dùng hai ⇒ liên tiếp không cần.",
+  "moi": {
+   "question": "Mối liên hệ giữa tần số góc $\\omega$ và tần số $f$ của một dao động điều hòa là",
+   "options": [
+    "$\\omega = 2\\pi f$.",
+    "$\\omega = \\dfrac{1}{2\\pi f}$.",
+    "$\\omega = \\pi f$.",
+    "$\\omega = \\dfrac{f}{2\\pi}$."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Một dao động toàn phần ứng với pha tăng $2\\pi$ trong thời gian $T$, nên $\\omega = \\dfrac{2\\pi}{T}$.</p><p class=\"text-base leading-relaxed my-2\">Với $f = \\dfrac{1}{T}$: $\\omega = 2\\pi f$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{f}{2\\pi}$ và $\\dfrac{1}{2\\pi f}$ đặt sai vị trí $2\\pi$ và $f$; $\\pi f$ thiếu hệ số 2.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lấy nghịch đảo của $2\\pi f$; $\\dfrac{1}{2\\pi f} = \\dfrac{T}{2\\pi}$, không phải $\\omega$.",
+    "C": "Quên hệ số 2: một dao động toàn phần ứng với góc $2\\pi$, không phải $\\pi$.",
+    "D": "Đảo vị trí: $f = \\dfrac{\\omega}{2\\pi}$ nên $\\omega = 2\\pi f$, không phải $\\dfrac{f}{2\\pi}$."
+   }
+  }
+ },
+ {
+  "id": 684910,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 10, 20, 40 rad/s không ứng với lỗi tính nào (lời giải tự nhận); thay bằng quên đổi gam, quên căn, nhầm sang tần số.",
+  "moi": {
+   "question": "Một con lắc lò xo có $k = 90$ N/m và $m = 100$ g. Dao động riêng của con lắc này có tần số góc là",
+   "options": [
+    "$0{,}95$ rad/s.",
+    "$30$ rad/s.",
+    "$900$ rad/s.",
+    "$4{,}8$ rad/s."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Con lắc lò xo dao động riêng với tần số góc $\\omega = \\sqrt{\\dfrac{k}{m}}$, khối lượng đổi sang kg.</p><p class=\"text-base leading-relaxed my-2\">$m = 100$ g $= 0{,}1$ kg, $\\omega = \\sqrt{\\dfrac{90}{0{,}1}} = \\sqrt{900} = 30$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}95$ rad/s là quên đổi gam sang kg, $\\sqrt{\\dfrac{90}{100}} \\approx 0{,}95$; $900$ rad/s là quên lấy căn; $4{,}8$ rad/s là tần số $f = \\dfrac{30}{2\\pi} \\approx 4{,}8$ Hz, không phải tần số góc.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên đổi 100 g sang 0,1 kg: $\\sqrt{\\dfrac{90}{100}} \\approx 0{,}95$.",
+    "C": "Quên lấy căn: $\\dfrac{k}{m} = 900$ là $\\omega^2$, không phải $\\omega$.",
+    "D": "Tính tiếp $f = \\dfrac{\\omega}{2\\pi} \\approx 4{,}8$ Hz rồi ghi nhầm là tần số góc."
+   }
+  }
+ },
+ {
+  "id": 684919,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đơn vị dính số trong công thức (\"$20 cm$\"), \"chu kỳ\"/dấu phẩy trước mệnh đề chính; thiếu ghi chú nhiễu. Đáp số 12 cm đã kiểm (0,1216 m).",
+  "moi": {
+   "question": "Tại một nơi trên mặt đất có $g = 9{,}8$ m/s$^2$, một con lắc đơn dao động điều hòa với chu kì 0,7 s. Chiều dài của con lắc là",
+   "options": [
+    "20 cm.",
+    "16 cm.",
+    "18 cm.",
+    "12 cm."
+   ],
+   "answer": 3,
+   "distractorNotes": {
+    "A": "Không đúng: với $l = 20$ cm thì $T = 2\\pi\\sqrt{\\dfrac{0{,}2}{9{,}8}} \\approx 0{,}90$ s, lớn hơn 0,7 s.",
+    "B": "Không đúng: với $l = 16$ cm thì $T \\approx 0{,}80$ s, lớn hơn 0,7 s.",
+    "C": "Không đúng: với $l = 18$ cm thì $T \\approx 0{,}85$ s, lớn hơn 0,7 s."
+   }
+  }
+ },
+ {
+  "id": 684920,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Câu thiếu ghi chú nhiễu; đề và phương án đạt.",
+  "moi": {
+   "distractorNotes": {
+    "A": "Thiếu nghịch đảo: $2\\pi\\sqrt{\\dfrac{g}{l}}$ bằng $4\\pi^2 f$, không phải $f$.",
+    "B": "Đây là biểu thức chu kì $T$, không phải tần số.",
+    "C": "Đảo $g$ và $l$: $\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{l}{g}}$ có đơn vị giây, không phải Hz."
+   }
+  }
+ },
+ {
+  "id": 684923,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #3538 (tính tần số từ tần số góc trong phương trình)."
+ },
+ {
+  "id": 684927,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B4",
+   "B6",
+   "B12"
+  ],
+  "ly_do": "Phương án B, D thiếu \"T =\" nên không cùng cấu trúc với A, C; thiếu ghi chú nhiễu.",
+  "moi": {
+   "options": [
+    "$T = \\dfrac{2\\pi}{\\omega}$.",
+    "$T = \\dfrac{\\omega}{2\\pi}$.",
+    "$T = 2\\pi\\omega$.",
+    "$T = \\dfrac{1}{2\\pi\\omega}$."
+   ],
+   "answer": 0,
+   "distractorNotes": {
+    "B": "$\\dfrac{\\omega}{2\\pi}$ là tần số $f$, không phải chu kì.",
+    "C": "Nhân thay vì chia: từ $\\omega = \\dfrac{2\\pi}{T}$ suy ra $T = \\dfrac{2\\pi}{\\omega}$.",
+    "D": "Đặt $2\\pi$ xuống mẫu: không thoả $\\omega T = 2\\pi$."
+   }
+  }
+ },
+ {
+  "id": 684928,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Dấu chấm cách rời sau công thức, \\frac nhỏ; thiếu ghi chú nhiễu.",
+  "moi": {
+   "options": [
+    "$\\sqrt{\\dfrac{m}{k}}$.",
+    "$2\\pi\\sqrt{\\dfrac{m}{k}}$.",
+    "$2\\pi\\sqrt{\\dfrac{k}{m}}$.",
+    "$\\sqrt{\\dfrac{k}{m}}$."
+   ],
+   "answer": 3,
+   "distractorNotes": {
+    "A": "Đảo $k$ và $m$: $\\sqrt{\\dfrac{m}{k}}$ có đơn vị giây.",
+    "B": "Đây là chu kì $T = 2\\pi\\sqrt{\\dfrac{m}{k}}$, không phải tần số góc.",
+    "C": "Thừa hệ số $2\\pi$: $\\omega = \\sqrt{\\dfrac{k}{m}}$."
+   }
+  }
+ },
+ {
+  "id": 684929,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề ghi \"chiều dài 1\" thay vì $l$; lời giải dùng phương trình vi phân s'' (ngoài lớp 11), thiếu ghi chú nhiễu.",
+  "moi": {
+   "question": "Tại nơi có gia tốc trọng trường $g$, một con lắc đơn có chiều dài $l$ dao động điều hòa với tần số góc là",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Con lắc đơn dao động nhỏ có chu kì $T = 2\\pi\\sqrt{\\dfrac{l}{g}}$, mà $\\omega = \\dfrac{2\\pi}{T}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega = \\sqrt{\\dfrac{g}{l}}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $2\\pi\\sqrt{\\dfrac{l}{g}}$ là chu kì; $\\sqrt{\\dfrac{l}{g}}$ đảo $g$ và $l$; $2\\pi\\sqrt{\\dfrac{g}{l}}$ thừa hệ số $2\\pi$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Thừa hệ số $2\\pi$: tần số góc của con lắc đơn là $\\sqrt{\\dfrac{g}{l}}$.",
+    "B": "Đảo $g$ và $l$; $\\sqrt{\\dfrac{l}{g}}$ có đơn vị giây.",
+    "D": "Đây là chu kì $T$, không phải tần số góc."
+   }
+  }
+ },
+ {
+  "id": 684939,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Lỗi \"Một chất đang\", \"0,1s\"; thiếu ghi chú nhiễu. Đáp số 6 cm đã kiểm (T = 0,6 s, v_M = ωA/2).",
+  "moi": {
+   "question": "Một chất điểm đang dao động điều hòa trên một đoạn thẳng xung quanh vị trí cân bằng O. Gọi M, N là hai điểm trên đường thẳng cùng cách đều O. Biết cứ 0,1 s thì chất điểm lại đi qua các điểm M, O, N và tốc độ của nó lúc đi qua các điểm M, N là $10\\pi$ cm/s. Biên độ A là",
+   "distractorNotes": {
+    "A": "Không đúng: với $A = 10$ cm, tốc độ tại M là $\\omega\\dfrac{A}{2} = \\dfrac{50\\pi}{3}$ cm/s, khác $10\\pi$ cm/s.",
+    "B": "Không đúng: với $A = 4$ cm, tốc độ tại M là $\\dfrac{20\\pi}{3}$ cm/s, khác $10\\pi$ cm/s.",
+    "D": "Coi tốc độ tại M là tốc độ cực đại: $\\omega A = 10\\pi$ nên ra $A = 3$ cm."
+   }
+  }
+ },
+ {
+  "id": 684940,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B1"
+  ],
+  "ly_do": "Con lắc lò xo treo thẳng đứng, tính độ giãn ở vị trí cân bằng và giải phương trình bậc hai theo m — vượt yêu cầu cần đạt Vật lí 11."
+ },
+ {
+  "id": 1151139,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Khoảng trắng thừa \"đơn ,\" \"tần số  dao động\"; thiếu ghi chú nhiễu.",
+  "moi": {
+   "question": "Khi tăng gấp 4 lần chiều dài con lắc đơn, vẫn giữ nguyên các yếu tố khác thì tần số dao động điều hòa của nó",
+   "distractorNotes": {
+    "A": "Cho tần số tỉ lệ thuận với chiều dài; thực ra $f$ tỉ lệ với $\\dfrac{1}{\\sqrt{l}}$.",
+    "B": "Cho tần số tăng theo $\\sqrt{l}$; đó là quy luật của chu kì, không phải tần số.",
+    "C": "Quên căn bậc hai: $f$ tỉ lệ với $\\dfrac{1}{\\sqrt{l}}$ nên chỉ giảm 2 lần."
+   }
+  }
+ },
+ {
+  "id": 1151462,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Câu phủ định chưa in đậm \"sai\"; thiếu ghi chú nhiễu.",
+  "moi": {
+   "question": "Chọn phát biểu <strong>sai</strong>. Chu kì dao động điều hòa là",
+   "distractorNotes": {
+    "A": "Phát biểu đúng: trở về vị trí cũ theo hướng cũ sớm nhất là sau một chu kì.",
+    "B": "Phát biểu đúng: đây là định nghĩa chu kì.",
+    "D": "Phát biểu đúng: một dao động toàn phần kéo dài đúng một chu kì."
+   }
+  }
+ },
+ {
+  "id": 1151464,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B7"
+  ],
+  "ly_do": "trùng ý, giữ #3353 (đọc biên độ từ phương trình); câu này nhiễu 4 cm bịa."
+ },
+ {
+  "id": 1152556,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B7"
+  ],
+  "ly_do": "trùng ý, giữ #684049 (đọc tần số góc từ phương trình); câu này nhiễu 15π, 15 rad/s bịa."
+ },
+ {
+  "id": 1152562,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Kí hiệu \"l\", \"g\" chưa vào công thức, dấu cách trước dấu phẩy; thiếu ghi chú nhiễu.",
+  "moi": {
+   "question": "Con lắc đơn có chiều dài $\\ell$, đặt tại vị trí có gia tốc rơi tự do là $g$. Chu kì dao động của con lắc là",
+   "distractorNotes": {
+    "A": "Đảo $\\ell$ và $g$: $2\\pi\\sqrt{\\dfrac{g}{\\ell}}$ có đơn vị s$^{-1}$, không phải giây.",
+    "B": "Thiếu hệ số $2\\pi$: $\\sqrt{\\dfrac{\\ell}{g}} = \\dfrac{1}{\\omega}$, không phải chu kì.",
+    "D": "$\\sqrt{\\dfrac{g}{\\ell}}$ là tần số góc $\\omega$, không phải chu kì."
+   }
+  }
+ },
+ {
+  "id": 1152564,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu D \"π/√2\" vô nghĩa; thay bằng φ = 0 (nhầm biên âm với biên dương); sửa \"thời điềm\", thêm ghi chú nhiễu.",
+  "moi": {
+   "question": "Vật dao động điều hòa ở vị trí $x = -A$ tại thời điểm $t = 0$. Giá trị pha ban đầu là",
+   "options": [
+    "$\\varphi = -\\dfrac{\\pi}{2}$.",
+    "$\\varphi = \\pi$.",
+    "$\\varphi = \\dfrac{\\pi}{2}$.",
+    "$\\varphi = 0$."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tại $t = 0$: $x = A\\cos\\varphi = -A$ nên $\\cos\\varphi = -1$.</p><p class=\"text-base leading-relaxed my-2\">Với quy ước $-\\pi \\lt \\varphi \\le \\pi$: $\\varphi = \\pi$ rad.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\varphi = 0$ cho $x = +A$ (biên dương); $\\varphi = \\pm\\dfrac{\\pi}{2}$ cho $x = 0$ (vị trí cân bằng).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "$\\varphi = -\\dfrac{\\pi}{2}$ ứng với vật qua vị trí cân bằng theo chiều dương, không phải biên âm.",
+    "C": "$\\varphi = \\dfrac{\\pi}{2}$ ứng với vật qua vị trí cân bằng theo chiều âm.",
+    "D": "$\\varphi = 0$ cho $x = A$ (biên dương), nhầm dấu của biên."
+   }
+  }
+ },
+ {
+  "id": 1152569,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #684927 (công thức T theo ω)."
+ },
+ {
+  "id": 1152570,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #90 (nhận biết biên độ A trong x = Acos(ωt + φ))."
+ },
+ {
+  "id": 1152861,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 0,5 s, 1 s, 2,2 s không ứng với lỗi tính nào; \"g= π2 = 10\" viết sai. Thay bằng lỗi quên đổi cm, quên hệ số 2, lấy tần số.",
+  "moi": {
+   "question": "Một con lắc đơn có chiều dài 225 cm dao động điều hòa tại nơi có gia tốc trọng trường $g$. Lấy $g = \\pi^2$ m/s$^2$. Chu kì dao động của con lắc là",
+   "options": [
+    "0,33 s.",
+    "3 s.",
+    "30 s.",
+    "1,5 s."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Con lắc đơn dao động nhỏ có $T = 2\\pi\\sqrt{\\dfrac{l}{g}}$, chiều dài đổi sang mét.</p><p class=\"text-base leading-relaxed my-2\">$l = 225$ cm $= 2{,}25$ m, $T = 2\\pi\\sqrt{\\dfrac{2{,}25}{\\pi^2}} = 2 \\cdot 1{,}5 = 3$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 30 s là quên đổi 225 cm sang mét; 1,5 s là quên hệ số 2 trong $2\\pi$; 0,33 s là tần số $f = \\dfrac{1}{3}$ Hz ghi nhầm thành chu kì.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Tính tần số $f = \\dfrac{1}{T} = \\dfrac{1}{3} \\approx 0{,}33$ Hz rồi ghi nhầm là chu kì.",
+    "C": "Quên đổi cm sang m: $2\\pi\\sqrt{\\dfrac{225}{\\pi^2}} = 30$ s.",
+    "D": "Quên hệ số 2: $\\pi\\sqrt{\\dfrac{2{,}25}{\\pi^2}} = 1{,}5$ s."
+   }
+  }
+ },
+ {
+  "id": 1152873,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B10"
+  ],
+  "ly_do": "trùng ý, giữ #1153516 (cùng con lắc 1 m, g = π², hỏi tần số 0,5 Hz); câu này hỏi \"tần số… bao nhiêu giây\", lộ \"ĐS: 0,5\"."
+ },
+ {
+  "id": 1153500,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Câu phủ định chưa in đậm \"sai\"; thiếu ghi chú nhiễu.",
+  "moi": {
+   "question": "Chọn câu <strong>sai</strong>. Một vật dao động điều hòa thì biên độ dao động của vật",
+   "distractorNotes": {
+    "A": "Phát biểu đúng: biên độ là độ lớn cực đại của li độ.",
+    "C": "Phát biểu đúng: biên độ là độ lớn nên luôn dương.",
+    "D": "Phát biểu đúng: khoảng cách từ biên đến vị trí cân bằng bằng $A$."
+   }
+  }
+ },
+ {
+  "id": 1153508,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải dùng kí hiệu φ = ωt + φ₀ lệch quy ước cả chủ đề (φ là pha ban đầu); thiếu ghi chú nhiễu.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Pha dao động $\\omega t + \\varphi$ tăng thêm $2\\pi$ sau mỗi chu kì, nên tại mỗi thời điểm nó cho biết vật đã thực hiện được bao nhiêu phần của chu kì và xác định trạng thái dao động.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: chu kì, tần số và tần số góc là các hằng số đặc trưng của dao động, không thay đổi theo thời điểm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Chu kì là khoảng thời gian một dao động toàn phần, không phải phần chu kì đã thực hiện.",
+    "C": "Tần số là số dao động trong một giây, không đo phần chu kì đã thực hiện.",
+    "D": "Tần số góc $\\omega = \\dfrac{2\\pi}{T}$ là hằng số, không thay đổi theo thời điểm."
+   }
+  }
+ },
+ {
+  "id": 1153510,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đơn vị \"(s)\" trong ngoặc, dấu chấm cách rời, khoảng trắng thừa; thiếu ghi chú nhiễu. Nhiễu đã kiểm (150/π = 300/2π).",
+  "moi": {
+   "question": "Một con ong mật đang bay tại chỗ trong không trung, đập cánh trong 1 giây được 300 lần. Chu kì dao động của cánh ong là",
+   "options": [
+    "$\\dfrac{1}{300}$ s.",
+    "$\\dfrac{150}{\\pi}$ s.",
+    "300 s.",
+    "$\\dfrac{2\\pi}{300}$ s."
+   ],
+   "answer": 0,
+   "distractorNotes": {
+    "B": "Coi 300 là tần số góc rồi tính $\\dfrac{\\omega}{2\\pi} = \\dfrac{150}{\\pi}$; đó là tần số, không phải chu kì.",
+    "C": "Lấy số dao động mỗi giây (tần số 300 Hz) làm chu kì.",
+    "D": "Coi 300 là tần số góc $\\omega$ rồi tính $T = \\dfrac{2\\pi}{\\omega}$; 300 là số dao động mỗi giây."
+   }
+  }
+ },
+ {
+  "id": 1153516,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "\"π2 = 10\", \"$m/s^2$\" viết sai; thiếu ghi chú nhiễu. Đáp số 0,5 đã kiểm.",
+  "moi": {
+   "question": "Một con lắc đơn có chiều dài $\\ell = 1$ m dao động tại nơi có gia tốc trọng trường $g = 10$ m/s$^2$. Lấy $\\pi^2 = 10$. Số dao động mà con lắc thực hiện trong mỗi giây là",
+   "distractorNotes": {
+    "A": "Lấy chu kì $T = 2$ s làm số dao động mỗi giây.",
+    "B": "Không đúng: $T = 2$ s nên mỗi giây thực hiện $\\dfrac{1}{2}$ dao động; 20 không ứng với phép tính nào.",
+    "D": "Không đúng: $f = \\dfrac{1}{T} = 0{,}5$, không phải 0,4."
+   }
+  }
+ },
+ {
+  "id": 1153525,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Đáp số 9,86 nhưng đề không nêu làm tròn; \"π2\", \"($m/s^2$)\" viết sai.",
+  "moi": {
+   "question": "Con lắc đơn chiều dài $\\ell = 100$ cm dao động điều hòa tại nơi có gia tốc rơi tự do $g$; con lắc thực hiện 10 dao động mất 20 s. Lấy $\\pi^2 = 9{,}86$. Gia tốc trọng trường tại nơi làm thí nghiệm bằng bao nhiêu m/s$^2$ (làm tròn kết quả đến chữ số hàng phần trăm)?"
+  }
+ },
+ {
+  "id": 1153669,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Thiếu ghi chú nhiễu; nhiễu đã kiểm (113 = 6·6π, T/f đảo).",
+  "moi": {
+   "distractorNotes": {
+    "A": "Nhầm chu kì với tần số: $f = 0{,}5$ Hz còn $T = 2$ s.",
+    "C": "Nhân $v_{max}$ với $A$ thay vì $\\omega$: $6 \\cdot 6\\pi \\approx 113$; đúng là $\\omega^2 A \\approx 59{,}2$ cm/s$^2$.",
+    "D": "Lấy chu kì $T = 2$ s làm tần số; đúng là $f = 0{,}5$ Hz."
+   }
+  }
+ },
+ {
+  "id": 1154017,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #3367 (biên độ không có giá trị âm); câu này nhiễu \"luôn âm\" quá lộ."
+ },
+ {
+  "id": 1154027,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B12"
+  ],
+  "ly_do": "trùng ý, giữ #3390 (đưa dấu trừ trước cos vào pha ban đầu); câu này lời giải và ghi chú nhiễu trống."
+ }
+]

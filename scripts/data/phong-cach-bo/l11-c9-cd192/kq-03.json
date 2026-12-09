@@ -1,0 +1,191 @@
+[
+ {
+  "id": 1540560,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bối cảnh hai điện trở nối tiếp, 4 ý đi từ $R$, $I$ đến $U_1$, $P_2$; ý c sai do lấy nhầm $U_2=8$ V; tính lại khớp, lời giải đã tách từng ý."
+ },
+ {
+  "id": 1542995,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 'dây nối không có điện trở', 'suất điện động thay đổi theo thời gian', 'lực lạ bằng 0' không phải hiểu lầm thật; thay bằng điện trở dây nối, suất điện động giảm khi có dòng, dòng bị tiêu hao.",
+  "moi": {
+   "options": [
+    "nguồn có điện trở trong",
+    "dây nối có điện trở",
+    "suất điện động giảm khi có dòng điện",
+    "dòng điện bị tiêu hao khi qua mạch ngoài"
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu điện thế giữa hai cực nguồn trong mạch kín theo định luật Ohm cho toàn mạch: $U=\\xi-Ir$.</p><p class=\"text-base leading-relaxed my-2\">Nguồn có điện trở trong $r$ nên khi có dòng điện $I$ thì có độ giảm thế $Ir$ ngay trong nguồn, do đó $U\\lt\\xi$.</p><p class=\"text-base leading-relaxed my-2\">Phương án B sai vì dù dây nối không có điện trở thì vẫn có $U=\\xi-Ir\\lt\\xi$; điện trở dây nối chỉ là một phần của mạch ngoài.</p><p class=\"text-base leading-relaxed my-2\">Phương án C sai vì suất điện động là đặc trưng của nguồn, không đổi khi có dòng điện; chỉ hiệu điện thế hai cực giảm.</p><p class=\"text-base leading-relaxed my-2\">Phương án D sai vì dòng điện không bị tiêu hao: trong mạch kín không phân nhánh, cường độ dòng điện như nhau tại mọi điểm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Dây nối không điện trở thì vẫn có $U=\\xi-Ir\\lt\\xi$; nguyên nhân là độ giảm thế trong nguồn.",
+    "C": "Suất điện động là đặc trưng của nguồn, không đổi khi có dòng điện.",
+    "D": "Cường độ dòng điện như nhau tại mọi điểm của mạch không phân nhánh, không bị tiêu hao."
+   }
+  }
+ },
+ {
+  "id": 1542999,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đề và nhiễu đạt (đổi dấu, đảo dấu cả biểu thức, nhầm sang $I^2r$); lời giải chỉ một dòng, không có 'Sai vì' cho nhiễu.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp dụng định luật Ohm cho toàn mạch $\\xi=I(R+r)$, hiệu điện thế mạch ngoài là $U=IR$.</p><p class=\"text-base leading-relaxed my-2\">$U=IR=\\xi-Ir$.</p><p class=\"text-base leading-relaxed my-2\">Phương án B sai vì đổi dấu độ giảm thế trong: $Ir$ làm $U$ nhỏ hơn $\\xi$, không lớn hơn.</p><p class=\"text-base leading-relaxed my-2\">Phương án C sai vì đảo dấu cả biểu thức, cho $U\\lt0$ khi $Ir\\lt\\xi$.</p><p class=\"text-base leading-relaxed my-2\">Phương án D sai vì $I^2r$ là công suất toả nhiệt trên điện trở trong (đơn vị W), không phải hiệu điện thế.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Độ giảm thế $Ir$ trên điện trở trong làm $U$ nhỏ hơn $\\xi$, nên phải trừ.",
+    "C": "Đảo dấu cả biểu thức, cho hiệu điện thế âm khi $Ir\\lt\\xi$.",
+    "D": "$I^2r$ là công suất toả nhiệt trên $r$, không phải hiệu điện thế."
+   }
+  }
+ },
+ {
+  "id": 1543006,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đề rõ đơn vị, đáp số nguyên 10 đúng; lời giải chỉ có phép thay số, thiếu nêu định luật và dòng 'Đáp số'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu điện thế mạch ngoài (giữa hai cực nguồn) theo định luật Ohm cho toàn mạch: $U=\\xi-Ir$.</p><p class=\"text-base leading-relaxed my-2\">$U=12-2\\cdot1=10$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 10 V.</p>"
+  }
+ },
+ {
+  "id": 1543032,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B1",
+   "B3"
+  ],
+  "ly_do": "Hỏi chi tiết thứ tự thao tác của một quy trình không có trong đề ('các lần đo sau'); về vật lí tăng hay giảm $R_x$ đều đo được, chỉ trả lời được khi nhớ văn bản quy trình."
+ },
+ {
+  "id": 1543033,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B1",
+   "B3"
+  ],
+  "ly_do": "Hỏi con số $R_x=100\\ \\Omega$ ở bước 2 của quy trình không nêu trong đề — số liệu phải nhớ, không kiểm khái niệm nào."
+ },
+ {
+  "id": 1543037,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Phép đếm 1 + 4 = 5 lần đo đọc từ chính đề, không kiểm yêu cầu cần đạt nào về dòng điện, mạch điện."
+ },
+ {
+  "id": 1543039,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Đề 'trong thí nghiệm' không nói $R$, $R_x$ là gì; nhiễu $\\frac{\\xi+r}{R+R_x}$ cộng V với Ω là số vô nghĩa, thay bằng $\\frac{\\xi}{R_x+r}$ (quên điện trở bảo vệ $R$).",
+  "moi": {
+   "question": "Trong thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$ của pin, mạch ngoài gồm điện trở bảo vệ $R$ mắc nối tiếp với biến trở $R_x$. Cường độ dòng điện $I$ trong mạch là",
+   "options": [
+    "$I=\\dfrac{\\xi}{R+R_x-r}$",
+    "$I=\\dfrac{\\xi}{R+R_x}$",
+    "$I=\\dfrac{\\xi}{R+R_x+r}$",
+    "$I=\\dfrac{\\xi}{R_x+r}$"
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mạch ngoài gồm $R$ nối tiếp $R_x$, lại nối tiếp với điện trở trong $r$ của pin nên điện trở toàn mạch là $R+R_x+r$.</p><p class=\"text-base leading-relaxed my-2\">Định luật Ohm cho toàn mạch: $I=\\dfrac{\\xi}{R+R_x+r}$.</p><p class=\"text-base leading-relaxed my-2\">Phương án A sai vì trừ $r$; điện trở trong mắc nối tiếp với mạch ngoài nên phải cộng.</p><p class=\"text-base leading-relaxed my-2\">Phương án B sai vì bỏ quên điện trở trong $r$ của pin.</p><p class=\"text-base leading-relaxed my-2\">Phương án D sai vì bỏ quên điện trở bảo vệ $R$ ở mạch ngoài.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Điện trở trong nối tiếp với mạch ngoài nên phải cộng $r$, không trừ.",
+    "B": "Quên điện trở trong $r$ của pin ở mẫu số.",
+    "D": "Quên điện trở bảo vệ $R$ mắc nối tiếp ở mạch ngoài."
+   }
+  }
+ },
+ {
+  "id": 1543044,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Đề chỉ có 'Về mạch điện thí nghiệm:', không nói $M$, $N$, $R$, $R_x$ là gì; thêm bối cảnh mạch đo, giữ 4 ý (2 đúng 2 sai), tách lời giải từng ý.",
+  "moi": {
+   "question": "Trong thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$ của pin, mạch ngoài gồm điện trở bảo vệ $R$ mắc nối tiếp với biến trở $R_x$. Vôn kế đo hiệu điện thế $U_{MN}$ giữa hai cực $M$, $N$ của pin, ampe kế đo cường độ dòng điện $I$ trong mạch. Bỏ qua điện trở của ampe kế và dây nối.",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Hiệu điện thế giữa hai cực pin bằng hiệu điện thế mạch ngoài: $U_{MN}=I\\left(R+R_x\\right)$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $U_{MN}=\\xi-Ir$ chứ không phải $\\xi+Ir$; độ giảm thế trên $r$ làm $U_{MN}$ nhỏ hơn $\\xi$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $I=\\dfrac{\\xi}{R+R_x+r}$, $R_x$ giảm thì mẫu số giảm nên $I$ tăng.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $U_{MN}=\\xi-Ir$ nên $I$ tăng thì $U_{MN}$ giảm chứ không tăng.</p>",
+   "distractorNotes": {
+    "1": "Độ giảm thế trên điện trở trong làm $U_{MN}$ nhỏ hơn $\\xi$: $U_{MN}=\\xi-Ir$.",
+    "3": "$U_{MN}=\\xi-Ir$ nên $I$ tăng thì $U_{MN}$ giảm."
+   }
+  }
+ },
+ {
+  "id": 1543047,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp số 0,5 chẵn, đề đã hỏi rõ 'bao nhiêu ampe' nên cờ thiếu làm tròn là bắt nhầm; lời giải chỉ một phép thay số, thiếu định luật và dòng 'Đáp số'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Ohm cho toàn mạch, mạch ngoài $R+R_x$ nối tiếp với điện trở trong $r$: $I=\\dfrac{\\xi}{R+R_x+r}$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{3}{4+2}=0{,}5$ A.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,5 A.</p>"
+  }
+ },
+ {
+  "id": 1551249,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Nhiễu là hiểu lầm thật (nhầm hở mạch, $U=\\mathcal{E}$ khi đoản mạch, đảo vai trò $r$); lời giải chữ trơn không tách bước, thiếu 'Sai vì' cho A, B, C.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đoản mạch là khi hai cực nguồn nối bằng dây có điện trở gần bằng 0 ($R\\to0$); theo định luật Ohm cho toàn mạch, dòng điện chỉ còn bị $r$ hạn chế: $I=\\dfrac{\\mathcal{E}}{r}$, rất lớn.</p><p class=\"text-base leading-relaxed my-2\">Phương án A sai vì điện trở mạch ngoài rất lớn, dòng gần bằng 0 là trạng thái gần hở mạch, ngược với đoản mạch.</p><p class=\"text-base leading-relaxed my-2\">Phương án B sai vì khi đoản mạch $U=IR\\approx0$; hiệu điện thế hai cực bằng suất điện động chỉ khi mạch hở.</p><p class=\"text-base leading-relaxed my-2\">Phương án C sai vì $I=\\dfrac{\\mathcal{E}}{r}$ nên $r$ càng lớn thì dòng đoản mạch càng nhỏ, bớt nguy hiểm.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1551255,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Nhiễu đạt (quên $r$, dòng đoản mạch, trừ thay cộng); lời giải chỉ một câu, không có 'Sai vì' cho từng nhiễu.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện chạy qua cả điện trở ngoài $R$ và điện trở trong $r$ mắc nối tiếp, nên theo định luật Ohm cho toàn mạch: $I=\\dfrac{\\mathcal{E}}{R+r}$.</p><p class=\"text-base leading-relaxed my-2\">Phương án A sai vì quên điện trở trong $r$ ở mẫu số.</p><p class=\"text-base leading-relaxed my-2\">Phương án B sai vì $\\dfrac{\\mathcal{E}}{r}$ là dòng đoản mạch, chỉ đúng khi $R=0$.</p><p class=\"text-base leading-relaxed my-2\">Phương án C sai vì $R$ và $r$ mắc nối tiếp nên phải cộng, không trừ.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1551256,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Nhiễu đạt (nhân thay chia, đảo tử mẫu, tưởng không có dòng); lời giải một câu chữ trơn, dùng $\\text{đm}$ có dấu trong công thức, thiếu 'Sai vì'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi nối tắt hai cực, điện trở mạch ngoài $R\\approx0$; định luật Ohm cho toàn mạch $I=\\dfrac{\\mathcal{E}}{R+r}$ cho $I=\\dfrac{\\mathcal{E}}{r}$, là dòng lớn nhất nguồn có thể phát.</p><p class=\"text-base leading-relaxed my-2\">Phương án A sai vì nhân thay cho chia; $\\mathcal{E}r$ có đơn vị V·Ω, không phải ampe.</p><p class=\"text-base leading-relaxed my-2\">Phương án B sai vì đảo tử và mẫu; $\\dfrac{r}{\\mathcal{E}}$ có đơn vị Ω/V, không phải ampe.</p><p class=\"text-base leading-relaxed my-2\">Phương án D sai vì mạch ngoài không có điện trở thì dòng điện không bằng 0 mà rất lớn, chỉ còn $r$ hạn chế.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1551260,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Bối cảnh và 4 ý đạt (2 đúng 2 sai, từ công của nguồn đến suy luận); lời giải gộp một đoạn, chưa tách 'a) Đúng./b) Sai.' từng ý.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng nguồn cung cấp bằng nhiệt toả ra trên cả $R$ và $r$: $\\mathcal{E}It=RI^2t+rI^2t$, suy ra $I=\\dfrac{\\mathcal{E}}{R+r}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $A=\\mathcal{E}q$ với $q=It$ nên $A=\\mathcal{E}It$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Dòng điện cũng chạy qua điện trở trong, nên một phần năng lượng toả nhiệt $rI^2t$ ngay trong nguồn, chứ không chỉ ở $R$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Giảm $R$ thì $R+r$ giảm nên $I$ tăng; $U=\\mathcal{E}-Ir$ giảm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $r$ nằm ở mẫu số của $I=\\dfrac{\\mathcal{E}}{R+r}$, nên $r$ lớn hơn thì dòng điện nhỏ hơn chứ không lớn hơn.</p>"
+  }
+ },
+ {
+  "id": 1552884,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý hoàn toàn với câu 1551260 (cùng bối cảnh, cùng 4 ý, chỉ đảo thứ tự); giữ 1551260 vì thứ tự ý từ nhận biết đến suy luận hợp B9 hơn."
+ }
+]

@@ -48,6 +48,8 @@ const ps = (w) => `<span class="fill" style="min-width:${w}mm;height:9mm"></span
 const g10 = u('g=10\\ \\mathrm{m/s^2}');
 const al = m('\\alpha'), mu = m('\\mu');
 const Fms = m('F_{\\mathrm{ms}}');
+const kw = (s) => `<div class="kw" style="display:inline-block;margin:0 0 0 3mm">${s}</div>`;
+const bay = (nhan, s) => `<div class="bay" style="margin:.6mm 0 .3mm;padding:.5mm 6mm .4mm 3mm"><span class="nhan" style="display:inline;margin-right:2mm">${nhan}</span>${s}</div>`;
 
 // Bài tương tự 1 cột, ô đáp số cuối dòng của ý (giống bài 23).
 const ttCss = '<style>.yo{display:flex;justify-content:space-between;align-items:flex-end;gap:2mm;line-height:1.35}.yo .oo{flex:none;display:flex;gap:3mm}.yo .fill{height:3.4mm}.tt:has(.nhap-t) .hd>span+span{display:none}</style>';
@@ -80,7 +82,7 @@ ${h3(4, 'Kiểm tra hành trang', '1·4')}
 <div>Định luật II: ${nw(`${m('a=')} ${ps(16)}`)} (${m('F')} là ${f(25)}) · không chứa ${m('t')}: ${f(30)}</div></div>
 ${h3(5, 'II.1 · Bốn bước, một cầu nối', '1·5')}
 <div class="card" style="padding:1.2mm 3mm">
-<div><b>Bốn bước:</b> Vẽ – ${f(25)} – ${f(25)} – ${f(25)}</div>
+<div class="kw" style="margin:0">Vẽ · ${f(25)} · ${f(25)} · ${f(25)}</div>
 <div><b>Bước 1</b> (Vẽ): chọn ${f(25)} khảo sát; Ox theo chiều ${f(30)}, giữ đến hết.</div>
 <div><b>Bước 2:</b> mỗi lực phải chỉ ra được ${f(30)}</div>
 <div><b>Bước 3:</b> ${f(40)} (dạng vectơ)</div>
@@ -98,7 +100,7 @@ ${h3(1, 'Lực và chuyển động nối với nhau qua đâu?', '2·1')}
 <div>${m('v=')} ${f(25)} &nbsp; ${m('s=')} ${f(30)}</div>
 <div>${m('v^2-v_0^2=')} ${f(20)}</div></div>
 ${H.cauNoi()}</div>
-${h3(2, 'II.2 · Tình huống 1: mặt ngang có ma sát', '2·2')}
+${h3(2, 'II.2 · Mặt ngang có ma sát', '2·2')}${kw('Oy cân bằng · Ox ra gia tốc')}
 <div class="card" style="padding:1.2mm 3mm">
 <div><b>Ví dụ:</b> kéo thùng sách ${u('20\\ \\mathrm{kg}')} trên sàn ngang bằng lực <b>nằm ngang</b> ${u('80\\ \\mathrm N')}, hệ số ma sát trượt ${u('0{,}3')}, ${g10}.</div>
 <div><b>Vẽ:</b> Ox theo chiều kéo, Oy hướng lên.</div>
@@ -120,7 +122,7 @@ ${foot(2)}</section>`;
 
 const p3 = `<section class="page">
 ${head('TÌNH HUỐNG 2: MẶT NGHIÊNG · TÌNH HUỐNG 3: HAI VẬT NỐI DÂY')}
-${h3(1, 'II.3 · Tình huống 2: mặt phẳng nghiêng', '3·1')}
+${h3(1, 'II.3 · Mặt phẳng nghiêng', '3·1')}${kw(`Trục dọc dốc · tách ${f(8)} · ${m('N=')} ${f(12)}`)}
 <div class="card fig-side" style="${fs(46)};padding:1.2mm 3mm"><div>
 <div>Chọn Ox <b>dọc mặt nghiêng, chiều xuống dốc</b>; Oy vuông góc mặt nghiêng.</div>
 <div>Chỉ một lực phải tách là ${f(12)}</div>
@@ -128,7 +130,7 @@ ${h3(1, 'II.3 · Tình huống 2: mặt phẳng nghiêng', '3·1')}
 <div style="margin-top:.6mm"><b>Oy:</b> ${f(36)} ${m('=0')}</div>
 <div>⇒ ${m('N=')} ${f(20)}, ${ck}lớn hơn ${ck}nhỏ hơn ${m('mg')}</div>
 <div style="margin-top:.6mm"><b>Ox</b> (trượt xuống): ${f(36)} ${m('=ma')}</div>
-<div>⇒ ${m('a=')} ${f(36)}</div></div>
+<div class="fx" style="margin:.6mm 0 0;padding:.4mm 7mm .3mm 3mm">${m('a=')} ${f(36)}</div></div>
 ${H.docTach()}</div>
 ${h3(2, 'Thí nghiệm: hai hộp, một nhẹ một nặng', '3·2')}
 <div class="card" style="padding:1.2mm 3mm">
@@ -138,7 +140,7 @@ ${h3(2, 'Thí nghiệm: hai hộp, một nhẹ một nặng', '3·2')}
 <div><b>Nằm yên</b> (${m('\\mu_n')}: hệ số ma sát nghỉ) khi ${m('\\tan\\alpha\\le')} ${f(12)}; ma sát nghỉ ${m('=')} ${f(20)}, không phải mức trần ${m('\\mu_n mg\\cos\\alpha')}.</div></div>
 ${h3(3, 'Làm nhanh', '3·3')}
 ${box(cau(`<b>Bài 2.</b> Hộp trượt xuống dốc nghiêng ${u('30^\\circ')} (${u('\\sin 30^\\circ=0{,}5')}; ${u('\\cos 30^\\circ\\approx 0{,}866')}), ${u('\\mu=0{,}2')}, ${g10}. Gia tốc của hộp?`, 2))}
-${h3(4, 'II.4 · Tình huống 3: hai vật nối dây qua ròng rọc', '3·4')}
+${h3(4, 'II.4 · Hai vật nối dây', '3·4')}${kw(`Từng vật · cùng ${f(6)}, ${f(6)} · một chiều (+)`)}
 <div class="card fig-side" style="${fs(44)};padding:1.2mm 3mm"><div>
 <div>Dây không dãn ⇒ hai vật cùng độ lớn ${f(25)}</div>
 <div>Dây, ròng rọc nhẹ, không ma sát ⇒ cùng ${f(25)}</div>
@@ -164,11 +166,11 @@ ${h3(1, 'II.5 · Đo thử: xe lăn kéo bởi quả nặng', '4·1')}
 <div>Dự đoán từ ${m('a=m_2g/(m_1+m_2)=')} ${f(12)}&nbsp;${u('\\mathrm{m/s^2}')} · ${m('a')} đo trung bình 5 lần ${f(12)}&nbsp;${u('\\mathrm{m/s^2}')}</div>
 <div>So ${m('a')} đo với dự đoán: ${f(24)}; sai số ${f(20)}; do ${f(36)}</div></div>
 ${h3(2, 'III · Bốn cái bẫy', '4·2')}
-<div class="card fig-side" style="${fs(33)};padding:1mm 3mm"><div>
-<div class="trap">${ck}<span><b>Thiếu/thừa lực.</b> Không có “lực đà”: mỗi lực do một vật gây ra. Hộp trượt lên, tay đã buông, chịu các lực ${f(30)}</span></div>
-<div class="trap">${ck}<span><b>${m('N=mg')} mọi lúc.</b> Mặt ngang kéo xiên: ${m('N=')} ${f(25)} · mặt nghiêng: ${m('N=')} ${f(20)}</span></div>
-<div class="trap">${ck}<span><b>Đổi chiều dương giữa chừng.</b> Vật quay đầu: ${f(25)} đổi dấu, ${f(25)} không đổi dấu.</span></div>
-<div class="trap">${ck}<span><b>Ma sát nghỉ cũng tính ${m('\\mu N')}.</b> Tủ ${u('50\\ \\mathrm{kg}')} bị đẩy ngang ${u('120\\ \\mathrm N')} vẫn đứng yên, ${u('\\mu_n=0{,}4')}, ${g10}: ${u('F_{\\mathrm{ms}}=')} ${f(12)}&nbsp;N, mức trần ${f(12)}&nbsp;N</span></div></div>
+<div class="fig-side" style="${fs(33)}"><div>
+${bay(`${ck}Bẫy 1: thiếu/thừa lực`, `Không có “lực đà”. Hộp trượt lên, đã buông tay, chịu lực ${f(24)}`)}
+${bay(`${ck}Bẫy 2: ${m('N=mg')} mọi lúc`, `Kéo xiên ${m('N=')} ${f(18)} · ${nw(`dốc ${m('N=')} ${f(16)}`)}`)}
+${bay(`${ck}Bẫy 3: đổi chiều dương giữa chừng`, `Quay đầu: ${f(14)} đổi dấu, ${f(14)} không đổi.`)}
+${bay(`${ck}Bẫy 4: ma sát nghỉ cũng tính ${m('\\mu N')}`, `Tủ ${u('50\\ \\mathrm{kg}')} bị đẩy ngang ${u('120\\ \\mathrm N')} vẫn đứng yên, ${u('\\mu_n=0{,}4')}, ${g10}: ${u('F_{\\mathrm{ms}}=')} ${f(12)}&nbsp;N, mức trần ${f(12)}&nbsp;N`)}</div>
 ${H.hopLen()}</div>
 ${h3(3, 'IV · Trả bài 6 câu', '4·3')}
 ${box(`${tb('1. Bốn bước giải bài toán động lực học là gì?')}${lines(1)}
@@ -190,7 +192,7 @@ ${h3(3, 'Thử thách phân tầng', '5·3')}
  + cau(`${m('\\bigstar\\bigstar')} <b>Bài toán ngược.</b> Ô tô ${u('1000\\ \\mathrm{kg}')} đang chạy ${u('20\\ \\mathrm{m/s}')} thì phanh gấp, trượt ${u('40\\ \\mathrm m')} rồi dừng (đường ngang, ${g10}). Lực hãm (chỉ là ma sát trượt)? Hệ số ma sát trượt?`, 2)
  + cau(`${m('\\bigstar\\bigstar\\bigstar')} <b>Vật chồng</b> (hình bên). Ván ${u('2\\ \\mathrm{kg}')} trên sàn nhẵn, khối ${u('1\\ \\mathrm{kg}')} đặt trên ván, hệ số ma sát khối–ván ${u('0{,}3')} (nghỉ và trượt như nhau), ${g10}. Kéo ván ngang ${u('6\\ \\mathrm N')}: khối có trượt trên ván không? Kéo ${u('12\\ \\mathrm N')} thì sao?`, 4))}${H.vatChong()}</div>
 ${h3(4, 'VI · Mang về: điều em dễ quên nhất', '5·4')}
-${box(wl('1.', 2) + wl('2.', 2) + wl('3.', 2))}
+<div class="chot" style="margin:1.2mm 0 0;padding:.6mm 7mm .4mm 3mm"><div class="nhan">Chốt bài</div>${wl('1.', 2) + wl('2.', 2) + wl('3.', 2)}</div>
 ${foot(5)}</section>`;
 
 // Hình đặt cạnh đề (không cạnh ô giải) để dòng giải chạy hết bề ngang — thầy chốt "Giải cần ≥ 2 dòng rộng 130 mm mỗi ý".

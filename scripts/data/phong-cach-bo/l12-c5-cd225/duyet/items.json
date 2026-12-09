@@ -1,0 +1,72 @@
+[
+ {
+  "id": 386112,
+  "ghiChu": "VIẾT LẠI · B1, B8 · Ý b nêu tên Otto Hahn và một \"cơ chế\" bịa (neutron bắn vào sản phẩm X, Y), lại làm câu có 3 ý sai; thay bằng ý đúng về neutron chậm để có 2 đúng + 2 sai.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật bảo toàn trong phản ứng hạt nhân",
+   "question": "Cho phản ứng hạt nhân  ${}_{92}^{235}U+{}_0^1n\\rightarrow {}_{z_1}^{A_1}X+{}_{z_2}^{A_2}Y+k{}_0^1n$ .",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Phản ứng là phản ứng thu năng lượng.",
+     "answer": false
+    },
+    {
+     "text": "Neutron gây ra phân hạch ${}_{92}^{235}U$ hiệu quả là neutron chậm (động năng nhỏ).",
+     "answer": true
+    },
+    {
+     "text": "Các hạt nhân ${}_{z_1}^{A_1}X$, ${}_{z_2}^{A_2}Y$ sinh ra từ phản ứng phân hạch của ${}_{92}^{235}U$ là hoàn toàn xác định.",
+     "answer": false
+    },
+    {
+     "text": "Thực tế phản ứng trên không xảy ra trực tiếp mà phải qua trạng thái trung gian với phương trình là ${}_{92}^{235}U+{}_0^1n\rightarrow {{}_{92}^{236}U}^*\rightarrow {}_{z_1}^{A_1}X+{}_{z_2}^{A_2}Y+k{}_0^1n$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Phản ứng phân hạch toả năng lượng (tổng khối lượng nghỉ sau phản ứng nhỏ hơn trước), chứ không phải thu năng lượng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Hạt nhân $^{235}_{92}U$ dễ hấp thụ neutron chậm (động năng nhỏ) để phân hạch; neutron nhanh dễ bị tán xạ hơn.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Phân hạch $^{235}_{92}U$ cho nhiều cặp sản phẩm khác nhau (số khối khoảng 80 đến 160) nên $X$, $Y$ không xác định duy nhất.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $^{235}_{92}U$ hấp thụ neutron tạo hạt nhân trung gian kích thích $^{236}_{92}U^*$, rồi hạt nhân này vỡ thành $X$, $Y$ và $k$ neutron.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "0": "Phân hạch toả năng lượng vì khối lượng nghỉ giảm.",
+    "2": "Phân hạch U-235 cho nhiều cặp sản phẩm khác nhau, không cố định."
+   }
+  }
+ },
+ {
+  "id": 451748,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Phương án C dùng hạt \"${}_0^1H$\" không tồn tại (nhiễu bịa), B dùng dấu trừ Unicode; thay C bằng phương trình chỉ bảo toàn số khối mà sai điện tích. · MÁY BÁO: lời giải 'Chọn X' lệch answer",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật bảo toàn trong phản ứng hạt nhân",
+   "answer": 2,
+   "options": [
+    "${}_{11}^{23}{Na}+_1^1H\\rightarrow_{11}^{24}Na+_0^1n$",
+    "${}_{11}^{23}Na+{}_1^2H\\rightarrow{}_{11}^{24}Na+{}_{-1}^0e$",
+    "${}_{11}^{23}Na+{}_1^2H\\rightarrow{}_{11}^{24}Na+{}_0^1n$",
+    "${}_{11}^{23}{Na}+_1^2H\\rightarrow_{11}^{24}Na+_1^1H$"
+   ],
+   "question": "Phản ứng hạt nhân nào dưới đây là đúng?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phản ứng hạt nhân phải bảo toàn số nucleon $A$ và điện tích $Z$.</p><p class=\"text-base leading-relaxed my-2\">D: số nucleon $23+2=24+1$; điện tích $11+1=11+1$, thoả cả hai.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A có vế trái $A=24$, $Z=12$, vế phải $A=25$, $Z=11$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B có vế trái $A=25$, vế phải $A=24$; điện tích vế trái 12, vế phải 10.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C bảo toàn số nucleon ($25=25$) nhưng điện tích vế trái là 12, vế phải chỉ 11.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Vế phải có số nucleon 25, vế trái 24; điện tích cũng lệch.",
+    "B": "Electron không mang nucleon: số nucleon và điện tích đều lệch.",
+    "C": "Chỉ bảo toàn số nucleon, quên kiểm tra bảo toàn điện tích."
+   }
+  }
+ },
+ {
+  "id": 578126,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B3, B7, B10 · Bài cực trị lượng giác nhiều bước (vượt xa mức 1–2 bước của đề Bộ), đề hỏng kí hiệu (\"36Li\", \"13H\", \"φ = 1200 – 0\"), nhiễu 3,2/5,5/2,1 MeV bịa; không cứu bằng sửa nhỏ."
+ },
+ {
+  "id": 645499,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3 · Đề hỏi 'hạt nhân X trong sản phẩm phản ứng ở trên' nhưng không cho phản ứng (mất dữ kiện câu chùm), phương án C ghi sai kí hiệu ${}_{10}^{20}Al$; cùng phản ứng He + Al như câu giữ lại #633528."
+ }
+]

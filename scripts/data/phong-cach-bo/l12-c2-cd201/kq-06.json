@@ -1,0 +1,413 @@
+[
+ {
+  "id": 456299,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 455748 (cùng sơ đồ máy làm nóng nước, cùng hỏi độ tăng nhiệt độ, cùng 4 phương án 16,5/36,7/309,7/289,5 K); kèm dữ kiện thừa lưu lượng, hiệu suất; giữ câu 455748."
+ },
+ {
+  "id": 456313,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Xem đồ thị: các điểm (30;0), (44;50), (60;150) khớp; tự giải hệ 50(t0−44)=14m0 và 150(t0−60)=30m0 ra t0 = 100 °C, m0 = 200 g khớp."
+ },
+ {
+  "id": 456331,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Xem hình (thí nghiệm Joule); tự giải h = 1,5·4186·0,053/(20·9,8) ≈ 1,7 m khớp D; nhiễu theo lệch bậc 10 khi đổi mK và gấp đôi, lời giải có Sai vì."
+ },
+ {
+  "id": 456443,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B1"
+  ],
+  "ly_do": "Tự giải t_cb = 21,8 ≈ 22 °C, m = 9/(80 − 21,8) ≈ 155 g nên cả 4 ý đều Đúng (vi phạm B8); đổi ý a và b thành Sai (nhầm chiều truyền nhiệt, nhầm dấu 9c + 3mc), viết lại lời giải.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Khi rót lượng nước khối lượng $m$ từ bình thứ nhất sang bình thứ hai thì lượng nước này nhận nhiệt từ lượng nước có sẵn trong bình thứ hai.",
+     "answer": false
+    },
+    {
+     "text": "Khi rót lượng nước khối lượng đúng bằng $m$ từ bình thứ hai trở lại bình thứ nhất thì nhiệt lượng mà lượng nước này nhận được từ lượng nước có sẵn trong bình thứ nhất là $(9c+3mc)$ (J).",
+     "answer": false
+    },
+    {
+     "text": "Giá trị của $t_{cb}$ làm tròn đến chữ số hàng đơn vị là $22\\,^\\circ\\text{C}$.",
+     "answer": true
+    },
+    {
+     "text": "Giá trị của $m$ làm tròn đến chữ số hàng đơn vị là $155$ g.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua mất mát nhiệt nên nhiệt toả ra bằng nhiệt thu vào, $Q=mc\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Nước ở bình thứ nhất ($80\\,^\\circ$C) nóng hơn nước ở bình thứ hai ($20\\,^\\circ$C) nên lượng nước $m$ rót sang toả nhiệt cho nước trong bình thứ hai, chứ không nhận nhiệt.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Lần rót thứ hai, nước còn lại ở bình thứ nhất là $(3-m)$ kg, hạ từ $80\\,^\\circ$C xuống $77\\,^\\circ$C nên toả $(3-m)c(80-77)=9c-3mc$ (J) và lượng nước $m$ thu đúng nhiệt lượng này; kết quả là $9c-3mc$, không phải $9c+3mc$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Lần rót thứ nhất: $mc(80-t_{cb})=5c(t_{cb}-20)$ nên $m=\\dfrac{5(t_{cb}-20)}{80-t_{cb}}$.</p><p class=\"text-base leading-relaxed my-2\">Lần rót thứ hai: $(3-m)c(80-77)=mc(77-t_{cb})$ nên $m=\\dfrac{9}{80-t_{cb}}$.</p><p class=\"text-base leading-relaxed my-2\">Cho hai biểu thức của $m$ bằng nhau: $5(t_{cb}-20)=9$ $\\Rightarrow t_{cb}=21{,}8\\approx22\\,^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $m=\\dfrac{9}{80-21{,}8}\\approx0{,}155$ kg $=155$ g.</p>",
+   "distractorNotes": {
+    "0": "Nước ở bình thứ nhất nóng hơn nên lượng nước rót sang toả nhiệt, không nhận nhiệt.",
+    "1": "Nhiệt lượng nhận được là (3 − m)·c·3 = 9c − 3mc; dấu trước 3mc là trừ."
+   }
+  }
+ },
+ {
+  "id": 456453,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Xem hình: bình 4 có ít chất lỏng nhất; cùng nhiệt lượng thì Δt = Q/(mc) lớn nhất ở bình 4, khớp D; nhiễu là các bình nhiều chất lỏng hơn."
+ },
+ {
+  "id": 456588,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Tự giải Q = 230·13·60 = 179 400 J và m/t = 2990/(4200·75) ≈ 9,5 g/s đều khớp; ý d ghi nhầm đơn vị '9,5 s' cho khối lượng, 'Nhiệt lượng riêng' và 'Dòng nhiệt kế' sai chữ; lời giải LaTeX hỏng, đã viết lại.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Dùng nhiệt kế đo nhiệt độ của nước trong cốc, Nam thu được kết quả thấp hơn $100\\,^\\circ\\text{C}$. Nam kết luận nguyên nhân là do một phần nhiệt thất thoát ra môi trường (truyền cho vỏ ống nước và cốc).",
+     "answer": true
+    },
+    {
+     "text": "Điểm sôi của nước luôn là $100\\,^\\circ\\text{C}$ ở mọi điều kiện.",
+     "answer": false
+    },
+    {
+     "text": "Khi mở vòi nước, Nam đo được cường độ dòng điện qua bộ làm nóng là $13$ A, điện áp ổn định là $230$ V. Nhiệt lượng do bộ làm nóng toả ra trong $60$ giây là $179\\,400$ J.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt dung riêng của nước là $4200\\ \\text{J/(kg.K)}$, nhiệt độ nước vào bộ phận làm nóng là $25\\,^\\circ\\text{C}$, nhiệt độ nước sôi là $100\\,^\\circ\\text{C}$. Khi đó khối lượng nước chảy qua bộ phận làm nóng trong $1$ s là $9{,}5$ g.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng do bộ làm nóng toả ra: $Q=UIt$; nhiệt lượng nước thu vào: $Q=mc\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Nhiệt kế chỉ thấp hơn $100\\,^\\circ$C vì một phần nhiệt thất thoát ra môi trường nên nước không nhận đủ nhiệt.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Điểm sôi của nước phụ thuộc áp suất; chỉ bằng $100\\,^\\circ$C ở áp suất khí quyển chuẩn.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $Q=UIt=230\\cdot13\\cdot60=179\\,400$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $UIt=mc\\Delta t$ $\\Rightarrow\\dfrac{m}{t}=\\dfrac{UI}{c\\Delta t}=\\dfrac{230\\cdot13}{4200\\cdot(100-25)}\\approx9{,}5\\cdot10^{-3}$ kg/s $=9{,}5$ g/s.</p>",
+   "distractorNotes": {
+    "1": "Điểm sôi thay đổi theo áp suất; chỉ bằng 100 °C ở áp suất khí quyển chuẩn."
+   }
+  }
+ },
+ {
+  "id": 456643,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B1",
+   "B8"
+  ],
+  "ly_do": "Ý a ghép hai ý (điểm sôi cao và phụ gia chống ăn mòn kim loại — ngoài yêu cầu cần đạt); ý d 'vỏ két có nhiệt dung riêng lớn' không dứt khoát (nhôm có c lớn) và lời giải sai vật lí; thay bằng ý về chênh lệch nhiệt độ; sửa lỗi 'Dung dung dịch'.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Dung dịch làm mát cần có điểm sôi cao để không bị sôi trào khi động cơ hoạt động liên tục hoặc tải nặng.",
+     "answer": true
+    },
+    {
+     "text": "Dung dịch làm mát không cần có điểm đóng băng thấp vì khi hoạt động, nhiệt toả ra của động cơ luôn làm nhiệt độ của dung dịch tăng lên.",
+     "answer": false
+    },
+    {
+     "text": "Để nhiệt độ dung dịch không tăng lên cao khi tiếp xúc với nguồn nhiệt từ động cơ thì cần sử dụng dung dịch làm mát có nhiệt dung riêng lớn.",
+     "answer": true
+    },
+    {
+     "text": "Chênh lệch nhiệt độ giữa két nước và môi trường càng lớn thì tốc độ tản nhiệt của két nước ra môi trường càng chậm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dung dịch làm mát hấp thụ nhiệt của động cơ rồi toả ra môi trường qua két nước.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Điểm sôi cao giúp dung dịch không sôi trào, vẫn tuần hoàn được khi động cơ chạy liên tục hoặc tải nặng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khi xe đỗ lâu trong mùa đông, động cơ không toả nhiệt; dung dịch có điểm đóng băng cao sẽ đóng băng và có thể làm hỏng động cơ, nên điểm đóng băng phải thấp.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\Delta t=\\dfrac{Q}{mc}$: cùng nhiệt lượng hấp thụ, $c$ càng lớn thì $\\Delta t$ càng nhỏ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Chênh lệch nhiệt độ giữa két nước và môi trường càng lớn thì nhiệt truyền ra càng nhanh, chứ không chậm đi.</p>",
+   "distractorNotes": {
+    "1": "Động cơ ngừng hoạt động khi đỗ xe mùa đông nên dung dịch có thể đóng băng; điểm đóng băng phải thấp.",
+    "3": "Chênh lệch nhiệt độ càng lớn thì truyền nhiệt càng nhanh, không phải càng chậm."
+   }
+  }
+ },
+ {
+  "id": 456671,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Xem hình (phóng to): nước tăng 1, 2, 3 ô; vật giảm 3, 2, 1 ô ở (a), (b), (c) nên cân bằng khác nhau, Q_C > Q_A, c_C/c_B = 3; khớp 2 Đúng + 2 Sai."
+ },
+ {
+  "id": 456896,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Xem bảng số liệu: chì c = 130 J/(kg.K), nóng chảy 327 °C; tự giải Q = 78 J, τ ≈ 0,6 s khớp; đề mất đơn vị 'điện trở 0,2 .' (Ω), ý d sai chính tả; lời giải dùng ký hiệu ℘ lạ, đã viết lại.",
+  "moi": {
+   "question": "Cầu chì được sử dụng để bảo vệ mạch điện gia đình, nhằm tránh hiện tượng cháy nổ do chập mạch hoặc quá tải. Bộ phận chủ yếu của cầu chì là một sợi dây chì có kích thước phù hợp, được mắc nối tiếp để thay thế cho một đoạn dây đồng của mạch cần bảo vệ. Đoạn dây chì có khối lượng 2 g, điện trở $0{,}2\\ \\Omega$. Giả sử dây chì bị đứt ngay khi đạt tới nhiệt độ nóng chảy, khi đó mạch điện bị ngắt. Các thông số vật lí của chì và đồng được cho trong bảng sau: <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259906148-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" /> <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259907818-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Khi có dòng điện chạy qua mạch, dây chì sẽ nóng lên còn dây đồng thì không nóng lên.",
+     "answer": false
+    },
+    {
+     "text": "Khi đoạn dây chì và đoạn dây đồng cùng khối lượng, cùng nhiệt độ ban đầu và được cung cấp nhiệt với cùng công suất, thì dây chì tăng nhiệt độ nhanh hơn dây đồng.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt lượng cần cung cấp cho đoạn dây chì nói trên để tăng nhiệt độ từ 27 °C đến khi bắt đầu nóng chảy là 78 kJ.",
+     "answer": false
+    },
+    {
+     "text": "Khi mạch điện hoạt động bình thường, dây chì có nhiệt độ là 27 °C. Do xảy ra chập mạch, cường độ dòng điện trong mạch tăng lên 25 A. Bỏ qua mọi hao phí nhiệt. Thời gian kể từ lúc bắt đầu chập mạch đến khi dây chì bắt đầu nóng chảy xấp xỉ bằng 0,6 giây.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Khi có dòng điện chạy qua mạch, cả dây chì và dây đồng đều toả nhiệt và nóng lên.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Với cùng khối lượng và cùng công suất cung cấp: $\\dfrac{\\Delta T}{\\Delta\\tau}=\\dfrac{\\mathcal{P}}{mc}$; chì có $c=130\\lt380$ J/(kg.K) của đồng nên nhiệt độ dây chì tăng nhanh hơn.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $Q=mc\\Delta T=2\\cdot10^{-3}\\cdot130\\cdot(327-27)=78$ J, không phải $78$ kJ.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $Q=I^2R\\tau$ $\\Rightarrow\\tau=\\dfrac{78}{25^2\\cdot0{,}2}\\approx0{,}6$ s.</p>",
+   "distractorNotes": {
+    "0": "Dòng điện chạy qua mạch làm cả dây chì và dây đồng toả nhiệt nên cả hai nóng lên.",
+    "2": "Q = 2·10⁻³·130·300 = 78 J; 78 kJ lớn hơn 1000 lần do nhầm đơn vị."
+   }
+  }
+ },
+ {
+  "id": 457008,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Xem hình (bộ thí nghiệm); tự giải c = (150 600/65 − 0,25·896)/0,5 ≈ 4186 J/(kg.K) nên ý c (4198) Sai, a, d Đúng, b Sai khớp; 2 Đúng + 2 Sai."
+ },
+ {
+  "id": 457036,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Xem hình (màn hình 70 °C); tự giải ΔT = 55 K, Q = 3 448 500 J, A = 3 630 000 J, t = 24,2 phút khớp 2 Đúng + 2 Sai; nhiễu 328 K và 2,42 phút là lỗi kinh điển, lời giải có nêu."
+ },
+ {
+  "id": 457097,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Tự giải 0,4·450·(t0 − 28) = (5·4186 + 0,3·450)·8 nên t0 ≈ 964 °C khớp; sửa lỗi dính chữ 'môi trườngvà', đơn vị thiếu khoảng trắng, lời giải viết lại từng bước.",
+  "moi": {
+   "question": "Một móng sắt bảo vệ chân ngựa có khối lượng $0{,}4$ kg vừa được rèn và rất nóng. Để làm nguội nhanh, người ta thả móng sắt vào $5$ kg nước ở $20\\,^\\circ\\text{C}$ đựng trong một chậu sắt có khối lượng $0{,}3$ kg. Biết nhiệt độ của nước khi có cân bằng nhiệt là $28\\,^\\circ\\text{C}$, nhiệt dung riêng của sắt và của nước lần lượt là $450\\ \\text{J/(kg.K)}$ và $4186\\ \\text{J/(kg.K)}$. Bỏ qua sự trao đổi nhiệt với môi trường và sự hoá hơi của nước. Nhiệt độ của móng sắt khi bắt đầu thả vào nước là bao nhiêu độ Celsius (làm tròn kết quả đến chữ số hàng đơn vị)? <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259764527-hinh-13.png\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua trao đổi nhiệt với môi trường nên $Q_{toả}=Q_{thu}$: móng sắt toả nhiệt, nước và chậu sắt thu nhiệt.</p><p class=\"text-base leading-relaxed my-2\">$m_sc_s(t_0-28)=(m_nc_n+m_{chậu}c_s)(28-20)$.</p><p class=\"text-base leading-relaxed my-2\">$0{,}4\\cdot450\\cdot(t_0-28)=(5\\cdot4186+0{,}3\\cdot450)\\cdot8=168\\,520$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t_0=28+\\dfrac{168\\,520}{180}\\approx964\\,^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 964 °C.</p>"
+  }
+ },
+ {
+  "id": 457121,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tự giải ρL = 0,035 kg/s, Δt = 250/(0,035·3800) ≈ 1,9 °C, lưu lượng giảm 4 lần thì 7,5 °C khớp; ý a (dẫn nhiệt, không đối lưu) Sai dứt khoát; 3 Đúng + 1 Sai chấp nhận được."
+ },
+ {
+  "id": 457150,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Tự giải P = 19,6 kW, Δt = 46,4 °C, W = 35,28 MJ khớp; ý c ghi '46,4°' thiếu chữ C, sửa đơn vị.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Hệ thống thu nhiệt nhận được 100 J năng lượng mặt trời thì nội năng của nước tăng thêm 22 J.",
+     "answer": true
+    },
+    {
+     "text": "Công suất bức xạ chiếu lên bộ thu nhiệt là 20 kW.",
+     "answer": false
+    },
+    {
+     "text": "Nếu hệ thống đó làm nóng 40 lít nước thì trong khoảng thời gian 30 phút, nhiệt độ của nước tăng thêm $46{,}4\\,^\\circ\\text{C}$.",
+     "answer": true
+    },
+    {
+     "text": "Trong 30 phút, năng lượng mặt trời chiếu lên bộ thu nhiệt là 35,28 MJ.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 457310,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Điền hai chỗ trống về nhiệt dung riêng lớn nên nhiệt độ tăng ít; bốn phương án cùng cấu trúc, nhiễu là nhầm đại lượng (nhiệt độ sôi, áp suất); khớp C."
+ },
+ {
+  "id": 457405,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Đề hỏi 'thể tích nước cần rót vào bình' nhưng thiếu dữ kiện (khối lượng nước đá 0,3 kg, nhiệt độ nước 27 °C, nhiệt nóng chảy; lời giải dùng các số này) và dính đoạn 'cho Câu 3, 4' về khung dây quay; hình là khung dây. Không giải được, cần thầy quyết."
+ },
+ {
+  "id": 457440,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Phần dẫn bị cụt ('…là Sử dụng các thông tin sau cho Câu 4 và Câu 5') và lẫn câu về súng bắn tốc độ Rađa kèm ảnh Rađa không liên quan; cần gỡ đoạn thừa và ảnh (không được bớt ảnh ở bước này). Đáp án A (nhiệt dung riêng lớn) đúng."
+ },
+ {
+  "id": 457537,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Xem hình: đường A dốc nhất, C thoải nhất nên c_A < c_B < c_C, khớp phương án 'C lớn nhất'; lời giải có '<' chưa thoát trong HTML và thiếu Sai vì, viết lại.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cùng khối lượng, cùng nhiệt lượng cung cấp mỗi giây: $\\Delta T=\\dfrac{Q}{mc}$ nên hệ số góc của đường $T(t)$ tỉ lệ nghịch với nhiệt dung riêng $c$.</p><p class=\"text-base leading-relaxed my-2\">Từ hình: đường A dốc nhất, rồi đến B, C thoải nhất nên hệ số góc $k_A\\gt k_B\\gt k_C$ $\\Rightarrow c_A\\lt c_B\\lt c_C$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A có hệ số góc lớn nhất nên nhiệt dung riêng nhỏ nhất; B ở giữa; ba đường có độ dốc khác nhau nên nhiệt dung riêng không bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Đường A dốc nhất nên A nóng lên nhanh nhất, nhiệt dung riêng của A nhỏ nhất chứ không lớn nhất.",
+    "C": "B có độ dốc ở giữa nên nhiệt dung riêng ở giữa, không lớn nhất.",
+    "D": "Ba đường có độ dốc khác nhau nên nhiệt dung riêng khác nhau."
+   }
+  }
+ },
+ {
+  "id": 457691,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Đề hỏi 'khối lượng nước ban đầu trong hỗn hợp' nhưng thiếu đồ thị Q theo nhiệt độ và dữ kiện hỗn hợp nước – nước đá (lời giải dùng Q = 200 kJ, 225 kJ); phần dẫn lại là câu về động cơ điện một chiều, hình là khung dây. Không giải được, cần thầy quyết."
+ },
+ {
+  "id": 457717,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Xem hình 1: chỉ là ảnh ấm, không có thông số công suất; ý c và d cần P = 1850 W (lời giải ghi), còn ảnh lời giải ý d lại dùng 500 W và L = 2,3·10^5 J/kg (đề cho 2,3·10^6), mâu thuẫn nên không kiểm được ý c (92%) và d (1,8 giờ). Cần thầy xem nguồn."
+ },
+ {
+  "id": 457773,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tự giải c = (112 800/60 − 0,2·880)/0,4 = 4260 J/(kg.K) nên ý b (4160) Sai; ý c Sai (hao phí làm c tính ra nhỏ hơn), a, d Đúng; 2 Đúng + 2 Sai."
+ },
+ {
+  "id": 457926,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tự giải Δt = 0,25·4000·3600/(30·4200) ≈ 28,6 °C khớp; đề nêu rõ làm tròn và đơn vị °C."
+ },
+ {
+  "id": 458000,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Tự giải m_n c_n = 3,75 m_c c_c, t2 ≈ 75,7 ≈ 76 °C, m_c/m_n ≈ 2,4; ý d 'bằng hai lần' lệch 2,4 không dứt khoát (dễ coi là xấp xỉ đúng) nên đổi thành 'ba lần'; sửa 'cần bằng', viết lại lời giải.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Khi thả quả cầu kim loại thứ nhất vào bình nhiệt lượng kế, nhiệt độ cân bằng của hệ là 60 °C.",
+     "answer": true
+    },
+    {
+     "text": "Khi thả tiếp quả cầu kim loại thứ hai vào bình nhiệt lượng kế, nhiệt lượng do quả cầu kim loại thứ hai tỏa ra bằng nhiệt lượng thu vào của lượng nước trong bình nhiệt lượng kế.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt độ cân bằng của hệ sau lần thả thứ hai là $80\\,^\\circ\\text{C}$.",
+     "answer": false
+    },
+    {
+     "text": "Khối lượng của mỗi quả cầu kim loại bằng ba lần khối lượng của lượng nước chứa trong bình nhiệt lượng kế.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua mất mát nhiệt nên $Q_{toả}=Q_{thu}$; gọi $m_c,c_c$ là khối lượng, nhiệt dung riêng quả cầu và $m_n,c_n$ của nước.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo đề, nước tăng từ $20\\,^\\circ$C đến $60\\,^\\circ$C thì hệ cân bằng nhiệt, nên nhiệt độ cân bằng là $60\\,^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Ở lần thả thứ hai, quả cầu thứ hai toả nhiệt cho cả nước và quả cầu thứ nhất (đang ở $60\\,^\\circ$C), không chỉ cho nước.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Lần thứ nhất: $m_cc_c(210-60)=m_nc_n(60-20)$ nên $m_nc_n=3{,}75\\,m_cc_c$.</p><p class=\"text-base leading-relaxed my-2\">Lần thứ hai: $m_cc_c(150-t)=(m_nc_n+m_cc_c)(t-60)$ $\\Rightarrow150-t=4{,}75(t-60)$ $\\Rightarrow t\\approx76\\,^\\circ\\text{C}$, không phải $80\\,^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{m_c}{m_n}=\\dfrac{c_n}{3{,}75\\,c_c}=\\dfrac{4200}{3{,}75\\cdot460}\\approx2{,}4$, không phải $3$.</p>",
+   "distractorNotes": {
+    "1": "Quả cầu thứ hai toả nhiệt cho cả nước và quả cầu thứ nhất.",
+    "2": "Nhiệt độ cân bằng sau lần thứ hai ≈ 76 °C, không phải 80 °C.",
+    "3": "Tỉ số khối lượng quả cầu so với nước ≈ 2,4, không phải 3."
+   }
+  }
+ },
+ {
+  "id": 458029,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Xem đồ thị: 20→45 °C trong 5 phút, giảm còn 40 °C ở 8 phút, rồi tăng tới 100 °C; tự giải C = 10 800 J/K, P0 = 300 W, m2 ≈ 2,53 kg, t3 = 20 phút khớp 4 ý; lời giải ghi toàn công thức thô, đã viết lại giữ nguyên hình.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gọi $P_0$ là công suất toả nhiệt ra môi trường (không đổi) và $C=m_1c_1+m_2c_2$ là nhiệt dung của ấm nước. Theo đồ thị: từ $0$ đến $5$ phút nhiệt độ tăng $20\\to45\\,^\\circ$C; từ $5$ đến $8$ phút (mất điện) giảm $45\\to40\\,^\\circ$C; từ $8$ phút đến $t_3$ tăng $40\\to100\\,^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\"><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260102242-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" /></p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Giai đoạn $0$–$5$ phút: $Pt=C\\cdot25+P_0t$ nên $1200\\cdot300=25C+300P_0$. Giai đoạn $5$–$8$ phút: $P_0\\cdot180=5C$.</p><p class=\"text-base leading-relaxed my-2\">Giải hệ: $C=10\\,800$ J/K và $P_0=300$ W; từ $C=0{,}2\\cdot880+4200m_2$ suy ra $m_2\\approx2{,}53$ kg.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $Q_{toả}=P_0t$ nên nhiệt lượng toả ra môi trường tỉ lệ thuận với thời gian.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Công suất toả nhiệt ra môi trường $P_0=300$ W, không phải $250$ W.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Từ $8$ phút đến $t_3$: $(1200-P_0)\\Delta\\tau=C\\cdot60$ nên $\\Delta\\tau=\\dfrac{10\\,800\\cdot60}{900}=720$ s $=12$ phút, tức $t_3=8+12=20$ phút, không phải $12$ phút.</p>",
+   "distractorNotes": {
+    "2": "P0 = 300 W (từ hệ phương trình hai giai đoạn), không phải 250 W.",
+    "3": "12 phút là thời gian đun sau khi có điện lại; t3 = 8 + 12 = 20 phút."
+   }
+  }
+ },
+ {
+  "id": 458032,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tự giải Q = 30·4180·54 = 6 771 600 J, t = Q/(0,9·2500) ≈ 3009,6 s ≈ 50,2 phút khớp; đề nêu rõ làm tròn và đơn vị phút."
+ },
+ {
+  "id": 458254,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Xem đồ thị: (0;20) và (50;30) (mỗi ô ngang 10 s) khớp t = τ/5 + 20, sau 60 s là 32 °C; P = 16 W nên R = 1 Ω hoặc 4 Ω, không phải 16 Ω; lời giải bản cũ cụt ở nghiệm phương trình ('[ ]'), đã viết lại.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị là đường thẳng nên $t=a\\tau+b$. Từ hình: tại $\\tau=0$ có $t=20\\,^\\circ$C; tại $\\tau=50$ s có $t=30\\,^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Sau $20$ s: $t=\\dfrac15\\cdot20+20=24\\,^\\circ$C, tức $\\Delta t=4\\,^\\circ$C. Công suất toả nhiệt trên điện trở: $P=\\dfrac{mc\\Delta t}{\\tau}=\\dfrac{0{,}2\\cdot400\\cdot4}{20}=16$ W.</p><p class=\"text-base leading-relaxed my-2\">Mặt khác $P=I^2R=\\dfrac{144R}{(R+2)^2}=16$ nên $R^2-5R+4=0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow R=1\\ \\Omega$ hoặc $R=4\\ \\Omega$; cả hai đều khác $16\\ \\Omega$ nên ý a Sai.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Hệ số góc $a=\\dfrac{30-20}{50-0}=\\dfrac15$ nên $t=\\dfrac15\\tau+20$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Sau $1$ phút $=60$ s: $t=\\dfrac15\\cdot60+20=32\\,^\\circ$C, không phải $35\\,^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Tại $\\tau=0$ nhiệt độ ban đầu là $t_0=20\\,^\\circ$C.</p>",
+   "distractorNotes": {
+    "0": "Công suất toả nhiệt 16 W cho R = 1 Ω hoặc 4 Ω; 16 Ω là nhầm 16 W thành 16 Ω.",
+    "2": "Sau 60 s: t = 60/5 + 20 = 32 °C, không phải 35 °C."
+   }
+  }
+ },
+ {
+  "id": 458336,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Xem hình (vàng trên titanium); tự giải C = 8,247 J/K, ΔT ≈ 97 K, Q_Ti = 7,86·97 ≈ 762,4 J nên ý b (662,5) Sai khớp; lời giải ghi 762,5 hơi lệch, sửa thành 762,4.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt dung của vật: $C=m_1c_1+m_2c_2=3\\cdot0{,}129+15\\cdot0{,}524=0{,}387+7{,}86=8{,}247$ J/K.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\Delta T=\\dfrac QC=\\dfrac{800}{8{,}247}\\approx97$ K.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $Q_2=m_2c_2\\Delta T=7{,}86\\cdot97{,}0\\approx762{,}4$ J, không phải $662{,}5$ J.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nhiệt dung titanium $m_2c_2=15\\cdot0{,}524=7{,}86$ J/K.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $C=8{,}247$ J/K.</p>"
+  }
+ },
+ {
+  "id": 458491,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Tự giải Q = 2,3·10^6·0,1 = 2,3·10^5 J khớp A; chỉ chuẩn hoá cách viết: dấu nhân '.' trong luỹ thừa, đơn vị trong phương án thiếu khoảng trắng, thiếu chữ 'ở' trước 100 °C.",
+  "moi": {
+   "options": [
+    "$2{,}3\\cdot10^{5}\\ \\text{J}$",
+    "$2{,}3\\cdot10^{6}\\ \\text{J}$",
+    "$0{,}23\\cdot10^{4}\\ \\text{J}$",
+    "$23\\cdot10^{6}\\ \\text{J}$"
+   ],
+   "question": "Biết nhiệt hoá hơi riêng của nước là $L=2{,}3\\cdot10^{6}\\ \\text{J/kg}$. Nhiệt lượng cần cung cấp để làm bay hơi hoàn toàn $100$ g nước ở $100\\,^\\circ\\text{C}$ là"
+  }
+ },
+ {
+  "id": 458499,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 458530 (cùng bài nước rơi 96 m, 50% thế năng làm nóng nước, c = 4190, ΔT ≈ 0,11 K); câu này thiếu yêu cầu làm tròn và đơn vị; giữ câu 458530."
+ },
+ {
+  "id": 458530,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Tự giải ΔT = 0,5·10·96/4190 ≈ 0,1146 ≈ 0,11 K khớp; bỏ đoạn giới thiệu thuỷ điện (tên nhà máy, 'theo hình vẽ trong đề gốc' không có hình), viết gọn đề và chuẩn hoá đơn vị.",
+  "moi": {
+   "question": "Nước từ độ cao $96$ m rơi xuống và đập vào cánh tuabin làm quay máy phát điện. Biết rằng $50\\%$ thế năng của nước làm nóng nước lên. Cho nhiệt dung riêng của nước là $4190\\ \\text{J/(kg.K)}$ và gia tốc trọng trường $g=10\\ \\text{m/s}^2$. Độ biến thiên nhiệt độ của nước bằng bao nhiêu kelvin? (Làm tròn kết quả đến hai chữ số sau dấu phẩy thập phân)"
+  }
+ }
+]

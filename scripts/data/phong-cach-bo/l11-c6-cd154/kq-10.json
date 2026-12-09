@@ -1,0 +1,410 @@
+[
+ {
+  "id": 1232831,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý, giữ #1172879: cùng hỏi pha tại thời điểm t từ phương trình số; câu này có nhiễu \"πt + π/2\" bịa."
+ },
+ {
+  "id": 1232953,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B6",
+   "B11"
+  ],
+  "ly_do": "Hai nhiễu \"2 rad\", \"6 rad\" khác đơn vị với đáp án rad/s nên lộ đáp án; đồng nhất đơn vị rad/s, viết lại Sai vì theo đó.",
+  "moi": {
+   "question": "Một vật dao động điều hòa với phương trình $x=6\\cos(2\\pi t)$ (cm). Tần số góc của dao động là",
+   "options": [
+    "$2\\pi t$ rad/s.",
+    "2 rad/s.",
+    "6 rad/s.",
+    "$2\\pi$ rad/s."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình tổng quát $x=A\\cos(\\omega t+\\varphi)$: hệ số đứng trước $t$ trong hàm cos là tần số góc.</p><p class=\"text-base leading-relaxed my-2\">Đối chiếu $x=6\\cos(2\\pi t)$: $A=6$ cm, $\\varphi=0$, $\\omega=2\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $2\\pi t$ là pha dao động (biến thiên theo $t$), không phải tần số góc.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 2 rad/s bỏ mất thừa số $\\pi$ trong $\\omega=2\\pi$; 6 rad/s lấy nhầm biên độ $A=6$ cm làm tần số góc.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "2πt là pha dao động, thay đổi theo thời gian, không phải tần số góc.",
+    "B": "Bỏ mất thừa số π: ω = 2π rad/s.",
+    "C": "6 là biên độ A = 6 cm, không phải tần số góc."
+   }
+  }
+ },
+ {
+  "id": 1232988,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Yêu cầu \"làm tròn đến 2 chữ số thập phân sau dấu phẩy\" và đơn vị dính số \"100N/m\", \"200g\"; viết theo lối đề Bộ, đáp số 0,28 không đổi.",
+  "moi": {
+   "question": "Một con lắc lò xo gồm lò xo có độ cứng 100 N/m gắn với vật nặng khối lượng 200 g. Kích thích cho con lắc dao động điều hoà. Chu kì dao động của con lắc là bao nhiêu giây (làm tròn kết quả đến chữ số hàng phần trăm)?"
+  }
+ },
+ {
+  "id": 1233078,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Định nghĩa chu kì dao động tuần hoàn, nhiễu nhầm với tần số và với chuyển động tròn là hiểu lầm thật."
+ },
+ {
+  "id": 1233100,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: pha là hàm bậc nhất của t; nhiễu li độ, biên độ, pha ban đầu cùng dạng."
+ },
+ {
+  "id": 1236309,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý, giữ #684052: cùng hỏi tên khoảng thời gian thực hiện một dao động toàn phần, chỉ thêm \"con lắc đơn\"."
+ },
+ {
+  "id": 1236313,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý, giữ #1166478: cùng câu \"(ωt + φ) được gọi là\" với đáp án pha dao động, đề gần như nguyên văn."
+ },
+ {
+  "id": 1237220,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Chọn công thức tần số con lắc lò xo, nhiễu là ω, 2π√(k/m) và chu kì — nhầm lẫn kinh điển."
+ },
+ {
+  "id": 1237230,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Mơ hồ: \"Acos(ω2t + φ)\" không rõ là ω², ω₂ hay 2ω (mất định dạng), lời giải trống; không cứu được bằng sửa nhỏ."
+ },
+ {
+  "id": 1237387,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B9",
+   "B11"
+  ],
+  "ly_do": "Ý nhận biết (tần số góc) đứng cuối sau ý vận dụng chiều chuyển động; xếp lại ω → chiều dài quỹ đạo → tốc độ cực đại → trạng thái t = 0, khoá từng ý giữ nguyên.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Tần số góc của dao động là $\\pi$ rad/s.",
+     "answer": true
+    },
+    {
+     "text": "Chiều dài quỹ đạo của vật là 16 cm.",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ cực đại của vật là $4\\pi$ cm/s.",
+     "answer": true
+    },
+    {
+     "text": "Tại thời điểm ban đầu, vật đi qua vị trí cân bằng theo chiều dương của trục tọa độ.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $x=4\\cos\\left(\\pi t+\\dfrac{\\pi}{2}\\right)$ cm: $A=4$ cm, $\\omega=\\pi$ rad/s, $\\varphi=\\dfrac{\\pi}{2}$ rad.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Tần số góc $\\omega=\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Chiều dài quỹ đạo $L=2A=8$ cm, chứ không phải 16 cm (16 cm là quãng đường $4A$ trong một chu kì).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $v_{\\max}=\\omega A=\\pi\\cdot4=4\\pi$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Tại $t=0$: $x=4\\cos\\dfrac{\\pi}{2}=0$ và $v=-\\omega A\\sin\\dfrac{\\pi}{2}=-4\\pi$ cm/s $\\lt 0$, vật qua vị trí cân bằng theo chiều âm chứ không phải chiều dương.</p>",
+   "distractorNotes": {
+    "1": "16 cm là 4A (quãng đường một chu kì); chiều dài quỹ đạo là 2A = 8 cm.",
+    "3": "Tại t = 0 vận tốc âm nên vật qua vị trí cân bằng theo chiều âm."
+   }
+  }
+ },
+ {
+  "id": 1237593,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án \"cos(ωt + φ).\" và \"ω.\" viết chữ trơn, phương trình có dấu chấm \"A.cos\"; đưa cả bốn phương án vào LaTeX.",
+  "moi": {
+   "question": "Một vật dao động điều hoà theo phương trình $x=A\\cos(\\omega t+\\varphi)$ ($A\\gt 0$, $\\omega\\gt 0$). Pha của dao động ở thời điểm $t$ là",
+   "options": [
+    "$\\omega$.",
+    "$\\cos(\\omega t+\\varphi)$.",
+    "$(\\omega t+\\varphi)$.",
+    "$\\varphi$."
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": 1238746,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý, giữ #3349: cùng hỏi ω gọi là gì; đề dùng ảnh công thức và mất ký hiệu ω trong câu dẫn."
+ },
+ {
+  "id": 1238752,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý, giữ #1154036: cùng tính chu kì từ x = …cos(8πt + …), đáp số 0,25 s; ảnh kèm (cần rung – sợi dây – quả nặng) không liên quan đề."
+ },
+ {
+  "id": 1239230,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý, giữ #684928: cùng chọn công thức tần số góc con lắc lò xo, bốn phương án tương đương."
+ },
+ {
+  "id": 1239251,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Yêu cầu làm tròn viết \"lấy tới một chữ số sau dấu phảy\" (sai chính tả, không theo lối đề Bộ); đáp số 0,498 → 0,5 không đổi.",
+  "moi": {
+   "question": "Một con lắc đơn có chiều dài 1 m dao động điều hòa tại nơi có gia tốc trọng trường $g=9{,}8$ m/s². Tần số dao động của con lắc là bao nhiêu Hz (làm tròn kết quả đến chữ số hàng phần mười)?"
+  }
+ },
+ {
+  "id": 1241987,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý, giữ #1243867: cùng câu chọn công thức T theo ω, bốn phương án tương đương nhưng toàn bằng ảnh công thức."
+ },
+ {
+  "id": 1243857,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Số thập phân và đơn vị nằm trong $…$ (\"$T=0,1 s.$\", \"$m=100 gam$\"); tách đơn vị, dùng {,}; đáp án 0,2 s giữ nguyên.",
+  "moi": {
+   "question": "Con lắc lò xo gồm vật nặng khối lượng $m=100$ g và lò xo có độ cứng $k=100$ N/m dao động điều hòa. Lấy $\\pi^2=10$. Chu kì dao động của con lắc là",
+   "options": [
+    "$T=0{,}1$ s.",
+    "$T=0{,}3$ s.",
+    "$T=0{,}4$ s.",
+    "$T=0{,}2$ s."
+   ],
+   "answer": 3
+  }
+ },
+ {
+  "id": 1243867,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Chọn công thức T = 2π/ω, nhiễu 2πω, ω/2π (là f) và 1/(2πω) cùng dạng; giữ câu này làm đại diện nhóm."
+ },
+ {
+  "id": 1243875,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Lỗi chính tả \"đao dộng\", hỏi \"có quỹ đạo là bao nhiêu cm\" thiếu chữ \"chiều dài\"; sửa câu chữ, đáp số 12 không đổi.",
+  "moi": {
+   "question": "Một chất điểm dao động điều hòa theo phương trình $x=6\\cos\\omega t$ (cm). Chiều dài quỹ đạo của chất điểm là bao nhiêu cm?"
+  }
+ },
+ {
+  "id": 1244344,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý, giữ #90: cùng hỏi biên độ trong x = Acos(ωt + φ) với bốn phương án A, φ, ω, x."
+ },
+ {
+  "id": 1245669,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương trình mất chữ π (\"10t - /3\"), đơn vị \"7cm\" dính số; khôi phục $-\\dfrac{\\pi}{3}$ đúng như lời giải và ý a), khoá Đ/S giữ nguyên.",
+  "moi": {
+   "question": "Một vật dao động điều hòa với phương trình $x=7\\cos\\left(10t-\\dfrac{\\pi}{3}\\right)$ (cm) ($t$ tính bằng s).",
+   "statements": [
+    {
+     "text": "Pha ban đầu của vật dao động là $\\dfrac{\\pi}{3}$ rad.",
+     "answer": false
+    },
+    {
+     "text": "Biên độ của vật dao động là 7 cm.",
+     "answer": true
+    },
+    {
+     "text": "Thời gian để vật thực hiện được 1 dao động toàn phần là 0,5 s.",
+     "answer": false
+    },
+    {
+     "text": "Tại thời điểm $t=0{,}1$ s, li độ của vật là 3,5 cm.",
+     "answer": false
+    }
+   ],
+   "distractorNotes": {
+    "0": "Pha ban đầu là −π/3 rad; bỏ mất dấu trừ.",
+    "2": "T = 2π/ω = 2π/10 ≈ 0,63 s, không phải 0,5 s.",
+    "3": "3,5 cm là li độ tại t = 0; tại t = 0,1 s li độ ≈ 6,99 cm."
+   }
+  }
+ },
+ {
+  "id": 1247572,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải đặt \"Chọn A.\" giữa đoạn và ghi sai T/6 là thời gian tới x = A/2 (thực ra T/12); viết lại phần Sai vì, đáp án T/4 giữ nguyên.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vận tốc của vật bằng 0 khi vật ở vị trí biên.</p><p class=\"text-base leading-relaxed my-2\">Gốc thời gian là lúc vật qua vị trí cân bằng; thời gian ngắn nhất đi từ vị trí cân bằng ra biên là một phần tư chu kì: $t=\\dfrac{T}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{T}{6}$ và $\\dfrac{T}{8}$ đều nhỏ hơn $\\dfrac{T}{4}$, lúc đó vật chưa tới biên nên vận tốc khác 0.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: tại $\\dfrac{T}{2}$ vật đã trở lại vị trí cân bằng (tốc độ cực đại); vận tốc bằng 0 lần đầu từ lúc $\\dfrac{T}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "T/6 nhỏ hơn T/4, vật chưa tới biên nên vận tốc khác 0.",
+    "C": "Tại T/2 vật trở lại vị trí cân bằng, tốc độ cực đại.",
+    "D": "T/8 nhỏ hơn T/4, vật chưa tới biên nên vận tốc khác 0."
+   }
+  }
+ },
+ {
+  "id": 1247583,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Tần số 2,87·10^14 Hz cho thanh silicon dính virus là số liệu phi thực tế (cỡ tần số ánh sáng; cảm biến cộng hưởng thật cỡ MHz–GHz); tính 2πf = 1,80·10^15 rad/s khớp đáp án B, nhưng nhiễu 2,18·10^14 và 4,57·10^14 không ứng với lỗi tính nào (3,48·10^15 là nghịch đảo 1/f sai luỹ thừa). Đề nghị thầy đổi số liệu hoặc ẩn."
+ },
+ {
+  "id": 1247592,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Mất ký hiệu π (\"Lấy  = 3,14\") và lời giải viết số thập phân \"605,6\" trong $…$ không có {,}; khôi phục $\\pi=3{,}14$, đáp số 61,8 kg giữ nguyên (kiểm lại 605,6·2,2²/(4·3,14²) − 12,5 ≈ 61,82).",
+  "moi": {
+   "question": "Để theo dõi khối lượng cơ thể của các nhà du hành vũ trụ người ta sử dụng một thiết bị đặc biệt như hình bên dưới. Dụng cụ này có cấu tạo đơn giản gồm một cái ghế có khối lượng 12,5 kg gắn ở đầu một lò xo có độ cứng k = 605,6 N/m. Đầu kia của lò xo được gắn vào một điểm cố định của trạm. Một máy đếm điện tử được kết nối với chiếc ghế có thể đo được chu kì dao động của ghế. Một nhà du hành ngồi trên ghế và đo được chu kì dao động là 2,2 s. Lấy $\\pi=3{,}14$. Hãy xác định khối lượng của người đó theo đơn vị kilogram (kg). Làm tròn kết quả đến chữ số hàng phần mười.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218724817-hinh-18.webp\" alt=\"Hình 18\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:337.9px;height:auto\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ghế và người dao động như con lắc lò xo có khối lượng $M+m$ ($M$ là khối lượng ghế, $m$ là khối lượng người): $T=2\\pi\\sqrt{\\dfrac{M+m}{k}}$.</p><p class=\"text-base leading-relaxed my-2\">$M+m=\\dfrac{kT^2}{4\\pi^2}=\\dfrac{605{,}6\\cdot2{,}2^2}{4\\cdot3{,}14^2}\\approx74{,}32$ kg.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m=74{,}32-12{,}5\\approx61{,}8$ kg.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 61,8 kg.</p>"
+  }
+ },
+ {
+  "id": 1248395,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Chữ phủ định \"không\" chưa in đậm, phương án viết hoa đầu dù nối tiếp câu dẫn, lời giải ghi \"(A đúng)\" gây nhầm; sửa hình thức, đáp án D giữ nguyên.",
+  "moi": {
+   "question": "Chu kì dao động của con lắc đơn <b>không</b> phụ thuộc vào",
+   "options": [
+    "chiều dài dây treo.",
+    "gia tốc trọng trường.",
+    "vĩ độ địa lí nơi treo con lắc trên Trái Đất.",
+    "khối lượng quả nặng."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kì dao động nhỏ của con lắc đơn: $T=2\\pi\\sqrt{\\dfrac{l}{g}}$, với $l$ là chiều dài dây treo, $g$ là gia tốc trọng trường.</p><p class=\"text-base leading-relaxed my-2\">Chu kì phụ thuộc $l$ và $g$; $g$ thay đổi theo vĩ độ địa lí nên chu kì cũng phụ thuộc vĩ độ nơi treo con lắc.</p><p class=\"text-base leading-relaxed my-2\">Công thức không chứa khối lượng quả nặng nên chu kì không phụ thuộc khối lượng quả nặng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "T = 2π√(l/g) có chứa l nên chu kì phụ thuộc chiều dài dây.",
+    "B": "T = 2π√(l/g) có chứa g nên chu kì phụ thuộc gia tốc trọng trường.",
+    "C": "g thay đổi theo vĩ độ nên chu kì cũng phụ thuộc vĩ độ."
+   }
+  }
+ },
+ {
+  "id": 1249242,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý, giữ #1228153: cùng đọc pha ban đầu từ phương trình; nhiễu π, 0,25π, 1,5π là số bịa, không ứng với hiểu lầm nào."
+ },
+ {
+  "id": 1249931,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Lỗi chính tả \"Biên dộ\", phương án \"0,5 L.\" chữ trơn; sửa chính tả và đưa phương án vào LaTeX, đáp án L/2 giữ nguyên.",
+  "moi": {
+   "question": "Piston của một động cơ đốt trong dao động trên một đoạn thẳng dài $L$ và làm cho trục khuỷu của động cơ quay đều. Biên độ dao động của một điểm trên mặt piston bằng",
+   "options": [
+    "$L$.",
+    "$0{,}5L$.",
+    "$2L$.",
+    "$0{,}25L$."
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": 1249937,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Chữ phủ định \"không\" chưa in đậm; lời giải thiếu dòng chốt \"Chọn D.\" riêng.",
+  "moi": {
+   "question": "Đơn vị của chiều dài quỹ đạo <b>không</b> thể là",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chiều dài quỹ đạo là một độ dài nên có đơn vị đo độ dài.</p><p class=\"text-base leading-relaxed my-2\">m, cm, mm đều là đơn vị đo độ dài; rad là đơn vị đo góc, không phải đơn vị độ dài.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1249942,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B9"
+  ],
+  "ly_do": "Ý khái niệm \"vị trí có vận tốc bằng 0\" đứng thứ ba sau hai ý tính; đưa lên đầu, khoá từng ý giữ nguyên.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Các vị trí có vận tốc bằng không được đề cập đến là vị trí cân bằng của vật dao động.",
+     "answer": false
+    },
+    {
+     "text": "Biên độ dao động là 36 cm.",
+     "answer": false
+    },
+    {
+     "text": "Chu kì của dao động là 0,5 s.",
+     "answer": true
+    },
+    {
+     "text": "Tần số của dao động là 1 Hz.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vận tốc bằng không ở hai vị trí biên. Thời gian đi từ biên này sang biên kia là $\\dfrac{T}{2}=0{,}25$ s, và khoảng cách giữa hai biên là $2A=36$ cm.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Các vị trí có vận tốc bằng không là vị trí biên, không phải vị trí cân bằng (tại đó tốc độ cực đại).</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $2A=36$ cm nên biên độ $A=18$ cm, chứ không phải 36 cm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\dfrac{T}{2}=0{,}25$ s nên $T=0{,}5$ s.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $f=\\dfrac{1}{T}=\\dfrac{1}{0{,}5}=2$ Hz, chứ không phải 1 Hz.</p>",
+   "distractorNotes": {
+    "0": "Vận tốc bằng 0 tại vị trí biên; ở vị trí cân bằng tốc độ cực đại.",
+    "1": "36 cm là khoảng cách hai biên = 2A, nên A = 18 cm.",
+    "3": "f = 1/T = 1/0,5 = 2 Hz."
+   }
+  }
+ },
+ {
+  "id": 1249947,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đề gọi \"một lò xo dao động\", hỏi \"chu kỳ của lò xo\"; sửa thành con lắc lò xo và nêu đơn vị kết quả giây, đáp số 0,75 không đổi.",
+  "moi": {
+   "question": "Một con lắc lò xo dao động điều hòa mất 0,75 s để bắt đầu lặp lại trạng thái ban đầu của nó. Chu kì dao động của con lắc là bao nhiêu giây?"
+  }
+ }
+]

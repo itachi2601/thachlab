@@ -1,0 +1,327 @@
+[
+ {
+  "id": 296901,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B6",
+   "B12"
+  ],
+  "ly_do": "Cụm 'khi có dòng điện chạy qua nguồn' lặp ở cả 4 phương án → đưa lên đề; lời giải dùng > trong công thức, thiếu Sai vì.",
+  "moi": {
+   "question": "<p>Khi có dòng điện chạy qua nguồn điện, hiệu điện thế giữa hai cực của nguồn điện có độ lớn</p>",
+   "options": [
+    "luôn bằng suất điện động của nguồn điện.",
+    "luôn lớn hơn suất điện động của nguồn điện.",
+    "luôn nhỏ hơn suất điện động của nguồn điện.",
+    "luôn lớn hơn hoặc bằng suất điện động của nguồn điện."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu điện thế giữa hai cực nguồn: $U = \\xi - Ir$. Khi có dòng điện ($I \\gt 0$) và nguồn có điện trở trong $r \\gt 0$ thì $Ir \\gt 0$, nên $U \\lt \\xi$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: chỉ khi mạch hở ($I = 0$) thì $U = \\xi$; $U$ không thể lớn hơn $\\xi$ vì độ giảm thế $Ir$ làm hiệu điện thế giữa hai cực giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 297785,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Câu phủ định 'không thể tính bằng' chưa in đậm chữ không.",
+  "moi": {
+   "question": "<p>Với mạch kín gồm nguồn có suất điện động $\\xi$, điện trở trong $r$ nối mạch ngoài có điện trở $R$, thì hiệu điện thế giữa hai cực nguồn điện <strong>không</strong> thể tính bằng</p>"
+  }
+ },
+ {
+  "id": 299009,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B9",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Ý tính toán (ξ_b) đứng trước ý khái niệm U<ξ_b → đổi thứ tự b↔c; lời giải ghi đơn vị V trong công thức, thiếu ghi chú ý sai.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Nguồn $\\xi_1$ mắc nối tiếp cùng chiều với nguồn $\\xi_2$.",
+     "answer": false
+    },
+    {
+     "text": "Hiệu điện thế đặt vào hai đầu nguồn điện luôn bằng suất điện động của bộ nguồn khi có dòng điện chạy qua nguồn.",
+     "answer": false
+    },
+    {
+     "text": "Suất điện động của bộ nguồn là 12 V.",
+     "answer": true
+    },
+    {
+     "text": "Cường độ dòng điện chạy trong mạch có giá trị là 4 A.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Hai nguồn mắc xung đối (các cực cùng dấu nối với nhau), không phải nối tiếp cùng chiều.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khi có dòng điện chạy qua, $U = \\xi_b - Ir_b \\lt \\xi_b$ do bộ nguồn có điện trở trong.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\xi_b = \\xi_1 - \\xi_2 = 48 - 36 = 12$ V.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $R_N = \\dfrac{R_1R_2}{R_1 + R_2} = \\dfrac{4\\cdot 6}{4 + 6} = 2{,}4\\ \\Omega$; $r_b = r_1 + r_2 = 0{,}6\\ \\Omega$; $I = \\dfrac{\\xi_b}{R_N + r_b} = \\dfrac{12}{2{,}4 + 0{,}6} = 4$ A.</p>",
+   "distractorNotes": {
+    "0": "Đề cho ghép xung đối: hai cực cùng dấu nối nhau, suất điện động trừ nhau chứ không cộng.",
+    "1": "Bỏ qua độ giảm thế $Ir_b$ trong bộ nguồn; chỉ khi mạch hở mới có $U = \\xi_b$."
+   }
+  }
+ },
+ {
+  "id": 299689,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Câu hỏi phủ định chưa in đậm chữ sai; đơn vị viết 'Volt' thay vì vôn (V).",
+  "moi": {
+   "question": "<p>Phát biểu nào sau đây là <strong>sai</strong> khi nói về suất điện động và hiệu điện thế?</p>",
+   "options": [
+    "Đều đặc trưng cho khả năng thực hiện công.",
+    "Đều có đơn vị là vôn (V).",
+    "Luôn bằng nhau khi không có dòng điện chạy qua nguồn.",
+    "Đều đặc trưng cho khả năng thực hiện công của nguồn điện."
+   ],
+   "answer": 3
+  }
+ },
+ {
+  "id": 300777,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8",
+   "B11"
+  ],
+  "ly_do": "Đề không nói vôn kế đo hiệu điện thế giữa hai điểm nào: nếu U là hiệu điện thế hai cực nguồn thì độ dốc 15 Ω chính là r (ý d đổi thành Sai); khoá chỉ đúng khi U đo hai đầu biến trở. Ngoài ra ξ = 0,2 V phi thực tế cho pin."
+ },
+ {
+  "id": 308479,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (dụng cụ không dùng), chữ không đã in đậm, nhiễu là dụng cụ có thật trong bộ thí nghiệm."
+ },
+ {
+  "id": 308513,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Không có phủ định (cờ máy nhầm); nhiễu là thao tác giảm sai số dễ nhầm thành nguyên nhân."
+ },
+ {
+  "id": 308547,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Chữ không đã in đậm; nhiễu đảo tác động (tăng chính xác, giảm sai số) và nhầm suất điện động tăng."
+ },
+ {
+  "id": 308581,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Hỏi đại lượng không đo trực tiếp được (r), chữ không in đậm, 4 phương án cùng cấu trúc."
+ },
+ {
+  "id": 308615,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý chức năng đồng hồ đa năng; nhiễu là đại lượng tính gián tiếp (r, P) hoặc đo bằng dụng cụ khác."
+ },
+ {
+  "id": 308683,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B1",
+   "B2",
+   "B6"
+  ],
+  "ly_do": "Bắt thuộc lòng danh mục dụng cụ, 4 phương án dài chỉ khác một chi tiết (biến trở, dây nối, bảng từ); trùng ý, giữ #308479."
+ },
+ {
+  "id": 308717,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B5"
+  ],
+  "ly_do": "Đáp án là 'Tất cả thao tác trên đều đúng'; ý chọn thang đo phù hợp trùng ý, giữ #1543034."
+ },
+ {
+  "id": 308887,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Hình SVG nối vôn kế giữa M và N, tức chỉ hai đầu Rx, nên công thức ở bước (II) cho r + R chứ không phải r; bước (I) còn nhắc 'các bước 2, 3, 4' không có trong đề → cần thầy sửa hình hoặc chữ các bước."
+ },
+ {
+  "id": 308921,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý chức năng khoá K; nhiễu là chức năng của vôn kế, ampe kế, biến trở."
+ },
+ {
+  "id": 308955,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải dẫn 'nhận định bị đánh giá Sai ở Phần II' không có trong đề; ghi chú nhiễu B lủng củng.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">(1) Đúng: kiểm tra thiết bị, dụng cụ trước khi sử dụng là quy tắc an toàn.</p><p class=\"text-base leading-relaxed my-2\">(4) Đúng: bố trí dây gọn gàng để không vướng khi đi lại.</p><p class=\"text-base leading-relaxed my-2\">(2) Sai vì nước và dung dịch dẫn điện, dễ cháy phải để xa thiết bị điện.</p><p class=\"text-base leading-relaxed my-2\">(3) Sai vì phải luôn ngắt khoá K trước khi cắm hoặc tháo thiết bị, không phải chỉ hạn chế đóng, ngắt.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Chọn quy tắc (2): để dung dịch dẫn điện gần thiết bị điện là trái quy tắc an toàn.",
+    "B": "Cả (2) và (3) đều sai: dung dịch dẫn điện phải để xa, khoá K phải luôn ngắt trước khi cắm, tháo.",
+    "D": "Quy tắc (3) sai: phải luôn ngắt khoá K trước khi cắm hoặc tháo thiết bị."
+   }
+  }
+ },
+ {
+  "id": 309057,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tính 1 bước; nhiễu là giá trị lớn nhất, nhỏ nhất và làm tròn sai 1,407 → 1,40 (đã kiểm)."
+ },
+ {
+  "id": 309091,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Lời giải lấy Ī = 52 mA trong khi 157/3 ≈ 52,3 mA, ΔI ≈ 1,1 mA; ghi sai số một chữ số có nghĩa là 1 mA nên bỏ ',0' ở các phương án, đáp án giữ nguyên.",
+  "moi": {
+   "options": [
+    "1 A.",
+    "1 mA.",
+    "52 mA.",
+    "52 A."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối trung bình là trung bình các độ lệch tuyệt đối khỏi giá trị trung bình, nên trước hết tính $\\bar I$.</p><p class=\"text-base leading-relaxed my-2\">$\\bar I = \\dfrac{51 + 54 + 52}{3} \\approx 52{,}3$ mA.</p><p class=\"text-base leading-relaxed my-2\">$\\overline{\\Delta I} = \\dfrac{1{,}3 + 1{,}7 + 0{,}3}{3} \\approx 1{,}1$ mA, lấy một chữ số có nghĩa: $\\overline{\\Delta I} \\approx 1$ mA.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 52 mA là giá trị trung bình chứ không phải sai số; 1 A và 52 A ghi nhầm đơn vị mA thành A.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Ghi nhầm đơn vị: sai số tính được là 1 mA nhưng ghi thành 1 A.",
+    "C": "Nhầm sai số tuyệt đối trung bình với giá trị trung bình $\\bar I$.",
+    "D": "Vừa nhầm sai số với giá trị trung bình, vừa ghi nhầm đơn vị mA thành A."
+   }
+  }
+ },
+ {
+  "id": 309125,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đã tính lại Ū ≈ 1,383 V, ΔU ≈ 0,011 V → (1,38 ± 0,01) V; nhiễu là giữ thừa chữ số, sai số gấp 10, lấy độ lệch lớn nhất."
+ },
+ {
+  "id": 309159,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Khoá sai: Ū = 3,98/3 ≈ 1,327 V → 1,33 V (lời giải ghi 1,32 V); ΔU ≈ 0,016 + 0,005 ≈ 0,02 V nên đúng là (1,33 ± 0,02) V, không có trong 4 phương án."
+ },
+ {
+  "id": 309261,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải chỉ giải thích ý b, d, không có nhãn Đúng/Sai từng ý (hình SVG vôn kế nối hai đầu Rx — đã báo ở #308887, không ảnh hưởng khoá câu này).",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Kiểm tra thiết bị, dụng cụ trước khi thí nghiệm là quy tắc an toàn trong phòng thí nghiệm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Biến trở dùng để thay đổi điện trở mạch ngoài, không làm thay đổi điện trở trong của nguồn.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Kéo dài đồ thị $U-I$ cắt trục tung tại điểm ứng với $I = 0$ (mạch hở), khi đó hiệu điện thế bằng suất điện động $\\xi$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Chọn thang đo không phù hợp làm số đo kém chính xác hoặc không đọc được, nên ảnh hưởng đến kết quả.</p>",
+   "distractorNotes": {
+    "1": "Biến trở nằm ở mạch ngoài, chỉ đổi điện trở mạch ngoài; $r$ là đặc trưng của nguồn.",
+    "3": "Thang đo quá lớn làm số đo mất chữ số có nghĩa, quá nhỏ thì không đọc được."
+   }
+  }
+ },
+ {
+  "id": 309397,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10"
+  ],
+  "ly_do": "Yêu cầu 'đúng với số chữ số có nghĩa' chưa rõ mức làm tròn → ghi rõ làm tròn đến hàng phần trăm, đáp số 2,86 giữ nguyên.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi thực hiện thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$ của nguồn, điều chỉnh biến trở tại vị trí 90 Ω, ta thu được các kết quả của hiệu điện thế lần lượt là 2,84 V; 2,86 V; 2,87 V. Giá trị trung bình của hiệu điện thế trong trường hợp này là bao nhiêu vôn (làm tròn kết quả đến chữ số hàng phần trăm)?</p>"
+  }
+ },
+ {
+  "id": 309431,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B12"
+  ],
+  "ly_do": "Ghi rõ làm tròn đến hàng phần trăm; lời giải lấy Ū = 2,86 V đã làm tròn để tính độ lệch → tính lại với Ū ≈ 2,857 V (vẫn ra 0,01 V).",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi thực hiện thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$ của nguồn, điều chỉnh biến trở tại vị trí 90 Ω, ta thu được các kết quả của hiệu điện thế lần lượt là 2,84 V; 2,86 V; 2,87 V. Bỏ qua sai số dụng cụ. Giá trị sai số tuyệt đối trung bình của hiệu điện thế trong trường hợp này là bao nhiêu vôn (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối trung bình là trung bình các độ lệch $|U_i - \\bar U|$, với $\\bar U = \\dfrac{2{,}84 + 2{,}86 + 2{,}87}{3} \\approx 2{,}857$ V.</p><p class=\"text-base leading-relaxed my-2\">Các độ lệch: $0{,}017$ V; $0{,}003$ V; $0{,}013$ V.</p><p class=\"text-base leading-relaxed my-2\">$\\overline{\\Delta U} = \\dfrac{0{,}017 + 0{,}003 + 0{,}013}{3} \\approx 0{,}011$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,01 V.</p>"
+  }
+ },
+ {
+  "id": 456032,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đã xem ảnh: (1) pin, (2) biến trở núm xoay, (3) điện trở, (4) hai đồng hồ, (5) khoá K, (6) bảng lắp mạch, (7) dây nối — khớp phương án B."
+ },
+ {
+  "id": 456033,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B6",
+   "B7"
+  ],
+  "ly_do": "Đáp án 'Suất điện động và điện trở trong' là gộp hai nhiễu A, C và dài nhất → thay bằng 4 phương án cùng cấu trúc 'X và Y của …', nhiễu là thí nghiệm khác thiếu dụng cụ.",
+  "moi": {
+   "options": [
+    "Điện dung và điện tích của tụ điện.",
+    "Suất điện động và điện trở trong của nguồn.",
+    "Điện trở suất và chiều dài của dây dẫn.",
+    "Công suất và hiệu suất của bóng đèn."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bộ dụng cụ gồm pin, biến trở, điện trở đã biết giá trị, hai đồng hồ đa năng, khoá K, bảng lắp mạch và dây nối: đo $U$ và $I$ khi thay đổi biến trở, vẽ đồ thị $U-I$ để suy ra $\\xi$ (tung độ giao điểm) và $r$ (từ độ dốc).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: bộ dụng cụ không có tụ điện, không có mẫu dây dẫn để đo điện trở suất và không có bóng đèn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Bộ dụng cụ không có tụ điện nên không đo được điện dung, điện tích của tụ.",
+    "C": "Đo điện trở suất cần mẫu dây dẫn biết chiều dài, tiết diện; bộ này không có.",
+    "D": "Không có bóng đèn trong bộ dụng cụ; đồng hồ chỉ đo $U$, $I$ của mạch pin – biến trở."
+   }
+  }
+ },
+ {
+  "id": 456039,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đã xem ảnh: (3) COM, (4) VΩHz → đo hiệu điện thế cắm (3) và (4); nhiễu là cặp lỗ đo dòng."
+ },
+ {
+  "id": 456042,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đã xem ảnh: biến trở con chạy và hộp núm xoay ghi 0–100 Ω; một ý nhận dạng dụng cụ."
+ },
+ {
+  "id": 456043,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đã xem ảnh khoá K, máy phát âm tần; nhiễu là đưa máy phát âm tần vào bộ thí nghiệm đo pin."
+ },
+ {
+  "id": 456049,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đã xem ảnh: (1) 2/20A, (3) COM, núm ở chế độ dòng DC → cường độ dòng điện; nhiễu nhầm đại lượng tính gián tiếp."
+ },
+ {
+  "id": 456050,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đã xem ảnh: (2) mA, (3) COM → đo dòng cỡ mA; nhiễu là lỗ dòng lớn, lỗ VΩ, thiếu COM."
+ },
+ {
+  "id": 456058,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Đề nói 'bố trí như sơ đồ' nhưng chỉ có ảnh đồng hồ, không có sơ đồ cho biết M, N cực nào → ý c không xét được; lời giải còn nói chân COM nối cực dương, ngược quy ước (COM là dây chung/âm)."
+ }
+]

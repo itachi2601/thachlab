@@ -57,14 +57,13 @@
   ],
   "ly_do": "Đề kể lịch sử Fahrenheit dài 5 dòng; đơn vị viết J/(kg.0F) sai kí hiệu; đáp số 2333,3 khớp tự giải.",
   "moi": {
-   "question": "Công thức chuyển đổi giữa thang Fahrenheit và thang Celsius là $t_F = 32 + 1{,}8\\,t_C$. Nhiệt dung riêng của nước theo thang Celsius là $4200\\ \\text{J/(kg·°C)}$. Nhiệt dung riêng của nước theo thang Fahrenheit xấp xỉ",
    "options": [
     "$124{,}3\\ \\text{J/(kg·°F)}$.",
     "$4200{,}0\\ \\text{J/(kg·°F)}$.",
     "$7560{,}0\\ \\text{J/(kg·°F)}$.",
     "$2333{,}3\\ \\text{J/(kg·°F)}$."
    ],
-   "answer": 3
+   "question": "Công thức chuyển đổi giữa thang Fahrenheit và thang Celsius là $t_F = 32 + 1{,}8\\,t_C$. Nhiệt dung riêng của nước theo thang Celsius là $4200\\ \\text{J/(kg·°C)}$. Nhiệt dung riêng của nước theo thang Fahrenheit xấp xỉ"
   }
  },
  {
@@ -132,14 +131,13 @@
   ],
   "ly_do": "Đề dùng \"bạn\", dài; nhiễu 90,2; 100,6; 676,9 là số bịa không ứng với lỗi tính nào. Đáp số −159,4 °F khớp tự giải; nhiễu mới là quên +32, mất dấu −98, coi 0 °Z ứng 32 °F.",
   "moi": {
-   "question": "Thang nhiệt độ Z là thang tuyến tính, trong đó nước sôi ở $65{,}0\\ ^\\circ\\text{Z}$ và nước đóng băng ở $-14{,}0\\ ^\\circ\\text{Z}$. Trên thang Fahrenheit, nước sôi ở $212{,}0\\ ^\\circ\\text{F}$ và nước đóng băng ở $32{,}0\\ ^\\circ\\text{F}$. Nhiệt độ $-98{,}0\\ ^\\circ\\text{Z}$ ứng với bao nhiêu độ Fahrenheit? (làm tròn kết quả đến chữ số hàng phần mười)",
    "options": [
     "$287{,}2\\ ^\\circ\\text{F}$.",
     "$-191{,}4\\ ^\\circ\\text{F}$.",
     "$-159{,}4\\ ^\\circ\\text{F}$.",
     "$-239{,}4\\ ^\\circ\\text{F}$."
    ],
-   "answer": 2,
+   "question": "Thang nhiệt độ Z là thang tuyến tính, trong đó nước sôi ở $65{,}0\\ ^\\circ\\text{Z}$ và nước đóng băng ở $-14{,}0\\ ^\\circ\\text{Z}$. Trên thang Fahrenheit, nước sôi ở $212{,}0\\ ^\\circ\\text{F}$ và nước đóng băng ở $32{,}0\\ ^\\circ\\text{F}$. Nhiệt độ $-98{,}0\\ ^\\circ\\text{Z}$ ứng với bao nhiêu độ Fahrenheit? (làm tròn kết quả đến chữ số hàng phần mười)",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai thang đều tuyến tính nên nhiệt độ ở hai thang liên hệ bậc nhất: $\\dfrac{F-32}{212-32}=\\dfrac{Z-(-14)}{65-(-14)}$.</p><p class=\"text-base leading-relaxed my-2\">$F=32+\\dfrac{-98+14}{79}\\cdot 180=32-\\dfrac{84\\cdot 180}{79}\\approx -159{,}4\\ ^\\circ\\text{F}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $-191{,}4\\ ^\\circ\\text{F}$ là $-\\dfrac{84\\cdot180}{79}$, quên cộng $32$. $287{,}2\\ ^\\circ\\text{F}$ là $32+\\dfrac{98+14}{79}\\cdot180$, mất dấu âm của $-98\\ ^\\circ\\text{Z}$. $-239{,}4\\ ^\\circ\\text{F}$ là $32+\\dfrac{-98}{65}\\cdot180$, coi $0\\ ^\\circ\\text{Z}$ ứng với $32\\ ^\\circ\\text{F}$ và bỏ qua điểm đóng băng $-14\\ ^\\circ\\text{Z}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Mất dấu âm của −98 °Z nên cộng thay vì trừ.",
@@ -280,13 +278,13 @@
   ],
   "ly_do": "Phương án gõ sai \"590F\", \"760F\", \"950F\"; nhiễu 59 và 76 không ứng với lỗi tính nào; lời giải mở bằng \"Đề hiểu là\". Đáp số 95 °F đúng; nhiễu mới: quên +32, trừ 32 thay cộng, quên ×1,8.",
   "moi": {
+   "answer": 1,
    "options": [
     "$63\\ ^\\circ\\text{F}$.",
     "$95\\ ^\\circ\\text{F}$.",
     "$31\\ ^\\circ\\text{F}$.",
     "$67\\ ^\\circ\\text{F}$."
    ],
-   "answer": 1,
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi từ Celsius sang Fahrenheit theo $t_F=1{,}8\\,t_C+32$ (nước đóng băng ở $0\\ ^\\circ\\text{C}=32\\ ^\\circ\\text{F}$).</p><p class=\"text-base leading-relaxed my-2\">$t_F=1{,}8\\cdot35+32=95\\ ^\\circ\\text{F}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $63\\ ^\\circ\\text{F}$ là $1{,}8\\cdot35$, quên cộng 32. $31\\ ^\\circ\\text{F}$ là $1{,}8\\cdot35-32$, trừ 32 thay vì cộng. $67\\ ^\\circ\\text{F}$ là $35+32$, quên nhân 1,8.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
    "distractorNotes": {
     "A": "Quên cộng 32 sau khi nhân 1,8.",
@@ -297,11 +295,15 @@
  },
  {
   "id": 672862,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B4"
   ],
-  "ly_do": "Đáp án trong DB là B (Nhiệt kế rượu) nhưng \"không dùng để đo nhiệt độ\" phải là D (Tốc kế); lời giải cũng ghi Tốc kế nhưng kết \"Chọn B\". Đáp án nghi sai, đề nghị sửa answer=3."
+  "ly_do": "Đáp án trong DB là B (Nhiệt kế rượu) nhưng \"không dùng để đo nhiệt độ\" phải là D (Tốc kế); lời giải cũng ghi Tốc kế nhưng kết \"Chọn B\". Đáp án nghi sai, đề nghị sửa answer=3. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt kế thủy ngân, nhiệt kế rượu và nhiệt kế điện tử đều dùng để đo nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">Tốc kế dùng để đo tốc độ, không đo nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, B, C đều là các loại nhiệt kế dùng để đo nhiệt độ nên không phải dụng cụ cần chọn.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
  },
  {
   "id": 673014,
@@ -333,8 +335,8 @@
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Thuỷ ngân nở ra khi nóng lên nên cột thuỷ ngân dâng cao, độ dài cột chỉ thị nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Nước tinh khiết sôi ở $100\\ ^\\circ\\text{C}$ ở áp suất tiêu chuẩn; $373$ là giá trị tính theo kelvin ($373\\ \\text{K}$), chứ không phải theo độ C.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Điểm đóng băng ở vạch 1 cm, điểm sôi ở vạch 11 cm, nên $10$ cm ứng với $100\\ ^\\circ\\text{C}$, tức $10\\ ^\\circ\\text{C}$ cho mỗi cm; cột dịch chuyển $1$ cm thì nhiệt độ tăng $10\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Đầu cột ở vạch $6{,}6$ cm, cách điểm đóng băng $6{,}6-1=5{,}6$ cm nên $t=5{,}6\\cdot10=56\\ ^\\circ\\text{C}$, chứ không phải $66\\ ^\\circ\\text{C}$ (nhầm vạch 0 cm của thước với điểm đóng băng).</p>",
    "distractorNotes": {
-    "b": "373 là nhiệt độ sôi theo kelvin, không phải theo độ C.",
-    "d": "66 °C do coi vạch 0 cm của thước là điểm đóng băng."
+    "1": "373 là nhiệt độ sôi theo kelvin, không phải theo độ C.",
+    "3": "66 °C do coi vạch 0 cm của thước là điểm đóng băng."
    }
   }
  },
@@ -359,14 +361,13 @@
   ],
   "ly_do": "Chưa in đậm \"sai\"; phương án A dài gấp đôi C; lời giải D lẫn câu rườm (\"nước lỏng quá lạnh… tuỳ điều kiện\"). Đáp án D giữ nguyên.",
   "moi": {
-   "question": "Phát biểu nào sau đây <strong>sai</strong> khi nói về nhiệt độ?",
    "options": [
     "Hai vật có nhiệt độ khác nhau tiếp xúc nhau thì nhiệt không tự truyền từ vật nhiệt độ thấp sang vật nhiệt độ cao.",
     "Động năng chuyển động nhiệt trung bình của các phân tử càng lớn thì nhiệt độ của vật càng cao.",
     "Nhiệt độ của vật có thể được đo bằng nhiệt kế.",
     "Không thể làm lạnh một vật đến nhiệt độ thấp hơn $0\\ ^\\circ\\text{C}$."
    ],
-   "answer": 3,
+   "question": "Phát biểu nào sau đây <strong>sai</strong> khi nói về nhiệt độ?",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Xét từng phương án: A đúng vì nhiệt chỉ tự truyền từ vật có nhiệt độ cao sang vật có nhiệt độ thấp hơn. B đúng vì nhiệt độ đặc trưng cho động năng chuyển động nhiệt trung bình của các phân tử. C đúng vì nhiệt độ đo bằng nhiệt kế.</p><p class=\"text-base leading-relaxed my-2\">D sai vì vật có thể được làm lạnh xuống dưới $0\\ ^\\circ\\text{C}$ (ví dụ đá trong ngăn đá tủ lạnh ở khoảng $-10\\ ^\\circ\\text{C}$); giới hạn dưới là độ không tuyệt đối $0\\ \\text{K}=-273{,}15\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
   }
  },

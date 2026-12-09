@@ -1,0 +1,482 @@
+[
+ {
+  "id": 13127,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Hỏi đại lượng E không phụ thuộc — trùng ý, giữ #13135; phương án D lại gọi điện tích thử là \"Q\" gây nhầm với điện tích nguồn."
+ },
+ {
+  "id": 13139,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Chiều E của điện tích âm — trùng ý, giữ #1551111 (ghi rõ $Q\\lt0$ và cả phương); câu này viết \"$-Q$\" dễ hiểu thành điện tích dương."
+ },
+ {
+  "id": 13157,
+  "ghiChu": "VIẾT LẠI · B5, B6, B12 · Đáp án D là \"B, C đúng\"; phương án A, B, C không cùng cấu trúc (B thiếu độ lớn, C thiếu chiều) → viết lại 4 phương án cùng khung điểm đặt–chiều–độ lớn.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 2,
+   "options": [
+    "điểm đặt tại $A$, chiều hướng ra xa $A$, độ lớn $E=\\dfrac{k\\left| Q \\right|}{\\varepsilon r^{2}}$.",
+    "điểm đặt tại $M$, chiều hướng vào $A$, độ lớn $E=\\dfrac{k\\left| Q \\right|}{\\varepsilon r^{2}}$.",
+    "điểm đặt tại $M$, chiều hướng ra xa $A$, độ lớn $E=\\dfrac{k\\left| Q \\right|}{\\varepsilon r^{2}}$.",
+    "điểm đặt tại $M$, chiều hướng ra xa $A$, độ lớn $E=\\dfrac{k\\left| Q \\right|}{\\varepsilon r}$."
+   ],
+   "question": "<p>Điện tích điểm dương $Q$ đặt tại $A$ trong môi trường có hằng số điện môi $\\varepsilon$. Vectơ cường độ điện trường do $Q$ gây ra tại điểm $M$ cách $A$ một khoảng $r$ có</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vectơ $\\vec{E}$ do điện tích điểm gây ra tại $M$ có điểm đặt tại $M$, phương là đường thẳng $AM$; $Q \\gt 0$ nên chiều hướng ra xa $A$.</p><p class=\"text-base leading-relaxed my-2\">Độ lớn: $E=\\dfrac{k\\left| Q \\right|}{\\varepsilon r^{2}}$, tỉ lệ nghịch với bình phương khoảng cách.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A đặt vectơ tại $A$ (vị trí điện tích nguồn) thay vì tại điểm xét $M$; B hướng vào $A$ là chiều ứng với điện tích âm; D dùng $r$ thay cho $r^{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Nhầm điểm đặt: vectơ cường độ điện trường đặt tại điểm xét $M$, không đặt tại điện tích nguồn.",
+    "B": "Đảo chiều: hướng vào $A$ ứng với điện tích âm, còn $Q \\gt 0$ thì $\\vec{E}$ hướng ra xa $A$.",
+    "D": "Quên bình phương khoảng cách trong công thức độ lớn cường độ điện trường."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13160,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu $10^{5}$ và $5.10^{5}$ V/m không ứng với lỗi tính nào (kiểm lại không ra) → thay bằng 300 V/m (quên bình phương r) và 1 V/m (quên đổi cm); giữ $3.10^{4}$ (bình phương sai).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 1,
+   "options": [
+    "$3.10^{2}\\,\\mathrm{V/m}$.",
+    "$10^{4}\\,\\mathrm{V/m}$.",
+    "$1\\,\\mathrm{V/m}$.",
+    "$3.10^{4}\\,\\mathrm{V/m}$."
+   ],
+   "question": "<p>Một quả cầu nhỏ mang điện tích $q=10^{-9}\\,\\mathrm{C}$ đặt trong không khí. Cường độ điện trường tại một điểm cách quả cầu $3\\,\\mathrm{cm}$ là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quả cầu nhỏ coi như điện tích điểm trong không khí ($\\varepsilon\\approx1$): $E=\\dfrac{k\\left| q \\right|}{r^{2}}$, với $r=3\\,\\mathrm{cm}=0{,}03\\,\\mathrm{m}$.</p><p class=\"text-base leading-relaxed my-2\">$E=\\dfrac{9.10^{9}.10^{-9}}{(0{,}03)^{2}}=\\dfrac{9}{9.10^{-4}}=10^{4}\\,\\mathrm{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $3.10^{2}\\,\\mathrm{V/m}$ là kết quả khi quên bình phương $r$ ($9/0{,}03=300$); $1\\,\\mathrm{V/m}$ là khi để $r=3$ (quên đổi cm sang m: $9/3^{2}=1$); $3.10^{4}\\,\\mathrm{V/m}$ là khi tính sai $(0{,}03)^{2}=3.10^{-4}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên bình phương khoảng cách: $9/0{,}03=300\\,\\mathrm{V/m}$.",
+    "C": "Quên đổi $3\\,\\mathrm{cm}$ sang mét, lấy $r=3$: $9/3^{2}=1\\,\\mathrm{V/m}$.",
+    "D": "Bình phương sai: lấy $(0{,}03)^{2}=3.10^{-4}$ thay vì $9.10^{-4}$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13161,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Tính E = F/|q| với cùng số liệu ($q=10^{-7}$ C, $F=3.10^{-3}$ N) — trùng ý, giữ #13200; nhiễu ở đây lại là số bịa."
+ },
+ {
+  "id": 13162,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Cùng dữ kiện và cùng hai đại lượng E, Q như các ý a, b của câu Đ–S — trùng ý, giữ #13190; nhiễu $4.10^{-7}$ C, $2.10^{4}$ V/m là số bịa."
+ },
+ {
+  "id": 13165,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Xác định dấu và độ lớn q từ E và hướng — trùng ý, giữ #1182044 (nhiễu ở đó tính ra từ lỗi thật); nhiễu 36 μC ở đây không ứng với lỗi nào."
+ },
+ {
+  "id": 13328,
+  "ghiChu": "HỎI THẦY · B12 · Nghi khoá sai: hệ khối tâm đứng yên, $mv_0^{2}=ke^{2}/r_{min}$ ⇒ $r_{min}=ke^{2}/(mv_0^{2})\\approx1{,}13.10^{-10}$ m; khoá C ($5{,}63.10^{-11}$ m) nhỏ đi 2 lần do lời giải dùng $v=2v_0$ với khối lượng $m$ thay vì $m/2$. Không phương án nào đúng; câu lại thuộc thế năng điện, không phải E điện tích điểm."
+ },
+ {
+  "id": 683623,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B6 · Định nghĩa điện trường — trùng ý, giữ #1542851 (nhiễu là các nhầm lẫn kinh điển); câu này đáp án đúng dài nhất hẳn."
+ },
+ {
+  "id": 683638,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B10, B11 · Cùng tình huống đám mây dông 6350 m (bài toán ngược) — trùng ý, giữ #1186931; đề ở đây chưa yêu cầu làm tròn (450,3 → 450), số \"-2,0175C\" chưa trình bày đúng."
+ },
+ {
+  "id": 683648,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Ký hiệu q1, q2 viết chữ trơn; lời giải đặt \"Chọn B\" giữa bài và thiếu ghi chú nhiễu. Đã xem hình: đường sức đi ra từ $q_2$, đi vào $q_1$, khoá B đúng. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 1,
+   "options": [
+    "$q_1$ là điện tích dương, $q_2$ là điện tích âm.",
+    "$q_1$ là điện tích âm, $q_2$ là điện tích dương.",
+    "Cả hai điện tích đều là điện tích dương.",
+    "Cả hai điện tích đều là điện tích âm."
+   ],
+   "question": "Xét đường sức điện của hai điện tích điểm $q_1$ và $q_2$ như hình vẽ. Chọn kết luận đúng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/115/1791100474661-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quy ước: đường sức điện đi ra từ điện tích dương và đi vào điện tích âm.</p><p class=\"text-base leading-relaxed my-2\">Theo hình, các đường sức đi ra khỏi $q_2$ (mũi tên hướng ra xa $q_2$) và đi vào $q_1$ (mũi tên hướng vào $q_1$), nên $q_2 \\gt 0$, $q_1 \\lt 0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A đảo dấu hai điện tích; C và D sai vì hai điện tích cùng dấu thì không có đường sức đi từ điện tích này sang điện tích kia như trên hình.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Đảo dấu: mũi tên đường sức đi ra từ $q_2$ và đi vào $q_1$.",
+    "C": "Hai điện tích cùng dương thì không có đường sức nối từ điện tích này sang điện tích kia.",
+    "D": "Hai điện tích cùng âm thì không có đường sức nối từ điện tích này sang điện tích kia."
+   }
+  }
+ },
+ {
+  "id": 683649,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · E không phụ thuộc điện tích thử — trùng ý, giữ #13135 (cùng bốn phương án, chỉ đổi thứ tự)."
+ },
+ {
+  "id": 1176182,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Chọn công thức E của điện tích điểm trong chân không — trùng ý, giữ #13134; nhiễu A, C thiếu k là số bịa."
+ },
+ {
+  "id": 1178245,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Lời giải nói $2{,}5.10^{5}$ V/m là \"quên chia ε\" nhưng quên chia ε cho $3{,}2.10^{5}$ V/m (kiểm lại) → thay nhiễu bằng $3{,}2.10^{5}$; viết lại \"Sai vì\" và ghi chú nhiễu.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 1,
+   "options": [
+    "phương $AB$, chiều từ $A$ đến $B$, độ lớn $3{,}2.10^{5}$ V/m.",
+    "phương $AB$, chiều từ $B$ đến $A$, độ lớn $1{,}6.10^{5}$ V/m.",
+    "phương $AB$, chiều từ $B$ đến $A$, độ lớn $3{,}2.10^{5}$ V/m.",
+    "phương $AB$, chiều từ $A$ đến $B$, độ lớn $1{,}6.10^{5}$ V/m."
+   ],
+   "question": "Một điện tích điểm $Q=-2.10^{-7}\\,\\mathrm{C}$ đặt tại điểm $A$ trong môi trường có hằng số điện môi $\\varepsilon=2$. Vectơ cường độ điện trường do $Q$ gây ra tại điểm $B$ với $AB=7{,}5\\,\\mathrm{cm}$ có",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện tích điểm trong điện môi: $E=\\dfrac{k\\left| Q \\right|}{\\varepsilon r^{2}}$; $Q \\lt 0$ nên $\\vec{E}$ hướng về phía điện tích.</p><p class=\"text-base leading-relaxed my-2\">$E=\\dfrac{9.10^{9}.2.10^{-7}}{2.(0{,}075)^{2}}=1{,}6.10^{5}\\,\\mathrm{V/m}$, phương $AB$, chiều từ $B$ đến $A$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $3{,}2.10^{5}\\,\\mathrm{V/m}$ là kết quả khi quên chia cho $\\varepsilon=2$ ($1800/0{,}005625$); chiều từ $A$ đến $B$ là chiều ứng với điện tích dương.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Mắc hai lỗi: quên chia cho $\\varepsilon$ và coi $Q$ dương nên cho $\\vec{E}$ hướng ra xa $A$.",
+    "C": "Đúng chiều nhưng quên chia cho $\\varepsilon=2$: $1800/0{,}005625=3{,}2.10^{5}\\,\\mathrm{V/m}$.",
+    "D": "Đúng độ lớn nhưng sai chiều: $Q \\lt 0$ nên $\\vec{E}$ tại $B$ hướng về $A$."
+   }
+  }
+ },
+ {
+  "id": 1178250,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu $90.10^{-19}$ N, 230,4 N, 90 N không ứng với lỗi tính nào → thay bằng $1{,}824.10^{-19}$ N (quên dời số mũ), 182,4 N (bỏ $10^{-19}$), $7{,}125.10^{20}$ N (lấy E/|q|); đều đã tính kiểm.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 2,
+   "options": [
+    "$1{,}824.10^{-19}$ N.",
+    "$182{,}4$ N.",
+    "$1{,}824.10^{-17}$ N.",
+    "$7{,}125.10^{20}$ N."
+   ],
+   "question": "Một máy lọc không khí tạo ra chùm ion OH$^-$ có điện tích là $-1{,}6.10^{-19}$ C bay sát mặt đất. Điện trường đều đo được ở bề mặt Trái Đất là 114 V/m. Độ lớn lực điện tác dụng lên ion trên là:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực điện tác dụng lên điện tích $q$ trong điện trường có độ lớn $F=\\left| q \\right|E$.</p><p class=\"text-base leading-relaxed my-2\">$F=1{,}6.10^{-19}.114=1{,}824.10^{-17}\\,\\mathrm{N}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1{,}824.10^{-19}$ N là khi tính $1{,}6.114=182{,}4$ rồi dời dấu phẩy mà không tăng số mũ; $182{,}4$ N là khi bỏ quên $10^{-19}$; $7{,}125.10^{20}$ N là khi lấy $E/\\left| q \\right|=114/(1{,}6.10^{-19})$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Đổi $182{,}4.10^{-19}$ sang dạng chuẩn mà quên tăng số mũ thành $10^{-17}$.",
+    "B": "Bỏ quên thừa số $10^{-19}$ của điện tích: $1{,}6.114=182{,}4$.",
+    "D": "Chia $E$ cho $\\left| q \\right|$ thay vì nhân: $114/(1{,}6.10^{-19})=7{,}125.10^{20}$."
+   }
+  }
+ },
+ {
+  "id": 1179196,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B5 · Đặc điểm vectơ E của Q dương đặt tại A — trùng ý, giữ #13157; còn dùng đáp án \"Ý B và C đúng\"."
+ },
+ {
+  "id": 1180469,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Tính E của điện tích điểm từ q và r trong chân không — trùng ý, giữ #13160; nhiễu 2,25 V/m chỉ là \"một nửa\", không ứng với lỗi thật."
+ },
+ {
+  "id": 1180477,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Chọn công thức $E=k|Q|/r^2$ — trùng ý, giữ #13134 (cùng bốn phương án)."
+ },
+ {
+  "id": 1181552,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Chọn công thức E điện tích điểm — trùng ý, giữ #13134; nhiễu $k^2$, $|2Q|$ là biến dạng bịa."
+ },
+ {
+  "id": 1182032,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Điều kiện \"Q > 0\", \"Q < 0\" trong phương án viết chữ trơn, chưa đặt trong công thức; nội dung giữ nguyên. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 3,
+   "options": [
+    "vô hướng dương.",
+    "vectơ, có chiều hướng vào $Q$ nếu $Q \\gt 0$.",
+    "vô hướng âm.",
+    "vectơ, có chiều hướng vào $Q$ nếu $Q \\lt 0$."
+   ],
+   "question": "Cường độ điện trường tại một điểm do điện tích Q gây ra là một đại lượng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ điện trường $\\vec{E}$ tại một điểm là một <b>đại lượng vectơ</b>, được xác định bởi công thức $\\vec{E}=\\dfrac{\\vec{F}}{q}$, trong đó $\\vec{F}$ là lực điện tác dụng lên điện tích thử $q$ đặt tại điểm đó.</p><p class=\"text-base leading-relaxed my-2\">Với điện tích điểm $Q$ gây ra, độ lớn $E=k\\dfrac{|Q|}{r^2}$ và phương là đường thẳng nối điểm xét với $Q$.</p><p class=\"text-base leading-relaxed my-2\">Chiều của $\\vec{E}$:</p><p class=\"text-base leading-relaxed my-2\">- Nếu $Q\\gt 0$: $\\vec{E}$ hướng <b>ra xa</b> $Q$.</p><p class=\"text-base leading-relaxed my-2\">- Nếu $Q\\lt 0$: $\\vec{E}$ hướng <b>về phía</b> $Q$.</p><p class=\"text-base leading-relaxed my-2\">Vậy phương án D đúng. Phương án B sai vì với $Q\\gt 0$ vectơ $\\vec{E}$ hướng ra xa $Q$, không phải hướng vào $Q$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1182700,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · E tỉ lệ nghịch $r^2$ khi đổi khoảng cách (trung điểm OA) — trùng ý, giữ #1181314."
+ },
+ {
+  "id": 1183439,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Chỉ ra hình vẽ sai của vectơ E tại M — trùng ý, giữ #13318 (hình SVG rõ, cùng kiểu bốn hình)."
+ },
+ {
+  "id": 1183582,
+  "ghiChu": "HỎI THẦY · B11 · Số liệu phi thực tế: $Q=8.10^{-4}$ C cho $E=4{,}5.10^{9}$ V/m tại 4 cm (không khí bị đánh thủng từ cỡ $3.10^{6}$ V/m); đổi số liệu cần thầy quyết. Đã xem hình: Q dương, vectơ tại M hướng ra xa Q, khoá ý a đúng."
+ },
+ {
+  "id": 1184862,
+  "ghiChu": "HỎI THẦY · B8, B11 · Đã xem ảnh sau chữ \"Lấy\": ghi $k=\\frac{1}{4\\pi\\varepsilon_0 r^2}=9.10^9$ — sai (thừa $r^2$), phải thay ảnh; ý c nhắc điểm N trước khi đề định nghĩa N (chỉ có ở ý d) — cần bổ sung bối cảnh."
+ },
+ {
+  "id": 1185054,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Tính E = F/|q| một bước — trùng ý, giữ #13200."
+ },
+ {
+  "id": 1186334,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · E không phụ thuộc độ lớn điện tích thử — trùng ý, giữ #13135."
+ },
+ {
+  "id": 1186342,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Tính E quả cầu nhỏ trong không khí từ q và r — trùng ý, giữ #13160; nhiễu $6.10^{5}$, $2.10^{4}$ V/m là số bịa."
+ },
+ {
+  "id": 1186926,
+  "ghiChu": "HỎI THẦY · B1, B3, B8 · Ý c (khoá Đúng) khẳng định lực điện giữ bụi PM2.5 gần mặt đất, nhưng $F=|q|E\\approx5{,}3.10^{-17}$ N nhỏ hơn trọng lượng hạt bụi (cỡ $10^{-13}$ N) hàng nghìn lần — lập luận nhân quả đáng ngờ; bối cảnh dài, có ngày và chỉ số AQI thừa. Đã xem hình: Hình 1 đường sức thẳng đứng hướng xuống, Hình 2 vẽ lực ngược (+ lên, − xuống)."
+ },
+ {
+  "id": 1187684,
+  "ghiChu": "HỎI THẦY · B4, B12 · Bốn phương án là cùng một ảnh (chứa cả Hình 1–4) nên không biết phương án nào ứng với hình nào; lời giải trống. Đã xem ảnh: Hình 3 (đường thẳng hướng ra xa) là đúng; cần đưa ảnh lên đề, phương án đổi thành \"Hình 1…4\" — thầy quyết."
+ },
+ {
+  "id": 1192633,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B10 · Tính E từ q, r trong chân không — trùng ý, giữ #1187692; dạng \"$a\\times10^3$, xác định a\" không theo mẫu Phần III."
+ },
+ {
+  "id": 1192886,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Chọn công thức E điện tích điểm — trùng ý, giữ #13134; nhiễu $9.10^{-9}$, $Q^2$ là biến dạng bịa."
+ },
+ {
+  "id": 1196106,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Xác định dấu hai điện tích từ cùng hình đường sức SGK — trùng ý, giữ #683648."
+ },
+ {
+  "id": 1196637,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3 · Chỉ ra hình vẽ sai của vectơ E — trùng ý, giữ #13318; đề còn dòng chữ rác \"I II III IV\" và 4 ảnh rời."
+ },
+ {
+  "id": 1348463,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B11 · Tính E từ Q, r (số liệu nằm trong ảnh công thức) — trùng ý, giữ #1187692."
+ },
+ {
+  "id": 1474897,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Chọn công thức E điện tích điểm (phương án là ảnh, thêm quy ước chiều dương rối) — trùng ý, giữ #13134."
+ },
+ {
+  "id": 1506000,
+  "ghiChu": "HỎI THẦY · B12 · Đã xem ảnh: chỉ có hai trục tọa độ trống, không có các đồ thị Hình 1–4 mà phương án nhắc tới; lời giải trống — thiếu hình, không giải được."
+ },
+ {
+  "id": 1506098,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Cùng số liệu $Q=5.10^{-9}$ C, 10 cm, đáp số 4500 — trùng ý, giữ #1187692."
+ },
+ {
+  "id": 1506220,
+  "ghiChu": "SỬA (máy chưa cho qua) · B4, B12 · Phương án \"Cả A và B…\" đọc lẫn với nhãn phương án; lời giải thiếu Sai vì. Đã xem hình: mũi tên đường sức đi vào cả A và B, khoá D (cùng âm) đúng. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 3,
+   "options": [
+    "Điện tích $A$ dương, điện tích $B$ âm.",
+    "Điện tích $A$ âm, điện tích $B$ dương.",
+    "Hai điện tích $A$ và $B$ đều dương.",
+    "Hai điện tích $A$ và $B$ đều âm."
+   ],
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218898345-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:154.9px;height:auto\" />Trên hình bên có vẽ một số đường sức của hệ thống hai điện tích điểm A và B. Chọn kết luận đúng.",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đường sức điện đi ra từ điện tích dương và đi vào điện tích âm.</p><p class=\"text-base leading-relaxed my-2\">Theo hình, mũi tên của mọi đường sức đều hướng vào cả hai điện tích $A$ và $B$, không có đường sức nào nối từ điện tích này sang điện tích kia, nên $A$ và $B$ cùng là điện tích âm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: phương án A và phương án B ứng với hai điện tích trái dấu, khi đó phải có đường sức đi từ điện tích dương sang điện tích âm; phương án C ngược chiều mũi tên.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Hai điện tích trái dấu thì có đường sức nối từ điện tích dương sang điện tích âm.",
+    "B": "Hai điện tích trái dấu thì có đường sức nối từ điện tích dương sang điện tích âm.",
+    "C": "Đảo chiều: đường sức đi vào điện tích nên đó là điện tích âm."
+   }
+  }
+ },
+ {
+  "id": 1506269,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B11 · Đ–S điện tích điểm trong không khí (đều/không đều, so sánh E, giá trị E) với số liệu nằm trong 6 ảnh công thức — trùng ý, giữ #1193587."
+ },
+ {
+  "id": 1506582,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Chọn công thức E điện tích điểm (phương án là ảnh) — trùng ý, giữ #13134."
+ },
+ {
+  "id": 1513115,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Độ lớn và hướng E của điện tích 1 m — trùng ý, giữ #13163 (cùng khung, chỉ đổi dấu và số)."
+ },
+ {
+  "id": 1540384,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Đại lượng không liên quan tới E — trùng ý, giữ #13135."
+ },
+ {
+  "id": 1540388,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Ký hiệu rA, rB viết chữ trơn; đề gộp điều kiện vào câu hỏi dài. Đã kiểm $r_B=2r_A$; thêm ghi chú nhiễu (quên khai căn, đảo tỉ lệ). · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 1,
+   "options": [
+    "$r_A=2r_B$.",
+    "$r_B=2r_A$.",
+    "$r_A=4r_B$.",
+    "$r_B=4r_A$."
+   ],
+   "question": "Cường độ điện trường của một điện tích điểm $Q$ tại $A$ bằng 36 V/m, tại $B$ bằng 9 V/m. Hai điểm $A$, $B$ nằm trên cùng một đường sức, cách $Q$ lần lượt các khoảng $r_A$ và $r_B$. Kết luận nào sau đây đúng?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trường điểm điện tích: $E = k\\dfrac{|Q|}{r^2}$, tức $E\\sim 1/r^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{E_A}{E_B} = \\dfrac{r_B^2}{r_A^2} = \\dfrac{36}{9} = 4$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{r_B}{r_A} = 2$ nên $r_B = 2r_A$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $r_A=2r_B$ đảo tỉ lệ (điểm có E lớn hơn thì gần Q hơn); $r_A=4r_B$ hay $r_B=4r_A$ là lấy tỉ số 4 mà quên khai căn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Đảo tỉ lệ: điểm có cường độ điện trường lớn hơn thì gần điện tích hơn.",
+    "C": "Lấy tỉ số $E_A/E_B=4$ làm tỉ số khoảng cách mà quên khai căn, lại đảo chiều.",
+    "D": "Lấy tỉ số $E_A/E_B=4$ làm tỉ số khoảng cách mà quên khai căn."
+   }
+  }
+ },
+ {
+  "id": 1540408,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3 · Tính E quả cầu nhỏ trong không khí — trùng ý, giữ #13160; chi tiết \"con muỗi\" thừa, nhiễu $534.10^{5}$ V/m là số bịa."
+ },
+ {
+  "id": 1540429,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B4 · Đ–S điện tích điểm trong chân không (đều/không đều, chiều, giá trị E tại B) — trùng ý, giữ #1193587; đề còn tiền tố \"[TF]\"."
+ },
+ {
+  "id": 1540432,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Cùng số liệu $q=5.10^{-9}$ C, 10 cm, đáp số 4500 — trùng ý, giữ #1187692; đề còn chuỗi rác \"[[4500]]\" lộ đáp số."
+ },
+ {
+  "id": 1540507,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Cùng bài $\\varepsilon=2{,}5$, 0,4 m, $9.10^{5}$ V/m như #13165 — trùng ý, giữ #1182044."
+ },
+ {
+  "id": 1542851,
+  "ghiChu": "SỬA (máy chưa cho qua) · B6, B12 · Đáp án A dài hơn hẳn ba nhiễu; câu hỏi \"là gì?\" đổi sang câu bỏ lửng; lời giải chỉ là \"Bài nêu\". Nhiễu giữ nội dung, chỉ thêm chữ cho cân. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 0,
+   "options": [
+    "dạng vật chất tồn tại xung quanh điện tích và truyền tương tác giữa các điện tích.",
+    "một đường tưởng tượng nối các điện tích với nhau trong không gian.",
+    "lực tương tác giữa hai điện tích điểm đứng yên trong chân không.",
+    "dòng các hạt mang điện chuyển động có hướng trong vật dẫn."
+   ],
+   "question": "Điện trường là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trường là dạng vật chất tồn tại xung quanh điện tích, gắn với điện tích và truyền tương tác điện giữa các điện tích.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B là một đường tưởng tượng (gần với khái niệm đường sức điện), không phải điện trường; C là lực tương tác giữa các điện tích, chỉ là biểu hiện của điện trường; D là định nghĩa dòng điện.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "B": "Nhầm điện trường với đường sức điện, vốn chỉ là đường tưởng tượng để mô tả điện trường.",
+    "C": "Nhầm điện trường với lực điện; lực điện là tác dụng của điện trường lên điện tích.",
+    "D": "Nhầm điện trường với dòng điện là dòng các hạt mang điện chuyển động có hướng."
+   }
+  }
+ },
+ {
+  "id": 1542852,
+  "ghiChu": "VIẾT LẠI · B3, B7, B12 · Nhiễu \"làm nóng vật\", \"điện tích mất điện\", \"vật trung hoà bị phân rã\" là bịa → thay bằng nhầm với từ trường, bỏ điều kiện mang điện, quên điện tích âm.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 1,
+   "options": [
+    "tác dụng lực từ lên nam châm đặt trong nó.",
+    "tác dụng lực điện lên điện tích đặt trong nó.",
+    "tác dụng lực lên mọi vật đặt trong nó.",
+    "tác dụng lực điện chỉ lên điện tích dương đặt trong nó."
+   ],
+   "question": "Tính chất cơ bản của điện trường là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tính chất cơ bản của điện trường là tác dụng lực điện lên điện tích (dương hoặc âm) đặt trong nó.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: tác dụng lực lên nam châm là tính chất của từ trường; vật không mang điện không chịu lực điện; điện tích âm cũng chịu lực điện, ngược chiều với $\\vec{E}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Nhầm điện trường với từ trường: tác dụng lực lên nam châm là tính chất của từ trường.",
+    "C": "Bỏ điều kiện mang điện: vật trung hoà về điện không chịu lực điện.",
+    "D": "Quên điện tích âm cũng chịu lực điện, chỉ là ngược chiều $\\vec{E}$."
+   }
+  }
+ },
+ {
+  "id": 1542853,
+  "ghiChu": "HỎI THẦY · B12 · [kiem-code] lời giải mới thêm khẳng định lỏng: điện trường của điện tích chuyển động/dòng không đổi không phải điện trường tĩnh | Lời giải chỉ nhắc lại định nghĩa, không có Sai vì và dòng chốt."
+ },
+ {
+  "id": 1542857,
+  "ghiChu": "VIẾT LẠI · B8, B12 · Thiếu bối cảnh; ý b (mau → E lớn) và ý d (thưa → E nhỏ) là một ý lặp, 3 Đ + 1 S → thay ý d bằng chiều đường sức điện tích dương (Sai), thêm câu dẫn, viết lời giải từng ý.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "question": "Đường sức điện được dùng để mô tả điện trường của các điện tích đứng yên. Xét các phát biểu sau về đường sức điện.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Các đường sức điện không cắt nhau.",
+     "answer": true
+    },
+    {
+     "text": "Nơi các đường sức điện mau (dày) thì cường độ điện trường lớn.",
+     "answer": true
+    },
+    {
+     "text": "Đường sức điện của điện trường tĩnh là những đường khép kín.",
+     "answer": false
+    },
+    {
+     "text": "Đường sức điện của một điện tích điểm dương có chiều hướng vào điện tích đó.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Tại mỗi điểm $\\vec{E}$ chỉ có một hướng nên qua mỗi điểm chỉ vẽ được một đường sức, các đường sức không cắt nhau.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Độ mau thưa của đường sức biểu thị độ lớn cường độ điện trường: nơi đường sức mau thì $E$ lớn.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Đường sức điện tĩnh không khép kín: đi ra từ điện tích dương và kết thúc ở điện tích âm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Đường sức của điện tích điểm dương hướng ra xa điện tích chứ không hướng vào.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "2": "Đường sức điện tĩnh bắt đầu ở điện tích dương và kết thúc ở điện tích âm, không khép kín.",
+    "3": "Đảo chiều: đường sức của điện tích dương hướng ra xa điện tích."
+   }
+  }
+ },
+ {
+  "id": 1542858,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B8 · Phương, chiều, điểm đặt của vectơ E điện tích điểm — trùng ý, giữ #1551120 (có bối cảnh, 2 Đ + 2 S); câu này thiếu bối cảnh, 3 Đ + 1 S."
+ },
+ {
+  "id": 1542861,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Chọn công thức E trong điện môi — trùng ý, giữ #1551106 (cùng bộ nhiễu, đã có ghi chú nhiễu)."
+ },
+ {
+  "id": 1542866,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B8 · Đ–S về sự phụ thuộc của E vào r, |Q|, ε, điện tích thử — trùng ý, giữ #1551122; câu này thiếu bối cảnh, 3 Đ + 1 S."
+ },
+ {
+  "id": 1542869,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B11 · Tính $F=|q|E$ một bước — trùng ý, giữ #1178250; số liệu điện tích thử 2 C, E = 3 N/C phi thực tế."
+ },
+ {
+  "id": 1542870,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · E tỉ lệ nghịch $r^2$ khi r tăng n lần — trùng ý, giữ #1551107."
+ },
+ {
+  "id": 1552744,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Cùng bối cảnh và bốn ý như #1551120, chỉ đảo thứ tự — trùng ý, giữ #1551120."
+ },
+ {
+  "id": 1552746,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Cùng công thức và bốn ý như #1551122, chỉ đảo thứ tự — trùng ý, giữ #1551122."
+ }
+]

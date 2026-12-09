@@ -30,9 +30,10 @@ ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 ${h3(4, 'II.1 · Phóng xạ là gì', '1·4')}
 <div class="card" style="padding:1.2mm 3mm">
-<div>Hạt nhân không ${f(10)} tự ${f(10)}, phát ra ${f(10)} (tia) và biến thành hạt nhân ${f(10)}.</div>
+<div class="kw">Tự ${f(10)} · ${f(12)} · Miễn nhiễm</div>
+<div>Hạt nhân không ${f(10)} tự ${f(10)}, phát ra ${f(10)} (tia), biến thành hạt nhân ${f(10)}.</div>
 <div>Hạt nhân mẹ ${m('{}^{A}_{Z}\\mathrm{X}')} → ${f(14)} + hạt nhân con ${m('{}^{A\'}_{Z\'}\\mathrm{Y}')}</div>
-<div>Tự ${f(10)} (không cần kích thích) · ${f(12)} (không đoán được hạt nào) · không phụ thuộc ${f(24)}.</div>
+<div>Không cần kích thích · không đoán được hạt nào · miễn nhiễm: không phụ thuộc ${f(24)}.</div>
 <div>Đồng vị phóng xạ: tự nhiên ${f(16)}; nhân tạo ${f(16)}.</div></div>
 ${h3(5, 'Thí nghiệm: đếm xung của một nguồn', '1·5')}
 <div class="card" style="padding:1.2mm 3mm">
@@ -44,6 +45,7 @@ const p2 = `<section class="page">
 ${head('BỐN LOẠI TIA · CHU KÌ BÁN RÃ · ĐỘ PHÓNG XẠ')}
 ${h3(1, 'II.2 · Bản chất bốn loại tia', '2·1')}
 <div class="card fig-side" style="${fs(56)};padding:1.2mm 3mm"><div>
+<div class="kw">Nặng · Nhẹ · Sóng ${f(14)}</div>
 <div>${m('\\alpha')}: hạt nhân ${f(12)}; ion hoá ${f(10)}; xuyên ${f(10)}; lệch về bản ${f(8)}.</div>
 <div>${m('\\beta^-')}: ${f(14)} ${m('{}^{0}_{-1}e')}; lệch về bản ${f(8)}.</div>
 <div>${m('\\beta^+')}: ${f(14)} ${m('{}^{0}_{1}e')}; lệch về bản ${f(8)}.</div>
@@ -57,26 +59,24 @@ ${h3(2, 'Phương trình và dịch chuyển ô', '2·2')}
 <div>${m('\\gamma')}: hạt nhân con còn ở trạng thái ${f(14)}, ${m('Z,A')} ${f(10)}.</div></div>
 ${hinh.dichChuyenO('Hạt nhân con ở ô nào so với hạt nhân mẹ (ô Z)?')}</div>
 ${h3(3, 'II.3 · Định luật phóng xạ', '2·3')}
-<div class="card fig-side" style="${fs(52)};padding:1.2mm 3mm"><div>
+<div class="card" style="padding:1.2mm 3mm"><div class="fig-side" style="${fs(52)}"><div>
+<div class="kw">Một T · Còn ${f(12)}</div>
 <div>${m('T')}: thời gian còn ${f(12)} số hạt.</div>
-<div>${m('N_t=N_0\\cdot')} ${f(14)}</div>
-<div>${m('m_t=')} ${f(16)}</div>
-<div>${m('H_t=')} ${f(16)}</div>
-<div>${m('\\Delta N=')} ${f(24)}</div>
-<div>${m('\\lambda=')} ${f(10)} / ${m('T')} ≈ ${f(10)} / ${m('T')}</div>
-<div>${m('N_0=\\dfrac{m_0}{A}\\cdot')} ${f(10)}</div>
-<div>Sau ${m('T,\\,2T,\\,3T')}: còn ${f(8)}, ${f(8)}, ${f(8)}; đã rã ${f(8)}, ${f(8)}, ${f(8)}.</div></div>
+<div class="fx" style="margin:1.6mm 0 .4mm">${m('N_t=N_0\\cdot')} ${f(14)}<br>${m('m_t=')} ${f(14)}&emsp;${m('H_t=')} ${f(14)}<br>${m('\\Delta N=')} ${f(24)}</div></div>
 ${hinh.phanRaMu('Số hạt nhân N còn lại theo thời gian. Điền tỉ lệ còn lại ở các mốc.')}</div>
+<div class="fx" style="margin:2mm 0 .8mm">${m('\\lambda=')} ${f(10)} / ${m('T')} ≈ ${f(10)} / ${m('T')}&emsp;&emsp;${m('N_0=\\dfrac{m_0}{A}\\cdot')} ${f(10)}</div>
+<div>Sau ${m('T,\\,2T,\\,3T')}: còn ${f(8)}, ${f(8)}, ${f(8)}; đã rã ${f(8)}, ${f(8)}, ${f(8)}.</div></div>
 ${h3(4, 'II.4 · Độ phóng xạ', '2·4')}
 <div class="card" style="padding:1.2mm 3mm">
-<div>${m('H=')} ${f(10)} · ${f(8)} &nbsp;·&nbsp; số phân rã trong ${f(10)} &nbsp;·&nbsp; ${m('1\\ \\mathrm{Bq}=')} ${f(16)} &nbsp;·&nbsp; ${m('1\\ \\mathrm{Ci}=')} ${nw(`${f(14)}&nbsp;Bq`)}</div>
+<div class="kw">Số phân rã mỗi ${f(10)}</div>
+<div><span class="fx" style="display:inline-block;margin:1.4mm 0 .4mm;padding-right:7mm">${m('H=')} ${f(10)} · ${f(8)}</span> &nbsp;·&nbsp; trong ${f(8)} &nbsp;·&nbsp; ${m('1\\ \\mathrm{Bq}=')} ${f(14)} &nbsp;·&nbsp; ${m('1\\ \\mathrm{Ci}=')} ${nw(`${f(12)}&nbsp;Bq`)}</div>
 <div>Đổi Bq ra Ci thì con số phải ${f(10)} đi (Ci rất ${f(10)}). Đo mức mạnh hay yếu, <b>không</b> đo mức ${f(14)}.</div></div>
 ${foot(2)}</section>`;
 
 const p3 = `<section class="page">
 ${head('BẪY · TRẢ BÀI · KẾT QUẢ TỰ KIỂM TRA')}
 ${h3(1, 'III · Ba cái bẫy hay sập', '3·1')}
-<div class="card" style="padding:1mm 3mm">
+<div class="bay" style="margin-top:2.6mm"><div class="nhan">Bẫy 1–3 · đánh dấu bẫy em từng sập</div>
 <div class="trap">${ck}<span><b>“Sau một chu kì là phân rã hết.”</b> “Bán rã” = một nửa; mẫu không bao giờ hết đúng.</span></div>
 <div class="trap">${ck}<span><b>“Độ phóng xạ ${m('H')} và chu kì ${m('T')} là một.”</b> ${m('H')} phụ thuộc lượng chất; ${m('T')} thì không.</span></div>
 <div class="trap">${ck}<span><b>“Nhầm chiều dịch ô.”</b> ${m('\\alpha')}: ${m('A-4,\\ Z-2')}; ${m('\\beta^-')}: ${m('A')} giữ, ${m('Z+1')}.</span></div></div>

@@ -8,93 +8,25 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-<style>
-/* Bản chiếu cho TIVI 50 inch: một cột, mỗi màn một ý, cỡ chữ tính theo chiều cao màn (vh)
-   nên lên 1080p hay 4K chữ vẫn chiếm cùng tỉ lệ. Chữ thường = 5,2% chiều cao màn (~3,2 cm trên tivi 50"). */
-/* Màu = token nền sáng của web (app/globals.css, docs/MAU-NEN-SANG.md): ink/muted/primary/ok/warn/danger.
-   Lệch có chủ ý: nền trắng (web #f5f7fa) và đường kẻ đậm hơn (web rgba .10) để rõ trên tivi xa 6–8 m. */
-:root{
-  --bg:#ffffff; --ink:#0f172a; --muted:#475569; --line:rgba(15,23,42,.2);
-  --accent:#1d4ed8; --ok:#047857; --ok-bg:#ecfdf5; --no:#b91c1c; --warn-bg:#fffbeb; --warn:#b45309;
-}
-*{box-sizing:border-box}
-html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro","Segoe UI",system-ui,-apple-system,sans-serif;
-  font-size:min(5.2vh,2.95vw);line-height:1.32}
-.man{height:100vh;scroll-snap-align:start;padding:2.5vh 4vw 2vh;display:flex;flex-direction:column;gap:1.6vh;border-bottom:4px solid var(--line);overflow:hidden}
-.top{display:flex;align-items:center;gap:.8em;font-size:.62em;color:var(--muted);font-weight:700}
-.top .so{color:var(--accent);text-transform:uppercase;letter-spacing:.03em}
-.top .tap{margin-left:auto}
-.tap{display:inline-block;font-weight:800;color:var(--warn);background:var(--warn-bg);border:3px solid #e8b04a;border-radius:999px;padding:.05em .7em;white-space:nowrap;font-size:1.15em}
-h1,h2{margin:0;line-height:1.15}
-h1{font-size:2.4em} h2{font-size:1.3em}
-p{margin:0}
-ul{margin:0;padding-left:1.1em} li{margin:.12em 0}
-.giua{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.6vh}
-.hoi{font-weight:800}
-ol.opt{list-style:none;margin:0;padding:0;display:grid;gap:.7vh}
-ol.opt li{border:4px solid var(--line);border-radius:14px;padding:.12em .55em}
-ol.opt li b{display:inline-block;min-width:1.5em}
-ol.opt.hang{grid-template-columns:repeat(4,1fr);text-align:center}
-ol.opt.hang li b{min-width:0;margin-right:.3em}
-.lo .dung{border-color:var(--ok);background:var(--ok-bg)}
-button.mo,a.mo,button.vn{align-self:flex-start;display:inline-block;text-decoration:none;font:inherit;font-size:.68em;font-weight:800;color:#fff;background:var(--accent);
-  border:0;border-radius:999px;padding:.35em 1.1em;cursor:pointer;min-height:44px}
-button.mo[aria-expanded="true"]{background:#94a3b8}
-button.vn.phu{background:#64748b}
-.nut{display:flex;gap:.6em;flex-wrap:wrap}
-.an[hidden]{display:none}
-.an{border-left:10px solid var(--ok);background:var(--ok-bg);border-radius:0 14px 14px 0;padding:.25em .7em}
-.an.nhap{border-color:var(--warn);background:var(--warn-bg)}
-.nho{font-size:.7em;color:var(--muted)}
-.fig{display:flex;justify-content:center;min-height:0}
-.fig svg{height:100%;width:auto;max-width:100%;color:var(--ink)}
-.f1{height:58vh} .hai>.fig.rong{width:54%} .f4 svg,.f6 svg{overflow:visible}
-/* màu hình web vẽ cho nền tối: đổi sang sắc đậm để đủ tương phản trên nền trắng tivi */
-.fig svg [fill="#38bdf8"]{fill:#0369a1} .fig svg [stroke="#38bdf8"]{stroke:#0369a1} .fig svg [fill="#f87171"]{fill:#dc2626} .fig svg [stroke="#f87171"]{stroke:#dc2626}
-.fig svg [fill="#34d399"]{fill:#047857} .fig svg [stroke="#34d399"]{stroke:#047857} .fig svg [fill="#fb923c"]{fill:#c2410c} .fig svg [stroke="#fb923c"]{stroke:#c2410c}
-/* nhãn trong hình vẽ cho điện thoại: phóng lên để chữ trong hình ≈ 0,75 cỡ chữ thường */
-.f4 svg text,.f6 svg text{font-size:20px} .f4 svg text[x="260"][y="45"]{display:none} .f7 svg text{font-size:20px} .hai>.fig.f8{width:36%}
-/* chữ gạch chân xanh = đúng chữ của ô trống trong Tập (mục 19 góp ý) */
-.o{color:var(--accent);text-decoration:underline;text-decoration-thickness:.1em;text-underline-offset:.14em}
-.hai{flex:1;min-height:0;display:flex;gap:3vw;align-items:center}
-.hai>.fig{flex:none;width:44%;height:100%;align-items:center}
-.hai>.ben{gap:1.6vh}
-ol.opt.hai-cot{grid-template-columns:1fr 1fr}
-.gian{flex:1;min-height:0} .gian svg{height:100%}
-.fx{font-size:1.45em;text-align:center;border:4px solid var(--accent);border-radius:16px;padding:.15em .4em}
-table{border-collapse:collapse;width:100%}
-th,td{border:3px solid var(--line);padding:.12em .4em;text-align:left;vertical-align:middle}
-th{background:#eef2f7;font-size:.8em}
-td.trong{min-width:4.5em;font-weight:800;color:var(--accent);text-align:center;outline:none}
-td.trong:focus{background:#eef4ff}
-td.ns{color:var(--ok);font-weight:800;text-align:center}
-/* màn clip: video dọc 9:16 bên trái cao hết màn, cột phải chữ to (câu hỏi ở điểm dừng) — N8, V2, V12 */
-.vg{flex:1;min-height:0;display:flex;gap:3vw}
-.vg video{height:100%;aspect-ratio:9/16;flex:none;background:#000;border-radius:12px;cursor:pointer}
-.ben{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center}
-.buoc{display:none;flex-direction:column;gap:2vh} .buoc.hien{display:flex}
-.nhin{font-weight:800;border-left:10px solid var(--accent);padding-left:.5em}
-.so-lon{font-size:1.45em;font-weight:800;color:var(--accent)}
-.bang td,.bang th{text-align:center}
-.vnut{display:flex;align-items:center;gap:.6em}
-.moc{display:flex;gap:.35em;margin-left:.4em} .moc i{width:.5em;height:.5em;border-radius:50%;border:3px solid var(--accent)} .moc i.qua{background:var(--accent)}
-.qr svg{display:block;height:62vh;width:auto;margin:0 auto}
-.made{font-size:1.5em;text-align:center}
-.made b{color:var(--accent)}
-.dk{position:fixed;right:12px;bottom:10px;font-size:14px;color:var(--muted);background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:8px;padding:4px 8px}
-@media (max-width:760px){
-  html{scroll-snap-type:none}
-  body{font-size:18px}
-  .man{height:auto;min-height:0;padding:18px 16px 22px;overflow:visible}
-  .f1,.f2,.f3,.f4,.f5,.f6,.f7,.f8,.gian{height:auto;flex:none} .hai{flex-direction:column} .hai>.fig{width:100%;height:auto} .fig svg{width:100%;height:auto}
-  .vg{flex-direction:column} .vg video{height:70vh;align-self:center}
-  ol.opt.hang{grid-template-columns:1fr 1fr}
-  .qr svg{height:auto;width:100%;max-width:320px}
-  .top{flex-wrap:wrap}
-  .dk{display:none}
-}
-@media print{html{scroll-snap-type:none}.man{height:auto;page-break-after:always}button.mo,a.mo,.dk,video,.vnut{display:none}.buoc{display:flex}.an[hidden]{display:block}}
+<style><!--CSS-->
+/* riêng bài (chuyen-khung.py tách từ CSS cũ) */
+.f1{height:58vh}
+.hai>.fig.rong{width:54%}
+.f4 svg,.f6 svg{overflow:visible}
+.fig svg [fill="#38bdf8"]{fill:#0369a1}
+.fig svg [stroke="#38bdf8"]{stroke:#0369a1}
+.fig svg [fill="#f87171"]{fill:#dc2626}
+.fig svg [stroke="#f87171"]{stroke:#dc2626}
+.fig svg [fill="#34d399"]{fill:#047857}
+.fig svg [stroke="#34d399"]{stroke:#047857}
+.fig svg [fill="#fb923c"]{fill:#c2410c}
+.fig svg [stroke="#fb923c"]{stroke:#c2410c}
+.f4 svg text,.f6 svg text{font-size:20px}
+.f4 svg text[x="260"][y="45"]{display:none}
+.f7 svg text{font-size:20px}
+.hai>.fig.f8{width:36%}
+.hai>.fig.f3{width:62%} .f3 svg text{font-size:16px}
+@media (max-width:760px){.f1,.f2,.f3,.f4,.f5,.f6,.f7,.f8,.gian{height:auto;flex:none}}
 </style>
 
 
@@ -111,13 +43,11 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
   <div class="top"><span class="so">Vật lí 11 · Bài 23</span><span>6 điểm dừng · 15 phút cuối làm đề</span><span class="tap">Tập bài 23 · tr.13</span></div>
   <div class="giua">
     <h1>Điện trở. Định luật Ohm</h1>
-    <p class="hoi">Hôm nay trả lời được:</p>
     <ul>
-      <li>Định nghĩa <b>điện trở</b> $R=\dfrac{U}{I}$, đơn vị ôm; đổi đúng kΩ, mA.</li>
-      <li>Phát biểu <b>định luật Ohm</b>; đọc <b>đường đặc trưng vôn – ampe</b>.</li>
-      <li>Vì sao kim loại có điện trở; $R$ của kim loại, NTC, PTC phụ thuộc <b>nhiệt độ</b> ra sao.</li>
+      <li>Vì sao bóng đèn hay đứt đúng lúc bật?</li>
+      <li><b>Điện trở</b> $R=\dfrac{U}{I}$ · <b>định luật Ohm</b>.</li>
+      <li>$R$ của kim loại, NTC, PTC theo <b>nhiệt độ</b>.</li>
     </ul>
-    <p>Đoán trước, giơ tay A/B/C/D, rồi mới mở đáp án.</p>
   </div>
   <p class="nho">Mô phỏng: PhET Interactive Simulations, ĐH Colorado Boulder (CC BY 4.0) · Phím → ← sang màn · Enter mở ô kế tiếp</p>
 </section>
@@ -149,10 +79,11 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
   <div class="hai">
     <div class="fig f2"><!--TAP:dayAB--></div>
     <div class="ben">
-      <p>Cùng $12$ V: dây A cho $2$ A, dây B chỉ $0{,}5$ A. Dây <b class="o">B</b> cản dòng mạnh hơn.</p>
+      <p class="kw">🔑 R bằng U chia I · đơn vị <span class="o">ôm</span> (<span class="o">Ω</span>)</p>
+      <p class="nho">Cùng $12$ V: dây A cho $2$ A, dây B chỉ $0{,}5$ A.</p>
+      <p>Dây <b class="o">B</b> cản dòng mạnh hơn.</p>
       <p>Điện trở đo mức <b class="o">cản trở dòng điện</b> của vật dẫn.</p>
-      <div class="fx">$R=\dfrac{U}{I}$</div>
-      <p>Đơn vị: <b class="o">ôm</b> (kí hiệu <b class="o">Ω</b>)</p>
+      <div class="fx"><p class="ten">Điện trở</p>$R=\dfrac{U}{I}$</div>
     </div>
   </div>
 </section>
@@ -190,7 +121,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m3a">
   <div class="top"><span class="so">3/6 · Mạch đo</span><span>phút 7–15</span><span class="tap">tr.14 · ô 14·1 · Làm</span></div>
   <div class="hai">
-    <div class="fig f3"><!--TAP:machDo--></div>
+    <div class="fig f3"><!--HINH1--></div>
     <div class="ben">
       <p>Ampe kế mắc <b class="o">nối tiếp</b>, vôn kế mắc <b class="o">song song</b> với R.</p>
       <p class="nho">Điện trở 10 Ω (loại ít nóng). Tăng $U$ từ 1,0 V tới 5,0 V, ghi $I$. Sai số: ampe kế $\pm0{,}01$ A, vôn kế $\pm0{,}1$ V.</p>
@@ -218,12 +149,10 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m3c">
   <div class="top"><span class="so">3/6 · Đường đặc trưng vôn – ampe</span><span>phút 7–15</span><span class="tap">tr.14 · ô 14·1 · hình lưới</span></div>
   <div class="hai">
-    <div class="fig f4 rong"><!--FIG2--></div>
+    <div class="fig f4 rong"><!--HINH2--></div>
     <div class="ben">
-      <p>Đồ thị cường độ dòng điện <b class="o">$I$</b> theo hiệu điện thế <b class="o">$U$</b> của một linh kiện.</p>
-      <p>Điện trở: đường <b class="o">thẳng qua gốc</b>.</p>
+      <p class="kw">🔑 Đồ thị I theo U · <span class="o">thẳng qua gốc</span> · dốc hơn là R <span class="o">nhỏ hơn</span></p>
       <p>Độ dốc $\dfrac{I}{U}=$ <b class="o">$\dfrac{1}{R}$</b></p>
-      <p>Dốc hơn thì $R$ <b class="o">nhỏ hơn</b>.</p>
       <p class="nho">Đường liền 10 Ω dốc gấp đôi đường đứt 20 Ω.</p>
     </div>
   </div>
@@ -250,10 +179,10 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m3e">
   <div class="top"><span class="so">3/6 · Định luật Ohm</span><span>phút 7–15</span><span class="tap">tr.14 · ô 14·2</span></div>
   <div class="giua">
-    <p>Cường độ dòng điện qua vật dẫn tỉ lệ <b class="o">thuận</b> với <b class="o">hiệu điện thế hai đầu vật dẫn</b>, tỉ lệ <b class="o">nghịch</b> với <b class="o">điện trở</b> của nó.</p>
-    <div class="fx">$I=\dfrac{U}{R}$</div>
+    <p class="kw">🔑 I tỉ lệ <span class="o">thuận</span> U · tỉ lệ <span class="o">nghịch</span> R</p>
+    <div class="fx"><p class="ten">Định luật Ohm</p>$I=\dfrac{U}{R}$</div>
     <p>"$I$ tỉ lệ thuận $U$" chỉ đúng khi $R$ <b class="o">không đổi</b>.</p>
-    <p class="hoi">Ví dụ: LED cần $20$ mA; điện trở nối tiếp với LED chịu $3$ V. $R=$ ?</p>
+    <p class="nho">Ví dụ: LED cần $20$ mA; điện trở nối tiếp với LED chịu $3$ V. $R=$ ?</p>
     <button class="mo" data-mo="v3">Mở: lời giải</button>
     <div class="an" id="v3" hidden><p>$20$ mA $=0{,}02$ A; $R=\dfrac{3}{0{,}02}=150\ \Omega$</p></div>
   </div>
@@ -266,7 +195,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     <div class="fig f5"><!--TAP:mangIon--></div>
     <div class="ben">
       <p>Ion <b class="o">dương</b> xếp đều ở <b class="o">nút mạng</b>; electron <b class="o">tự do</b> trôi giữa chúng.</p>
-      <p>Ion rung quanh nút mạng (dao động <b class="o">nhiệt</b>), nóng thì rung mạnh; electron <b class="o">va chạm</b> vào ion, bị cản: đó là điện trở.</p>
+      <p>Ion dao động <b class="o">nhiệt</b>; electron <b class="o">va chạm</b> vào ion, bị cản: đó là điện trở.</p>
       <button class="mo" data-mo="r4">Mở: nóng hơn thì…</button>
       <div class="an" id="r4" hidden><p>rung <b class="o">mạnh hơn</b> → va chạm <b class="o">nhiều hơn</b> → trôi <b class="o">chậm hơn</b> → $I$ <b class="o">nhỏ hơn</b> → $R$ <b class="o">tăng</b></p></div>
     </div>
@@ -306,10 +235,10 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m4d">
   <div class="top"><span class="so">4/6 · Điện trở theo nhiệt độ</span><span>phút 15–22</span><span class="tap">tr.15 · ô 15·3</span></div>
   <div class="giua">
-    <div class="fx">$R=R_0\,[1+\alpha\,(t-t_0)]$</div>
-    <p>$R_0$: điện trở ở $t_0$ (thường 20 °C)</p>
-    <p>$\alpha$: hệ số <b class="o">nhiệt điện trở</b> (đơn vị <b class="o">K⁻¹</b>); kim loại có $\alpha$ <b class="o">$\gt$</b> $0$</p>
-    <p>$t-t_0$ (độ tăng nhiệt độ) tính bằng °C hay K đều ra <b class="o">cùng một số</b>.</p>
+    <div class="fx"><p class="ten">Điện trở kim loại theo nhiệt độ</p>$R=R_0\,[1+\alpha\,(t-t_0)]$
+      <ul class="dn"><li><span class="ky">$R_0$</span><span>điện trở ở $t_0$ (thường 20 °C)</span></li></ul></div>
+    <p>$\alpha$: hệ số <b class="o">nhiệt điện trở</b> (<b class="o">K⁻¹</b>); kim loại $\alpha$ <b class="o">$\gt$</b> $0$</p>
+    <p class="nho">$t-t_0$ (độ tăng nhiệt độ) tính bằng °C hay K đều ra <b class="o">cùng một số</b>.</p>
     <p>$\rho$: điện trở suất; $\rho=$ <b class="o">$\rho_0\,[1+\alpha\,(t-t_0)]$</b></p>
   </div>
 </section>
@@ -350,17 +279,18 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
   <div class="hai">
     <div class="fig f7"><!--TAP:ntcCoc--></div>
     <div class="ben">
-      <p>Điện trở nhiệt: $R$ đổi rất mạnh theo nhiệt độ, dùng làm <b class="o">cảm biến nhiệt</b>.</p>
-      <p>NTC (hệ số <b class="o">âm</b>): nóng thì $R$ <b class="o">giảm mạnh</b>.</p>
-      <p>PTC (hệ số <b class="o">dương</b>): nóng thì $R$ <b class="o">tăng vọt</b>, làm cầu chì tự phục hồi.</p>
+      <p class="kw">🔑 NTC: nóng thì R <span class="o">giảm</span> · PTC: nóng thì R <span class="o">tăng</span></p>
+      <p>Điện trở nhiệt dùng làm <b class="o">cảm biến nhiệt</b>.</p>
+      <p>NTC: hệ số <b class="o">âm</b> · PTC: hệ số <b class="o">dương</b>.</p>
+      <p class="nho">PTC làm cầu chì tự phục hồi.</p>
     </div>
   </div>
 </section>
 
 <section class="man" id="m5c">
   <div class="top"><span class="so">5/6 · Bẫy 1</span><span>phút 22–27</span><span class="tap">tr.16 · ô 16·2 · Bẫy 1</span></div>
-  <div class="giua">
-    <p class="hoi">Điện trở 10 Ω (nhiệt độ ổn định): tăng $U$ từ 2,0 V lên 4,0 V thì</p>
+  <div class="giua" style="gap:.8vh">
+    <div class="bay" style="margin-top:0"><p class="nhan">Bẫy 1: "$U$ tăng thì $R$ tăng"</p><p class="hoi">Điện trở 10 Ω (nhiệt độ ổn định): tăng $U$ từ 2,0 V lên 4,0 V thì</p></div>
     <ol class="opt lo hai-cot">
       <li><b>A.</b> $R$ tăng lên 20 Ω, $I$ giữ nguyên</li>
       <li><b>B.</b> $R$ tăng lên 20 Ω, $I$ tăng gấp đôi</li>
@@ -376,9 +306,9 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
   <div class="top"><span class="so">5/6 · Bẫy 3</span><span>phút 22–27</span><span class="tap">tr.16 · ô 16·2 · Bẫy 3</span></div>
   <div class="hai">
     <div class="fig f8"><!--TAP:haiDuong--></div>
-    <div class="ben">
-      <p class="hoi">Liền đỏ (1) qua (4,0 V; 0,40 A); đứt xanh (2) qua (4,0 V; 0,20 A):</p>
-      <ol class="opt lo">
+    <div class="ben" style="gap:1vh">
+      <div class="bay" style="margin-top:0"><p class="nhan">Bẫy 3: "Đường dốc hơn là điện trở lớn hơn"</p><p class="hoi">Liền đỏ (1) qua (4,0 V; 0,40 A); đứt xanh (2) qua (4,0 V; 0,20 A):</p></div>
+      <ol class="opt lo hai-cot">
         <li><b>A.</b> $R_1=20$, $R_2=10\ \Omega$</li>
         <li><b>B.</b> $R_1=0{,}1$, $R_2=0{,}05\ \Omega$</li>
         <li><b>C.</b> Chưa đủ dữ liệu</li>
@@ -423,7 +353,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
   <p class="nho" style="text-align:center">thachlab → Quét mã, hoặc gõ số đề 1218 · làm một mình, nộp xong mới cất máy</p>
 </section>
 
-<section class="man" id="m6c">
+<section class="man ve-nha" id="m6c">
   <div class="top"><span class="so">Về nhà theo Tập bài 23</span><span class="tap">chụp lại màn này</span></div>
   <ul>
     <li><b>tr.13</b> ô 13·3 dòng "điều em hiểu sai" (nếu chưa viết xong)</li>
@@ -436,88 +366,6 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 
 <div class="dk" aria-hidden="true">← → sang màn · Enter mở ô</div>
 
-<script>
-(function(){
-  function toggle(btn){
-    var id=btn.getAttribute('data-mo'), box=document.getElementById(id), open=btn.getAttribute('aria-expanded')==='true';
-    if(box){ box.hidden=open; }
-    document.querySelectorAll('.an-o[data-o="'+id+'"]').forEach(function(s){ s.style.visibility=open?'hidden':'visible'; });
-    btn.setAttribute('aria-expanded', open?'false':'true');
-    btn.textContent = open ? btn.dataset.label : btn.dataset.label.replace(/^Mở:?\s*/, 'Ẩn ');
-    // mở đáp án của câu biểu quyết thì tô phương án đúng trong cùng màn
-    var sec=btn.closest('.man');
-    if(sec && /^(a|r|m5c)/.test(id)){ sec.querySelectorAll('ol.opt li[data-dung]').forEach(function(li){ li.classList.toggle('dung', !open); }); }
-  }
-  document.querySelectorAll('[data-chep]').forEach(function(d){ var s=document.querySelector('#'+d.dataset.chep+' .fig svg'); if(s) d.appendChild(s.cloneNode(true)); });
-  document.querySelectorAll('button.mo').forEach(function(b){
-    b.dataset.label=b.textContent; b.setAttribute('aria-expanded','false');
-    var id=b.getAttribute('data-mo'); if(document.getElementById(id)) b.setAttribute('aria-controls',id);
-    b.addEventListener('click',function(){toggle(b)});
-  });
-  document.querySelectorAll('.an-o').forEach(function(s){ s.style.visibility='hidden'; });
-  var mans=[].slice.call(document.querySelectorAll('.man'));
-  function cur(){ var y=window.scrollY+window.innerHeight*0.35, k=0; mans.forEach(function(s,i){ if(s.offsetTop<=y) k=i; }); return k; }
-  function go(d){ var k=Math.max(0,Math.min(mans.length-1,cur()+d)); mans[k].scrollIntoView({behavior:'smooth'}); }
-  // clip có điểm dừng: bắt đầu từ data-bat, tự dừng ở mỗi .buoc[data-dung] và ở data-het; Enter/Space/bấm video = phát tiếp
-  var vgs=[].slice.call(document.querySelectorAll('.vg')).map(function(g){
-    var v=g.querySelector('video'), sec=g.closest('.man'), bs=[].slice.call(g.querySelectorAll('.buoc'));
-    var bat=+g.dataset.bat, het=+g.dataset.het, raf=0, chay=false, o=-1;
-    var dung=bs.filter(function(b){return b.hasAttribute('data-dung')}).map(function(b){return +b.dataset.t}).concat([het]);
-    var qua=dung.map(function(){return false});
-    var moc=sec.querySelector('.moc'), nutTiep=sec.querySelector('[data-v="tiep"]');
-    dung.forEach(function(){ moc.appendChild(document.createElement('i')); });
-    function ve(){
-      var t=chay?v.currentTime:-1, hien=bs[0];
-      if(o>=0) t=dung[o];   // đang đứng ở điểm dừng: hiện đúng ô của điểm đó
-      bs.forEach(function(b){ if(+b.dataset.t<=t+0.001) hien=b; });
-      bs.forEach(function(b){ b.classList.toggle('hien', b===hien); });
-      [].forEach.call(moc.children,function(c,i){ c.classList.toggle('qua', qua[i]); });
-      nutTiep.textContent = qua[qua.length-1] ? '→ Sang màn sau' : (!chay ? '▶ Phát' : (v.paused ? '▶ Phát tiếp' : '❚❚ Tạm dừng'));
-    }
-    function lap(){
-      var t=v.currentTime;
-      for(var i=0;i<dung.length;i++){ if(!qua[i] && t>=dung[i]-0.02){ qua[i]=true; o=i; v.pause(); break; } }
-      ve(); if(!v.paused) raf=requestAnimationFrame(lap);
-    }
-    v.addEventListener('play',function(){ o=-1; cancelAnimationFrame(raf); raf=requestAnimationFrame(lap); ve(); });
-    v.addEventListener('pause',ve);
-    function tiep(){
-      if(qua[qua.length-1]){ go(1); return; }
-      if(!chay){ chay=true; v.currentTime=bat; }
-      if(v.paused) v.play(); else v.pause();
-    }
-    function lai(){
-      if(!chay) return;
-      var t=v.currentTime, tu=bat;
-      dung.forEach(function(d,i){ if(qua[i] && d<t-0.3) tu=d; });
-      dung.forEach(function(d,i){ if(d>tu+0.001) qua[i]=false; });
-      o=-1; v.currentTime=tu; v.play();
-    }
-    v.addEventListener('click',tiep);
-    nutTiep.addEventListener('click',tiep);
-    sec.querySelector('[data-v="lai"]').addEventListener('click',lai);
-    ve();
-    return {sec:sec, tiep:tiep};
-  });
-  document.addEventListener('keydown',function(e){
-    var t=e.target;
-    if(t.isContentEditable){ if(e.key==='Enter'||e.key==='Escape'){ e.preventDefault(); t.blur(); } return; }
-    if(t.closest && (t.closest('button')||t.closest('video')) && (e.key==='Enter'||e.key===' ')) return;
-    var vg=vgs.filter(function(x){return x.sec===mans[cur()]})[0];
-    if(vg && (e.key==='Enter'||e.key===' ')){ e.preventDefault(); vg.tiep(); return; }
-    if(e.key==='ArrowRight'||e.key==='PageDown'){ e.preventDefault(); go(1); }
-    else if(e.key==='ArrowLeft'||e.key==='PageUp'){ e.preventDefault(); go(-1); }
-    else if(e.key==='Enter'){ var b=mans[cur()].querySelector('button.mo[aria-expanded="false"]'); if(b){ e.preventDefault(); toggle(b); } }
-  });
-  // rời màn thì dừng clip đang chạy
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){ es.forEach(function(en){ if(!en.isIntersecting) en.target.pause(); }); },{threshold:.2});
-    document.querySelectorAll('video').forEach(function(v){ io.observe(v); });
-  }
-  document.addEventListener('DOMContentLoaded',function(){
-    if(window.renderMathInElement) renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});
-  });
-})();
-</script>
+<script><!--JS--></script>
 </body>
 </html>

@@ -42,6 +42,7 @@ const cau = (s, k) => `<div style="padding-top:1mm;line-height:1.35">${s}</div>$
 const dong = (s) => `<div style="margin:.3mm 0">${s}</div>`;
 const g10 = nw(m('g=10\\ \\mathrm{m/s^2}'));
 const vF = m('\\vec F'), vd = m('\\vec d'), al = m('\\alpha');
+const FXS = 'margin:2.2mm 0 .5mm;padding:.9mm 7mm .7mm 3mm';   // khung .fx gọn để trang 1–3 không tràn
 
 // Bài tương tự xếp 2 cột (khung xếp .tt dọc, 10 bài không vừa 2 trang khi mỗi ý một dòng) — đề xuất đưa vào khung.
 const ttHaiCot = '<style>.bt>.gi{display:grid;grid-template-columns:1fr 1fr;column-gap:4mm}.yo{display:flex;justify-content:space-between;align-items:flex-end;gap:2mm}.yo .oo{flex:none;display:flex;gap:3mm}.yo{line-height:1.35}.yo .fill{height:3.4mm}.tt:has(.nhap-t) .hd>span+span{display:none}</style>';
@@ -69,7 +70,7 @@ ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 ${h3(4, 'II.1 · Năng lượng: nhiều dạng, không tự mất', '1·4')}
 <div class="card" style="padding:1.2mm 3mm">
-<div>Năng lượng tồn tại ở nhiều ${f(25)}; ${f(25)} từ dạng này sang dạng khác hoặc ${f(25)} từ vật này sang vật khác.</div>
+<div class="kw">Nhiều ${f(20)} · ${f(22)} · ${f(18)} đi · Không tự ${f(16)}</div>
 <div><b>Bảo toàn:</b> năng lượng không tự ${f(25)}, không tự ${f(25)}.</div>
 <div>Đại lượng ${f(25)} hướng, đơn vị ${f(12)}; ${nw(`${m('1\\ \\mathrm{cal}=')} ${f(12)}&nbsp;J`)}</div>
 <div>Hai nhóm: ${f(25)} năng (chuyển động) · ${f(25)} năng (vị trí)</div>
@@ -87,27 +88,28 @@ const p2 = `<section class="page">
 ${head('CÔNG CƠ HỌC · DẤU CỦA CÔNG · TRỌNG LỰC, MA SÁT')}
 ${h3(1, 'II.2 · Công cơ học', '2·1')}
 <div class="card fig-side" style="${fs(50)};padding:1.2mm 3mm"><div>
-<div>Lực làm vật ${f(25)} thì lực thực hiện công, tức là ${f(25)} năng lượng cho vật.</div>
-<div style="margin:.6mm 0">${m('A=')} ${f(12)} · ${f(12)} · ${f(14)} &nbsp;(vật đi thẳng một chiều: ${m('d=s')})</div>
+<div class="kw">Lực · ${f(25)} · Góc giữa hai</div>
+<div>Lực sinh công là ${f(25)} năng lượng cho vật.</div>
+<div class="fx" style="${FXS}">${m('A=')} ${f(10)} · ${f(10)} · ${f(12)} &nbsp;(${m('d=s')})</div>
 <div>${al} là góc giữa ${f(12)} và ${f(12)}. &nbsp;${m('1\\ \\mathrm{J}=1')} ${nw(f(12))}</div>
 <div>Chỉ phần lực dọc đường đi, ${f(14)}, mới sinh công.</div></div>
 ${H.phanTichLuc()}</div>
 ${h3(2, 'Dấu của công', '2·2')}
+<div class="kw">Góc nhọn: ${f(16)} · Vuông: ${f(16)} · Tù: ${f(16)}</div>
 <div class="fig-side" style="${fs(48)}"><table>
-<tr><th style="width:37mm">Góc ${al}</th><th style="width:13mm">Dấu ${m('A')}</th><th>Tên gọi</th></tr>
+<tr><th style="width:37mm">Góc ${al}</th><th style="width:15mm;white-space:nowrap">Dấu ${m('A')}</th><th>Tên gọi</th></tr>
 <tr><td>${m('0^\\circ\\le\\alpha\\lt 90^\\circ')}</td><td></td><td></td></tr>
 <tr><td>${m('\\alpha=90^\\circ')}</td><td></td><td></td></tr>
 <tr><td>${m('90^\\circ\\lt\\alpha\\le 180^\\circ')}</td><td></td><td></td></tr></table>
 ${H.dauCong()}</div>
 <div style="margin-top:1mm">${vF} cùng hướng ${vd}: ${m('A=')} ${f(14)} &nbsp;·&nbsp; ${vF} ngược hướng ${vd}: ${m('A=')} ${f(14)}</div>
-<div>Chuyển động đều vẫn có dịch chuyển, nên từng lực vẫn ${ck}có thể &nbsp;${ck}không thể sinh công <span class="hint">(tick một ô)</span>.</div>
+<div>Chuyển động đều vẫn có dịch chuyển, nên từng lực vẫn ${ck}có thể &nbsp;${ck}không thể sinh công.</div>
 ${h3(3, 'II.3 · Trọng lực và ma sát trượt', '2·3')}
 <div class="card fig-side" style="${fs(50)};padding:1.2mm 3mm"><div>
-<div>Vật đi xuống, độ cao giảm ${m('h')}: ${m('A_P=')} ${f(14)}</div>
-<div>Vật đi lên, độ cao tăng ${m('h')}: ${m('A_P=')} ${f(14)}</div>
-<div>Vật đi ngang: ${m('A_P=')} ${f(12)}</div>
-<div>Lên dốc dài ${m('s')}, nghiêng ${m('\\theta')}: ${m('h=')} ${f(14)}</div>
-<div>Ma sát trượt, quãng đường ${m('s')}: ${m('A_{\\mathrm{ms}}=')} ${f(14)} &nbsp;(góc ${nw(`${al} = ${f(12)}`)}, công luôn ${f(25)})</div></div>
+<div class="kw">Trọng lực: ${f(10)} · Ma sát trượt: luôn ${f(10)}</div>
+<div class="fx" style="${FXS}"><div>${m('A_P')}: đi xuống ${m('h')} ${f(10)} · lên ${f(10)} · ngang ${f(6)}</div>
+<div>Ma sát trượt: ${m('A_{\\mathrm{ms}}=')} ${f(12)} (${nw(`${al} = ${f(10)}`)})</div></div>
+<div>Lên dốc dài ${m('s')}, nghiêng ${m('\\theta')}: ${m('h=')} ${f(14)}</div></div>
 ${H.docTrongLuc()}</div>
 ${h3(4, 'Làm nhanh', '2·4')}
 ${box(cau(`<b>Câu 1.</b> Kéo vali bằng lực 50 N, dây hợp với phương ngang ${m('60^\\circ')}, vali đi thẳng 20 m trên sàn ngang. Công của lực kéo?`, 2)
@@ -127,12 +129,12 @@ ${h3(1, 'Thí nghiệm: đưa xe lên cùng độ cao bằng nhiều đường',
 ${H.keoXe()}</div>
 <div class="card" style="margin-top:.6mm;padding:1mm 3mm">
 <div>So cột cuối với ${nw(`${m('Ph=')} ${f(12)}&nbsp;J`)}. Lệch nhiều nhất ở ${nw(`${m('s=')} ${f(12)}&nbsp;m`)}; phần dôi ra đi đâu?</div>${lines(1)}
-<div><b>Rút ra:</b> mặt nghiêng lợi về ${f(25)}, thiệt về ${f(25)}, không lợi về ${f(25)}.</div></div>
+<div><b>Rút ra:</b> mặt nghiêng lợi về ${f(22)}, thiệt về ${f(22)}, không lợi về ${f(22)}.</div></div>
 ${h3(2, 'III · Ba cái bẫy hay sập', '3·2')}
-<div class="card" style="padding:1mm 3mm">
-<div class="trap">${ck}<span><b>“Mỏi tay là có công.”</b> Cầm vật đứng yên (${m('d=0')}), xách xô đi ngang (${m('\\vec F\\perp\\vec d')}): ${m('A=0')}.</span></div>
-<div class="trap">${ck}<span><b>“Lấy ${m('s')} của người đẩy.”</b> Lấy ${m('s')} của vật nhận lực: đẩy xe tải đứng yên thì ${m('A=0')}.</span></div>
-<div class="trap">${ck}<span><b>“${al} là góc dốc.”</b> ${al} là góc giữa ${vF} và ${vd}: kéo song song dốc thì ${m('\\alpha=0^\\circ')}.</span></div></div>
+<div class="bay" style="margin:2.4mm 0 0;padding:.8mm 7mm .6mm 3mm">
+<div class="trap">${ck}<span><span class="nhan">Bẫy 1:</span> <b>“Mỏi tay là có công.”</b> Cầm vật đứng yên, xách xô đi ngang (${m('\\vec F\\perp\\vec d')}): ${m('A=0')}.</span></div>
+<div class="trap">${ck}<span><span class="nhan">Bẫy 2:</span> <b>“Lấy ${m('s')} của người đẩy.”</b> Lấy ${m('s')} của vật nhận lực: đẩy xe tải đứng yên thì ${m('A=0')}.</span></div>
+<div class="trap">${ck}<span><span class="nhan">Bẫy 3:</span> <b>“${al} là góc dốc.”</b> ${al} là góc giữa ${vF} và ${vd}: kéo song song dốc thì ${m('\\alpha=0^\\circ')}.</span></div></div>
 ${h3(3, 'IV · Trả bài 6 câu', '3·3')}
 ${box(`${tb('1. Kể 5 dạng năng lượng, mỗi dạng một ví dụ.')}${lines(3)}
 ${tb('2. Phát biểu định luật bảo toàn năng lượng.')}${lines(1)}

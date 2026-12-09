@@ -1,0 +1,280 @@
+[
+ {
+  "id": 312490,
+  "ghiChu": "HỎI THẦY · B7 · Hình SVG vạch chia chỉ có ba vạch 20–25–30 mà đề nói độ chia nhỏ nhất 1 °C, lại in sẵn nhãn \"24\" ngay tại vạch chỉ → lộ đáp án; cần thầy quyết vẽ lại hình (thêm vạch 1 °C, bỏ nhãn 24)."
+ },
+ {
+  "id": 312736,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B2 · Định luật Wien (T·λmax = 2900 µm·K) và bước sóng bức xạ cơ thể ngoài yêu cầu cần đạt; đề còn nhắc \"như hình vẽ\" không có hình."
+ },
+ {
+  "id": 312777,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Hệ thức R = 10(1 + 2t + 4t²) hệ số bịa, phải giải phương trình bậc hai; nhiễu \"4210 K\", \"610 K\" vô nghĩa, không phải kiểm một yêu cầu cần đạt."
+ },
+ {
+  "id": 312818,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1 · Đề bị cụt ở \"với quy…\" (mất hệ thức R theo t), lại dựa vào điểm ba của nước và hệ số nhiệt điện trở ngoài chương trình."
+ },
+ {
+  "id": 388522,
+  "ghiChu": "SỬA (máy chưa cho qua) · B8, B11, B12 · Đề mất ký hiệu độ (\"(0N)\", \"-500N\" là −50 °N) và lời giải còn chỗ giữ \"⟦ảnh WMF⟧\", dùng <br> thay vì mỗi ý một đoạn; đáp án 4 ý (Đ, S, S, S) đã kiểm đúng. · MÁY BÁO: mất/đổi hình",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Thang Celsius và thang Kelvin",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Thang nhiệt độ N (đơn vị $^\\circ\\mathrm{N}$) sử dụng hai điểm chuẩn là điểm nóng chảy của nitơ lỏng và điểm sôi của ete. Nhiệt độ sôi của ete ($35\\ ^\\circ\\mathrm{C}$) được quy ước là $100\\ ^\\circ\\mathrm{N}$; nhiệt độ nóng chảy của nitơ lỏng ($-210\\ ^\\circ\\mathrm{C}$) được quy ước là $-50\\ ^\\circ\\mathrm{N}$.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nhiệt độ nước đá đang tan (0°C) tương ứng với một giá trị dương trên thang N.",
+     "answer": true
+    },
+    {
+     "text": "Công thức chuyển đổi từ thang Celsius (tC) sang thang N (tN) là  $t_N=\\frac{150}{245}.t_C+76$  .",
+     "answer": false
+    },
+    {
+     "text": "Mỗi độ chia trên thang Celsius (1°C) lớn hơn mỗi độ chia trên thang N (1°N).",
+     "answer": false
+    },
+    {
+     "text": "Có một nhiệt độ duy nhất mà tại đó hai thang đo Celsius và thang N cho cùng một giá trị là -40 độ.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đặt $t_N = a\\,t_C + b$. Từ hai mốc: $100 = 35a + b$ và $-50 = -210a + b$, suy ra $a = \\dfrac{150}{245} = \\dfrac{30}{49}$ và $b = \\dfrac{550}{7}$. Tại $t_C = 0$: $t_N = \\dfrac{550}{7} \\approx 78{,}6\\ ^\\circ\\mathrm{N} \\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Công thức đúng là $t_N = \\dfrac{30}{49}\\,t_C + \\dfrac{550}{7}$, số hạng tự do xấp xỉ $78{,}6$ chứ không phải $76$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Khoảng $245\\ ^\\circ\\mathrm{C}$ ứng với $150\\ ^\\circ\\mathrm{N}$ nên $1\\ ^\\circ\\mathrm{C}$ ứng với $\\dfrac{30}{49}\\ ^\\circ\\mathrm{N} \\lt 1\\ ^\\circ\\mathrm{N}$: độ chia Celsius nhỏ hơn độ chia N, chứ không lớn hơn.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259640285-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /></p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hai số chỉ bằng nhau khi $m = \\dfrac{30}{49}m + \\dfrac{550}{7}$, suy ra $m = \\dfrac{3850}{19} \\approx 202{,}6$, chứ không phải $-40$.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "1": "Hệ số 30/49 đúng nhưng số hạng tự do là 550/7 ≈ 78,6, không phải 76.",
+    "2": "1 °C ứng 30/49 °N, nhỏ hơn 1 °N.",
+    "3": "Nghiệm của m = 30m/49 + 550/7 là ≈ 202,6, không phải −40."
+   }
+  }
+ },
+ {
+  "id": 398815,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng dạng với 311752 và 414827 (khoảng nhiệt độ dự báo thời tiết đổi sang K); giữ 311752 và 414827."
+ },
+ {
+  "id": 432982,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B7 · Bắt nhớ con số 273,16 (điểm ba) với nhiễu chỉ khác hàng phần trăm, ngoài yêu cầu cần đạt; đề còn ghi 'áp suất tiêu chuẩn' cho điểm ba là sai."
+ },
+ {
+  "id": 441977,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý câu 463849 (hai mốc của thang Celsius, cùng bộ nhiễu); giữ 463849 vì phương án có số đo rõ ràng."
+ },
+ {
+  "id": 450246,
+  "ghiChu": "HỎI THẦY · B3 · Đề không nêu số đo nhiệt kế nên không giải được; lời giải dùng 101 °F, (101−32)×5/9=38,3 khớp đáp án D, nghi mất dữ kiện/hình. Thầy bổ sung '101 °F' hoặc cho ẩn."
+ },
+ {
+  "id": 455556,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đã xem hình (32 ↔ 0, 212 ↔ 100, M ở 50 °Y); các ý đúng–sai đều chính xác nhưng chữ mất ký hiệu độ ('320Y', '1000X') và lỗi 'tương úng'; sửa chữ, lời giải viết từng ý. · MÁY BÁO: mất/đổi hình",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Thang Celsius và thang Kelvin",
+   "question": "Hình bên mô tả mối quan hệ giữa hai thang đo nhiệt độ X và Y. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259998420-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Nhiệt độ $32\\ ^\\circ Y$ tương ứng với nhiệt độ $0\\ ^\\circ X$.",
+     "answer": true
+    },
+    {
+     "text": "Độ biến thiên nhiệt độ $100\\ ^\\circ X$ trên thang X tương ứng với độ biến thiên $212\\ ^\\circ Y$ trên thang Y.",
+     "answer": false
+    },
+    {
+     "text": "Điểm M có nhiệt độ là $10\\ ^\\circ X$.",
+     "answer": true
+    },
+    {
+     "text": "Tại nhiệt độ $40\\ ^\\circ X$ thì giá trị trên hai thang đo bằng nhau.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đồ thị đi qua điểm $(0\\ ^\\circ X;\\ 32\\ ^\\circ Y)$ và $(100\\ ^\\circ X;\\ 212\\ ^\\circ Y)$ nên $t_Y=a\\,t_X+b$ với $b=32$, $a=\\dfrac{212-32}{100}=1{,}8$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Độ biến thiên là hiệu hai giá trị: $212-32=180\\ ^\\circ Y$, chứ không phải $212\\ ^\\circ Y$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. M có $t_Y=50$: $1{,}8\\,t_X+32=50$ nên $t_X=10\\ ^\\circ X$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $1{,}8\\,t+32=t$ cho $t=-40$: hai thang bằng nhau tại $-40$, chứ không phải $40$.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "1": "100 °X ứng độ biến thiên 180 °Y (212−32), không phải 212 °Y.",
+    "3": "Hai thang bằng nhau tại −40, không phải 40."
+   }
+  }
+ },
+ {
+  "id": 457316,
+  "ghiChu": "VIẾT LẠI · B1, B8, B12 · Ý d) 'nhà khoa học hạ thấp nhiệt độ đến −250 °C' là tin thực tế ngoài chương trình (lời giải cũ còn ghi 'gây tranh cãi'); thay bằng ý một độ chia Kelvin = một độ chia Celsius, viết lại lời giải. Hình giản đồ đã xem, các ý a, b, c giữ. · MÁY BÁO: mất/đổi hình",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Thang Celsius và thang Kelvin",
+   "question": "Hình bên là “giản đồ chuyển thể nhiệt độ/áp suất của nước được đơn giản hoá”. Trong các phát biểu sau đây, phát biểu nào là đúng, phát biểu nào là sai? <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259111491-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Thang nhiệt độ Celsius có nhiệt độ dùng làm mốc là nhiệt độ a và nhiệt độ c ở áp suất tiêu chuẩn.",
+     "answer": true
+    },
+    {
+     "text": "Thang nhiệt độ Kelvin có nhiệt độ dùng làm mốc là nhiệt độ không tuyệt đối và nhiệt độ b ở áp suất tiêu chuẩn.",
+     "answer": false
+    },
+    {
+     "text": "Ở nhiệt độ $0\\ ^\\circ\\text{C}$, tất cả các chất đều có động năng chuyển động nhiệt của các phân tử bằng không và thế năng của chúng là tối thiểu.",
+     "answer": false
+    },
+    {
+     "text": "Một độ chia trên thang Kelvin bằng một độ chia trên thang Celsius.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Thang Celsius lấy hai mốc là nước đá tan (điểm a, $0\\ ^\\circ\\text{C}$) và nước sôi (điểm c, $100\\ ^\\circ\\text{C}$), cùng ở áp suất tiêu chuẩn $1$ atm trên giản đồ.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Điểm b là điểm ba của nước (rắn – lỏng – hơi) ứng với áp suất khoảng $0{,}006$ atm, không phải áp suất tiêu chuẩn.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Ở $0\\ ^\\circ\\text{C}$ các phân tử vẫn chuyển động nhiệt; động năng chuyển động nhiệt chỉ bằng không ở $0\\ \\text{K}$, chứ không phải ở $0\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Hai thang chỉ lệch gốc ($T=t+273$) nên một độ chia Kelvin bằng một độ chia Celsius.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "1": "Điểm b ứng áp suất 0,006 atm, không phải áp suất tiêu chuẩn.",
+    "2": "Động năng bằng không ở 0 K, không phải 0 °C."
+   }
+  }
+ },
+ {
+  "id": 463866,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1 · Đổi sang thang Fahrenheit cần nhớ công thức 9/5·t + 32 mà đề không cho; thang Fahrenheit không thuộc yêu cầu cần đạt của bài thang nhiệt độ Kelvin–Celsius."
+ },
+ {
+  "id": 585087,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Đề không nêu nhiệt độ nước lạnh (17 °C bị mất) nên không giải được; dạng đổi °C sang K đã có ở 585101 (giữ câu đó)."
+ },
+ {
+  "id": 592529,
+  "ghiChu": "HỎI THẦY ·  · Đề hỏi độ tăng nhiệt qua 'ống làm mát' nhưng không cho dữ kiện nào; đáp số 8 K khớp lời giải nhưng đề thiếu số liệu/hình, cần thầy quyết."
+ },
+ {
+  "id": 627483,
+  "ghiChu": "HỎI THẦY · B2 · Đề hỏi độ tăng nhiệt 'từ lúc bắt đầu đun đến khi sôi' nhưng không nêu nhiệt độ ban đầu (lời giải dùng 25 °C, chắc từ hình/đề bị mất); cần thầy bổ sung dữ kiện hoặc ẩn."
+ },
+ {
+  "id": 650358,
+  "ghiChu": "HỎI THẦY · B2 · Đề chỉ hỏi 'nhiệt độ ban đầu của bàn là' mà không nêu số liệu nào (lời giải dùng 22 °C và 180 °C, đề gốc bị mất đoạn mô tả); cần thầy bổ sung dữ kiện hoặc ẩn."
+ },
+ {
+  "id": 671441,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B2, B8 · Phần II ghép đổi °C sang K với bài cơ học mặt phẳng nghiêng, công ma sát và nhiệt lượng nhiều bước (ý b–d sai đều cần tính 3–4 bước); không phải một bối cảnh nhiệt độ, ngoài mức đề Bộ cho bài này, không cứu được bằng sửa nhỏ."
+ },
+ {
+  "id": 673010,
+  "ghiChu": "VIẾT LẠI · B7, B10 · Đã xem hình: cao nhất 38 °C tại 14 giờ. Đề không nói đơn vị Kelvin, phương án A (39 °C) lẫn đơn vị và đáp án dùng 273,15 trong khi cả chương dùng 273; ghi rõ theo thang Kelvin lấy T = t + 273, nhiễu: đọc nhầm vạch 39, giữ nguyên số, trừ thay vì cộng. · MÁY BÁO: mất/đổi hình",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 1,
+   "options": [
+    "312 K.",
+    "311 K.",
+    "38 K.",
+    "235 K."
+   ],
+   "question": "Nhiệt độ tại một thành phố vào một ngày hè được cho bởi biểu đồ bên dưới. Theo thang Kelvin (lấy $T=t+273$), nhiệt độ cao nhất trong ngày là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ cao nhất là điểm cao nhất của đồ thị: ứng với 14 giờ, $t=38\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi sang kelvin: $T=t+273=38+273=311\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($312\\ \\text{K}=39+273$) đọc nhầm vạch 39 trên trục, đồ thị chỉ tới $38\\ ^\\circ\\text{C}$. C giữ nguyên số $38$, quên đổi thang. D là $273-38=235$, trừ thay vì cộng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Đọc nhầm vạch 39 trên trục.",
+    "C": "Giữ nguyên số Celsius, không đổi thang.",
+    "D": "Lấy 273 − 38 thay vì cộng."
+   }
+  }
+ },
+ {
+  "id": 1479166,
+  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Nhiễu 4,15; 2,45; 3,05 là số bịa không ứng lỗi tính nào; đề lặp thông tin, ký hiệu '‒271,2°C' rời.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 0,
+   "options": [
+    "$1{,}95\\ \\text{K}$",
+    "$544{,}35\\ \\text{K}$",
+    "$271{,}2\\ \\text{K}$",
+    "$-1{,}95\\ \\text{K}$"
+   ],
+   "question": "Máy gia tốc hạt lớn LHC của CERN dùng khoảng 9600 nam châm đặt trong môi trường lạnh đến $-271{,}2\\ ^\\circ\\text{C}$. Nhiệt độ này tương ứng với bao nhiêu kelvin? Biết $0\\ \\text{K}$ tương ứng với $-273{,}15\\ ^\\circ\\text{C}$.",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Liên hệ giữa hai thang: $T(\\text{K})=t(^\\circ\\text{C})+273{,}15$ (đề cho $0\\ \\text{K}=-273{,}15\\,^\\circ\\text{C}$).</p><p class=\"text-base leading-relaxed my-2\">$T=-271{,}2+273{,}15=1{,}95\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $544{,}35$ K là $271{,}2+273{,}15$, bỏ dấu âm của nhiệt độ Celsius. $271{,}2$ K giữ nguyên số của thang Celsius, bỏ dấu và không đổi thang. $-1{,}95$ K là $271{,}2-273{,}15$, trừ ngược thứ tự; nhiệt độ Kelvin không âm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "B": "Bỏ dấu âm rồi cộng 273,15.",
+    "C": "Lấy giá trị tuyệt đối của số Celsius, không đổi thang.",
+    "D": "Trừ ngược thứ tự 271,2 − 273,15."
+   }
+  }
+ },
+ {
+  "id": 1479722,
+  "ghiChu": "SỬA (máy chưa cho qua) · B3, B11 · Đề kèm bảng áp suất và hai lốp không dùng; phương án thiếu cách trước đơn vị. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 1,
+   "options": [
+    "275 K.",
+    "2 K.",
+    "273 K.",
+    "0 K."
+   ],
+   "question": "Một ô tô có bộ cảm biến nhiệt độ lốp. Màn hình hiển thị nhiệt độ lốp trước bên phải là $30\\ ^\\circ\\text{C}$ và lốp sau bên phải là $28\\ ^\\circ\\text{C}$.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045357791-hinh-13.jpg\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Theo thang Kelvin, nhiệt độ lốp trước bên phải và lốp sau bên phải chênh lệch nhau",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $T=t+273$ thì độ chênh nhiệt độ tính bằng kelvin bằng độ chênh tính bằng Celsius.</p><p class=\"text-base leading-relaxed my-2\">Lốp trước bên phải $30^\\circ$C, lốp sau bên phải $28^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\Delta T=30-28=2$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $275$ K là $2+273$, cộng $273$ vào độ chênh. $273$ K cũng là hằng số đổi thang, không phải độ chênh. $0$ K là độ chênh giữa hai lốp cùng $30^\\circ$C (trước phải và trước trái), không phải lốp sau phải ($28^\\circ$C).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548897,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B5 · Hỏi thói quen dùng ở Việt Nam (kiến thức đời sống, không thuộc yêu cầu cần đạt); có phương án 'Cả 3 đáp án trên đều sai'; ý đơn vị Celsius đã có ở 1548893."
+ },
+ {
+  "id": 1548910,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1 · Hỏi thang \"Newton\" là thang không thông dụng: thang Newton không có trong chương trình (SGK chỉ nêu Celsius, Kelvin, Fahrenheit); học sinh học đúng SGK không biết tên này."
+ },
+ {
+  "id": 1549943,
+  "ghiChu": "VIẾT LẠI · B8 · Ý c) ghi Đúng nhưng 1083 °C vượt quá 1000 °C (1273 K − 273) nên nhiệt kế KHÔNG đo được → đáp án đúng phải là Sai; ý d) 1745 °F ≈ 951,7 °C thì đo được. Ngoài ra cả 4 ý cùng đáp án, có lỗi chính tả \"Fehrenheit\", \"nugn\". · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Thang Celsius và thang Kelvin",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một nhiệt kế có phạm vi đo từ 263K đến 1273K dùng để đo nhiệt độ của các lò nung.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Phạm vi đo trong thang Celsius là $-10\\,^\\circ\\text{C}$ đến $1000\\,^\\circ\\text{C}$.",
+     "answer": true
+    },
+    {
+     "text": "Phạm vi đo trong thang Fahrenheit là $14\\,^\\circ\\text{F}$ đến $1832\\,^\\circ\\text{F}$.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt kế có thể đo nhiệt độ của lò nung tại $1083\\,^\\circ\\text{C}$.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt kế có thể đo nhiệt độ của lò nung tại $1745\\,^\\circ\\text{F}$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng vì $t(^\\circ\\text{C}) = T(\\text{K}) - 273$: $263\\ \\text{K} \\to -10\\,^\\circ\\text{C}$ và $1273\\ \\text{K} \\to 1000\\,^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng vì $t(^\\circ\\text{F}) = 32 + 1{,}8\\,t(^\\circ\\text{C})$: $-10\\,^\\circ\\text{C} \\to 14\\,^\\circ\\text{F}$ và $1000\\,^\\circ\\text{C} \\to 1832\\,^\\circ\\text{F}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai vì $1083\\,^\\circ\\text{C} \\gt  1000\\,^\\circ\\text{C}$, vượt phạm vi đo.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng vì $14 \\lt  1745 \\lt  1832\\ (^\\circ\\text{F})$.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

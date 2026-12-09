@@ -1,4 +1,4 @@
-# Hàm SQL / RPC (schema public) — 464 hàm, sinh tự động 2026-12-03
+# Hàm SQL / RPC (schema public) — 484 hàm, sinh tự động 2026-12-07
 
 Sinh bằng `node scripts/gen-database-doc.mjs`. Gọi từ client bằng `supabase.rpc("ten_ham", {...})`.
 Định nghĩa đầy đủ: grep tên hàm trong `supabase/migrations/` (hàm cũ hơn 9/2026 không có trong
@@ -16,12 +16,14 @@ repo — xem trên Supabase Dashboard).
 - `apply_parent_link(p_user_id uuid, p_code text)` → uuid
 - `apply_staff_invite(p_user_id uuid, p_email text, p_code text)` → uuid
 - `assists_class(p_class bigint)` → boolean
+- `bank_apply_explanation_fix(p_bank_id bigint, p_new jsonb)` → jsonb
 - `bank_apply_question_fix(p_old jsonb, p_new jsonb)` → jsonb
 - `bank_dup_topic_ids(p_grade text)` → TABLE(topic_id bigint, n bigint)
 - `bank_practice_lesson_ok(p_lesson_id bigint, p_uid uuid)` → boolean
 - `bank_questions_for_student(p_topic_ids bigint[], p_form text, p_source_exam_ids bigint[], p_limit integer)` → jsonb
 - `bank_replace_imgs_in_json(p_q jsonb, p_map jsonb)` → jsonb
 - `bank_replace_question_imgs(p_bank_id bigint, p_map jsonb)` → jsonb
+- `bank_review_decide(p_id bigint, p_action text, p_note text)` → void
 - `bank_set_distractor_notes(p_bank_id bigint, p_notes jsonb)` → integer
 - `bank_set_question_figure(p_bank_id bigint, p_img_html text)` → jsonb
 - `bank_set_question_figure_svc(p_bank_id bigint, p_img_html text)` → jsonb
@@ -132,6 +134,24 @@ repo — xem trên Supabase Dashboard).
 - `mistake_spaced_137(p_student uuid)` → boolean
 - `mistake_stats_of(p_student uuid)` → jsonb
 - `my_pending_homework()` → TABLE(id bigint, exam_id bigint, exam_title text, due_at timestamp with time zone, note text, assigned_at timestamp with time zone, assigner_name text)
+- `nhom_tt_cai_dat(p_course bigint)` → course_group_settings
+- `nhom_tt_chon(p_group bigint)` → void
+- `nhom_tt_cua_toi(p_subject_code text)` → jsonb
+- `nhom_tt_gv_cai_dat(p_course bigint, p_open boolean, p_max integer, p_show boolean, p_rubric jsonb)` → void
+- `nhom_tt_gv_cham(p_id bigint, p_scores jsonb, p_comment text)` → numeric
+- `nhom_tt_gv_diem_ca_nhan(p_course bigint, p_student uuid, p_score numeric)` → void
+- `nhom_tt_gv_doi_ten(p_group bigint, p_name text)` → void
+- `nhom_tt_gv_luu_buoi(p_id bigint, p_group bigint, p_lesson bigint, p_topic text, p_date date)` → bigint
+- `nhom_tt_gv_tao_nhom(p_course bigint, p_count integer)` → void
+- `nhom_tt_gv_truong_nhom(p_course bigint, p_student uuid)` → void
+- `nhom_tt_gv_xem(p_course bigint)` → jsonb
+- `nhom_tt_gv_xep(p_course bigint, p_student uuid, p_group bigint)` → void
+- `nhom_tt_gv_xep_con_lai(p_course bigint)` → integer
+- `nhom_tt_gv_xoa_buoi(p_id bigint)` → void
+- `nhom_tt_gv_xoa_nhom(p_group bigint)` → void
+- `nhom_tt_la_sv(p_course bigint)` → boolean
+- `nhom_tt_roi(p_course bigint)` → void
+- `nhom_tt_ten(p_name text)` → text
 - `notify_class_staff(p_class_id bigint, p_kind text, p_title text, p_body text, p_href text, p_except uuid)` → void
 - `notify_class_students(p_class_id bigint, p_kind text, p_title text, p_body text, p_href text)` → void
 - `notify_student_side(p_student uuid, p_kind text, p_title text, p_body text, p_href_student text, p_href_parent text, p_extra uuid)` → void
@@ -261,8 +281,8 @@ repo — xem trên Supabase Dashboard).
 - `refresh_class_tutoring_needs(p_class bigint)` → integer
 - `refresh_public_stats()` → void
 - `refresh_tutoring_needs(p_student uuid)` → void
-- `report_equipment_breakdown(p_course_id bigint, p_session_id bigint, p_machine_code text, p_description text, p_storage_path text, p_broken_at timestamp with time zone)` → bigint
 - `report_equipment_breakdown(p_course_id bigint, p_session_id bigint, p_machine_code text, p_description text, p_storage_path text, p_broken_at timestamp with time zone, p_reported_by uuid)` → bigint
+- `report_equipment_breakdown(p_course_id bigint, p_session_id bigint, p_machine_code text, p_description text, p_storage_path text, p_broken_at timestamp with time zone)` → bigint
 - `request_course_enrollment(p_join_code text)` → jsonb
 - `request_parent_link_review(p_name text, p_birth date, p_phone text, p_note text)` → bigint
 - `resolve_equipment_breakdown(p_id bigint, p_note text, p_resolved_photo_path text, p_resolved_by uuid)` → void

@@ -1,0 +1,145 @@
+{
+ "chac": [
+  {
+   "id": 594,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đề thiếu chữ \"tốc độ\" và viết \"đĩa … song song với trục quay\" (ý là đường sức song song trục); ý b viết đơn vị trong công thức \"$m^{2}$\"; ý c diễn đạt \"từ thông gửi qua bán kính\" khó hiểu.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Định luật Faraday và định luật Lenz",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một đĩa kim loại có bán kính 30 cm được chế tạo để quay với tốc 20 vòng/giây quanh một trục đi qua tâm và vuông góc với mặt phẳng của nó. Đĩa được đặt trong từ trường đều 0,2 T và song song với trục quay.</p>",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Đĩa quay đều với tần số là 20 Hz.",
+      "answer": true
+     },
+     {
+      "text": "Diện tích quét được trong một giây bởi một bán kính của đĩa là 5,65 $m^{2}$.",
+      "answer": true
+     },
+     {
+      "text": "Từ thông gửi qua bán kính của một đĩa quét trong một giây là 11,3 Wb.",
+      "answer": false
+     },
+     {
+      "text": "Suất điện động cảm ứng xuất hiện trong đĩa có giá trị là 1,13 V.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đĩa quay 20 vòng/giây nên tần số $f = 20\\ \\mathrm{Hz}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Trong 1 s bán kính quét $20$ vòng: $S = f\\cdot\\pi R^2 = 20\\cdot\\pi\\cdot0{,}3^2 \\approx 5{,}65\\ \\mathrm{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\vec{B}$ song song trục quay nên vuông góc mặt đĩa: $\\Phi = BS = 0{,}2\\cdot5{,}65 \\approx 1{,}13\\ \\mathrm{Wb}$, chứ không phải $11{,}3\\ \\mathrm{Wb}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $|e| = \\dfrac{\\Delta\\Phi}{\\Delta t} = \\dfrac{1{,}13}{1} = 1{,}13\\ \\mathrm{V}$.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Định luật Faraday và định luật Lenz",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một đĩa kim loại có bán kính 30 cm quay với tốc độ 20 vòng/giây quanh một trục đi qua tâm và vuông góc với mặt phẳng của đĩa. Đĩa được đặt trong từ trường đều có cảm ứng từ 0,2 T, đường sức từ song song với trục quay.</p>",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Đĩa quay đều với tần số là 20 Hz.",
+      "answer": true
+     },
+     {
+      "text": "Diện tích quét được trong một giây bởi một bán kính của đĩa là 5,65 m$^{2}$.",
+      "answer": true
+     },
+     {
+      "text": "Từ thông qua diện tích mà một bán kính của đĩa quét được trong một giây là 11,3 Wb.",
+      "answer": false
+     },
+     {
+      "text": "Suất điện động cảm ứng xuất hiện trong đĩa có giá trị là 1,13 V.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đĩa quay 20 vòng/giây nên tần số $f = 20\\ \\mathrm{Hz}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Trong 1 s bán kính quét $20$ vòng: $S = f\\cdot\\pi R^2 = 20\\cdot\\pi\\cdot0{,}3^2 \\approx 5{,}65\\ \\mathrm{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\vec{B}$ song song trục quay nên vuông góc mặt đĩa: $\\Phi = BS = 0{,}2\\cdot5{,}65 \\approx 1{,}13\\ \\mathrm{Wb}$, chứ không phải $11{,}3\\ \\mathrm{Wb}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $|e| = \\dfrac{\\Delta\\Phi}{\\Delta t} = \\dfrac{1{,}13}{1} = 1{,}13\\ \\mathrm{V}$.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 595,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Ý c nói độ biến thiên \"có giá trị là\" 3,6·10⁻⁵ Wb trong khi ΔΦ âm (phải là \"có độ lớn\"); số viết 3,6.10 bằng dấu chấm; lời giải thiếu ý a và dùng sinθ lẫn cosα.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Định luật Faraday và định luật Lenz",
+    "question": "Từ trường đều giữa hai cực của nam châm hình chữ <em>U</em> bằng 0,075 T. Một cuộn dây nhỏ có tiết diện thẳng 4,8 cm$^{2}$ có 20 vòng dây được đặt sao cho mặt phẳng của nó vuông góc với từ trường. Cuộn dây được rút ra khỏi từ trường trong 0,3 s.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Góc hợp bởi giữa vector từ trường và vector pháp tuyến bằng 90$^\\circ$.",
+      "answer": false
+     },
+     {
+      "text": "Từ thông mỗi vòng của cuộn dây khi nó nằm giữa hai cực của nam châm là $3,6.10^{-5}\\,\\mathrm{Wb}.$",
+      "answer": true
+     },
+     {
+      "text": "Độ biến thiên từ thông trong mỗi vòng dây khi cuộn dây được rút ra khỏi từ trường có giá trị là $3,6.10^{-5}\\,\\mathrm{Wb}.$",
+      "answer": true
+     },
+     {
+      "text": "Suất điện động cảm ứng trung bình trong cuộn dây là $2.10^{-3}\\,\\mathrm{V}.$",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>b)</strong> <em>Từ thông mỗi vòng của cuộn dây khi nó nằm giữa hai cực của nam châm:</em> <em>Do mặt phẳng của nó vuông góc với từ trường nên</em> $\\alpha = 0^\\circ$ <em>hay</em> $\\alpha = 180^\\circ$ $$\\Rightarrow \\Phi = BS\\cos\\alpha = BS\\sin\\theta = 0,075.4,8.10^{-4}\\sin 90^\\circ = 3,6.10^{-5}\\,\\mathrm{Wb}.$$ <strong>c)</strong> <em>Độ biến thiên từ thông trong mỗi vòng dây khi cuộn dây được rút ra khỏi từ trường</em> $\\Delta\\Phi = \\Phi_2 - \\Phi_1 = 0 - 3,6.10^{-5} = -3,6.10^{-5}\\,\\mathrm{Wb}.$ <strong>d)</strong> <em>Suất điện động cảm ứng trung bình trong cuộn dây là</em> $e_c = -N.\\frac{\\Delta\\Phi}{\\Delta t} = -20.\\frac{-3,6.10^{-5}}{0,3} = 2,4.10^{-3}\\,\\mathrm{V}.$</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Định luật Faraday và định luật Lenz",
+    "question": "Từ trường đều giữa hai cực của nam châm hình chữ <em>U</em> bằng 0,075 T. Một cuộn dây nhỏ có tiết diện thẳng 4,8 cm$^{2}$ có 20 vòng dây được đặt sao cho mặt phẳng của nó vuông góc với từ trường. Cuộn dây được rút ra khỏi từ trường trong 0,3 s.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Góc hợp bởi giữa vector từ trường và vector pháp tuyến bằng 90$^\\circ$.",
+      "answer": false
+     },
+     {
+      "text": "Từ thông qua mỗi vòng của cuộn dây khi nó nằm giữa hai cực của nam châm là $3{,}6\\cdot10^{-5}$ Wb.",
+      "answer": true
+     },
+     {
+      "text": "Độ biến thiên từ thông qua mỗi vòng dây khi cuộn dây được rút ra khỏi từ trường có độ lớn là $3{,}6\\cdot10^{-5}$ Wb.",
+      "answer": true
+     },
+     {
+      "text": "Suất điện động cảm ứng trung bình trong cuộn dây là $2\\cdot10^{-3}$ V.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Mặt phẳng cuộn dây vuông góc với từ trường nên pháp tuyến song song với $\\vec{B}$: góc giữa $\\vec{B}$ và pháp tuyến bằng $0^\\circ$, chứ không phải $90^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\Phi = BS = 0{,}075\\cdot4{,}8\\cdot10^{-4} = 3{,}6\\cdot10^{-5}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Rút ra khỏi từ trường thì $\\Phi_2 = 0$, $|\\Delta\\Phi| = 3{,}6\\cdot10^{-5}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $|e| = N\\dfrac{|\\Delta\\Phi|}{\\Delta t} = 20\\cdot\\dfrac{3{,}6\\cdot10^{-5}}{0{,}3} = 2{,}4\\cdot10^{-3}$ V, chứ không phải $2\\cdot10^{-3}$ V.</p>",
+    "difficultySource": null
+   }
+  }
+ ],
+ "hong": [
+  "#4624: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#4666: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#4673: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#4703: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#4723: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#4724: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#394216: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#409683: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#451632: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#456641: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#457943: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#457968: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#458220: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#667756: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#672981: đã lưu trữ từ lúc xuất → bỏ qua"
+ ]
+}

@@ -56,7 +56,24 @@ button.vn.phu{background:#64748b}
 ol.opt.hai-cot{grid-template-columns:1fr 1fr}
 .gian{flex:1;min-height:0} .gian svg{height:100%}
 .f4 svg{height:100%}
-.fx{font-size:1.45em;text-align:center;border:4px solid var(--accent);border-radius:16px;padding:.15em .4em}
+/* Khung "phải nhớ" giống trang bài trên web (app/globals.css .tl-fx/.tl-keep, thầy chốt 21/10/2026): viền màu mực,
+   nền surface-2, huy hiệu tròn 📌 ở góc phải trên. Nét viền 4px thay 2px của web để rõ trên tivi.
+   .fx = công thức (tuỳ chọn .ten tên công thức, ul.dn bảng "trong đó" như .tl-fx-def) · .chot = Chốt mục (.nhan + 🎯 .chot-h)
+   .bay = bẫy ⚠️ (.tl-trap, màu warn) · .kw = dòng 🔑 từ khoá in đậm ngay dưới tiêu đề mục, chép đúng chữ của web. */
+.fx,.chot,.bay{position:relative;border:4px solid var(--ink);border-radius:16px;background:#eef1f6;padding:.12em .6em .1em;margin-top:.32em}
+.fx{padding-left:1em;padding-right:1em}  /* chừa chỗ huy hiệu 📌, công thức vẫn giữa khung */
+.fx::before,.chot::before,.bay::before{content:"📌";position:absolute;top:-.5em;right:.5em;width:1.24em;height:1.24em;display:grid;place-items:center;
+  border-radius:50%;background:#fff;border:4px solid var(--ink);font-size:.82em;line-height:1;transform:rotate(8deg)}
+.bay{border-color:var(--warn);background:#fff8ec} .bay::before{content:"⚠️";border-color:var(--warn)}
+.fx{font-size:1.45em;text-align:center}
+.fx .ten,.chot .nhan,.bay .nhan{font-size:.62em;font-weight:800;text-align:left;padding-right:2em}
+.fx ul.dn{list-style:none;font-size:.62em;margin:.3em 0 0;padding:.3em 0 0;border-top:3px dashed var(--line);display:grid;grid-template-columns:max-content 1fr;gap:.15em .5em;text-align:left}
+.fx ul.dn>li{display:contents} .fx ul.dn .ky{text-align:right;white-space:nowrap} .fx ul.dn .ky::after{content:" :"}
+.chot .chot-h{font-weight:700;margin:.15em 0 .3em}
+.kw{font-weight:800}
+/* Hình lấy từ trang bài (<!--HINHn-->, build.py): ảnh <img> cũng vừa khung như SVG; .hso = "Hình n" đúng số trên web */
+.fig img{height:100%;width:auto;max-width:100%;object-fit:contain}
+.fig{position:relative} .hso{position:absolute;left:0;bottom:0;font-size:.55em;color:var(--muted);font-weight:700}
 table{border-collapse:collapse;width:100%}
 th,td{border:3px solid var(--line);padding:.12em .4em;text-align:left;vertical-align:middle}
 th{background:#eef2f7;font-size:.8em}
@@ -66,6 +83,8 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 /* màn clip: video dọc 9:16 bên trái cao hết màn, cột phải chữ to (câu hỏi ở điểm dừng) — N8, V2, V12 */
 .vg{flex:1;min-height:0;display:flex;gap:3vw}
 .vg video{height:100%;aspect-ratio:9/16;flex:none;background:#000;border-radius:12px;cursor:pointer}
+.vg.ngang{gap:2.5vw}
+.vg.ngang video{height:auto;width:min(60vw,calc(78vh*16/9));aspect-ratio:16/9;align-self:center}
 .ben{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center}
 .buoc{display:none;flex-direction:column;gap:2vh} .buoc.hien{display:flex}
 .nhin{font-weight:800;border-left:10px solid var(--accent);padding-left:.5em}
@@ -76,24 +95,33 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 .qr svg{display:block;height:62vh;width:auto;margin:0 auto}
 .made{font-size:1.5em;text-align:center}
 .made b{color:var(--accent)}
+/* N1, N4: dòng giáo viên + màn dự phòng ẩn trên tivi, phím G bật (khung.js gắn .gv-chi) */
+.top .gv-chi,.man.du-phong{display:none}
+body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
+.dk{display:none} body.gv .dk{display:block}  /* dòng gợi ý phím đè chữ đáy màn → chỉ hiện ở chế độ G */
+.man.du-phong .top .so::before{content:"Dự phòng · "}
 .dk{position:fixed;right:12px;bottom:10px;font-size:14px;color:var(--muted);background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:8px;padding:4px 8px}
 @media (max-width:760px){
   html{scroll-snap-type:none}
   body{font-size:18px}
   .man{height:auto;min-height:0;padding:18px 16px 22px;overflow:visible}
   .fig,.gian{height:auto!important;flex:none} .hai{flex-direction:column} .hai>.fig{width:100%;height:auto} .fig svg{width:100%;height:auto}
-  .vg{flex-direction:column} .vg video{height:70vh;align-self:center}
+  .vg{flex-direction:column} .vg video{height:70vh;align-self:center} .vg.ngang video{height:auto;width:100%}
   ol.opt.hang{grid-template-columns:1fr 1fr}
   .qr svg{height:auto;width:100%;max-width:320px}
   .top{flex-wrap:wrap}
   .dk{display:none}
 }
-@media print{html{scroll-snap-type:none}.man{height:auto;page-break-after:always}button.mo,a.mo,.dk,video,.vnut{display:none}.buoc{display:flex}.an[hidden]{display:block}}
+@media print{html{scroll-snap-type:none}.man{height:auto;page-break-after:always}button.mo,a.mo,.dk,video,.vnut{display:none}.buoc{display:flex}.an[hidden]{display:block}.top .gv-chi{display:inline}.man.du-phong{display:flex}}
 
-/* hình riêng bài 2 (đều chép từ Tập, scripts/ruot-tap/hinh-l10-bai2.mjs): f1 bàn còn dây hở · f2 nhãn bộ nguồn · f3 năm kí hiệu · f4 nhiệt kế cách đèn cồn · f5 bàn của nhóm (bài toán mẫu) · f6 bốn bước khi có sự cố (FIG4 bài web) */
+/* hình riêng bài 2 (f3–f5 chép từ Tập, scripts/ruot-tap/hinh-l10-bai2.mjs; Hình 3 web có 8 kí hiệu, đánh số khác bảng (1)–(5) nên giữ f3): f1, f2 = Hình 1, 2 web (<!--HINHn-->) · f3 năm kí hiệu · f4 nhiệt kế cách đèn cồn · f5 bàn của nhóm (bài toán mẫu) · f6 = Hình 4 web (bốn bước khi có sự cố) */
 /* nhãn trong hình giữ cỡ gốc của Tập (20 đơn vị trên khung 320): ≈ 0,9 chữ thường khi hình rộng 44% màn */
 table.gon th,table.gon td{padding:.06em .4em}
 .hai>.fig.f5{width:36%} .hai>.fig.f3{width:40%}
+/* Hình 1, 2 lấy từ trang bài web (<!--HINHn-->): khung ngang 420, nhãn 14 → nới cột + phóng nhãn để ≥ 0,7 chữ thường */
+@media (min-width:761px){.hai>.fig.f1{width:48%} .hai>.fig.f2{width:60%}} .f1 svg text{font-size:19.5px} .f2 svg text{font-size:16.5px}
+/* f6 nằm ngang (420×260): cột 40% chỉ được chữ 0,53 → nới 60% (kiem.mjs 7/12/2026) */
+@media (min-width:761px){.hai>.fig.f6{width:60%}}
 </style>
 </head>
 <body>
@@ -103,14 +131,14 @@ table.gon th,table.gon td{padding:.06em .4em}
   <div class="top"><span class="so">Vật lí 10 · Bài 2</span><span>6 điểm dừng · 15 phút cuối làm đề</span><span class="tap">Tập bài 2 · tr.13</span></div>
   <div class="giua">
     <h1>An toàn trong phòng thực hành</h1>
-    <p class="hoi">Hôm nay trả lời được:</p>
+    <p class="hoi">Hôm nay:</p>
     <ul>
-      <li>DC, AC, Input, Output trên bộ nguồn nghĩa là gì?</li>
-      <li>Phích cắm vừa khít ổ: đã được cắm chưa?</li>
-      <li>Có sự cố ở bàn: việc nào làm trước tiên?</li>
+      <li>DC, AC, Input, Output nghĩa là gì?</li>
+      <li>Phích vừa khít ổ: cắm được chưa?</li>
+      <li>Có sự cố: việc nào trước tiên?</li>
     </ul>
-    <p>Đoán trước, giơ tay A/B/C/D, rồi mới mở đáp án.</p>
   </div>
+  <p class="nho">Đoán trước, giơ tay A/B/C/D, rồi mới mở đáp án.</p>
   <p class="nho">Phím → ← sang màn · Enter mở ô kế tiếp</p>
 </section>
 
@@ -119,7 +147,7 @@ table.gon th,table.gon td{padding:.06em .4em}
   <div class="top"><span class="so">1/6 · Dự đoán</span><span>phút 0–2 · đáp án cuối tiết</span><span class="tap">tr.13 · ô 13·2</span></div>
   <p class="hoi">Bộ nguồn đã bật. Bạn trong nhóm giục: “Nối nhanh đi, chỉ một giây thôi!” Việc đầu tiên cần làm trước khi cầm đầu dây hở?</p>
   <div class="hai">
-    <div class="fig f1"><svg viewBox="0 0 320 198" role="img" aria-label="Bàn thực hành còn một đầu dây hở"><line x1="6" y1="164" x2="314" y2="164" stroke="#1c2540" stroke-width="2.8"/><line x1="14" y1="164" x2="6" y2="172" stroke="#8a94ad" stroke-width="1.8"/><line x1="32" y1="164" x2="24" y2="172" stroke="#8a94ad" stroke-width="1.8"/><line x1="50" y1="164" x2="42" y2="172" stroke="#8a94ad" stroke-width="1.8"/><line x1="68" y1="164" x2="60" y2="172" stroke="#8a94ad" stroke-width="1.8"/><line x1="86" y1="164" x2="78" y2="172" stroke="#8a94ad" stroke-width="1.8"/><line x1="104" y1="164" x2="96" y2="172" stroke="#8a94ad" stroke-width="1.8"/><line x1="122" y1="164" x2="114" y2="172" stroke="#8a94ad" stroke-width="1.8"/><line x1="140" y1="164" x2="132" y2="172" stroke="#8a94ad" stroke-width="1.8"/><line x1="158" y1="164" x2="150" y2="172" stroke="#8a94ad" stroke-width="1.8"/><line x1="176" y1="164" x2="168" y2="172" stroke="#8a94ad" stroke-width="1.8"/><line x1="194" y1="164" x2="186" y2="172" stroke="#8a94ad" stroke-width="1.8"/><line x1="212" y1="164" x2="204" y2="172" stroke="#8a94ad" stroke-width="1.8"/><line x1="230" y1="164" x2="222" y2="172" stroke="#8a94ad" stroke-width="1.8"/><line x1="248" y1="164" x2="240" y2="172" stroke="#8a94ad" stroke-width="1.8"/><line x1="266" y1="164" x2="258" y2="172" stroke="#8a94ad" stroke-width="1.8"/><line x1="284" y1="164" x2="276" y2="172" stroke="#8a94ad" stroke-width="1.8"/><line x1="302" y1="164" x2="294" y2="172" stroke="#8a94ad" stroke-width="1.8"/><rect x="12" y="64" width="100" height="100" rx="6" fill="#fff" stroke="#1c2540" stroke-width="2.8"/><text x="62" y="92" fill="#1c2540" font-size="20" text-anchor="middle" font-weight="700">bộ nguồn</text><circle cx="40" cy="118" r="8" fill="#b3261e" stroke="#b3261e" stroke-width="2"/><line x1="40" y1="100" x2="40" y2="94" stroke="#b3261e" stroke-width="2.4"/><line x1="25" y1="106" x2="20" y2="101" stroke="#b3261e" stroke-width="2.4"/><line x1="55" y1="106" x2="60" y2="101" stroke="#b3261e" stroke-width="2.4"/><circle cx="112" cy="124" r="6" fill="#1c2540" stroke="#1c2540" stroke-width="1"/><circle cx="112" cy="148" r="6" fill="#1c2540" stroke="#1c2540" stroke-width="1"/><path d="M112,124 C160,124 190,128 242,138" fill="none" stroke="#1c2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" /><path d="M112,148 C140,148 150,156 190,150" fill="none" stroke="#1c2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" /><circle cx="194" cy="150" r="5" fill="#fff" stroke="#1c2540" stroke-width="2.4"/><circle cx="262" cy="96" r="28" fill="#fff" stroke="#1c2540" stroke-width="2.8"/><path d="M250,118 L250,102 L257,92 L262,100 L267,92 L274,102 L274,118" fill="none" stroke="#1c2540" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" /><rect x="246" y="120" width="32" height="18" rx="3" fill="#fff" stroke="#1c2540" stroke-width="2.8"/><text x="262" y="56" fill="#1c2540" font-size="20" text-anchor="middle" font-weight="400">bóng đèn</text><text x="236" y="190" fill="#1c2540" font-size="20" text-anchor="end" font-weight="400">đầu dây hở</text><line x1="214" y1="176" x2="198" y2="156" stroke="#8a94ad" stroke-width="2.4"/></svg></div>
+    <div class="fig f1"><svg viewBox="0 74 420 152" role="img" aria-label="Bàn thực hành: bộ nguồn đang bật có đèn báo sáng, cực dương đã nối với bóng đèn, dây từ cực âm còn một đầu tự do chưa nối vào bóng đèn."><line x1="10.0" y1="190.0" x2="410.0" y2="190.0" stroke="currentColor" stroke-width="2.5" opacity="1"/><rect x="20" y="100" width="110" height="90" rx="6" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="42" cy="124" r="7" fill="#f87171" stroke="currentColor" stroke-width="1.2"/><rect x="72" y="116" width="34" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><rect x="90" y="119" width="13" height="10" rx="2" fill="#34d399"/><text x="26.0" y="92.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Nguồn đang bật</text><circle cx="130" cy="148" r="6" fill="#f87171"/><circle cx="130" cy="172" r="6" fill="#38bdf8"/><circle cx="340" cy="140" r="26" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M328,150 Q334,128 340,140 Q346,152 352,130" fill="none" stroke="#fb923c" stroke-width="2.5"/><rect x="328" y="166" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="340.0" y="214.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">bóng đèn</text><polyline points="130,148 150,148 150,100 340,100 340,114" fill="none" stroke="#f87171" stroke-width="3" stroke-linejoin="round"/><polyline points="130,172 232,172 262,156" fill="none" stroke="#38bdf8" stroke-width="3"/><circle cx="262.0" cy="156.0" r="5" fill="#38bdf8"/><line x1="262.0" y1="138.0" x2="262.0" y2="149.0" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3" opacity="1"/><text x="166.0" y="132.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">đầu dây chưa nối</text></svg><span class="nho hso">Hình 1</span></div>
     <div class="ben">
       <ol class="opt">
         <li><b>A.</b> Nối ngay cho kịp giờ, vì vỏ nhựa nên chạm là an toàn</li>
@@ -135,11 +163,9 @@ table.gon th,table.gon td{padding:.06em .4em}
 <section class="man" id="m2a">
   <div class="top"><span class="so">2/6 · Đọc nhãn trên thiết bị</span><span>phút 2–9</span><span class="tap">tr.13 · ô 13·4</span></div>
   <div class="hai">
-    <div class="fig f2"><svg viewBox="0 0 320 198" role="img" aria-label="Nhãn bộ nguồn học đường"><rect x="8" y="12" width="304" height="178" rx="6" fill="#fff" stroke="#1c2540" stroke-width="2.8"/><line x1="112" y1="12" x2="112" y2="190" stroke="#8a94ad" stroke-width="2.4" stroke-dasharray="5 4"/><text x="22" y="44" fill="#1c2540" font-size="20" text-anchor="start" font-weight="700">Input</text><text x="22" y="76" fill="#1c2540" font-size="22" text-anchor="start" font-weight="700">220 V ~</text><rect x="30" y="112" width="54" height="34" rx="3" fill="#fff" stroke="#1c2540" stroke-width="2.8"/><line x1="18" y1="122" x2="30" y2="122" stroke="#1c2540" stroke-width="2.8"/><line x1="18" y1="136" x2="30" y2="136" stroke="#1c2540" stroke-width="2.8"/><path d="M84,129 L102,129" fill="none" stroke="#1c2540" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" /><text x="126" y="44" fill="#1c2540" font-size="20" text-anchor="start" font-weight="700">Output</text><text x="126" y="76" fill="#1c2540" font-size="20" text-anchor="start" font-weight="700">DC 3–12 V</text><circle cx="172" cy="140" r="24" fill="#fff" stroke="#1c2540" stroke-width="2.8"/><line x1="172" y1="140" x2="158" y2="126" stroke="#1c2540" stroke-width="4"/><text x="140.9" y="178.1" fill="#1c2540" font-size="20" text-anchor="middle" font-weight="400">3</text><text x="140.9" y="115.9" fill="#1c2540" font-size="20" text-anchor="middle" font-weight="400">6</text><text x="203.1" y="115.9" fill="#1c2540" font-size="20" text-anchor="middle" font-weight="400">9</text><text x="203.1" y="178.1" fill="#1c2540" font-size="20" text-anchor="middle" font-weight="400">12</text><circle cx="268" cy="112" r="14" fill="#b3261e" stroke="#b3261e" stroke-width="2"/><text x="268" y="119" fill="#fff" font-size="20" text-anchor="middle" font-weight="700">+</text><circle cx="268" cy="164" r="14" fill="#fff" stroke="#1f5fa8" stroke-width="3.4"/><text x="268" y="172" fill="#1f5fa8" font-size="20" text-anchor="middle" font-weight="700">−</text></svg></div>
+    <div class="fig f2"><svg viewBox="0 0 420 250" role="img" aria-label="Mặt nhãn bộ nguồn: bên trái Input 220 V xoay chiều; bên phải Output 3 đến 12 V một chiều, núm chọn các vạch 3, 6, 9, 12 V, cực dương màu đỏ, cực âm màu xanh."><rect x="10" y="10" width="400" height="230" rx="10" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="215.0" y1="24.0" x2="215.0" y2="226.0" stroke="currentColor" stroke-width="1.5" opacity="0.5"/><text x="28.0" y="44.0" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">INPUT</text><text x="28.0" y="72.0" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">220 V ~</text><text x="28.0" y="98.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">AC xoay chiều</text><text x="232.0" y="44.0" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">OUTPUT</text><text x="232.0" y="72.0" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">3 – 12 V</text><line x1="330.0" y1="60.0" x2="364.0" y2="60.0" stroke="currentColor" stroke-width="3" opacity="1"/><line x1="330.0" y1="68.0" x2="364.0" y2="68.0" stroke="currentColor" stroke-width="3" stroke-dasharray="6 4" opacity="1"/><text x="232.0" y="98.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">DC một chiều</text><circle cx="285" cy="172" r="24" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="285.0" y1="172.0" x2="268.0" y2="172.0" stroke="#fb923c" stroke-width="4" opacity="1"/><circle cx="285.0" cy="172.0" r="3.5" fill="currentColor"/><text x="243.0" y="177.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">3</text><text x="264.0" y="140.6" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">6</text><text x="306.0" y="140.6" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">9</text><text x="327.0" y="177.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">12</text><text x="285.0" y="226.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">núm chọn vạch</text><circle cx="372" cy="128" r="13" fill="#f87171" stroke="currentColor" stroke-width="1.5"/><circle cx="372" cy="186" r="13" fill="#38bdf8" stroke="currentColor" stroke-width="1.5"/><text x="372" y="135" fill="#1f2937" font-size="20" font-weight="700" text-anchor="middle">+</text><text x="372" y="193" fill="#1f2937" font-size="20" font-weight="700" text-anchor="middle">−</text><text x="372.0" y="163.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">đỏ</text><text x="372.0" y="216.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">xanh</text></svg><span class="nho hso">Hình 2</span></div>
     <div class="ben">
-      <p><b>DC</b>: dòng điện <b class="o">một</b> chiều · <b>AC</b>: <b class="o">xoay</b> chiều</p>
-      <p>Cực dương: <b class="o">+</b> hoặc <b class="o">đỏ</b> · cực âm: <b class="o">−</b> hoặc <b class="o">xanh</b></p>
-      <p><b>Input</b>: đầu <b class="o">vào</b> · <b>Output</b>: đầu <b class="o">ra</b></p>
+      <p class="kw">🔑 DC <span class="o">một</span> chiều · AC <span class="o">xoay</span> chiều · <span class="o">đỏ</span> <span class="o">+</span> · <span class="o">xanh</span> <span class="o">−</span> · In <span class="o">vào</span> · Out <span class="o">ra</span></p>
       <p><b>Định mức</b>: số <b class="o">vôn</b> ghi trên nhãn dụng cụ</p>
       <p class="nho">Pin, đầu ra bộ nguồn: DC. Ổ cắm trong nhà: AC (dấu ~).</p>
     </div>
@@ -179,6 +205,7 @@ table.gon th,table.gon td{padding:.06em .4em}
 <!-- ================= 3. Kí hiệu ================= -->
 <section class="man" id="m3a">
   <div class="top"><span class="so">3/6 · Kí hiệu</span><span>phút 9–13 · nhìn khung, màu trước</span><span class="tap">tr.14 · ô 14·1</span></div>
+  <p class="kw">🔑 Tam giác vàng: <span class="an-o" data-o="g3a">cẩn thận</span> · Tròn đỏ: <span class="an-o" data-o="g3a">cấm</span> · Tròn xanh: <span class="an-o" data-o="g3a">phải làm</span></p>
   <div class="hai">
     <div class="fig f3"><svg viewBox="0 0 320 232" role="img" aria-label="Các kí hiệu an toàn"><path d="M52,8 L102,92 L2,92 z" fill="#fff" stroke="#1c2540" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" /><path d="M58,38 L40,63 L51,63 L45,84 L65,56 L53,56 z" fill="#1c2540" stroke="#1c2540" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" /><circle cx="160" cy="56" r="44" fill="#fff" stroke="#b3261e" stroke-width="4"/><path d="M160,32 C180,50 178,78 160,80 C142,78 140,50 160,32 z" fill="#fff" stroke="#1c2540" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" /><path d="M160,60 C168,66 164,76 160,76 C156,76 152,66 160,60 z" fill="#1c2540" stroke="#1c2540" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" /><line x1="129" y1="25" x2="191" y2="87" stroke="#b3261e" stroke-width="5"/><circle cx="268" cy="56" r="44" fill="#e3edf9" stroke="#1f5fa8" stroke-width="4"/><path d="M250,42 Q268,34 286,42 L283,64 Q268,80 253,64 z" fill="#fff" stroke="#1c2540" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" /><circle cx="261" cy="66" r="4" fill="#fff" stroke="#1c2540" stroke-width="2.2"/><circle cx="275" cy="66" r="4" fill="#fff" stroke="#1c2540" stroke-width="2.2"/><line x1="244" y1="52" x2="251" y2="52" stroke="#1c2540" stroke-width="2.4"/><line x1="285" y1="52" x2="292" y2="52" stroke="#1c2540" stroke-width="2.4"/><text x="52" y="134" fill="#1c2540" font-size="22" text-anchor="middle" font-weight="700">1</text><text x="160" y="134" fill="#1c2540" font-size="22" text-anchor="middle" font-weight="700">2</text><text x="268" y="134" fill="#1c2540" font-size="22" text-anchor="middle" font-weight="700">3</text><path d="M34,156 L39,196 L65,196 L70,156" fill="none" stroke="#1c2540" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" /><path d="M46,156 L54,170 L47,178 L56,196" fill="none" stroke="#1c2540" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" /><rect x="152" y="174" width="16" height="26" rx="2" fill="#fff" stroke="#1c2540" stroke-width="2.6"/><rect x="156" y="164" width="8" height="10" rx="1" fill="#fff" stroke="#1c2540" stroke-width="2.4"/><line x1="182" y1="196" x2="182" y2="158" stroke="#1c2540" stroke-width="3"/><path d="M175,166 L182,156 L189,166" fill="none" stroke="#1c2540" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" /><text x="52" y="218" fill="#1c2540" font-size="22" text-anchor="middle" font-weight="700">4</text><text x="160" y="218" fill="#1c2540" font-size="22" text-anchor="middle" font-weight="700">5</text></svg></div>
     <div class="ben">
@@ -224,19 +251,33 @@ table.gon th,table.gon td{padding:.06em .4em}
 
 <!-- ================= 4. Mười quy tắc + khoảng cách ================= -->
 <section class="man" id="m4a">
-  <div class="top"><span class="so">4/6 · Mười quy tắc</span><span>phút 13–20</span><span class="tap">tr.14 · ô 14·3 · dòng 1–2</span></div>
-  <p><b>Trước khi làm:</b> đọc kĩ hướng dẫn và <b class="o">kí</b> hiệu; <b class="o">kiểm</b> tra thiết bị, dụng cụ; chỉ làm khi giáo viên cho <b class="o">phép</b>.</p>
-  <p><b>Với điện:</b> <b class="o">tắt</b> công tắc nguồn trước khi cầm hoặc tháo; chỉ cắm khi số <b class="o">vôn</b> khớp với dụng cụ; dây điện <b class="o">gọn</b>, không vướng; nước, dung dịch dẫn điện hoặc dễ cháy để <b class="o">xa</b> thiết bị điện.</p>
-  <p class="nho">Từ khoá: Đọc · Kiểm · Xin phép · Tắt trước · Đúng vôn · Dây gọn · Khô ráo</p>
+  <div class="top"><span class="so">4/6 · Mười quy tắc · trước khi làm</span><span>phút 13–20</span><span class="tap">tr.14 · ô 14·3 · dòng 1</span></div>
+  <p class="kw">🔑 Từ khoá để nhớ: Đọc · Kiểm · Xin phép</p>
+  <ul>
+    <li>Đọc kĩ hướng dẫn và <b class="o">kí</b> hiệu</li>
+    <li><b class="o">Kiểm</b> tra thiết bị, dụng cụ</li>
+    <li>Chỉ làm khi giáo viên cho <b class="o">phép</b></li>
+  </ul>
 </section>
-
+<section class="man" id="m4a2">
+  <div class="top"><span class="so">4/6 · Mười quy tắc · với điện</span><span>phút 13–20</span><span class="tap">tr.14 · ô 14·3 · dòng 2</span></div>
+  <p class="kw">🔑 Tắt trước · Đúng vôn · Dây gọn · Khô ráo</p>
+  <ul>
+    <li><b class="o">Tắt</b> nguồn trước khi cầm, tháo</li>
+    <li>Đúng số <b class="o">vôn</b> mới cắm</li>
+    <li>Dây <b class="o">gọn</b>, không vướng</li>
+    <li>Nước, chất dễ cháy để <b class="o">xa</b> điện</li>
+  </ul>
+</section>
 <section class="man" id="m4b">
-  <div class="top"><span class="so">4/6 · Mười quy tắc</span><span>phút 13–20</span><span class="tap">tr.14 · ô 14·3 · dòng 3–4</span></div>
-  <p><b>Nhiệt và tia:</b> không chạm vật <b class="o">nóng</b> khi chưa có dụng cụ hỗ trợ (dùng <b class="o">kẹp</b> hoặc găng chịu nhiệt); giữ <b class="o">khoảng</b> cách an toàn khi nung nóng, có vật bắn ra, có tia <b class="o">laser</b>.</p>
-  <p><b>Sau khi làm:</b> <b class="o">vệ</b> sinh, sắp gọn thiết bị; bỏ chất thải vào đúng <b class="o">nơi</b> quy định.</p>
-  <p class="nho">Từ khoá: Dùng kẹp · Giữ khoảng cách · Dọn sạch</p>
+  <div class="top"><span class="so">4/6 · Mười quy tắc · nhiệt, tia, sau khi làm</span><span>phút 13–20</span><span class="tap">tr.14 · ô 14·3 · dòng 3–4</span></div>
+  <p class="kw">🔑 Dùng kẹp · Giữ khoảng cách · Dọn sạch</p>
+  <ul>
+    <li>Vật <b class="o">nóng</b>: dùng <b class="o">kẹp</b>, găng</li>
+    <li>Giữ <b class="o">khoảng</b> cách: nung, vật bắn, <b class="o">laser</b></li>
+    <li>Xong: <b class="o">vệ</b> sinh; chất thải đúng <b class="o">nơi</b></li>
+  </ul>
 </section>
-
 <section class="man" id="m4c">
   <div class="top"><span class="so">4/6 · Thí nghiệm khoảng cách</span><span>3 điểm dừng · khoảng 1,5 phút</span><span class="tap">tr.15 · ô 15·1</span></div>
   <div class="vg" data-bat="10.45" data-het="31.8">
@@ -309,14 +350,11 @@ table.gon th,table.gon td{padding:.06em .4em}
 
 <section class="man" id="m5a">
   <div class="top"><span class="so">5/6 · Ba cái bẫy</span><span>phút 20–25</span><span class="tap">tr.15 · ô 15·2</span></div>
-  <ul>
-    <li><b>“Phích vừa khít ổ là dùng được.”</b> Thiết bị ghi 110 V ~ mà cắm ổ 220 V: vôn vượt định mức, dễ cháy. Vừa chân ≠ vừa <b class="o">vôn</b>.</li>
-    <li><b>“Hết lửa, hết khói là hết nóng.”</b> Mắt không <b class="o">đo</b> được nhiệt độ → dùng kẹp hoặc găng chịu nhiệt.</li>
-    <li><b>“Mạch lắp đúng rồi, bật thử một giây.”</b> Chỉ bật khi <b class="o">giáo viên</b> cho phép.</li>
-  </ul>
+  <div class="bay"><p class="nhan">Bẫy 1: "Cắm vừa khít là dùng được"</p><button class="mo" data-mo="b1">Mở</button><div class="an" id="b1" hidden><p>Vừa chân ≠ vừa <b class="o">vôn</b>.</p></div></div>
+  <div class="bay"><p class="nhan">Bẫy 2: "Hết lửa là hết nóng"</p><button class="mo" data-mo="b2">Mở</button><div class="an" id="b2" hidden><p>Mắt không <b class="o">đo</b> được nhiệt độ → kẹp, găng.</p></div></div>
+  <div class="bay"><p class="nhan">Bẫy 3: "Chuẩn bị xong là làm được"</p><button class="mo" data-mo="b3">Mở</button><div class="an" id="b3" hidden><p>Chỉ bật khi <b class="o">giáo viên</b> cho phép.</p></div></div>
   <p class="nho">Ba câu vừa làm là ba bẫy này. Đánh dấu ô vuông trước bẫy em từng tin, rồi điền ba chỗ.</p>
 </section>
-
 <!-- ================= 6. Bài toán mẫu + Trả bài + đề 1223 ================= -->
 <section class="man" id="m6a">
   <div class="top"><span class="so">6/6 · Bài toán mẫu</span><span>phút 25–28</span><span class="tap">tr.16 · ô 16·2 · Phân tích đề</span></div>
@@ -358,7 +396,7 @@ table.gon th,table.gon td{padding:.06em .4em}
       <button class="mo" data-mo="g6s">Mở: bốn bước</button>
       <div class="an" id="g6s" hidden><p><b>Dừng tay, lùi ra</b> trước. Tắt nguồn chỉ khi công tắc ở gần, không phải đi qua chỗ cháy.</p><p class="nho" style="color:inherit">Không tạt nước vội: cồn loang theo nước, cháy lan rộng.</p></div>
     </div>
-    <div class="fig f6 an-o" data-o="g6s"><svg viewBox="0 0 420 260" role="img" aria-label="Bốn bước khi có sự cố: dừng thí nghiệm và lùi ra, tắt nguồn điện nếu an toàn, báo ngay cho giáo viên, làm theo hướng dẫn của giáo viên."><circle cx="40" cy="36" r="18" fill="#fb923c"/><text x="40" y="42" fill="#1f2937" font-size="16" font-weight="700" text-anchor="middle">1</text><rect x="72" y="12" width="330" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="2"/><text x="86.0" y="42.0" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">Dừng thí nghiệm, lùi ra</text><line x1="40.0" y1="56.0" x2="40.0" y2="76.0" stroke="#fb923c" stroke-width="3"/><path d="M44.5,68.2 L40.0,76.0 L35.5,68.2" fill="none" stroke="#fb923c" stroke-width="3" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><circle cx="40" cy="96" r="18" fill="#fb923c"/><text x="40" y="102" fill="#1f2937" font-size="16" font-weight="700" text-anchor="middle">2</text><rect x="72" y="72" width="330" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="2"/><text x="86.0" y="102.0" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">Tắt nguồn điện nếu an toàn</text><line x1="40.0" y1="116.0" x2="40.0" y2="136.0" stroke="#fb923c" stroke-width="3"/><path d="M44.5,128.2 L40.0,136.0 L35.5,128.2" fill="none" stroke="#fb923c" stroke-width="3" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><circle cx="40" cy="156" r="18" fill="#fb923c"/><text x="40" y="162" fill="#1f2937" font-size="16" font-weight="700" text-anchor="middle">3</text><rect x="72" y="132" width="330" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="2"/><text x="86.0" y="162.0" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">Báo ngay cho giáo viên</text><line x1="40.0" y1="176.0" x2="40.0" y2="196.0" stroke="#fb923c" stroke-width="3"/><path d="M44.5,188.2 L40.0,196.0 L35.5,188.2" fill="none" stroke="#fb923c" stroke-width="3" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><circle cx="40" cy="216" r="18" fill="#fb923c"/><text x="40" y="222" fill="#1f2937" font-size="16" font-weight="700" text-anchor="middle">4</text><rect x="72" y="192" width="330" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="2"/><text x="86.0" y="222.0" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">Làm theo hướng dẫn của giáo viên</text></svg></div>
+    <div class="fig f6 an-o" data-o="g6s"><svg viewBox="0 0 420 260" role="img" aria-label="Bốn bước khi có sự cố: dừng thí nghiệm và lùi ra, tắt nguồn điện nếu an toàn, báo ngay cho giáo viên, làm theo hướng dẫn của giáo viên."><circle cx="40" cy="36" r="18" fill="#fb923c"/><text x="40" y="42" fill="#1f2937" font-size="16" font-weight="700" text-anchor="middle">1</text><rect x="72" y="12" width="330" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="2"/><text x="86.0" y="42.0" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">Dừng thí nghiệm, lùi ra</text><line x1="40.0" y1="56.0" x2="40.0" y2="76.0" stroke="#fb923c" stroke-width="3"/><path d="M44.5,68.2 L40.0,76.0 L35.5,68.2" fill="none" stroke="#fb923c" stroke-width="3" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><circle cx="40" cy="96" r="18" fill="#fb923c"/><text x="40" y="102" fill="#1f2937" font-size="16" font-weight="700" text-anchor="middle">2</text><rect x="72" y="72" width="330" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="2"/><text x="86.0" y="102.0" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">Tắt nguồn điện nếu an toàn</text><line x1="40.0" y1="116.0" x2="40.0" y2="136.0" stroke="#fb923c" stroke-width="3"/><path d="M44.5,128.2 L40.0,136.0 L35.5,128.2" fill="none" stroke="#fb923c" stroke-width="3" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><circle cx="40" cy="156" r="18" fill="#fb923c"/><text x="40" y="162" fill="#1f2937" font-size="16" font-weight="700" text-anchor="middle">3</text><rect x="72" y="132" width="330" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="2"/><text x="86.0" y="162.0" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">Báo ngay cho giáo viên</text><line x1="40.0" y1="176.0" x2="40.0" y2="196.0" stroke="#fb923c" stroke-width="3"/><path d="M44.5,188.2 L40.0,196.0 L35.5,188.2" fill="none" stroke="#fb923c" stroke-width="3" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><circle cx="40" cy="216" r="18" fill="#fb923c"/><text x="40" y="222" fill="#1f2937" font-size="16" font-weight="700" text-anchor="middle">4</text><rect x="72" y="192" width="330" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="2"/><text x="86.0" y="222.0" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">Làm theo hướng dẫn của giáo viên</text></svg><span class="nho hso">Hình 4</span></div>
   </div>
 </section>
 
@@ -406,7 +444,7 @@ table.gon th,table.gon td{padding:.06em .4em}
   <p class="nho" style="text-align:center">thachlab → Quét mã, hoặc gõ số đề 1223 · làm một mình, nộp xong mới cất máy</p>
 </section>
 
-<section class="man" id="m6f">
+<section class="man ve-nha" id="m6f">
   <div class="top"><span class="so">Về nhà theo Tập bài 2</span><span class="tap">chụp lại màn này</span></div>
   <ul>
     <li><b>tr.13</b> ô 13·3 dòng "điều em hiểu sai" · ô 13·1 đánh dấu mục tiêu</li>
@@ -436,9 +474,16 @@ table.gon th,table.gon td{padding:.06em .4em}
     b.addEventListener('click',function(){toggle(b)});
   });
   document.querySelectorAll('.an-o').forEach(function(s){ s.style.visibility='hidden'; });
-  var mans=[].slice.call(document.querySelectorAll('.man'));
-  function cur(){ var y=window.scrollY+window.innerHeight*0.35, k=0; mans.forEach(function(s,i){ if(s.offsetTop<=y) k=i; }); return k; }
-  function go(d){ var k=Math.max(0,Math.min(mans.length-1,cur()+d)); mans[k].scrollIntoView({behavior:'smooth'}); }
+  // Dòng giáo viên (bước "2/6 · …", phút, ghi chú) và màn .du-phong chỉ hiện khi bấm G — tivi chỉ để mã trang/ô Tập.
+  document.querySelectorAll('.top>span:not(.tap)').forEach(function(x){ if(!x.classList.contains('so') || /^\s*\d+\s*\/\s*\d+\s*·/.test(x.textContent)) x.classList.add('gv-chi'); });
+  try{ if(localStorage.getItem('tren-lop-gv')==='1') document.body.classList.add('gv'); }catch(e){}
+  var tatCa=[].slice.call(document.querySelectorAll('.man'));
+  function ds(){ return tatCa.filter(function(s){ return s.getClientRects().length>0; }); }
+  var mans=tatCa;
+  function cur(){ mans=ds(); var y=window.scrollY+window.innerHeight*0.35, k=0; mans.forEach(function(s,i){ if(s.offsetTop<=y) k=i; }); return k; }
+  function go(d){ var k=Math.max(0,Math.min(ds().length-1,cur()+d)); mans[k].scrollIntoView({behavior:'smooth'}); }
+  function manHien(){ var k=cur(); return mans[k]; }
+  function doiGv(){ var c=manHien(); var on=document.body.classList.toggle('gv'); try{ localStorage.setItem('tren-lop-gv',on?'1':'0'); }catch(e){} if(c && c.getClientRects().length) c.scrollIntoView(); }
   // clip có điểm dừng: bắt đầu từ data-bat, tự dừng ở mỗi .buoc[data-dung] và ở data-het; Enter/Space/bấm video = phát tiếp
   var vgs=[].slice.call(document.querySelectorAll('.vg')).map(function(g){
     var v=g.querySelector('video'), sec=g.closest('.man'), bs=[].slice.call(g.querySelectorAll('.buoc'));
@@ -463,6 +508,9 @@ table.gon th,table.gon td{padding:.06em .4em}
     v.addEventListener('play',function(){ o=-1; cancelAnimationFrame(raf); raf=requestAnimationFrame(lap); ve(); });
     v.addEventListener('pause',ve);
     function tiep(){
+      // <body data-mo-truoc>: clip đang dừng mà bước hiện tại còn nút "Mở" chưa bấm → phím Tiếp mở đáp án trước (bài Lực ma sát)
+      var mo=document.body.hasAttribute('data-mo-truoc') && g.querySelector('.buoc.hien button.mo[aria-expanded="false"]');
+      if(v.paused && mo){ toggle(mo); ve(); return; }
       if(qua[qua.length-1]){ go(1); return; }
       if(!chay){ chay=true; v.currentTime=bat; }
       if(v.paused) v.play(); else v.pause();
@@ -484,11 +532,12 @@ table.gon th,table.gon td{padding:.06em .4em}
     var t=e.target;
     if(t.isContentEditable){ if(e.key==='Enter'||e.key==='Escape'){ e.preventDefault(); t.blur(); } return; }
     if(t.closest && (t.closest('button')||t.closest('video')) && (e.key==='Enter'||e.key===' ')) return;
-    var vg=vgs.filter(function(x){return x.sec===mans[cur()]})[0];
+    var vg=vgs.filter(function(x){return x.sec===manHien()})[0];
     if(vg && (e.key==='Enter'||e.key===' ')){ e.preventDefault(); vg.tiep(); return; }
+    if((e.key==='g'||e.key==='G') && !e.ctrlKey && !e.metaKey){ e.preventDefault(); doiGv(); return; }
     if(e.key==='ArrowRight'||e.key==='PageDown'){ e.preventDefault(); go(1); }
     else if(e.key==='ArrowLeft'||e.key==='PageUp'){ e.preventDefault(); go(-1); }
-    else if(e.key==='Enter'){ var b=mans[cur()].querySelector('button.mo[aria-expanded="false"]'); if(b){ e.preventDefault(); toggle(b); } }
+    else if(e.key==='Enter'){ var b=manHien().querySelector('button.mo[aria-expanded="false"]'); if(b){ e.preventDefault(); toggle(b); } }
   });
   // rời màn thì dừng clip đang chạy
   if('IntersectionObserver' in window){

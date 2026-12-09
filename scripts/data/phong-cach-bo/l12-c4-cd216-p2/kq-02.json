@@ -1,0 +1,248 @@
+[
+ {
+  "id": 1549102,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #440 (giữ 440): gần nguyên văn (dây đặt cùng phương cảm ứng từ: cùng hướng / ngược hướng / vuông góc / bằng 0); phần 1 đã ẩn #4277 vì cùng lý do."
+ },
+ {
+  "id": 1549105,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #447 (giữ 447): gần nguyên văn (phát biểu không đúng: lực từ tỉ lệ thuận với góc α); phần 1 đã ẩn #4282 vì cùng lý do."
+ },
+ {
+  "id": 1549106,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu FI/(2L), FI/(2IL) là biến thể chép lỗi, không phải hiểu lầm thật; đề gọi 'lực điện từ'. Thay bằng nhiễu chỉ chia cho I hoặc cho L, và FI/L; đáp án IL/F giữ nguyên.",
+  "moi": {
+   "options": [
+    "$\\dfrac{F}{I}$",
+    "$\\dfrac{F}{L}$",
+    "$\\dfrac{IL}{F}$",
+    "$\\dfrac{FI}{L}$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Xét đoạn dây dẫn có chiều dài $L$, có dòng điện $I$ chạy qua, đặt tại điểm M trong từ trường đều và chịu tác dụng của lực từ $F$. Khi thay đổi $L$ hoặc $I$ (giữ nguyên hướng của đoạn dây) thì $F$ thay đổi, nhưng tỉ số nào sau đây luôn không đổi?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực từ $F = BIL\\sin\\alpha$; tại M, $B$ và góc $\\alpha$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{F}{IL} = B\\sin\\alpha$ không đổi nên nghịch đảo $\\dfrac{IL}{F} = \\dfrac{1}{B\\sin\\alpha}$ cũng không đổi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A $\\dfrac{F}{I} = BL\\sin\\alpha$ còn thay đổi theo $L$; B $\\dfrac{F}{L} = BI\\sin\\alpha$ còn thay đổi theo $I$; D $\\dfrac{FI}{L} = BI^2\\sin\\alpha$ thay đổi theo $I$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Chỉ chia cho $I$: $\\dfrac{F}{I} = BL\\sin\\alpha$ vẫn đổi khi $L$ đổi.",
+    "B": "Chỉ chia cho $L$: $\\dfrac{F}{L} = BI\\sin\\alpha$ vẫn đổi khi $I$ đổi.",
+    "D": "Nhân $I$ thay vì chia: $\\dfrac{FI}{L} = BI^2\\sin\\alpha$ đổi theo $I$."
+   }
+  }
+ },
+ {
+  "id": 1549107,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #452 (giữ 452): gần nguyên văn (phần tử dòng điện treo nằm ngang, lực từ cân bằng trọng lực, chọn câu sai); câu này còn lỗi KaTeX '\\ellsin' ở hai phương án."
+ },
+ {
+  "id": 1549108,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #412879 (giữ 412879): chọn công thức F = BIl sinθ; câu này nhiễu chỉ là đại lượng đơn lẻ I, B, sinθ."
+ },
+ {
+  "id": 1549109,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #464 (giữ 464): gần nguyên văn (α không phải là góc tạo bởi …; cùng bốn phương án)."
+ },
+ {
+  "id": 1549110,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #464006 (giữ 464006): dây không chịu lực từ khi song song với cảm ứng từ."
+ },
+ {
+  "id": 1549111,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 0,8·10⁻³, 10⁻³, 1,6·10⁻³ T không ứng với lỗi nào; đề và phương án viết '2.10^{- 2}', đơn vị trong $…$. Thay bằng nhiễu quên sin, dùng cos, nhân sin; đáp án 1,4·10⁻³ T giữ nguyên.",
+  "moi": {
+   "answer": 3,
+   "options": [
+    "$1{,}3\\cdot10^{-3}$ T.",
+    "$2{,}5\\cdot10^{-3}$ T.",
+    "$1{,}1\\cdot10^{-3}$ T.",
+    "$1{,}4\\cdot10^{-3}$ T."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một đoạn dây dẫn dài $l = 0{,}8$ m đặt trong từ trường đều sao cho dây dẫn hợp với vectơ cảm ứng từ một góc $60^\\circ$. Dòng điện chạy qua dây có cường độ $I = 20$ A và dây chịu lực từ $F = 2\\cdot10^{-2}$ N. Độ lớn cảm ứng từ xấp xỉ bằng</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực từ lên đoạn dây thẳng trong từ trường đều: $F = BIl\\sin\\alpha$, suy ra $B = \\dfrac{F}{Il\\sin\\alpha}$.</p><p class=\"text-base leading-relaxed my-2\">$B = \\dfrac{2\\cdot10^{-2}}{20\\cdot0{,}8\\cdot\\sin60^\\circ} \\approx 1{,}4\\cdot10^{-3}$ T.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A quên $\\sin\\alpha$: $\\dfrac{2\\cdot10^{-2}}{20\\cdot0{,}8} = 1{,}25\\cdot10^{-3}$ T; B dùng $\\cos60^\\circ$: $2{,}5\\cdot10^{-3}$ T; C nhân $\\sin60^\\circ$ thay vì chia: $\\approx 1{,}1\\cdot10^{-3}$ T.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Quên thừa số $\\sin60^\\circ$: $\\dfrac{F}{Il} = 1{,}25\\cdot10^{-3}$ T.",
+    "B": "Dùng $\\cos60^\\circ = 0{,}5$ thay cho $\\sin60^\\circ$, ra $2{,}5\\cdot10^{-3}$ T.",
+    "C": "Nhân $\\sin60^\\circ$ thay vì chia: $\\dfrac{F\\sin60^\\circ}{Il} \\approx 1{,}1\\cdot10^{-3}$ T."
+   }
+  }
+ },
+ {
+  "id": 1549112,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #472 (giữ 472): gần nguyên văn (α = 90° lực 0,4 N, giảm α dần về 0° thì lực thay đổi thế nào; cùng phương án)."
+ },
+ {
+  "id": 1549113,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #597186 (giữ 597186): lực từ lớn nhất khi dòng điện hợp với đường sức góc 90°."
+ },
+ {
+  "id": 1549114,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #427585 (giữ 427585): cùng số liệu dây đồng 25 cm, 10 g, B = 0,20 T, cường độ nhỏ nhất để lực từ cân bằng trọng lượng; câu này đề bắt đầu bằng dấu '.' thừa."
+ },
+ {
+  "id": 1549115,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #658065 (giữ 658065): cùng số liệu 0,80 m, 0,50 T, 7,5 A và cùng bốn phương án (chỉ đổi 30° thành 60°)."
+ },
+ {
+  "id": 1549116,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #1475670 (giữ 1475670): cùng mạch hai ray cách 10 cm, B = 0,1 T thẳng đứng, r = 1 Ω, R = 5 Ω, tính lực từ lên thanh (chỉ đổi E)."
+ },
+ {
+  "id": 1549119,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B1"
+  ],
+  "ly_do": "Lực tương tác hai dây song song F/l = 2·10⁻⁷I₁I₂/r không có trong yêu cầu cần đạt VL12 GDPT 2018 — như #404889, #1475848 phần 1 đã hỏi thầy. Đáp án C (0,01 m) đã kiểm đúng."
+ },
+ {
+  "id": 1549120,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B1"
+  ],
+  "ly_do": "Lực tương tác hai dòng điện song song (2·10⁻⁷I₁I₂l/r, hút khi cùng chiều) ngoài yêu cầu cần đạt VL12 2018 — chờ thầy quyết như #404889. Đáp án A đã kiểm: I₂ = 3,4·10⁻³·0,12/(2·10⁻⁷·58·2,8) ≈ 12,56 A, cùng chiều."
+ },
+ {
+  "id": 1549121,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #673535 (giữ 673535): dây CD treo trong B thẳng đứng, góc lệch tanα = F/(mg); phần 1 đã ẩn #1478505, #1479985 vì cùng lý do."
+ },
+ {
+  "id": 1549122,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #453667 (giữ 453667): cùng số liệu dây CD 20 cm, 15 g, B = 0,5 T, I = 2 A, lực căng mỗi sợi 0,125 N."
+ },
+ {
+  "id": 1549218,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 0,45; 0,25; 0,75 m không ứng với lỗi tính nào; lời giải thiếu 'Sai vì…'. Thay bằng nhiễu quên sin, dùng cos, nhân sin; đáp án 0,65 m giữ nguyên chữ.",
+  "moi": {
+   "answer": 1,
+   "options": [
+    "0,33 m.",
+    "0,65 m.",
+    "0,38 m.",
+    "0,16 m."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một đoạn dây dẫn đặt trong từ trường đều có cảm ứng từ 0,35 T. Khi dòng điện cường độ 14,5 A chạy qua thì đoạn dây chịu lực từ 1,65 N. Biết hướng của dòng điện hợp với hướng của từ trường một góc $30^\\circ$. Chiều dài đoạn dây dẫn đặt trong từ trường xấp xỉ bằng</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực từ lên đoạn dây thẳng: $F = BIl\\sin\\alpha$, suy ra $l = \\dfrac{F}{BI\\sin\\alpha}$.</p><p class=\"text-base leading-relaxed my-2\">$l = \\dfrac{1{,}65}{0{,}35\\cdot14{,}5\\cdot\\sin30^\\circ} \\approx 0{,}65$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A quên $\\sin\\alpha$: $\\dfrac{1{,}65}{0{,}35\\cdot14{,}5} \\approx 0{,}33$ m; C dùng $\\cos30^\\circ$: $\\approx 0{,}38$ m; D nhân $\\sin30^\\circ$ thay vì chia: $\\approx 0{,}16$ m.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên thừa số $\\sin30^\\circ$: $\\dfrac{F}{BI} \\approx 0{,}33$ m.",
+    "C": "Dùng $\\cos30^\\circ$ thay cho $\\sin30^\\circ$, ra khoảng 0,38 m.",
+    "D": "Nhân $\\sin30^\\circ$ thay vì chia: $\\dfrac{F\\sin30^\\circ}{BI} \\approx 0{,}16$ m."
+   }
+  }
+ },
+ {
+  "id": 1552256,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #1544873 (giữ 1544873): nguyên văn bốn ý của #1544873 (cùng lô 1), chỉ đổi thứ tự ý."
+ },
+ {
+  "id": 1568622,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #640140 (giữ 640140): cùng bốn hình MN trong từ trường, hỏi hình nào lực lớn nhất; phần 1 đã ẩn #462, #1475959 vì cùng lý do."
+ },
+ {
+  "id": 1568676,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B1",
+   "B12"
+  ],
+  "ly_do": "Lực giữa hai dây song song 2·10⁻⁷I₁I₂/r ngoài yêu cầu cần đạt VL12 2018 — chờ thầy như #404889. Đáp án A đã kiểm: 2·10⁻⁷·40/0,1 = 8·10⁻⁵ N; nếu giữ cần viết lại lời giải một dòng."
+ },
+ {
+  "id": 1568679,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B1",
+   "B12"
+  ],
+  "ly_do": "Lực Lorentz f = |q|vBsinα không có trong yêu cầu cần đạt VL12 2018 và đề không cho công thức — thầy quyết. Đáp án C đã kiểm: 1,6·10⁻¹⁹·2·10⁶·0,05·0,5 = 8·10⁻¹⁵ N; nhiễu D (4·10⁻¹⁵) chưa có lý giải."
+ },
+ {
+  "id": 1568680,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B1"
+  ],
+  "ly_do": "Bán kính quỹ đạo R = mv/(|q|B) của hạt mang điện trong từ trường ngoài yêu cầu cần đạt VL12 2018 — thầy quyết. Đáp án B đã kiểm: 1,67·10⁻²⁷·2·10⁶/(1,6·10⁻¹⁹·0,2) ≈ 0,104 m."
+ },
+ {
+  "id": 1568681,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B1"
+  ],
+  "ly_do": "Chu kì T = 2πm/(|q|B) của electron trong từ trường ngoài yêu cầu cần đạt VL12 2018 — thầy quyết. Đáp án D đã kiểm: 2π·9,1·10⁻³¹/(1,6·10⁻¹⁹·0,02) ≈ 1,8·10⁻⁹ s."
+ }
+]

@@ -1,0 +1,417 @@
+[
+ {
+  "id": 637333,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý khái niệm (khí chiếm đầy bình), nhiễu 2,5 lít là hiểu lầm kinh điển; hình bình oxygen chỉ minh hoạ."
+ },
+ {
+  "id": 637531,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Đáp số 117 °C đúng, nhưng nhiễu 360, 100, 63 °C không ứng với lỗi tính nào; thay bằng quên đổi K→°C, dùng °C thay K, đảo tỉ số áp suất.",
+  "moi": {
+   "answer": 1,
+   "options": [
+    "390 °C",
+    "117 °C",
+    "35 °C",
+    "−42 °C"
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trước khi nút bật, thể tích khí không đổi nên dùng định luật đẳng tích: $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$. Nút bật khi $p_2=p_1+0{,}3\\cdot10^{5}=1{,}3\\cdot10^{5}$ Pa.</p><p class=\"text-base leading-relaxed my-2\">$T_2=T_1\\dfrac{p_2}{p_1}=(27+273)\\cdot\\dfrac{1{,}3\\cdot10^{5}}{10^{5}}=390$ K</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t_2=390-273=117\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 390 °C là quên đổi $T_2=390$ K về độ C; 35 °C là lấy $27\\cdot1{,}3\\approx35$, tức dùng °C thay cho kelvin; −42 °C ứng với $T_2=300\\cdot\\dfrac{1}{1{,}3}\\approx231$ K do đảo tỉ số áp suất.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên đổi 390 K về °C.",
+    "C": "Nhân 27 °C với 1,3: dùng °C thay cho kelvin.",
+    "D": "Đảo tỉ số áp suất, lấy $T_2=T_1\\dfrac{p_1}{p_2}$."
+   }
+  }
+ },
+ {
+  "id": 637548,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp án các ý đúng (1,25·10^5; 3,75·10^5; 22,5 cm; khí nhận công) nhưng lời giải dùng <br>, lặp hai lần, công thức không trong $…$; viết lại mỗi ý một <p>.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Ghế hạ xuống làm thể tích khí trong xi lanh giảm, khí bị nén nên nhận công.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Ghế trống cân bằng: $p_1=p_0+\\dfrac{m_{gh}g}{S}=10^{5}+\\dfrac{5\\cdot10}{20\\cdot10^{-4}}=1{,}25\\cdot10^{5}$ Pa.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Có học sinh: $p_2=p_0+\\dfrac{(m_{gh}+m_{hs})g}{S}=10^{5}+\\dfrac{55\\cdot10}{20\\cdot10^{-4}}=3{,}75\\cdot10^{5}$ Pa, chứ không phải $3{,}5\\cdot10^{5}$ Pa.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nhiệt độ không đổi: $p_1\\ell_1=p_2(\\ell_1-15)$ nên $1{,}25\\ell_1=3{,}75(\\ell_1-15)$, suy ra $\\ell_1=22{,}5$ cm, chứ không phải $23{,}3$ cm.</p>",
+   "distractorNotes": {
+    "2": "Áp suất khi có học sinh là 3,75·10^5 Pa, không phải 3,5·10^5 Pa.",
+    "3": "Theo định luật Boyle, cột khí ban đầu dài 22,5 cm, không phải 23,3 cm."
+   }
+  }
+ },
+ {
+  "id": 640157,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đáp số 20 cm tính lại khớp (p1=1,2·10^5; p2=3·10^5), đã có yêu cầu làm tròn và đơn vị; lời giải đúng quy tắc. Cùng số liệu với câu Đ–S 651917 nhưng khác dạng nên giữ."
+ },
+ {
+  "id": 642033,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề dùng \"1 atm\" ứng với 10 m nước trong lời giải nhưng không nêu trong đề; thêm dữ kiện và tách \"50 m\".",
+  "moi": {
+   "question": "“Bệnh khí nén” thường gặp ở thợ lặn là một tình trạng xảy ra khi khí hoà tan trong máu (thường là Nitrogen) hình thành các bong bóng như hình vẽ do sự giảm áp suất đột ngột. Cho biết áp suất khí quyển bằng 1 atm, cứ xuống sâu 10 m trong nước thì áp suất tăng thêm 1 atm và nhiệt độ không thay đổi trong quá trình người thợ lặn làm việc. Từ độ sâu 50 m nổi lên mặt nước thể tích bong bóng khí<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046277702-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
+  }
+ },
+ {
+  "id": 642052,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp số 28 N tính lại khớp (Δℓ≈14,13 cm; F=kΔℓ); hình cho h=L/2=30 cm. Lời giải rời rạc, không có dòng chốt; viết lại theo từng bước, giữ hình minh hoạ.",
+  "moi": {
+   "explanation": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224473825-hinh-17.png\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:305.3px;height:auto\" /><p class=\"text-base leading-relaxed my-2\">Khí giữa hai piston biến đổi đẳng nhiệt. Ban đầu $p_1=p_0=10^{5}$ Pa, cột khí dài $h=30$ cm (hai đoạn $h$ bằng nhau, cylinder dài 60 cm).</p><p class=\"text-base leading-relaxed my-2\">Gọi $\\Delta\\ell$ là độ dời của piston (1), cũng là độ giãn của lò xo. Piston (1) cân bằng: $p_0S=p_2S+k\\Delta\\ell$, nên $p_2=p_0-\\dfrac{k\\Delta\\ell}{S}=10^{5}-200\\Delta\\ell$ (Pa, $\\Delta\\ell$ tính bằng cm).</p><p class=\"text-base leading-relaxed my-2\">Cột khí lúc sau dài $30+15-\\Delta\\ell$ (cm). Định luật Boyle: $10^{5}\\cdot30=(10^{5}-200\\Delta\\ell)(45-\\Delta\\ell)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta\\ell\\approx14{,}13$ cm.</p><p class=\"text-base leading-relaxed my-2\">Piston (2) chuyển động đều nên $F+p_2S=p_0S$, tức $F=k\\Delta\\ell=200\\cdot0{,}1413\\approx28{,}3$ N.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 28 N.</p>"
+  }
+ },
+ {
+  "id": 645514,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý khái niệm (phát biểu định luật Boyle), bốn phương án cùng cấu trúc, nhiễu là hai quá trình đẳng áp/đẳng tích."
+ },
+ {
+  "id": 646561,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tính lại: 1,2·100 000 = 120 000 atm·L; mỗi ống 5 000 atm·L nên 24 ống; nhiễu 48 và 12 là sai hệ số 2."
+ },
+ {
+  "id": 646580,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B2",
+   "B6",
+   "B7"
+  ],
+  "ly_do": "Đề hỏi hai ý (áp suất và lưu ý khi di chuyển); đáp án đúng A dài gấp đôi các phương án còn lại; viết lại một ý, bốn phương án cùng cỡ.",
+  "moi": {
+   "answer": 2,
+   "options": [
+    "Giảm, vì cao su nóng lên nên mềm và dãn ra.",
+    "Không đổi, vì khối lượng khí trong lốp không đổi.",
+    "Tăng, vì khí nóng lên trong khi thể tích không đổi.",
+    "Giảm, vì khí nóng lên nên thoát ra ngoài qua van."
+   ],
+   "question": "Khi lái xe dưới trời nắng nóng, nhiệt độ ngoài trời và mặt đường tăng cao làm nhiệt độ khối khí bên trong lốp xe cũng tăng theo. Coi thể tích lốp không đổi. Áp suất khí trong lốp xe thay đổi như thế nào?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lốp xe coi như bình kín, thể tích và lượng khí không đổi nên áp dụng quá trình đẳng tích: $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_2=p_1\\dfrac{T_2}{T_1}\\gt p_1$ khi $T_2\\gt T_1$: áp suất trong lốp tăng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A cho rằng lốp dãn làm áp suất giảm, nhưng đề đã coi thể tích không đổi; B nhầm khối lượng khí không đổi thì áp suất không đổi; D giả định khí thoát ra ngoài, trái với lốp kín.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Đề coi thể tích lốp không đổi; lốp dãn không làm áp suất giảm.",
+    "B": "Khối lượng khí không đổi nhưng nhiệt độ tăng nên áp suất vẫn tăng.",
+    "D": "Lốp kín, khí không thoát ra ngoài."
+   }
+  }
+ },
+ {
+  "id": 648280,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Cùng tình huống, cùng kết luận (bóng bàn móp phồng lại khi gặp nước nóng: nhiệt độ tăng, áp suất tăng) với câu 673225; giữ câu 673225 (có hình, phương án cùng cặp đại lượng)."
+ },
+ {
+  "id": 648302,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Đề nói \"kết quả ở bảng bên dưới\" nhưng ảnh chỉ có bộ dụng cụ (áp kế, xilanh, cảm biến), không có bảng số liệu; ý b (65,3→27,3 °C giảm 0,13 bar) không kiểm được; lời giải cụt ở \"Xử lý số liệu:\". Cần thầy bổ sung bảng."
+ },
+ {
+  "id": 650351,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Các phương án mix chữ thường và công thức; đưa ký hiệu vào $…$ như đề Bộ.",
+  "moi": {
+   "options": [
+    "$\\dfrac{p}{T}$ = hằng số.",
+    "$V$ = hằng số.",
+    "$pV$ = hằng số.",
+    "$VT$ = hằng số."
+   ]
+  }
+ },
+ {
+  "id": 651018,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B10",
+   "B12"
+  ],
+  "ly_do": "Ảnh chỉ có bộ thí nghiệm (áp kế, cảm biến 23,5 °C, xilanh), không có bảng kết quả 5 lần đo mà đáp số 7,3 dựa vào (pV trung bình 22,948 bar·cm³); không kiểm lại được. Cần thầy bổ sung bảng số liệu."
+ },
+ {
+  "id": 651917,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp án các ý đúng (a sai, b sai, c đúng 20 cm, d đúng) nhưng lời giải gộp nhiều ý một dòng, lặp lần hai; viết lại mỗi ý một <p>. Cùng số liệu với câu ngắn 640157.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Ghế trống: $p_1=p_0+\\dfrac{Mg}{S}=10^{5}+\\dfrac{6\\cdot10}{30\\cdot10^{-4}}=1{,}2\\cdot10^{5}$ Pa, lớn hơn áp suất khí quyển.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Có học sinh: $p_2=10^{5}+\\dfrac{(6+54)\\cdot10}{30\\cdot10^{-4}}=3\\cdot10^{5}$ Pa, chứ không phải $2\\cdot10^{5}$ Pa.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nhiệt độ không đổi: $p_1\\ell_1=p_2(\\ell_1-12)$ nên $1{,}2\\ell_1=3(\\ell_1-12)$, suy ra $\\ell_1=20$ cm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Ghế hạ xuống làm thể tích khí giảm, khí bị nén nên nhận công.</p>",
+   "distractorNotes": {
+    "0": "Ghế trống vẫn có trọng lượng cụm ghế–xi lanh đè lên khí nên áp suất lớn hơn áp suất khí quyển.",
+    "1": "Áp suất khi có học sinh là 3·10^5 Pa, không phải 2·10^5 Pa."
+   }
+  }
+ },
+ {
+  "id": 651922,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đáp số 49,5 cmHg tính lại đúng; ký hiệu trong đề chưa trong $…$, lời giải có đoạn rỗng và lặp; viết gọn lại.",
+  "moi": {
+   "question": "Một người chế tạo dụng cụ đo độ nghiêng của bề mặt nằm ngang là một ống thuỷ tinh tiết diện $S$ nhỏ được bịt kín hai đầu. Trong ống có chứa khí và ở giữa ống có một cột thuỷ ngân (Hg) có chiều dài $\\ell = 0{,}1$ m. Khi đặt ống nằm ngang, cột thuỷ ngân nằm chính giữa ống và phần ống chứa khí ở hai đầu có chiều dài $L = 0{,}5$ m. Khi ống thẳng đứng, cột thuỷ ngân bị dịch xuống một đoạn $\\Delta\\ell = 0{,}05$ m như hình vẽ dưới đây. Nhiệt độ của khối khí trong ống thủy tinh được xem không thay đổi. Áp suất $p_0$ của khối khí ở mỗi phần trong ống thuỷ tinh khi ống nằm ngang bằng bao nhiêu cmHg? (làm tròn kết quả đến chữ số hàng phần mười).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046366832-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi cột khí biến đổi đẳng nhiệt nên dùng định luật Boyle. Khi ống thẳng đứng, cột thủy ngân dịch xuống $\\Delta\\ell=5$ cm: cột khí trên dài $L+\\Delta\\ell=55$ cm, cột khí dưới dài $L-\\Delta\\ell=45$ cm.</p><p class=\"text-base leading-relaxed my-2\">Khí phía trên: $p_0\\cdot50=p_1\\cdot55$ nên $p_1=\\dfrac{50}{55}p_0$. Khí phía dưới: $p_0\\cdot50=p_2\\cdot45$ nên $p_2=\\dfrac{50}{45}p_0$.</p><p class=\"text-base leading-relaxed my-2\">Cột thủy ngân cân bằng: $p_2=p_1+\\ell$ với $\\ell=10$ cmHg, tức $\\dfrac{50}{45}p_0-\\dfrac{50}{55}p_0=10$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_0=49{,}5$ cmHg.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 49,5 cmHg.</p>"
+  }
+ },
+ {
+  "id": 652247,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B6",
+   "B12"
+  ],
+  "ly_do": "Cụm \"áp suất khí quyển giảm nhanh\" sai chuẩn (chỉ cần giảm), phương án D dài hơn hẳn; lời giải nói \"giảm càng nhanh dần\". Sửa chữ cho bốn phương án cùng cấu trúc \"… vì …\".",
+  "moi": {
+   "options": [
+    "Thể tích bóng giảm dần vì áp suất khí quyển giảm.",
+    "Thể tích bóng tăng dần vì áp suất khí quyển giảm.",
+    "Khối lượng khí trong bóng tăng dần vì bóng hút thêm khí quyển.",
+    "Khối lượng riêng của khí trong bóng tăng dần vì áp suất khí quyển giảm."
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ coi như không đổi và lượng khí trong bóng không đổi nên dùng định luật Boyle: $p_1V_1=p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">Bóng bay lên cao thì áp suất khí quyển giảm, áp suất khí trong bóng giảm theo.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_2=\\dfrac{p_1V_1}{p_2}\\gt V_1$: thể tích bóng tăng dần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ngược chiều định luật Boyle; C sai vì bóng kín nên khối lượng khí không đổi; D sai vì khối lượng không đổi mà thể tích tăng nên khối lượng riêng giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Áp suất giảm thì thể tích phải tăng (p và V tỉ lệ nghịch).",
+    "C": "Bóng kín nên khối lượng khí không đổi.",
+    "D": "Khối lượng không đổi, thể tích tăng nên khối lượng riêng giảm."
+   }
+  }
+ },
+ {
+  "id": 652266,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Đề hỏi trình tự các bước (a)–(e) nhưng danh sách bước không có trong đề (không có hình hay đoạn nào); phương án không kiểm được. Cần thầy bổ sung các bước."
+ },
+ {
+  "id": 658085,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Tính lại: p_Ar=3p/5, p_H2=2p/5 nên n_Ar:n_H2=3:2; m_H2/m_Ar=(2·2)/(3·40)=1/30≈0,03. Đáp án lưu 0,33 (cả lời giải ghi \"1/30 = 0,33\") sai; nếu đề gốc là helium M=4 g/mol thì tỉ số 1/3=0,33. Thầy xác nhận đề gốc. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": "0,03",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ban đầu: $p=p_{Ar}+p_{H_2}$ (1). Sau khi $H_2$ khuếch tán sang phần chân không có thể tích bằng phần bên trái, nhiệt độ không đổi nên thể tích $H_2$ tăng 2 lần và $p_{H_2}'=\\dfrac{p_{H_2}}{2}$; argon không qua được vách nên $p_{Ar}$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">$p'=p_{Ar}+\\dfrac{p_{H_2}}{2}=\\dfrac45p$ (2). Lấy (1) trừ (2): $\\dfrac{p_{H_2}}{2}=\\dfrac p5\\Rightarrow p_{H_2}=\\dfrac25p$, $p_{Ar}=\\dfrac35p$.</p><p class=\"text-base leading-relaxed my-2\">Cùng thể tích, cùng nhiệt độ nên $\\dfrac{n_{Ar}}{n_{H_2}}=\\dfrac{p_{Ar}}{p_{H_2}}=\\dfrac32$.</p><p class=\"text-base leading-relaxed my-2\">Tỉ số khối lượng: $\\dfrac{m_{H_2}}{m_{Ar}}=\\dfrac{n_{H_2}M_{H_2}}{n_{Ar}M_{Ar}}=\\dfrac{2\\cdot2}{3\\cdot40}=\\dfrac1{30}\\approx0{,}03$. Đáp số: 0,03.</p>"
+  }
+ },
+ {
+  "id": 659141,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Đề có lỗi gõ (\"m chiều dài\"), đơn vị dính số; nhiễu 25,73 và 22,12 là số bịa, 50,00 là chiều dài cả ống. Thay bằng đảo tỉ số (15,00), dùng áp suất miệng trên (16,00), lấy 50−19 (31,00); đáp số 26,67 cm giữ nguyên.",
+  "moi": {
+   "answer": 1,
+   "options": [
+    "15,00 cm",
+    "26,67 cm",
+    "16,00 cm",
+    "31,00 cm"
+   ],
+   "question": "Một ống thủy tinh tiết diện đều, một đầu kín, một đầu hở, dài $L=50$ cm, chứa cột thủy ngân dài $H=19$ cm bịt kín một cột không khí trong ống. Coi nhiệt độ không đổi. Khi đặt ống nằm ngang thì cột không khí dài 20 cm; khi đặt ống thẳng đứng, đầu hở ở trên thì cột không khí dài 16 cm. Nếu đặt ống thẳng đứng với đầu hở ở dưới thì chiều dài cột không khí trong ống là",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi, ống tiết diện đều nên dùng định luật Boyle $p_1l_1=p_2l_2$; áp suất tính theo cmHg: thủy ngân nằm trên khí thì cộng $H$, nằm dưới khí thì trừ $H$.</p><p class=\"text-base leading-relaxed my-2\">Nằm ngang: $p_1=p_0$, $l_1=20$ cm. Miệng trên: $p_2=p_0+19$, $l_2=16$ cm, nên $20p_0=16(p_0+19)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_0=76$ cmHg.</p><p class=\"text-base leading-relaxed my-2\">Miệng dưới: $p_3=p_0-19=57$ cmHg, nên $l_3=\\dfrac{p_0l_1}{p_3}=\\dfrac{76\\cdot20}{57}\\approx26{,}67$ cm.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: 26,67 + 19 = 45,67 cm nhỏ hơn 50 cm nên thủy ngân không tràn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 15,00 cm là đảo tỉ số áp suất ($l_3=20\\cdot\\dfrac{57}{76}$); 16,00 cm ứng với $p_3=p_0+19=95$ cmHg, là trường hợp miệng ống ở trên; 31,00 cm là $50-19$, không dùng định luật Boyle.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Đảo tỉ số áp suất: $l_3=20\\cdot\\dfrac{57}{76}$.",
+    "C": "Dùng $p_3=p_0+19$, ứng với miệng ống ở trên.",
+    "D": "Lấy $50-19$, bỏ qua định luật Boyle."
+   }
+  }
+ },
+ {
+  "id": 659174,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tổng pV bảo toàn: 10·20 = 1·(20+5n) cho n=36; đáp số nguyên, lời giải có dòng chốt."
+ },
+ {
+  "id": 663490,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B1",
+   "B2"
+  ],
+  "ly_do": "Hỏi hiệu ứng phun khí tạo vùng áp suất thấp hút không khí (kiểu Bernoulli/Venturi) — ngoài yêu cầu cần đạt Vật lí 12; \"lưu lượng lớn hơn\" không nói so với gì nên mơ hồ."
+ },
+ {
+  "id": 665119,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án V, p, p/V, pV chưa trong $…$; đưa ký hiệu vào công thức.",
+  "moi": {
+   "options": [
+    "$V$",
+    "$p$",
+    "$\\dfrac{p}{V}$",
+    "$pV$"
+   ]
+  }
+ },
+ {
+  "id": 666558,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Lỗi chính tả \"phân từ\"; lời giải có đoạn công thức thừa, ký hiệu hỏng (\"cont5\"); viết gọn lại.",
+  "moi": {
+   "question": "Khi nén khí đẳng nhiệt trong xi lanh thì số phân tử trong một đơn vị thể tích",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí biến đổi đẳng nhiệt nên $T$ không đổi. Số phân tử trong một đơn vị thể tích là $\\dfrac{N}{V}$.</p><p class=\"text-base leading-relaxed my-2\">Từ $pV=nRT=\\dfrac{N}{N_A}RT$ suy ra $p=\\dfrac{N}{V}\\cdot\\dfrac{RT}{N_A}$, với $\\dfrac{RT}{N_A}$ không đổi nên $p$ tỉ lệ thuận với $\\dfrac{N}{V}$.</p><p class=\"text-base leading-relaxed my-2\">Nén khí đẳng nhiệt làm áp suất tăng nên số phân tử trong một đơn vị thể tích tăng tỉ lệ thuận với áp suất.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (bình phương áp suất) và C (giảm) không phù hợp với $p\\sim\\dfrac{N}{V}$; D sai vì $V$ giảm còn $N$ không đổi nên $\\dfrac{N}{V}$ tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "$p$ tỉ lệ bậc nhất với $N/V$, không phải bình phương.",
+    "C": "Nén làm $V$ giảm nên $N/V$ tăng, không giảm.",
+    "D": "$N$ không đổi, $V$ giảm nên $N/V$ thay đổi."
+   }
+  }
+ },
+ {
+  "id": 666571,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Ý c và d gần như cùng một ý (hơ nóng đẩy trứng ra); ý a lập luận sai (\"sốc nhiệt vỡ chai\", không phải vật lí chất khí); lời giải ý b lủng củng. Viết lại 4 ý: nguyên tắc, hơ nóng, làm nguội, lấy trứng ra.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Quả trứng chui vào chai khi áp suất khí quyển bên ngoài lớn hơn áp suất khí trong chai.",
+     "answer": true
+    },
+    {
+     "text": "Đặt quả trứng lên miệng chai rồi hơ nóng chai thì áp suất khí trong chai giảm, quả trứng bị đẩy vào trong chai.",
+     "answer": false
+    },
+    {
+     "text": "Hơ nóng chai rồi đặt quả trứng lên miệng chai, để khí trong chai nguội dần thì quả trứng bị đẩy vào trong chai.",
+     "answer": true
+    },
+    {
+     "text": "Để lấy trứng ra, dốc ngược chai cho trứng nằm sát miệng chai rồi làm lạnh chai, áp suất khí trong chai tăng lên đẩy trứng ra ngoài.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Trứng bị đẩy vào chai khi áp suất khí quyển bên ngoài lớn hơn áp suất khí trong chai.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Hơ nóng chai làm nhiệt độ khí tăng, thể tích khí gần như không đổi nên áp suất khí trong chai tăng (không giảm); trứng bị đẩy ra chứ không vào.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Khí trong chai nguội dần, áp suất giảm xuống nhỏ hơn áp suất khí quyển nên khí quyển đẩy trứng vào chai.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Làm lạnh chai làm áp suất khí trong chai giảm, không tăng. Muốn lấy trứng ra phải hơ nóng chai để áp suất khí trong chai tăng lớn hơn áp suất khí quyển.</p>",
+   "distractorNotes": {
+    "1": "Hơ nóng làm áp suất khí trong chai tăng, không giảm.",
+    "3": "Làm lạnh làm áp suất khí trong chai giảm; muốn đẩy trứng ra phải hơ nóng."
+   }
+  }
+ },
+ {
+  "id": 667746,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp án D (thể tích tăng, áp suất giảm) đúng nhưng lời giải chỉ nhắc lại đề; thêm lập luận Boyle và phần \"Sai vì\".",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi ấn nút, van mở: chất lỏng bị đẩy ra ngoài, khí nén trong bình giãn ra chiếm thêm chỗ nên thể tích khí tăng.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt độ coi như không đổi; theo định luật Boyle $pV=$ hằng số, $V$ tăng thì áp suất khí giảm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B có thể tích khí giảm, trái với việc khí giãn ra; C có áp suất tăng cùng thể tích tăng, trái định luật Boyle.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Khí giãn ra chứ không bị nén.",
+    "B": "Khí giãn ra, thể tích không giảm.",
+    "C": "Thể tích tăng thì áp suất phải giảm."
+   }
+  }
+ },
+ {
+  "id": 669025,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý khái niệm (điều kiện áp dụng định luật Boyle), bốn phương án ngắn cùng cấu trúc, nhiễu là các điều kiện của quá trình khác."
+ },
+ {
+  "id": 669080,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Lời giải dùng g=10 m/s² nhưng đề không cho g; thêm vào đề. Tính lại: p2=1,25·10^5 Pa, Δℓ=6 cm.",
+  "moi": {
+   "question": "Một lượng khí chứa trong xilanh và pit-tông nhẹ, cột khí có chiều dài 30 cm và diện tích pit-tông là 40 cm<sup>2</sup>, áp suất khí quyển là p<sub>0</sub> = 10<sup>5</sup> N/m<sup>2</sup>. Coi nhiệt độ khí bên trong xilanh không đổi và bỏ qua ma sát giữa pit-tông và xilanh. Đặt lên pit-tông một quả cân có khối lượng 10 kg, lấy $g=10$ m/s², khi cân bằng pit-tông đã dịch chuyển một đoạn<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046631223-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
+  }
+ },
+ {
+  "id": 669092,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Ý a (\"khí nóng bay cao hơn khí lạnh\") mơ hồ và ý b (bay ra khỏi khí quyển) ngoài nội dung; thay bằng ý về khối lượng riêng và áp suất khí trong túi có lỗ thoát. Ý c, d (180 kg; 87 °C) tính lại đúng, giữ.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Khối lượng riêng của không khí nóng trong túi nhỏ hơn khối lượng riêng của không khí lạnh bên ngoài.",
+     "answer": true
+    },
+    {
+     "text": "Khi đốt nóng khí trong túi, áp suất khí trong túi lớn hơn áp suất khí quyển bên ngoài vì thể tích túi không đổi.",
+     "answer": false
+    },
+    {
+     "text": "Khi đốt nóng khí bên trong túi khí đến 49,5 °C thì khối lượng khí trong túi thoát ra ngoài một lượng 2400 kg (so với khi ở nhiệt độ 27 °C).",
+     "answer": false
+    },
+    {
+     "text": "Để khí cầu có thể bay lên được, cần đốt nóng khí bên trong túi đến nhiệt độ không nhỏ hơn 87 °C.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Túi có lỗ thoát nên khí trong túi cùng áp suất với khí quyển; nhiệt độ trong túi cao hơn nên $\\dfrac{p}{DT}=$ hằng số cho khối lượng riêng $D$ nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Túi có lỗ thoát khí thông với khí quyển nên khi nóng lên khí giãn nở và thoát ra; áp suất khí trong túi vẫn bằng áp suất khí quyển.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $D_1=D_0\\dfrac{T_0}{T_1}=1{,}29\\cdot\\dfrac{300}{322{,}5}=1{,}2$ kg/m<sup>3</sup>; khối lượng khí thoát ra $\\Delta m=(1{,}29-1{,}2)\\cdot2000=180$ kg, không phải 2400 kg.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Khí cầu bắt đầu bay lên khi $D_0Vg=m_vg+D_2Vg$ nên $D_2=1{,}29-\\dfrac{430}{2000}=1{,}075$ kg/m<sup>3</sup>; $T_2=300\\cdot\\dfrac{1{,}29}{1{,}075}=360$ K, tức 87 °C.</p>",
+   "distractorNotes": {
+    "1": "Túi thông với khí quyển qua lỗ thoát nên áp suất trong túi bằng áp suất ngoài.",
+    "2": "Khối lượng khí thoát ra là 180 kg, không phải 2400 kg."
+   }
+  }
+ },
+ {
+  "id": 669927,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tính lại: p1=710 mmHg, L1=15 cm; p2=760 mmHg, L2=20 cm; T2≈429,6 K, t≈157 °C; nhiễu 430 (quên đổi sang °C), 128 (chỉ dùng tỉ số chiều dài) là lỗi thật."
+ },
+ {
+  "id": 669941,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Ảnh chỉ có bộ thí nghiệm (bình, nhiệt kế, áp kế), không có bảng số liệu p–T mà ý b (330 Pa/K), c (0,04 mol) và d (lần đo 2/lần đo 1) dựa vào; không kiểm được. Cần thầy bổ sung bảng."
+ }
+]

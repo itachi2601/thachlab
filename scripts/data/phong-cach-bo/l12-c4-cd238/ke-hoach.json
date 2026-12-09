@@ -1,0 +1,134 @@
+{
+ "chac": [
+  {
+   "id": 5333,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Viết \"$U_{1}$ = 200 V\" tách dấu bằng khỏi công thức; distractorNotes bịa lỗi (\"chia cho 2\", \"tỉ số 1/10\").",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Máy biến áp",
+    "answer": 1,
+    "options": [
+     "100 vòng.",
+     "50 vòng.",
+     "500 vòng.",
+     "25 vòng."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp lí tưởng có cuộn sơ cấp 1000 vòng dây, mắc vào mạng điện xoay chiều có điện áp $U_{1}$ = 200 V, khi đó điện áp ở hai đầu cuộn thứ cấp để hở là $U_{2}$ = 10 V. Số vòng dây ở cuộn thứ cấp là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng: $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$N_2=N_1\\dfrac{U_2}{U_1}=1000\\cdot\\dfrac{10}{200}=50$ vòng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: tỉ số $\\dfrac{N_1}{N_2}$ phải bằng $\\dfrac{200}{10}=20$. A (100 vòng), C (500 vòng) và D (25 vòng) cho tỉ số $10$, $2$ và $40$, đều khác $20$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "distractorNotes": {
+     "A": "Lấy nhầm tỉ số điện áp là $1/10$ thay vì $1/20$ khi suy ra $N_2$.",
+     "C": "Đảo ngược tỉ số $N_2/N_1$ và tính sai bậc độ lớn, lấy $U_1/U_2$ rồi chia cho 2.",
+     "D": "Chia sai khi tính $\\frac{10}{200}\\cdot 1000$, ra nửa đáp số đúng."
+    },
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Máy biến áp",
+    "answer": 1,
+    "options": [
+     "100 vòng.",
+     "50 vòng.",
+     "500 vòng.",
+     "25 vòng."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp lí tưởng có cuộn sơ cấp 1000 vòng dây, mắc vào mạng điện xoay chiều có điện áp $U_1 = 200$ V, khi đó điện áp ở hai đầu cuộn thứ cấp để hở là $U_2 = 10$ V. Số vòng dây ở cuộn thứ cấp là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng: $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$N_2=N_1\\dfrac{U_2}{U_1}=1000\\cdot\\dfrac{10}{200}=50$ vòng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: tỉ số $\\dfrac{N_1}{N_2}$ phải bằng $\\dfrac{200}{10}=20$. A (100 vòng), C (500 vòng) và D (25 vòng) cho tỉ số $10$, $2$ và $40$, đều khác $20$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "distractorNotes": {
+     "A": "100 vòng cho tỉ số $N_1/N_2=10$, khác $U_1/U_2=20$.",
+     "C": "500 vòng cho tỉ số 2, khác 20; hạ áp 20 lần cần ít vòng hơn nhiều.",
+     "D": "Bằng nửa đáp số: 25 vòng cho $U_2=5$ V, không phải 10 V."
+    },
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 443290,
+   "tieu_chi": [
+    "B7"
+   ],
+   "ly_do": "Câu hỏi phủ định \"là sai\" chưa in đậm chữ sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Máy biến áp",
+    "answer": 1,
+    "options": [
+     "$\\frac{N_{1}}{N_{2}}=\\frac{I_{2}}{I_{1}}$.",
+     "$\\frac{N_{1}}{N_{2}}=\\frac{U_{2}}{U_{1}}$.",
+     "$\\frac{U_{2}}{U_{1}}=\\frac{I_{1}}{I_{2}}$.",
+     "$\\frac{N_{1}}{U_{1}}=\\frac{N_{2}}{U_{2}}$."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Đối với máy biến áp lí tưởng, cuộn sơ cấp có $N_{1}$ vòng dây, cuộn thứ cấp có $N_{2}$ vòng dây. Cuộn thứ cấp nối với điện trở thành mạch kín, khi máy hoạt động, điện áp và cường độ dòng điện hiệu dụng ở cuộn sơ cấp và thứ cấp lần lượt là $U_{1}, I_{1}$ và $U_{2}, I_{2}$. Mối liên hệ nào sau đây là sai?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng không hao phí: $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$ và $U_1I_1=U_2I_2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{U_1}{U_2}=\\dfrac{I_2}{I_1}$.</p><p class=\"text-base leading-relaxed my-2\">Vậy $\\dfrac{N_1}{N_2}=\\dfrac{U_1}{U_2}=\\dfrac{I_2}{I_1}$.</p><p class=\"text-base leading-relaxed my-2\">A đúng: $\\dfrac{N_1}{N_2}=\\dfrac{I_2}{I_1}$.</p><p class=\"text-base leading-relaxed my-2\">C đúng: $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}=\\dfrac{I_1}{I_2}$.</p><p class=\"text-base leading-relaxed my-2\">D đúng: từ $\\dfrac{N_1}{N_2}=\\dfrac{U_1}{U_2}$ suy ra $\\dfrac{N_1}{U_1}=\\dfrac{N_2}{U_2}$.</p><p class=\"text-base leading-relaxed my-2\">B sai vì viết $\\dfrac{N_1}{N_2}=\\dfrac{U_2}{U_1}$ là đảo ngược tỉ số điện áp; số vòng nhiều hơn thì điện áp lớn hơn, nên phải là $\\dfrac{U_1}{U_2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "distractorNotes": {
+     "A": "Phát biểu này đúng: $U_1I_1=U_2I_2$ và $\\frac{U_1}{U_2}=\\frac{N_1}{N_2}$ nên $\\frac{N_1}{N_2}=\\frac{I_2}{I_1}$.",
+     "C": "Phát biểu này đúng: từ $U_1I_1=U_2I_2$ suy ra $\\frac{U_2}{U_1}=\\frac{I_1}{I_2}$.",
+     "D": "Phát biểu này đúng: từ $\\frac{N_1}{N_2}=\\frac{U_1}{U_2}$ hoán vị trung tỉ được $\\frac{N_1}{U_1}=\\frac{N_2}{U_2}$."
+    },
+    "difficultySource": null
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Máy biến áp",
+    "answer": 1,
+    "options": [
+     "$\\frac{N_{1}}{N_{2}}=\\frac{I_{2}}{I_{1}}$.",
+     "$\\frac{N_{1}}{N_{2}}=\\frac{U_{2}}{U_{1}}$.",
+     "$\\frac{U_{2}}{U_{1}}=\\frac{I_{1}}{I_{2}}$.",
+     "$\\frac{N_{1}}{U_{1}}=\\frac{N_{2}}{U_{2}}$."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Đối với máy biến áp lí tưởng, cuộn sơ cấp có $N_{1}$ vòng dây, cuộn thứ cấp có $N_{2}$ vòng dây. Cuộn thứ cấp nối với điện trở thành mạch kín, khi máy hoạt động, điện áp và cường độ dòng điện hiệu dụng ở cuộn sơ cấp và thứ cấp lần lượt là $U_{1}, I_{1}$ và $U_{2}, I_{2}$. Mối liên hệ nào sau đây là <strong class=\"font-bold\">sai</strong>?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng không hao phí: $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$ và $U_1I_1=U_2I_2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{U_1}{U_2}=\\dfrac{I_2}{I_1}$.</p><p class=\"text-base leading-relaxed my-2\">Vậy $\\dfrac{N_1}{N_2}=\\dfrac{U_1}{U_2}=\\dfrac{I_2}{I_1}$.</p><p class=\"text-base leading-relaxed my-2\">A đúng: $\\dfrac{N_1}{N_2}=\\dfrac{I_2}{I_1}$.</p><p class=\"text-base leading-relaxed my-2\">C đúng: $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}=\\dfrac{I_1}{I_2}$.</p><p class=\"text-base leading-relaxed my-2\">D đúng: từ $\\dfrac{N_1}{N_2}=\\dfrac{U_1}{U_2}$ suy ra $\\dfrac{N_1}{U_1}=\\dfrac{N_2}{U_2}$.</p><p class=\"text-base leading-relaxed my-2\">B sai vì viết $\\dfrac{N_1}{N_2}=\\dfrac{U_2}{U_1}$ là đảo ngược tỉ số điện áp; số vòng nhiều hơn thì điện áp lớn hơn, nên phải là $\\dfrac{U_1}{U_2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "distractorNotes": {
+     "A": "Phát biểu này đúng: $U_1I_1=U_2I_2$ và $\\frac{U_1}{U_2}=\\frac{N_1}{N_2}$ nên $\\frac{N_1}{N_2}=\\frac{I_2}{I_1}$.",
+     "C": "Phát biểu này đúng: từ $U_1I_1=U_2I_2$ suy ra $\\frac{U_2}{U_1}=\\frac{I_1}{I_2}$.",
+     "D": "Phát biểu này đúng: từ $\\frac{N_1}{N_2}=\\frac{U_1}{U_2}$ hoán vị trung tỉ được $\\frac{N_1}{U_1}=\\frac{N_2}{U_2}$."
+    },
+    "difficultySource": null
+   }
+  }
+ ],
+ "hong": [
+  "#392299: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#414099: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#453748: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#457138: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#457224: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#464162: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#464168: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#523835: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#590979: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#598400: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#605161: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#613737: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#620386: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#631727: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#633136: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#633152: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#663891: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#672616: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#673606: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#673718: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#673817: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#1479691: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#1480401: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#1481098: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#1482309: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#1494206: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#1549215: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#1549216: đã lưu trữ từ lúc xuất → bỏ qua",
+  "#1549217: đã lưu trữ từ lúc xuất → bỏ qua"
+ ]
+}

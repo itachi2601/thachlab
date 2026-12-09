@@ -1,0 +1,536 @@
+[
+ {
+  "id": 458229,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12",
+   "B3"
+  ],
+  "ly_do": "Đáp số 1,56 đúng (tự giải: (25+x)/340=(25-x)/300); lời giải gõ nhầm \"6+273\" thay 67+273 và thiếu bước dẫn; hình chỉ vẽ trạng thái đầu, không có x nên đề ghi \"như hình vẽ\" gây lệch.",
+  "moi": {
+   "question": "Một xilanh kín hai đầu đặt nằm ngang có pit-tông cách nhiệt ở giữa, cách đều hai đầu xilanh những khoảng bằng 25 cm. Khí ở hai phần chứa trong xilanh được coi là khí lí tưởng, có nhiệt độ 27 °C và áp suất 1 atm (hình vẽ cho trạng thái ban đầu). Sau đó khí ở đầu bên trái A được nung đến nhiệt độ 67 °C thì pit-tông dịch chuyển đi một khoảng x. Phần khí ở đầu bên phải B có nhiệt độ không đổi, bỏ qua ma sát giữa pit-tông và xilanh. Khoảng dịch chuyển x bằng bao nhiêu cm (làm tròn kết quả đến chữ số hàng phần trăm)? <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260025558-hinh-11.jpg\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Pit-tông cân bằng nên áp suất hai phần khí bằng nhau, $p_A=p_B=p$. Phần B đẳng nhiệt; phần A đổi cả $p$, $V$, $T$ nên dùng phương trình trạng thái. Đổi nhiệt độ: $T_0=27+273=300\\ \\text{K}$, $T_A=67+273=340\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Phần A: $\\dfrac{p_0V_0}{T_0}=\\dfrac{pV_A}{T_A}$. Phần B (Boyle): $p_0V_0=pV_B$.</p><p class=\"text-base leading-relaxed my-2\">Chia hai vế: $\\dfrac{V_A}{T_A}=\\dfrac{V_B}{T_0}$ với $V_A=S(25+x)$, $V_B=S(25-x)$ nên $\\dfrac{25+x}{340}=\\dfrac{25-x}{300}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 300(25+x)=340(25-x)\\Rightarrow x=\\dfrac{1000}{640}\\approx1{,}56\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,56 cm.</p>"
+  }
+ },
+ {
+  "id": 458253,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Ý a) ghi \"xấp xỉ 0,17 mol\" nhưng n = 0,1787 mol làm tròn là 0,18 (đáp án đúng giữ nguyên, sửa số cho khớp); ý a–d chưa có \\text/{,}, lời giải sai ký hiệu (T_2 thay T_5) và không theo mẫu a) Đúng./Sai.",
+  "moi": {
+   "question": "Một khối khí lí tưởng xác định thực hiện chu trình gồm các trạng thái $(1)\\rightarrow(2)\\rightarrow(3)\\rightarrow(4)\\rightarrow(5)$. Đồ thị biểu diễn quá trình $(1)\\rightarrow(2)$ là một đường hypebol. Nhiệt độ của khối khí ở trạng thái (1) là 30 °C. Cho $R=8{,}31\\ \\text{J/(mol}\\cdot\\text{K)}$. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259874642-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Số mol của khối khí lí tưởng xấp xỉ bằng $0{,}18\\ \\text{mol}$.",
+     "answer": true
+    },
+    {
+     "text": "Thể tích của khối khí ở trạng thái (2) bằng $4{,}5\\cdot10^{-3}\\ \\text{m}^3$.",
+     "answer": true
+    },
+    {
+     "text": "Khi khối khí biến đổi từ trạng thái (2) sang trạng thái (3), động năng tịnh tiến trung bình của mỗi phân tử khí giảm 3 lần.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt độ của khối khí ở trạng thái (5) là $1090{,}5\\ \\text{K}$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Phương trình Clapeyron–Mendeleev: $n=\\dfrac{p_1V_1}{RT_1}=\\dfrac{3\\cdot10^5\\cdot1{,}5\\cdot10^{-3}}{8{,}31\\cdot303}\\approx0{,}18\\ \\text{mol}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Quá trình (1)→(2) là hypebol, tức đẳng nhiệt: $p_1V_1=p_2V_2\\Rightarrow V_2=\\dfrac{3\\cdot10^5\\cdot1{,}5}{10^5}=4{,}5\\ \\text{lít}=4{,}5\\cdot10^{-3}\\ \\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Quá trình (2)→(3) là đẳng tích: $\\dfrac{T_3}{T_2}=\\dfrac{p_3}{p_2}=\\dfrac{3\\cdot10^5}{10^5}=3$. Động năng tịnh tiến trung bình tỉ lệ với $T$ nên tăng 3 lần chứ không giảm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Từ đồ thị, $V_5=1{,}5V_2=6{,}75\\ \\text{lít}$, $p_5=10^5\\ \\text{Pa}$. Từ $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_5V_5}{T_5}$: $T_5=303\\cdot\\dfrac{10^5\\cdot6{,}75}{3\\cdot10^5\\cdot1{,}5}=454{,}5\\ \\text{K}$, không phải $1090{,}5\\ \\text{K}$.</p>"
+  }
+ },
+ {
+  "id": 458273,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đáp án 16 atm đúng (12·400/300); hai câu mở đầu giới thiệu bình chữa cháy/đồng hồ là dữ kiện thừa làm đề dài hơn 2 dòng, phương án có dấu chấm cuối không đồng nhất với đề Bộ.",
+  "moi": {
+   "options": [
+    "16 atm",
+    "56,4 atm",
+    "12 atm",
+    "9 atm"
+   ],
+   "question": "Một bình chữa cháy dạng bột đặt trong kho, ở nhiệt độ 27 °C kim đồng hồ đo áp suất chỉ 12 atm. Coi thể tích bình không đổi và khí nén bên trong tuân theo các định luật của khí lí tưởng. Khi hỏa hoạn làm nhiệt độ khí nén tăng lên đến 127 °C thì áp suất khí trong bình lúc này đạt giá trị là <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259927890-hinh-1.jpg\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
+  }
+ },
+ {
+  "id": 458283,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp án a–d đúng (tự giải: c sai vì p_đo \\lt p_lt; d: V2/V1=24/23 → 4,35%) nhưng lời giải ý d chèn ảnh có watermark \"thukhoadaihoc.vn\" (trang khác) nên không thể sửa bằng moi (không được bớt <img>); đề xuất thay ảnh bằng công thức $\\dfrac{V_2-V_1}{V_1}\\cdot100\\%=\\left(\\dfrac{24}{23}-1\\right)\\cdot100\\%\\approx4{,}35\\%$. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nhiệt độ nước do người làm thí nghiệm chủ động thay đổi nên là biến độc lập; áp suất khí thay đổi theo là biến phụ thuộc.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Với thể tích không đổi, $p$ tỉ lệ thuận với nhiệt độ tuyệt đối $T$ (kelvin), không tỉ lệ thuận với $t$ ($^\\circ$C): đồ thị $p$ theo $t$ là đường thẳng không đi qua gốc toạ độ.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Gọi $V_1$ là thể tích bình ở nhiệt độ cao $T$, $V_2$ là thể tích ống ở nhiệt độ phòng $T_0$ với $T_0\\lt T$. Vì $\\dfrac{V_2}{T_0}\\gt\\dfrac{V_2}{T}$ nên $p_{đo}\\lt p_{lt}$: áp suất đo được nhỏ hơn giá trị lí thuyết, không phải lớn hơn.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $T_1=27+273=300$ K, $T_2=87+273=360$ K; từ $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ suy ra $V_2=V_1\\dfrac{p_1T_2}{p_2T_1}=V_1\\dfrac{1{,}00\\cdot360}{1{,}15\\cdot300}=\\dfrac{24}{23}V_1$. Độ tăng thể tích: $\\left(\\dfrac{24}{23}-1\\right)\\cdot100\\%\\approx4{,}35\\%$.</p>"
+  }
+ },
+ {
+  "id": 458310,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề bị mất chữ (\"đồ thị p Vkhí có nhiệt độ 400K\"), ý a) \"0,2,Pa\" và ý b) \"450,K\" lỗi gõ (thiếu 10^5 và đơn vị); lời giải có ghi chú nội bộ \"đề mất thừa số khi chép\". Đáp án giữ nguyên (T_D = 225 K nên b sai).",
+  "moi": {
+   "question": "Một lượng khí lí tưởng chuyển trạng thái $A\\rightarrow B\\rightarrow C\\rightarrow D$ được biểu diễn trên đồ thị $p$–$V$ như hình vẽ. Biết nhiệt độ của khí ở trạng thái A là 400 K. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259685191-hinh-7.jpg\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Áp suất của khí ở trạng thái C là $0{,}2\\cdot10^5\\ \\text{Pa}$.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ của khí ở trạng thái D là $450\\ \\text{K}$.",
+     "answer": false
+    },
+    {
+     "text": "Quá trình biến đổi của lượng khí từ trạng thái C đến trạng thái D có nhiệt độ giảm dần.",
+     "answer": true
+    },
+    {
+     "text": "Quá trình biến đổi của lượng khí từ trạng thái A đến trạng thái B là quá trình đẳng áp.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị ($p$ tính theo đơn vị $10^5\\ \\text{Pa}$, $V$ theo lít): $A(2;\\,0{,}4)$, $B(4;\\,0{,}4)$, $C(4;\\,0{,}2)$, $D(3;\\,0{,}15)$; $T_A=400\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Từ đồ thị, $p_C=0{,}2\\cdot10^5\\ \\text{Pa}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Phương trình trạng thái: $\\dfrac{p_AV_A}{T_A}=\\dfrac{p_DV_D}{T_D}$, nên $T_D=400\\cdot\\dfrac{0{,}15\\cdot3}{0{,}4\\cdot2}=225\\ \\text{K}$, không phải $450\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Từ C đến D, tích $pV$ giảm từ $0{,}2\\cdot4=0{,}8$ xuống $0{,}15\\cdot3=0{,}45$ (đơn vị $10^5\\ \\text{Pa}\\cdot\\text{lít}$); do $pV\\sim T$ nên nhiệt độ giảm dần.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Từ A đến B áp suất giữ nguyên $0{,}4\\cdot10^5\\ \\text{Pa}$, thể tích tăng: quá trình đẳng áp.</p>"
+  }
+ },
+ {
+  "id": 458493,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đáp án 87 °C đúng; nhiễu 267 °C (540 K) không ứng với lỗi tính nào, lời giải thừa nhận \"không đúng vì ứng với 524 K/540 K\" là số bịa; thay bằng 807 °C (chỉ nhân 1,2, bỏ thể tích) và giữ 251 °C (dùng 627 thay T).",
+  "moi": {
+   "options": [
+    "251 °C",
+    "807 °C",
+    "87 °C",
+    "360 °C"
+   ],
+   "question": "Trong một động cơ điêzen, khối khí có nhiệt độ ban đầu 627 °C được nén để thể tích giảm còn $\\dfrac13$ thể tích ban đầu và áp suất tăng $20\\%$ so với áp suất ban đầu. Nhiệt độ của khối khí sau khi nén bằng",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí xác định, $p$, $V$, $T$ cùng thay đổi nên dùng phương trình trạng thái $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$, với $T$ tính theo kelvin.</p><p class=\"text-base leading-relaxed my-2\">$T_1=627+273=900\\ \\text{K}$; $V_2=\\dfrac{V_1}{3}$; $p_2=1{,}2p_1$.</p><p class=\"text-base leading-relaxed my-2\">$T_2=T_1\\cdot\\dfrac{p_2V_2}{p_1V_1}=900\\cdot1{,}2\\cdot\\dfrac13=360\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t_2=360-273=87\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 251 °C là thay luôn $627$ vào công thức mà không đổi sang kelvin ($627\\cdot1{,}2\\cdot\\dfrac13\\approx251$). 807 °C chỉ tính áp suất tăng 20% và bỏ qua thể tích giảm ($900\\cdot1{,}2=1080\\ \\text{K}\\approx807\\ ^\\circ\\text{C}$). 360 °C dừng ở kết quả $360\\ \\text{K}$, quên đổi về độ C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Dùng 627 (độ C) thay trực tiếp vào công thức, quên đổi sang kelvin.",
+    "B": "Chỉ nhân hệ số áp suất 1,2, bỏ qua thể tích giảm còn 1/3.",
+    "D": "Kết quả 360 K nhưng quên trừ 273 để đổi về độ C."
+   }
+  }
+ },
+ {
+  "id": 458504,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Đáp án 731 K đúng; nhiễu 320 °C không ứng với lỗi nào (320 là T1 ở kelvin), lời giải còn ghi chú nội bộ \"Đề hiểu là… mất kí hiệu độ\"; thay 320 °C bằng 107 °C (thay 47 °C vào công thức) và gọn đề.",
+  "moi": {
+   "options": [
+    "320 K",
+    "731 °C",
+    "107 °C",
+    "731 K"
+   ],
+   "question": "Trong xilanh của một động cơ có chứa một lượng khí ở nhiệt độ 47 °C và áp suất 0,7 atm. Sau khi bị nén, thể tích khí giảm đi 5 lần và áp suất tăng lên tới 8 atm. Nhiệt độ của khí ở cuối quá trình nén là",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí xác định biến đổi cả ba thông số nên dùng phương trình trạng thái; nhiệt độ phải đổi sang kelvin.</p><p class=\"text-base leading-relaxed my-2\">$T_1=47+273=320\\ \\text{K}$; $p_1=0{,}7\\ \\text{atm}$; $V_2=\\dfrac{V_1}{5}$; $p_2=8\\ \\text{atm}$.</p><p class=\"text-base leading-relaxed my-2\">$T_2=T_1\\cdot\\dfrac{p_2V_2}{p_1V_1}=320\\cdot\\dfrac{8}{0{,}7}\\cdot\\dfrac15\\approx731\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 320 K chính là nhiệt độ ban đầu, chỉ đúng nếu nhiệt độ không đổi. 731 °C lấy số 731 của thang kelvin gán sang độ C (đúng ra $731\\ \\text{K}\\approx458\\ ^\\circ\\text{C}$). 107 °C là thay luôn $47$ vào công thức không đổi sang kelvin ($47\\cdot\\dfrac{8}{0{,}7}\\cdot\\dfrac15\\approx107$).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Nhiệt độ ban đầu, chỉ đúng khi quá trình đẳng nhiệt.",
+    "B": "Lấy số 731 của thang kelvin gán nhầm sang độ C.",
+    "C": "Thay trực tiếp 47 (độ C) vào công thức, không đổi sang kelvin."
+   }
+  }
+ },
+ {
+  "id": 463946,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12",
+   "B6"
+  ],
+  "ly_do": "Đáp án A (dồn 10/14 câu trắc nghiệm của lô vào A) nên đổi vị trí; lời giải mở bằng \"Bài gọi…\" như tham chiếu bài học và thiếu \"Sai vì\".",
+  "moi": {
+   "options": [
+    "Định luật Boyle",
+    "Định luật Charles",
+    "Phương trình Clapeyron",
+    "Định luật Gay-Lussac"
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ thức $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ liên hệ cả ba thông số $p$, $V$, $T$ của một lượng khí xác định, gọi là phương trình trạng thái của khí lí tưởng (phương trình Clapeyron).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: mỗi định luật Boyle, Charles, Gay-Lussac chỉ liên hệ hai thông số khi thông số còn lại không đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Chỉ liên hệ p và V khi nhiệt độ không đổi.",
+    "B": "Chỉ liên hệ hai thông số khi thông số thứ ba không đổi.",
+    "D": "Chỉ liên hệ hai thông số khi thông số thứ ba không đổi."
+   }
+  }
+ },
+ {
+  "id": 463947,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12",
+   "B6"
+  ],
+  "ly_do": "Đáp án dồn vào A; lời giải lặp \"Kết luận: đáp án A\" rồi \"Chọn A\" và thiếu \"Sai vì\" cho các phương án còn lại.",
+  "moi": {
+   "options": [
+    "Định luật Charles",
+    "Định luật Boyle",
+    "Định luật Gay-Lussac",
+    "Định luật Clapeyron"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$, khi $T$ không đổi ($T_1=T_2$) ta có $p_1V_1=p_2V_2$ hay $pV=\\text{hằng số}$.</p><p class=\"text-base leading-relaxed my-2\">Đây là định luật Boyle: với lượng khí xác định ở nhiệt độ không đổi, áp suất tỉ lệ nghịch với thể tích.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: Charles và Gay-Lussac ứng với quá trình có $p$ hoặc $V$ không đổi; Clapeyron là phương trình trạng thái chung, không riêng cho quá trình đẳng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Ứng với quá trình có một thông số khác nhiệt độ không đổi.",
+    "C": "Ứng với quá trình có một thông số khác nhiệt độ không đổi.",
+    "D": "Là phương trình trạng thái chung của ba thông số, không riêng đẳng nhiệt."
+   }
+  }
+ },
+ {
+  "id": 463948,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B5",
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Phương án D \"Khối lượng riêng\" cũng không đổi trong quá trình đẳng tích của khí khối lượng xác định (ρ=m/V) nên có hai đáp án đúng; thay bằng \"Tích áp suất và thể tích\" (hằng số ở đẳng nhiệt) và đổi vị trí đáp án.",
+  "moi": {
+   "answer": 3,
+   "options": [
+    "Áp suất",
+    "Nhiệt độ",
+    "Tích áp suất và thể tích",
+    "Thể tích"
+   ],
+   "question": "Quá trình đẳng tích là quá trình biến đổi trạng thái của một lượng khí xác định khi đại lượng nào không đổi?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng tích là quá trình biến đổi trạng thái của một lượng khí xác định khi thể tích không đổi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: ở quá trình đẳng tích, áp suất và nhiệt độ cùng thay đổi, tỉ lệ thuận với nhau ($\\dfrac{p}{T}=\\text{hằng số}$). Tích $pV$ chỉ không đổi khi nhiệt độ không đổi (quá trình đẳng nhiệt).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Áp suất thay đổi tỉ lệ thuận với nhiệt độ tuyệt đối.",
+    "B": "Nhiệt độ thay đổi; nhiệt độ không đổi là quá trình đẳng nhiệt.",
+    "C": "Tích pV không đổi chỉ ở quá trình đẳng nhiệt."
+   }
+  }
+ },
+ {
+  "id": 463949,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12",
+   "B6"
+  ],
+  "ly_do": "Đáp án dồn vào A, lời giải lặp \"Kết luận… Chọn A\" và thiếu \"Sai vì\" cho nhiễu.",
+  "moi": {
+   "options": [
+    "$p$ tỉ lệ nghịch với $T$",
+    "$p$ tỉ lệ thuận với $T$",
+    "$p$ tỉ lệ thuận với $T^2$",
+    "$p$ không phụ thuộc $T$"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Charles (quá trình đẳng tích): với một lượng khí nhất định có thể tích không đổi, $\\dfrac{p}{T}=\\text{hằng số}$ hay $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">Suy ra $p$ tỉ lệ thuận với nhiệt độ tuyệt đối $T$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: tỉ lệ nghịch nghĩa là $pT=\\text{hằng số}$, trái thực nghiệm (khí nóng lên thì áp suất tăng); $p\\propto T^2$ không có trong định luật; $p$ không phụ thuộc $T$ chỉ đúng nếu thể tích cũng thay đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Đảo mệnh đề thuận thành nghịch.",
+    "C": "Không có trong định luật, p chỉ tỉ lệ bậc nhất với T.",
+    "D": "Bỏ qua sự phụ thuộc của áp suất vào nhiệt độ khi V không đổi."
+   }
+  }
+ },
+ {
+  "id": 463950,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12",
+   "B6"
+  ],
+  "ly_do": "Đề hỏi \"trong bài minh hoạ\" là tham chiếu bài học, lời giải nhắc \"Bài lấy ví dụ khí trơ trong bóng đèn\" (không có trong đề); đáp án dồn vào A, thiếu \"Sai vì\".",
+  "moi": {
+   "question": "Trường hợp nào sau đây minh hoạ quá trình đẳng tích của một lượng khí?",
+   "options": [
+    "Khí trong xilanh có pit-tông tự do dãn nở",
+    "Khí bị nén chậm ở nhiệt độ không đổi",
+    "Khí đun nóng trong bình kín",
+    "Khí trong bóng bay bị thổi phồng thêm"
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng tích là quá trình biến đổi trạng thái khi thể tích của lượng khí không đổi. Khí đun nóng trong bình kín (thể tích bình không đổi) có $p$ tăng theo $T$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: pit-tông tự do dãn nở làm thể tích thay đổi (khí biến đổi ở áp suất gần không đổi); nén chậm ở nhiệt độ không đổi là quá trình đẳng nhiệt và thể tích giảm; bóng bay thổi phồng thêm làm thể tích tăng và lượng khí cũng tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Thể tích khí thay đổi khi pit-tông dãn nở.",
+    "B": "Là quá trình đẳng nhiệt, thể tích giảm.",
+    "D": "Thể tích tăng và lượng khí tăng, không phải đẳng tích."
+   }
+  }
+ },
+ {
+  "id": 463951,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (suy lại ba định luật từ phương trình trạng thái), ba ý đúng + một ý nhầm Boyle với V không đổi, lời giải đủ a)–d)."
+ },
+ {
+  "id": 463952,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B9"
+  ],
+  "ly_do": "Ý d) \"p tỉ lệ nghịch với T\" chỉ là phủ định của ý b) nên ý sau lộ đáp án ý trước; thay bằng ý về dạng đồ thị p–T (hypebol → sai).",
+  "moi": {
+   "statements": [
+    {
+     "text": "Thể tích của khí không đổi.",
+     "answer": true
+    },
+    {
+     "text": "Áp suất tỉ lệ thuận với nhiệt độ tuyệt đối.",
+     "answer": true
+    },
+    {
+     "text": "Độ lớn của hằng số $\\dfrac{p}{T}$ phụ thuộc vào lượng khí và thể tích của nó.",
+     "answer": true
+    },
+    {
+     "text": "Đồ thị biểu diễn $p$ theo $T$ trong hệ trục $(T,p)$ là một đường hypebol.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Quá trình đẳng tích là quá trình có thể tích không đổi.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Khi $V$ không đổi, $\\dfrac{p}{T}=\\text{hằng số}$ nên $p$ tỉ lệ thuận với $T$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Từ $pV=nRT$ suy ra $\\dfrac{p}{T}=\\dfrac{nR}{V}$, hằng số này phụ thuộc lượng khí $n$ và thể tích $V$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Vì $p=\\dfrac{nR}{V}\\cdot T$ nên đồ thị $p$ theo $T$ là đường thẳng có đường kéo dài đi qua gốc toạ độ, không phải hypebol.</p>",
+   "distractorNotes": {
+    "3": "Đồ thị p theo T khi V không đổi là đường thẳng qua gốc toạ độ, không phải hypebol."
+   }
+  }
+ },
+ {
+  "id": 463955,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B5",
+   "B12"
+  ],
+  "ly_do": "Phương án C và D thực chất là cùng một hệ thức (p1V1T1=p2V2T2) nên nhiễu trùng nhau; lời giải ghi sai ở B (\"V giảm khi T tăng ở p không đổi\" thực ra đúng với hệ thức đó); thay D bằng p1V1=p2V2 (nhầm với Boyle) và đổi vị trí đáp án.",
+  "moi": {
+   "answer": 3,
+   "options": [
+    "$\\dfrac{p_1T_1}{V_1}=\\dfrac{p_2T_2}{V_2}$",
+    "$\\dfrac{p_1V_1}{T_2}=\\dfrac{p_2V_2}{T_1}$",
+    "$p_1V_1=p_2V_2$",
+    "$\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$"
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với một lượng khí xác định, $\\dfrac{pV}{T}=\\text{hằng số}$, nên với hai trạng thái: $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A đặt $V$ ở mẫu nên khi $T$ không đổi cho $p$ tỉ lệ thuận với $V$, trái định luật Boyle ($p\\sim\\dfrac1V$). B hoán đổi $T_1$ và $T_2$, khi $V$ không đổi cho $p$ giảm lúc $T$ tăng, trái định luật về quá trình đẳng tích. C ($p_1V_1=p_2V_2$) chỉ đúng khi nhiệt độ không đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Đặt V ở mẫu, khi T không đổi cho p tỉ lệ thuận với V (sai Boyle).",
+    "B": "Hoán đổi T1 và T2, cho p giảm khi T tăng ở V không đổi.",
+    "C": "Chỉ là định luật Boyle, đúng khi nhiệt độ không đổi."
+   }
+  }
+ },
+ {
+  "id": 463956,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12",
+   "B6"
+  ],
+  "ly_do": "Đáp án dồn vào A; lời giải ghi \"D là… dạng sai\" trong khi D (p/T không đổi) là hệ thức đúng của quá trình đẳng tích; viết lại phần Sai vì.",
+  "moi": {
+   "options": [
+    "$\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$",
+    "$\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$",
+    "$p_1V_1=p_2V_2$",
+    "$\\dfrac{p_1}{V_1}=\\dfrac{p_2}{V_2}$"
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng nhiệt (định luật Boyle): với lượng khí xác định ở nhiệt độ không đổi, $p$ tỉ lệ nghịch với $V$, tức $pV=\\text{hằng số}$ hay $p_1V_1=p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($\\dfrac{V}{T}$ không đổi) là quá trình đẳng áp; B ($\\dfrac{p}{T}$ không đổi) là quá trình đẳng tích; D ($\\dfrac{p}{V}$ không đổi) cho $p$ tỉ lệ thuận với $V$, trái với tỉ lệ nghịch.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Là hệ thức của quá trình đẳng áp.",
+    "B": "Là hệ thức của quá trình đẳng tích.",
+    "D": "Cho p tỉ lệ thuận với V, trái định luật Boyle."
+   }
+  }
+ },
+ {
+  "id": 463957,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12",
+   "B6"
+  ],
+  "ly_do": "Đáp án dồn vào A nên đổi vị trí; lời giải viết lại theo thứ tự phương án mới.",
+  "moi": {
+   "options": [
+    "$p_1V_1=p_2V_2$",
+    "$\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$",
+    "$V_1T_1=V_2T_2$",
+    "$\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng áp ($p$ không đổi) của lượng khí xác định: từ $\\dfrac{pV}{T}=\\text{hằng số}$, bỏ $p$ ta được $\\dfrac{V}{T}=\\text{hằng số}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$ (định luật Charles).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($p_1V_1=p_2V_2$) là quá trình đẳng nhiệt (Boyle). C ($V_1T_1=V_2T_2$) cho $V$ giảm khi $T$ tăng. D ($\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$) là quá trình đẳng tích.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Là hệ thức của quá trình đẳng nhiệt (Boyle).",
+    "C": "Cho V giảm khi T tăng ở áp suất không đổi, trái thực nghiệm.",
+    "D": "Là hệ thức của quá trình đẳng tích."
+   }
+  }
+ },
+ {
+  "id": 463958,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (biến đổi hệ thức đẳng tích), nhiễu là đảo tỉ số/sai thứ nguyên, lời giải có \"Sai vì\" và Chọn A."
+ },
+ {
+  "id": 463959,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12",
+   "B6",
+   "B7"
+  ],
+  "ly_do": "Đáp án dồn vào A; lời giải dùng <strong>, lặp \"Kết luận\" và phương án D \"chênh lệch so với 0 °C\" cùng bản chất với độ C nên viết lại phần Sai vì.",
+  "moi": {
+   "options": [
+    "Nhiệt độ theo độ C",
+    "Nhiệt độ theo độ F",
+    "Chênh lệch nhiệt độ so với 0 °C",
+    "Nhiệt độ tuyệt đối (kelvin)"
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình trạng thái $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ dùng nhiệt độ tuyệt đối $T$ (kelvin), với $T=t+273$ ($t$ là nhiệt độ theo độ C).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: thang Celsius và Fahrenheit có gốc 0 chọn tuỳ ý, trong khi $pV$ tỉ lệ thuận với $T$ nên gốc phải là không độ tuyệt đối; \"chênh lệch so với 0 °C\" cũng chỉ là nhiệt độ Celsius.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Thang Celsius có gốc 0 tuỳ ý, không phải nhiệt độ tuyệt đối.",
+    "B": "Thang Fahrenheit có gốc 0 tuỳ ý, không phải nhiệt độ tuyệt đối.",
+    "C": "Vẫn là nhiệt độ Celsius, không có gốc tại không độ tuyệt đối."
+   }
+  }
+ },
+ {
+  "id": 463960,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một khái niệm (p/T = const khi V không đổi), ba ý đúng + ý nhầm tích pT, lời giải từng ý rõ."
+ },
+ {
+  "id": 463961,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước Boyle, số gọn (4 bar), đề cho rõ đơn vị, lời giải đủ định luật–công thức–đáp số."
+ },
+ {
+  "id": 463962,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước đẳng tích, số gọn (2 atm), đề cho T bằng kelvin, lời giải đủ."
+ },
+ {
+  "id": 463963,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước đẳng áp, số gọn (6 lít), đề cho T bằng kelvin, lời giải đủ."
+ },
+ {
+  "id": 465849,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đáp số 7 N đúng ((8·10^5−10^5)·10^-5); đề thừa V, T, khối lượng mol (không dùng) và viết 8.10^5 không trong $…$; lời giải gõ lỗi \"8.140^5\".",
+  "moi": {
+   "question": "Một bình kín chứa khí helium ở áp suất $8\\cdot10^5\\ \\text{Pa}$, ngăn cách với không khí bên ngoài bởi một đĩa van có diện tích hai mặt như nhau bằng $0{,}1\\ \\text{cm}^2$. Biết áp suất khí quyển là $10^5\\ \\text{Pa}$. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260030162-hinh-4.jpg\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Độ lớn hợp lực của khí trong và ngoài bình tác dụng lên đĩa van bằng bao nhiêu niutơn (làm tròn kết quả đến chữ số hàng đơn vị)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hợp lực do chênh lệch áp suất hai phía đĩa van: $F=(p_{\\text{trong}}-p_{\\text{ngoài}})S$.</p><p class=\"text-base leading-relaxed my-2\">Đổi diện tích: $S=0{,}1\\ \\text{cm}^2=10^{-5}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$F=(8\\cdot10^5-10^5)\\cdot10^{-5}=7\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 7 N.</p>"
+  }
+ },
+ {
+  "id": 465878,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đáp số 7,92 đúng nhưng lời giải dùng R = 8,31 mà đề không cho hằng số R; bổ sung vào dòng \"Lấy g…\".",
+  "moi": {
+   "question": "Trong một cuộc thi sáng tạo khoa học, một đội thi đã đề xuất giải pháp cảnh báo nhiệt độ cho một kho lạnh mà không dùng đến cảm biến điện tử. Họ sử dụng bộ dụng cụ như hình bên và thực hiện như sau: Đặt cố định một xi lanh kín, thành mỏng, có diện tích tiết diện S = 50 cm<sup>2</sup> trên mặt sàn; Cho một khối khí lí tưởng vào trong xi lanh và ngăn cách với bên ngoài bằng một pit-tông (khối lượng $m_1$ = 1kg ) có thể di chuyển không ma sát trong xi lanh; Đặt thanh cứng AB đồng chất tiết diện đều có trục quay cố định tại O sao cho OA = OB, đầu A nối với pit-tông bằng sợi dây, đầu B treo vật có khối lượng $m_2$ = 4,75kg đặt trên mặt cân điện tử. Biết tại nhiệt độ phòng 27°C, pit-tông cách đáy xi lanh 40cm, áp suất của khối khí lí tưởng trong xi lanh là 98750 Pa và thanh AB cân bằng nằm ngang. Cho các dây treo nhẹ, không co dãn và luôn có phương thẳng đứng, nhiệt độ của khí trong xi lanh luôn bằng nhiệt độ của kho, áp suất khí quyển là $p_0$ = 10<sup>5</sup> Pa . Bỏ qua sự dãn nở vì nhiệt của thiết bị. Lấy $g=10\\ \\text{m/s}^2$ và $R=8{,}31\\ \\text{J/(mol}\\cdot\\text{K)}$. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259765440-hinh-14.png\" alt=\"Hình 14\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Số mol khí lí tưởng trong xi lanh là x.10<sup>−2</sup> mol . Giá trị của x là bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?"
+  }
+ },
+ {
+  "id": 465879,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đáp số 8,01 °C tự giải khớp (đẳng tích, p2=92 500 Pa, T2=281,01 K); không dùng R nên không cần thêm hằng số; câu thứ hai của chuỗi dùng chung dữ kiện như đề Bộ."
+ },
+ {
+  "id": 523787,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tự giải khớp: p2=6,25·10^4 Pa, F=112,5 N; bối cảnh giác hơi quen thuộc, mỗi ý một khái niệm, lời giải đủ a)–d)."
+ },
+ {
+  "id": 523850,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Đáp số 14 đúng (14,4); câu làm tròn \"Kết quả lấy đến chữ số hàng đơn vị và khí cầu không bị vỡ\" lẫn điều kiện với yêu cầu làm tròn, số liệu chưa trong $…$.",
+  "moi": {
+   "question": "Một khí cầu chứa khí hydrogen có áp suất $10^5\\ \\text{Pa}$, nhiệt độ 27 °C và thể tích $10\\ \\text{m}^3$. Khi khí cầu bay cao, khí bên trong có áp suất $0{,}6\\cdot10^5\\ \\text{Pa}$ và nhiệt độ −13 °C. Coi khí cầu không bị vỡ. Thể tích của khí cầu lúc này là bao nhiêu $\\text{m}^3$ (làm tròn kết quả đến chữ số hàng đơn vị)?"
+  }
+ },
+ {
+  "id": 523851,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đáp số 230 K đúng (303·75·8/(79·10)); đề ghi \"độ K\" (nhiệt độ tuyệt đối không có độ) và lời giải có lỗi gõ \"Thủy nhân\", công thức pV/T=hs sai, không theo từng bước.",
+  "moi": {
+   "question": "Một ống hình chữ U tiết diện đều được đặt thẳng đứng có thủy ngân ở bên trong (hình vẽ). Khi nhiệt độ là 30 °C, chiều dài cột không khí ở nhánh kín (nhánh phải) là 10 cm. Bề mặt thủy ngân ở nhánh hở cao hơn ở nhánh kín 4 cm. Biết rằng áp suất khí quyển là 75 cmHg. Để bề mặt thủy ngân ở hai nhánh bằng nhau thì nhiệt độ của cột khí phải điều chỉnh tới bao nhiêu kelvin (làm tròn kết quả đến chữ số hàng đơn vị)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791044618547-hinh-17.png\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí ở nhánh kín xác định, $p$, $V$, $T$ cùng đổi nên dùng phương trình trạng thái. Trạng thái 1: $p_1=p_0+4=79\\ \\text{cmHg}$, $V_1=10S$, $T_1=30+273=303\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Khi hai mặt thủy ngân ngang nhau, thủy ngân ở nhánh kín dâng lên $\\dfrac42=2\\ \\text{cm}$ (nhánh hở hạ xuống 2 cm). Trạng thái 2: $p_2=p_0=75\\ \\text{cmHg}$, $V_2=(10-2)S=8S$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">$T_2=303\\cdot\\dfrac{75\\cdot8}{79\\cdot10}\\approx230\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 230 K.</p>"
+  }
+ },
+ {
+  "id": 567587,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đáp án 312 °C đúng; nhiễu 252 °C và 425 °C không ứng với lỗi tính nào (lời giải chỉ nói \"không khớp\"); thay bằng 94 °C (thay 52 °C vào công thức) và 1677 °C (bỏ thể tích), giữ 585 °C (quên trừ 273).",
+  "moi": {
+   "answer": 1,
+   "options": [
+    "585 °C",
+    "312 °C",
+    "94 °C",
+    "1677 °C"
+   ],
+   "question": "Trong xilanh của một động cơ đốt trong có $500\\ \\text{cm}^3$ hỗn hợp khí ở áp suất $10^5\\ \\text{Pa}$ và nhiệt độ 52 °C. Khi pit-tông dịch chuyển làm cho thể tích của hỗn hợp khí còn $150\\ \\text{cm}^3$, áp suất khí tăng lên đến $6\\cdot10^5\\ \\text{Pa}$ và nhiệt độ khí là $t$. Coi hỗn hợp khí tuân theo phương trình trạng thái của khí lí tưởng. Giá trị của $t$ là",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí xác định chuyển từ trạng thái 1 sang 2 khi cả $p$, $V$, $T$ đều đổi nên dùng phương trình trạng thái $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$, với $T$ là nhiệt độ tuyệt đối. Đổi $T_1=52+273=325\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$T_2=T_1\\cdot\\dfrac{p_2V_2}{p_1V_1}=325\\cdot\\dfrac{6\\cdot10^5\\cdot150}{10^5\\cdot500}=325\\cdot1{,}8=585\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=585-273=312\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 585 °C lấy luôn $T_2=585\\ \\text{K}$ làm nhiệt độ Celsius, quên trừ 273. 94 °C là thay luôn $52$ vào công thức không đổi sang kelvin ($52\\cdot1{,}8\\approx94$). 1677 °C bỏ qua thể tích giảm, chỉ nhân tỉ số áp suất ($325\\cdot6=1950\\ \\text{K}\\approx1677\\ ^\\circ\\text{C}$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Kết quả 585 K nhưng quên trừ 273 để đổi về độ C.",
+    "C": "Thay trực tiếp 52 (độ C) vào công thức, không đổi sang kelvin.",
+    "D": "Bỏ qua thể tích giảm, chỉ nhân tỉ số áp suất 6."
+   }
+  }
+ }
+]

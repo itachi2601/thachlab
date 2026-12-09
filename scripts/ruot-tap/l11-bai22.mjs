@@ -72,9 +72,11 @@ ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 ${h3(4, 'II.1 · Cường độ dòng điện là gì?', '1·4')}
 <div class="card" style="padding:1.2mm 3mm">
+<div class="kw" style="margin-top:0">Điện lượng qua ${f(16)} · chia thời gian</div>
 <div>Dòng điện: dòng chuyển dời ${f(20)} của các ${f(22)}. Trong kim loại, hạt tải là ${f(25)}</div>
 <div>Cường độ dòng điện ${I} đặc trưng cho tác dụng ${f(25)} của dòng điện.</div>
-<div style="margin:1mm 0;min-height:12mm;display:flex;align-items:flex-end;gap:2mm;flex-wrap:wrap">${m('I=')} ${cao(24, 11)} <span>${dq}: điện lượng qua ${f(30)} của dây trong thời gian ${dt}</span></div>
+<div class="fx" style="margin:1.6mm 0 .8mm;display:flex;align-items:flex-end;gap:4mm"><div class="ten" style="align-self:center">Cường độ dòng điện</div><div style="font-size:3.7mm">${m('I=')} ${cao(24, 11)}</div></div>
+<div>${dq}: điện lượng qua ${f(30)} của dây trong thời gian ${dt}</div>
 <div>Đơn vị: ${dq} (C), ${dt} (s), ${I} (A, ampe) · ${nw(`${m('1\\ \\mathrm A=1')} ${f(12)}`)}</div>
 <div style="margin-top:.6mm"><b>Ví dụ:</b> kim ampe kế bộ sạc ắc quy chỉ ${u('9\\ \\mathrm A')}. Mỗi giây có bao nhiêu cu-lông và bao nhiêu electron qua tiết diện dây? (${eC})</div>${lines(2)}
 <div>Lúc kim chỉ ${u('4\\ \\mathrm A')}, “9” nhiều hơn “4” ở chỗ: ${f(70)}</div></div>
@@ -93,6 +95,7 @@ ${h3(2, 'Làm nhanh', '2·2')}
 ${box(cau(`Cục sạc nhanh ghi ${u('5\\ \\mathrm V')}, ${u('3\\ \\mathrm A')}. Trong 2 phút sạc, điện lượng qua dây sạc là bao nhiêu? Số ${u('5\\ \\mathrm V')} có dùng không?`, 2))}
 ${h3(3, 'II.2 · Thí nghiệm đo: đồng hồ USB và điện thoại', '2·3')}
 <div class="card" style="padding:1.2mm 3mm">
+<div class="kw" style="margin-top:0">Dòng không đổi · điện lượng tỉ lệ thời gian</div>
 <div><b>Làm:</b> cắm đồng hồ đo USB (hiện ${I} và điện lượng theo mAh) giữa cục sạc và điện thoại cạn pin. Sạc chậm, dòng giữ ổn định ${u('I=1{,}50\\ \\mathrm A')}. Cứ 10 phút ghi số mAh, 5 lần.</div>
 <div>Đổi: 10 phút ${m('=')} ${f(12)} s · ${m('1\\ \\mathrm{mAh}=10^{-3}\\ \\mathrm A\\cdot')} ${f(14)} ${m('\\mathrm s=')} ${f(16)} C <span class="hint">(mAh cũng là đơn vị điện lượng)</span></div></div>
 <div class="fig-side" style="${fs(48)}"><div>
@@ -107,20 +110,21 @@ const p3 = `<section class="page">
 ${head('CHIỀU DÒNG ĐIỆN · HẠT TẢI ĐIỆN')}
 ${h3(1, 'II.3 · Chiều dòng điện. Dòng không đổi, dòng một chiều', '3·1')}
 <div class="card" style="padding:.8mm 3mm">
-<div>Chiều dòng điện quy ước: chiều chuyển động của hạt mang điện ${f(18)}. Trong mạch: từ cực ${f(8)} của nguồn qua mạch ngoài về cực ${f(8)}.</div>
-<div>Trong kim loại, ion dương chỉ dao động quanh nút mạng; electron trôi ${f(20)} chiều dòng điện (ngược chiều điện trường).</div></div>
+<div class="kw" style="margin-top:0">${f(14)} qua mạch ngoài về ${f(10)} · electron ${f(16)}</div>
+<div>Chiều dòng điện quy ước: chiều chuyển động của hạt mang điện ${f(18)}. Kim loại: ion dương chỉ dao động quanh nút mạng.</div></div>
 <div class="fig-side" style="${fs(46)}"><div>
 <table><tr><th style="width:21mm"></th><th>Dòng không đổi</th><th>Dòng một chiều</th></tr>
 <tr><td>Chiều</td><td style="height:6mm"></td><td></td></tr>
 <tr><td>Cường độ</td><td style="height:6mm"></td><td></td></tr>
-<tr><td>Đồ thị</td><td style="height:14mm"></td><td></td></tr></table>
+<tr><td>Đồ thị</td><td style="height:12mm"></td><td></td></tr></table>
 <div style="margin-top:.6mm">Dòng không đổi ${ck}luôn ${ck}không luôn là dòng một chiều. Dòng một chiều ${ck}luôn ${ck}không luôn là dòng không đổi.</div></div>
 ${H.haiDong()}</div>
 ${h3(2, 'II.4 · Cường độ dòng điện và hạt tải điện', '3·2')}
+<div class="kw">Nhiều hạt · trôi nhanh · tiết diện to</div>
 <div class="card fig-side" style="${fs(46)};padding:1.2mm 3mm"><div>
 <div>Dây tiết diện ${m('S')}, mật độ hạt tải ${m('n')} (hạt/m³), mỗi hạt mang điện ${m('e')}, trôi với tốc độ ${m('v')}. Trong ${dt} mỗi hạt đi được ${m('v\\Delta t')}.</div>
-<div>Số hạt trong trụ: ${nw(`${m('N=')} ${f(28)}`)} · điện lượng qua ${m('S')}: ${nw(`${m('\\Delta q=')} ${f(26)}`)}</div>
-<div style="margin:1mm 0;min-height:11mm;display:flex;align-items:flex-end;gap:2mm">Chia cho ${dt}: ${m('I=')} ${cao(26, 9)}</div>
+<div>Số hạt trong trụ: ${nw(`${m('N=')} ${f(28)}`)} · điện lượng qua ${m('S')}: ${nw(`${m('\\Delta q=')} ${f(26)}`)} · chia cho ${dt}:</div>
+<div class="fx" style="margin:1.4mm 0 .6mm;display:flex;align-items:flex-end;gap:3mm"><div class="ten" style="align-self:center;flex:none;width:27mm;line-height:1.15">Cường độ dòng điện theo hạt tải</div><div style="font-size:3.7mm;white-space:nowrap">${m('I=')} ${cao(24, 8)}</div></div>
 <div>Mật độ dòng điện ${nw(`${m('j=\\dfrac{I}{S}=')} ${f(14)}`)}, đơn vị ${f(14)}</div>
 <div>Đồng: ${nCu} (cho sẵn). Tăng ${I} trong cùng một dây là tăng ${f(10)}, không phải tăng ${f(10)}.</div></div>
 ${H.hinhTru()}</div>
@@ -136,11 +140,15 @@ ${foot(3)}</section>`;
 const p4 = `<section class="page">
 ${head('BA CÁI BẪY · TRẢ BÀI · TỰ KIỂM TRA')}
 ${h3(1, 'III · Ba cái bẫy hay sập', '4·1')}
-<div class="card fig-side" style="${fs(44)};padding:1mm 3mm"><div>
+<div class="bay" style="margin-top:2.6mm">
+<div class="nhan">Bẫy: ba lỗi hay sập</div>
+<div class="kw">Electron trôi chậm · điện trường lan nhanh</div>
 <div class="trap">${ck}<span><b>“Dòng mạnh là electron chạy như ánh sáng.”</b> Tốc độ trôi của từng electron chỉ cỡ mm/s; gần ${u('3\\cdot10^8\\ \\mathrm{m/s}')} là tốc độ điện trường lan dọc dây. Dòng 1 A lên 2 A trong cùng dây: ${m('n')} giữ nguyên, ${m('v')} gấp đôi.</span></div>
+<div class="kw">Không đổi = chiều không đổi + cường độ không đổi</div>
 <div class="trap">${ck}<span><b>“Một chiều thì là không đổi.”</b> Dòng sau chỉnh lưu đi một chiều nhưng cường độ nhấp nhô nên không phải dòng không đổi. Xoay chiều là chiều đổi qua lại.</span></div>
+<div class="fig-side" style="${fs(44)}"><div><div class="kw">Ampe kế nối tiếp · Đơn vị chuẩn C, s, A</div>
 <div class="trap">${ck}<span><b>“Mắc ampe kế song song, để nguyên đơn vị.”</b> Ampe kế mắc nối tiếp, không nối thẳng vào hai cực pin. ${u('300\\ \\mathrm{mC}')} trong 2 phút: ${u('I=0{,}300/120=2{,}5\\ \\mathrm{mA}')}, không phải ${u('150\\ \\mathrm{mA}')}.</span></div></div>
-${H.ampeSai()}</div>
+${H.ampeSai()}</div></div>
 ${h3(2, 'IV · Trả bài 6 câu', '4·2')}
 ${box(`${tb('1. Cường độ dòng điện đặc trưng cho gì? Công thức, đơn vị?')}${lines(2)}
 ${tb('2. Đo cường độ dòng điện bằng gì, mắc thế nào?')}${lines(1)}

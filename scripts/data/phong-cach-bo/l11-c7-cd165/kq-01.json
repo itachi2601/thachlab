@@ -1,0 +1,581 @@
+[
+ {
+  "id": 37,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 15 Hz là số bịa (ghi chú nhiễu tự nhận \"không có căn cứ\"); thay bằng $20\\pi$ Hz — lỗi lấy tần số góc làm tần số.",
+  "moi": {
+   "options": [
+    "$20\\pi$ Hz.",
+    "10 Hz.",
+    "5 Hz.",
+    "20 Hz."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình sóng có dạng $u=A\\cos(\\omega t-kx)$: hệ số của $t$ là tần số góc $\\omega$, liên hệ với tần số qua $\\omega=2\\pi f$.</p><p class=\"text-base leading-relaxed my-2\">Từ phương trình: $\\omega=20\\pi$ rad/s, nên $f=\\dfrac{\\omega}{2\\pi}=\\dfrac{20\\pi}{2\\pi}=10$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $20\\pi$ Hz là lấy nhầm tần số góc làm tần số; 20 Hz là chia $\\omega$ cho $\\pi$ thay vì $2\\pi$; 5 Hz là chia $\\omega$ cho $4\\pi$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lấy nhầm tần số góc $\\omega=20\\pi$ rad/s làm tần số $f$.",
+    "C": "Chia $\\omega$ cho $4\\pi$ thay vì $2\\pi$: $20\\pi/4\\pi=5$ Hz.",
+    "D": "Chia $\\omega$ cho $\\pi$ thay vì $2\\pi$: $20\\pi/\\pi=20$ Hz."
+   }
+  }
+ },
+ {
+  "id": 38,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu $\\pi$ mm được giải thích là \"hệ số của x\" nhưng hệ số của x là $2\\pi$; đổi C thành $2\\pi$ mm cho đúng lỗi đọc nhầm số sóng.",
+  "moi": {
+   "options": [
+    "2 mm.",
+    "4 mm.",
+    "$2\\pi$ mm.",
+    "$40\\pi$ mm."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình sóng dạng $u=A\\cos(\\omega t-kx)$: hệ số đứng trước hàm cosin là biên độ.</p><p class=\"text-base leading-relaxed my-2\">Từ phương trình: $A=2$ mm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 4 mm là gấp đôi biên độ (khoảng cách từ đáy đến đỉnh sóng); $2\\pi$ là hệ số của $x$ (số sóng $k$), không phải biên độ; $40\\pi$ là tần số góc $\\omega$ (rad/s).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lấy khoảng cách từ đáy đến đỉnh sóng, bằng $2A$, làm biên độ.",
+    "C": "Lấy hệ số $2\\pi$ của $x$ (số sóng $k$) làm biên độ.",
+    "D": "Lấy tần số góc $\\omega=40\\pi$ rad/s làm biên độ."
+   }
+  }
+ },
+ {
+  "id": 39,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Hai nhiễu 5 cm và 9 cm không ứng với lỗi tính nào (ghi chú nhiễu \"làm tròn bừa\"); thay bằng 600 cm ($v\\cdot f$) và 12 cm ($f=\\omega/4\\pi$).",
+  "moi": {
+   "options": [
+    "6 cm.",
+    "600 cm.",
+    "3 cm.",
+    "12 cm."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tần số suy ra từ tần số góc $\\omega=2\\pi f$, rồi bước sóng $\\lambda=\\dfrac{v}{f}$. Pha $-\\pi$ là pha ban đầu, không ảnh hưởng $f$ và $\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">$f=\\dfrac{\\omega}{2\\pi}=\\dfrac{20\\pi}{2\\pi}=10$ Hz.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{v}{f}=\\dfrac{60}{10}=6$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 600 cm là nhân $v\\cdot f=60\\cdot10$ thay vì chia; 3 cm là $\\dfrac{v}{2f}$ (nửa bước sóng); 12 cm ứng với $f=\\dfrac{\\omega}{4\\pi}=5$ Hz, chia thừa 2.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhân $v\\cdot f=60\\cdot10=600$ cm thay vì $\\lambda=v/f$.",
+    "C": "Lấy $v/(2f)=3$ cm, tức nửa bước sóng.",
+    "D": "Tính $f=\\omega/4\\pi=5$ Hz nên $\\lambda=60/5=12$ cm."
+   }
+  }
+ },
+ {
+  "id": 51,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp án và kiểm số đúng; ghi chú nhiễu B, D bịa lỗi (\"nhân thêm 2\", \"ra 6\") → thay bằng phép kiểm số thật.",
+  "moi": {
+   "distractorNotes": {
+    "A": "Bỏ sót hệ số 2 của $2\\pi$: $\\pi fA=4\\lambda f$ cho $\\pi A=4\\lambda$.",
+    "B": "Với $8\\lambda=\\pi A$ thì $v_{max}=2\\pi fA=16\\lambda f=16v$, không phải $4v$.",
+    "D": "Với $6\\lambda=\\pi A$ thì $v_{max}=12\\lambda f=12v$, không phải $4v$."
+   }
+  }
+ },
+ {
+  "id": 55,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 25 và 75 lần không ứng với lỗi nào; thay bằng 0,1 lần (quên đổi ms) và 200 lần ($f=\\omega/\\pi$), giữ 50 lần ($f=\\omega/4\\pi$).",
+  "moi": {
+   "options": [
+    "0,1 lần.",
+    "50 lần.",
+    "200 lần.",
+    "100 lần."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quãng đường sóng truyền $s=v\\Delta t=\\lambda f\\Delta t$ nên $\\dfrac{s}{\\lambda}=f\\Delta t$; tần số lấy từ $\\omega=2\\pi f$ sau khi đổi đúng đơn vị thời gian.</p><p class=\"text-base leading-relaxed my-2\">$t$ tính bằng ms nên $\\omega=\\pi$ rad/ms $=1000\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$f=\\dfrac{\\omega}{2\\pi}=\\dfrac{1000\\pi}{2\\pi}=500$ Hz.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{s}{\\lambda}=f\\Delta t=500\\cdot0{,}2=100$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,1 lần là quên đổi ms sang s ($f=0{,}5$ Hz); 50 lần ứng với $f=\\dfrac{\\omega}{4\\pi}=250$ Hz; 200 lần ứng với $f=\\dfrac{\\omega}{\\pi}=1000$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Quên đổi ms sang s: $\\omega=\\pi$ rad/s, $f=0{,}5$ Hz nên $f\\Delta t=0{,}1$.",
+    "B": "Chia $\\omega$ cho $4\\pi$: $f=250$ Hz nên $f\\Delta t=50$.",
+    "C": "Chia $\\omega$ cho $\\pi$ thay vì $2\\pi$: $f=1000$ Hz nên $f\\Delta t=200$."
+   }
+  }
+ },
+ {
+  "id": 56,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Tự giải: λ = 6 cm, v = 6 cm/s, sóng tới M (12 cm) lúc t = 2 s, M bắt đầu đi lên rồi qua VTCB đi xuống lúc 2 + T/2 = 2,5 s; lời giải cũng ra 2,5 s nhưng khoá D (2 s) — không phương án nào đúng."
+ },
+ {
+  "id": 70,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B3"
+  ],
+  "ly_do": "Câu dẫn lủng củng (\"Căn cứ vào sóng lan truyền tới điểm R bắt đầu đi lên\"), ý c, d ghép cả lập luận lẫn kết luận; viết lại mỗi ý một khẳng định, giữ hình và khoá Đ-S-Đ-S (đã đọc toạ độ SVG: P 5 cm, Q 10 cm, R 20 cm, λ = 10 cm).",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng hình sin lan truyền từ trái sang phải trên một sợi dây dài với tốc độ $v = 1$ m/s. Hình bên là hình dạng sợi dây tại một thời điểm, khi đó phần tử tại R đang đi lên.</p><figure class=\"fig\"><svg viewBox=\"0 0 500 275\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#F59E0B\"/></marker><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#60A5FA\"/></marker></defs><line x1=\"140.0\" y1=\"35\" x2=\"140.0\" y2=\"225\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/><text x=\"140.0\" y=\"245\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"middle\">5</text><line x1=\"225.0\" y1=\"35\" x2=\"225.0\" y2=\"225\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/><text x=\"225.0\" y=\"245\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"middle\">10</text><line x1=\"310.0\" y1=\"35\" x2=\"310.0\" y2=\"225\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/><text x=\"310.0\" y=\"245\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"middle\">15</text><line x1=\"395.0\" y1=\"35\" x2=\"395.0\" y2=\"225\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/><text x=\"395.0\" y=\"245\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"middle\">20</text><line x1=\"480.0\" y1=\"35\" x2=\"480.0\" y2=\"225\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/><text x=\"480.0\" y=\"245\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"middle\">25</text><line x1=\"50\" y1=\"220.0\" x2=\"485\" y2=\"220.0\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/><text x=\"44\" y=\"224.0\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"end\">-6</text><line x1=\"50\" y1=\"190.0\" x2=\"485\" y2=\"190.0\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/><text x=\"44\" y=\"194.0\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"end\">-4</text><line x1=\"50\" y1=\"160.0\" x2=\"485\" y2=\"160.0\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/><text x=\"44\" y=\"164.0\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"end\">-2</text><line x1=\"50\" y1=\"100.0\" x2=\"485\" y2=\"100.0\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/><text x=\"44\" y=\"104.0\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"end\">2</text><line x1=\"50\" y1=\"70.0\" x2=\"485\" y2=\"70.0\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/><text x=\"44\" y=\"74.0\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"end\">4</text><line x1=\"50\" y1=\"40.0\" x2=\"485\" y2=\"40.0\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/><text x=\"44\" y=\"44.0\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"end\">6</text><line x1=\"50\" y1=\"130.0\" x2=\"490\" y2=\"130.0\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><line x1=\"55.0\" y1=\"30\" x2=\"55.0\" y2=\"235\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"49\" y=\"26\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"end\">u (cm)</text><text x=\"490\" y=\"122\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"end\">x (cm)</text><path d=\"M 55.0 130.0 L 59.2 144.1 L 63.5 157.8 L 67.8 170.9 L 72.0 182.9 L 76.2 193.6 L 80.5 202.8 L 84.8 210.2 L 89.0 215.6 L 93.2 218.9 L 97.5 220.0 L 101.8 218.9 L 106.0 215.6 L 110.2 210.2 L 114.5 202.8 L 118.8 193.6 L 123.0 182.9 L 127.2 170.9 L 131.5 157.8 L 135.8 144.1 L 140.0 130.0 L 144.2 115.9 L 148.5 102.2 L 152.8 89.1 L 157.0 77.1 L 161.2 66.4 L 165.5 57.2 L 169.8 49.8 L 174.0 44.4 L 178.2 41.1 L 182.5 40.0 L 186.8 41.1 L 191.0 44.4 L 195.2 49.8 L 199.5 57.2 L 203.8 66.4 L 208.0 77.1 L 212.2 89.1 L 216.5 102.2 L 220.8 115.9 L 225.0 130.0 L 229.2 144.1 L 233.5 157.8 L 237.8 170.9 L 242.0 182.9 L 246.2 193.6 L 250.5 202.8 L 254.8 210.2 L 259.0 215.6 L 263.2 218.9 L 267.5 220.0 L 271.8 218.9 L 276.0 215.6 L 280.2 210.2 L 284.5 202.8 L 288.8 193.6 L 293.0 182.9 L 297.2 170.9 L 301.5 157.8 L 305.8 144.1 L 310.0 130.0 L 314.2 115.9 L 318.5 102.2 L 322.8 89.1 L 327.0 77.1 L 331.2 66.4 L 335.5 57.2 L 339.8 49.8 L 344.0 44.4 L 348.2 41.1 L 352.5 40.0 L 356.8 41.1 L 361.0 44.4 L 365.2 49.8 L 369.5 57.2 L 373.8 66.4 L 378.0 77.1 L 382.2 89.1 L 386.5 102.2 L 390.8 115.9 L 395.0 130.0 L 399.2 144.1 L 403.5 157.8 L 407.8 170.9 L 412.0 182.9 L 416.2 193.6 L 420.5 202.8 L 424.8 210.2 L 429.0 215.6 L 433.2 218.9 L 437.5 220.0 L 441.8 218.9 L 446.0 215.6 L 450.2 210.2 L 454.5 202.8 L 458.8 193.6 L 463.0 182.9 L 467.2 170.9 L 471.5 157.8 L 475.8 144.1 L 480.0 130.0\" fill=\"none\" stroke=\"#34D399\" stroke-width=\"2\"/><circle cx=\"140.0\" cy=\"130.0\" r=\"4\" fill=\"#F59E0B\"/><text x=\"140.0\" y=\"150.0\" fill=\"#F59E0B\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\">P</text><circle cx=\"225.0\" cy=\"130.0\" r=\"4\" fill=\"#F59E0B\"/><text x=\"225.0\" y=\"150.0\" fill=\"#F59E0B\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\">Q</text><circle cx=\"395.0\" cy=\"130.0\" r=\"4\" fill=\"#F59E0B\"/><text x=\"395.0\" y=\"150.0\" fill=\"#F59E0B\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\">R</text><path d=\"M 395.0 122.0 L 395.0 100.0\" stroke=\"#F59E0B\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><line x1=\"380\" y1=\"262\" x2=\"470\" y2=\"262\" stroke=\"#60A5FA\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"374\" y=\"266\" fill=\"#60A5FA\" font-size=\"11\" text-anchor=\"end\">Phương truyền sóng</text></svg><figcaption>Hình dạng sợi dây, sóng truyền từ trái sang phải</figcaption></figure>",
+   "statements": [
+    {
+     "text": "Bước sóng của sóng này là $10$ cm.",
+     "answer": true
+    },
+    {
+     "text": "Tần số của sóng này là $100$ Hz.",
+     "answer": false
+    },
+    {
+     "text": "Tại thời điểm trong hình, phần tử tại Q đang đi lên.",
+     "answer": true
+    },
+    {
+     "text": "Phần tử tại P dao động cùng pha với phần tử tại R.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Khoảng cách giữa hai đỉnh sóng liên tiếp trên hình là $\\lambda = 10$ cm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $f = \\dfrac{v}{\\lambda} = \\dfrac{1}{0{,}1} = 10$ Hz chứ không phải 100 Hz.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $QR = 20 - 10 = 10$ cm $= \\lambda$ nên Q dao động cùng pha với R; R đang đi lên thì Q cũng đang đi lên.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $PR = 20 - 5 = 15$ cm $= 1{,}5\\lambda$ nên P dao động ngược pha với R chứ không cùng pha.</p>",
+   "distractorNotes": {
+    "1": "Đổi nhầm 10 cm thành 0,01 m nên ra $f=1/0{,}01=100$ Hz.",
+    "3": "Coi $PR=15$ cm là số nguyên lần bước sóng, trong khi $PR=1{,}5\\lambda$."
+   }
+  }
+ },
+ {
+  "id": 6167,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Các đại lượng d, f, a viết chữ trơn ngoài $…$; đưa vào công thức, giữ nguyên phương án.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">(ĐH 2008) Một sóng cơ lan truyền trên một đường thẳng từ điểm O đến điểm M cách O một đoạn $d$. Biết tần số $f$, bước sóng $\\lambda$ và biên độ $a$ của sóng không đổi trong quá trình truyền. Nếu phương trình dao động của phần tử tại M là $u_M(t) = a\\cos(2\\pi ft)$ thì phương trình dao động tại O là</p>"
+  }
+ },
+ {
+  "id": 6168,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đại lượng v, d chữ trơn; lời giải một dòng thiếu lý do chọn và \"Sai vì\" cho các phương án dấu cộng/hàm sin.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng truyền từ O đến M mất thời gian $\\dfrac{d}{v}$ nên M dao động trễ pha hơn O một góc $\\dfrac{2\\pi d}{\\lambda}$.</p><p class=\"text-base leading-relaxed my-2\">$u_M = A\\cos\\left(\\omega t - \\dfrac{2\\pi d}{\\lambda}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B có $t + \\dfrac{d}{v}$ và C có dấu cộng, tức coi M sớm pha hơn O, ngược với chiều truyền sóng; A đổi hàm cos của nguồn thành hàm sin, làm lệch thêm pha $\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Giả sử tại nguồn O có sóng dao động theo phương trình $u_O = A\\cos(\\omega t)$. Sóng truyền dọc theo trục Ox với tốc độ $v$, bước sóng $\\lambda$. Phương trình sóng của điểm M nằm trên Ox, cách nguồn một khoảng $d$ là</p>"
+  }
+ },
+ {
+  "id": 6169,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Phương án B $4\\cos(20\\pi t-\\pi)$ tương đương đáp án A $4\\cos(20\\pi t-5\\pi)$ (lệch $4\\pi$) nên có hai phương án đúng; cần thay B — thầy quyết."
+ },
+ {
+  "id": 6170,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải đặt \"Chọn A.\" trước các dòng \"Sai vì\", dùng dấu chấm nhân \"2\\pi.6\"; ghi chú nhiễu D nói \"đổi dấu pha\" trong khi D giữ đúng $-\\pi/2$.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">13 gợn lồi liên tiếp ứng với 12 bước sóng: $\\lambda=\\dfrac{36}{12}=3$ cm; $\\omega=2\\pi f=100\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">Độ lệch pha giữa M và S: $\\Delta\\varphi=\\dfrac{2\\pi d}{\\lambda}=\\dfrac{2\\pi\\cdot6}{3}=4\\pi$, nên M dao động cùng pha với S.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0$, S ở vị trí cân bằng và đi xuống, chiều dương hướng xuống nên vận tốc dương: $\\varphi_0=-\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$u_M=0{,}9\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}-4\\pi\\right)=0{,}9\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}\\right)$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B có pha ban đầu $+\\dfrac{\\pi}{2}$, ứng với phần tử đi theo chiều âm (đi lên), trái với đề; C và D đổi biên độ thành $0{,}45\\sqrt2$ cm và $0{,}9\\sqrt2$ cm, trong khi biên độ sóng là 0,9 cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Đổi dấu pha ban đầu: $+\\pi/2$ ứng với nguồn đi theo chiều âm (đi lên), trái với đề.",
+    "C": "Tự đổi biên độ thành $0{,}45\\sqrt2$ cm dù biên độ sóng là 0,9 cm.",
+    "D": "Nhân biên độ với $\\sqrt2$ không có cơ sở; biên độ sóng vẫn là 0,9 cm."
+   }
+  }
+ },
+ {
+  "id": 6171,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải tách \"(vì $\\omega=20\\pi$\" và \"$\\Rightarrow f=10$ Hz)\" thành hai đoạn vỡ câu; gộp lại, giữ phép tính và \"Sai vì\".",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng truyền từ A đến B nên M (gần A hơn N) dao động sớm pha hơn N một góc $\\Delta\\varphi = \\dfrac{2\\pi \\cdot MN}{\\lambda}$, với $MN = 75 - 50 = 25$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\omega = 20\\pi$ rad/s nên $f = 10$ Hz; $\\lambda = \\dfrac{v}{f} = \\dfrac{2000}{10} = 200$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\varphi = \\dfrac{2\\pi \\cdot 25}{200} = \\dfrac{\\pi}{4}$, nên $u_M = 3\\cos\\left(20\\pi t + \\dfrac{\\pi}{4}\\right)$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B, D có dấu trừ, tức coi M trễ pha hơn N, ngược với việc M gần nguồn A hơn. C có $\\dfrac{\\pi}{2}$ là kết quả của $\\dfrac{2\\pi \\cdot 50}{200}$, tức dùng $AM = 50$ cm thay cho $MN = 25$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 6172,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề không nói $x$ tính bằng đơn vị gì: đáp án 0,16 cm chỉ đúng khi $x$ tính bằng cm (nếu m thì $A_M=1{,}6$ cm); cần thêm \"($x$ tính bằng cm)\" — là thêm dữ kiện nên chờ thầy."
+ },
+ {
+  "id": 6173,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (độ lệch pha λ/4), nhiễu là ba lỗi thật (λ/2, cùng pha, sai dấu), lời giải có \"Sai vì\" đủ."
+ },
+ {
+  "id": 6174,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải dồn một đoạn, viết λ = 48/5 cm thay vì 9,6 cm, không có \"Sai vì\" cho nhiễu $\\pi/4$ và dấu cộng.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng truyền từ O đến M nên M trễ pha hơn O một góc $\\Delta\\varphi = \\dfrac{2\\pi d}{\\lambda}$.</p><p class=\"text-base leading-relaxed my-2\">$T = \\dfrac{2\\pi}{\\omega} = \\dfrac{2\\pi}{5\\pi} = 0{,}4$ s nên $\\lambda = vT = 24\\cdot0{,}4 = 9{,}6$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\varphi = \\dfrac{2\\pi\\cdot2{,}4}{9{,}6} = \\dfrac{\\pi}{2}$, nên $u_M = 5\\cos\\left(5\\pi t - \\dfrac{\\pi}{2}\\right)$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và D có độ lệch $\\dfrac{\\pi}{4}$, là kết quả của $\\dfrac{\\pi d}{\\lambda}$ (thiếu hệ số 2); C và D có dấu cộng, tức coi M sớm pha hơn O, ngược với chiều truyền sóng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 6175,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "B $2\\cos(10\\pi t+\\pi/2)$ tương đương đáp án A $2\\cos(10\\pi t-3\\pi/2)$, C ($+3\\pi/2$) tương đương D ($-\\pi/2$): hai phương án cùng đúng."
+ },
+ {
+  "id": 6176,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "B $\\sqrt2\\cos(100\\pi t+\\pi)$ trùng đáp án D $\\sqrt2\\cos(100\\pi t-\\pi)$ (lệch $2\\pi$), A trùng C: hai phương án cùng đúng."
+ },
+ {
+  "id": 6177,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "\"d tính bằng mét, t bằng giây\" chữ trơn; ghi chú nhiễu B, C bịa lỗi \"bỏ sót chia 2π\" không ra 5.",
+  "moi": {
+   "distractorNotes": {
+    "B": "Không ứng với lỗi tính nào: $\\omega/k=4$ m/s, không phải 5 cm/s.",
+    "C": "Không ứng với lỗi tính nào: $\\omega/k=4$ m/s, không phải 5 m/s.",
+    "D": "Quên đổi 4 m/s sang cm/s: giữ nguyên số đo theo m/s."
+   },
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng cơ lan truyền trong môi trường với phương trình $u = 3\\sin\\left(\\dfrac{\\pi t}{6} + \\dfrac{\\pi d}{24} - \\dfrac{\\pi}{6}\\right)$ cm ($d$ tính bằng m, $t$ tính bằng s). Tốc độ truyền sóng là</p>"
+  }
+ },
+ {
+  "id": 6178,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Ghi chú nhiễu A, D bịa lỗi chung chung; D thực ra ứng với lỗi $f=\\omega/\\pi$ nhân $\\lambda=3$ m, A chỉ là số kiểm.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình $u = A\\cos(\\omega t - kx)$ với $k = \\dfrac{2\\pi}{\\lambda}$ nên tốc độ $v = \\dfrac{\\omega}{k}$.</p><p class=\"text-base leading-relaxed my-2\">Từ phương trình, $\\omega = \\dfrac{\\pi}{3}$ rad/s và $k = \\dfrac{2\\pi}{3}$ rad/m nên $v = \\dfrac{\\pi/3}{2\\pi/3} = 0{,}5$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (2 m/s) là phép chia ngược $\\dfrac{k}{\\omega}$; D (1 m/s) ứng với $f=\\dfrac{\\omega}{\\pi}=\\dfrac13$ Hz (chia thiếu 2) nhân $\\lambda=3$ m; A (1,5 m/s) không đúng vì $\\dfrac{\\omega}{k}=0{,}5$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Không đúng: $v=\\omega/k=\\dfrac{\\pi/3}{2\\pi/3}=0{,}5$ m/s, không phải 1,5 m/s.",
+    "B": "Chia ngược $k/\\omega=2$, nhầm thứ tự phép chia.",
+    "D": "Tính $f=\\omega/\\pi=1/3$ Hz (chia thiếu 2) rồi $v=\\lambda f=3\\cdot\\dfrac13=1$ m/s."
+   }
+  }
+ },
+ {
+  "id": 6179,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Ghi chú nhiễu B (\"lấy hệ số t làm tốc độ\" không ra 20) và C bịa lỗi; thay bằng phép kiểm số.",
+  "moi": {
+   "distractorNotes": {
+    "B": "Không đúng: $v=\\omega/k=20\\pi/40\\pi=0{,}5$ m/s $=50$ cm/s, không phải 20 cm/s.",
+    "C": "Không đúng: $\\omega/k=0{,}5$ m/s, không phải 80 m/s.",
+    "D": "Lấy $\\lambda=0{,}1$ m (dùng nhầm hệ số $20\\pi$ cho $x$) nên $v=\\lambda f=1$ m/s $=100$ cm/s."
+   }
+  }
+ },
+ {
+  "id": 6180,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Ghi chú nhiễu B (\"chia 4000/50 lệch\") và D (\"làm tròn π\") bịa lỗi; thay bằng phép kiểm số.",
+  "moi": {
+   "distractorNotes": {
+    "A": "Lấy hệ số $k=50$ của $x$ làm tốc độ.",
+    "B": "Không đúng: $\\omega/k=4000/50=80$ m/s, không phải 125 m/s.",
+    "D": "Không đúng: $\\omega/k=80$ m/s, không phải 100 m/s."
+   }
+  }
+ },
+ {
+  "id": 6181,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Ba nhiễu 50 m/s, 80 m/s, 100 cm/s chép từ câu khác, không ứng lỗi nào; lời giải nói \"lớn hơn hàng trăm lần\" không đúng số.",
+  "moi": {
+   "options": [
+    "20 m/s.",
+    "20 cm/s.",
+    "5 cm/s.",
+    "0,2 cm/s."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Viết phương trình về dạng $u = A\\cos 2\\pi\\left(\\dfrac{t}{T} - \\dfrac{x}{\\lambda}\\right)$ để đọc $T$ và $\\lambda$, rồi $v = \\dfrac{\\lambda}{T}$.</p><p class=\"text-base leading-relaxed my-2\">So sánh: $T = 0{,}1$ s, $\\lambda = 2$ cm ($x$ tính bằng cm), nên $v = \\dfrac{2}{0{,}1} = 20$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 20 m/s là coi $\\lambda = 2$ m, quên $x$ tính bằng cm; 5 cm/s là lấy hệ số $\\dfrac12$ của $x$ làm bước sóng ($\\lambda=0{,}5$ cm); 0,2 cm/s là nhân $\\lambda T = 2\\cdot0{,}1$ thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Coi $\\lambda=2$ m, quên $x$ tính bằng cm.",
+    "C": "Lấy hệ số $\\dfrac12$ của $x$ làm bước sóng: $v=0{,}5/0{,}1=5$ cm/s.",
+    "D": "Nhân $\\lambda T=2\\cdot0{,}1=0{,}2$ thay vì chia $\\lambda/T$."
+   }
+  }
+ },
+ {
+  "id": 6182,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đọc $\\omega$, $k$ rồi $v=\\omega/k$; nhiễu là lấy $k$ làm $v$, đổi đơn vị sai, nhân $\\omega k$ — đều là lỗi thật."
+ },
+ {
+  "id": 6183,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Đề không nêu đơn vị của $x$ (lời giải tự coi m ra 0 mm; nếu cm thì ra 5 mm); ba nhiễu 3,8 cm, 5 cm, 0,5 cm lẫn đơn vị cm với đề mm và là số bịa."
+ },
+ {
+  "id": 6184,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Tại t = 2 s sóng mới truyền được 2 m nên M (cách O 2,5 m) chưa dao động, $u_M = 0$; khoá A (3 cm) bỏ qua điều này, lời giải còn dòng \"Đính chính\" nội bộ."
+ },
+ {
+  "id": 6185,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Tốc độ truyền sóng 0,4 m/s là dữ kiện thừa (chỉ cần T và Δt); bỏ khỏi đề, lời giải không dùng.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một nguồn phát sóng cơ đặt tại O dao động với phương trình $u_O = 4\\cos\\left(\\dfrac{\\pi}{2}t - \\dfrac{\\pi}{2}\\right)$ cm. Một điểm M trên phương truyền sóng có li độ tại thời điểm t là 3 cm. Li độ của M tại thời điểm sau đó 6 s là</p>"
+  }
+ },
+ {
+  "id": 6186,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Ghi chú nhiễu C bịa \"cosin bằng 1/2\"; thay bằng phép kiểm số.",
+  "moi": {
+   "distractorNotes": {
+    "A": "Bỏ qua độ trễ pha $2\\pi d/\\lambda$, coi M dao động cùng pha với O.",
+    "C": "Không đúng: $5\\cos\\left(20\\pi-\\dfrac{\\pi}{2}\\right)=0$, không phải 2,5 cm.",
+    "D": "Gấp đôi độ lệch pha $2\\pi d/\\lambda$, coi M ngược pha với O."
+   }
+  }
+ },
+ {
+  "id": 6187,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Ghi chú nhiễu C bịa \"tính sai độ lệch pha\" không ra 2 mm; thay bằng phép kiểm số.",
+  "moi": {
+   "distractorNotes": {
+    "B": "Lấy $(\\sqrt3)^2=3$ thay vì giữ li độ $\\sqrt3$ mm.",
+    "C": "Không đúng: $d=4\\lambda$ nên M cùng pha O, $u_M=\\sqrt3$ mm chứ không phải 2 mm.",
+    "D": "Nhầm li độ với biên độ: cho M đang ở vị trí biên."
+   }
+  }
+ },
+ {
+  "id": 6188,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Tự tính: pha $24-1=23$ rad, $\\cos 23\\approx-0{,}53$ nên $u\\approx-2{,}7$ cm, không phải $-5$ cm (khoá B); không phương án nào đúng, lời giải ghi \"≈ −5\"."
+ },
+ {
+  "id": 6189,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải dồn một đoạn, không có \"Sai vì\"; ghi chú nhiễu A, B bịa \"nửa tốc độ cực đại\".",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng truyền từ P đến M nên M trễ pha $\\dfrac{2\\pi x}{\\lambda}$ so với P; vận tốc phần tử là đạo hàm của li độ theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">$T = \\dfrac{2\\pi}{\\omega} = 2$ s nên $\\lambda = vT = 5\\cdot2 = 10$ m; $\\Delta\\varphi = \\dfrac{2\\pi\\cdot2{,}5}{10} = \\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$u_M = 2\\cos\\left(\\pi t + \\dfrac{\\pi}{2} - \\dfrac{\\pi}{2}\\right) = 2\\cos(\\pi t)$ cm, nên vận tốc $v_M = -2\\pi\\sin(\\pi t)$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Tại $t = 4{,}5$ s: $v_M = -2\\pi\\sin(4{,}5\\pi) = -2\\pi$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D ($2\\pi$ cm/s) là quên dấu trừ khi đạo hàm; A ($\\pi$ cm/s) và B ($-\\pi$ cm/s) không đúng vì $|v_M| = 2\\pi|\\sin(4{,}5\\pi)| = 2\\pi$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Không đúng: $|v_M|=2\\pi|\\sin 4{,}5\\pi|=2\\pi$ cm/s, không phải $\\pi$ cm/s.",
+    "B": "Không đúng: $v_M=-2\\pi\\sin 4{,}5\\pi=-2\\pi$ cm/s, không phải $-\\pi$ cm/s.",
+    "D": "Quên dấu trừ khi đạo hàm: $u'=-A\\omega\\sin(\\cdot)$, nên đổi chiều vận tốc."
+   }
+  }
+ },
+ {
+  "id": 6190,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Ghi chú nhiễu A, B bịa \"pha dư π/4, π/6\"; thay bằng phép kiểm số.",
+  "moi": {
+   "distractorNotes": {
+    "A": "Không đúng: $\\cos(7\\pi-5\\pi)=1$ nên $u_M=4$ cm, không phải $2\\sqrt2$ cm.",
+    "B": "Không đúng: $u_M=4\\cos 2\\pi=4$ cm, không phải $-2\\sqrt3$ cm.",
+    "D": "Bỏ qua độ trễ pha $2\\pi d/\\lambda$, chỉ tính pha $20\\pi t$ của nguồn."
+   }
+  }
+ },
+ {
+  "id": 6191,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Dòng \"Sai vì\" của D viết sai (\"số bán nguyên ±1/4\"); ghi chú nhiễu A, B bịa \"độ lệch pha 2π/3, π/3\".",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điểm trên phương truyền sóng cách nhau $d$ lệch pha $\\dfrac{2\\pi d}{\\lambda}$; nếu $d = (k+0{,}5)\\lambda$ thì ngược pha, li độ đối nhau.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda = \\dfrac{v}{f} = \\dfrac{200}{10} = 20$ cm nên $\\dfrac{MN}{\\lambda} = \\dfrac{30}{20} = 1{,}5$: M, N ngược pha và $u_N = -u_M = -2$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($-1$ cm) và B (1 cm) không đúng vì ngược pha thì $|u_N| = |u_M| = 2$ cm; D (0) là coi N vuông pha với M, trong khi $MN = 1{,}5\\lambda$ cho ngược pha.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Không đúng: N ngược pha M nên $|u_N|=2$ cm, không phải 1 cm.",
+    "B": "Không đúng: N ngược pha M nên $u_N=-2$ cm, không phải 1 cm.",
+    "D": "Lẫn ngược pha với vuông pha: coi 30 cm như $\\lambda/4$ nên li độ bằng 0."
+   }
+  }
+ },
+ {
+  "id": 6192,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "T = 0,01 s, Δt = 2,01 s = 201T là số NGUYÊN chu kì nên $u(t_2)=u(t_1)=2$ cm (phương án A), không phải −2 cm (khoá C); lời giải lập luận \"201 lẻ nên ngược pha\" sai."
+ },
+ {
+  "id": 6193,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải kiểm số đúng nhưng ghi chú nhiễu A, B, D bịa (\"cộng thẳng li độ\", D gán lỗi của B); viết lại khớp phép tính.",
+  "moi": {
+   "distractorNotes": {
+    "A": "Chọn nhầm pha đang giảm ($\\varphi_1=+\\pi/3$) được $\\approx-1{,}55$ cm rồi bỏ dấu âm.",
+    "B": "Chọn nhầm pha ứng với li độ đang giảm $\\varphi_1=+\\pi/3$: $6\\cos(7\\pi/12)\\approx-1{,}55$ cm.",
+    "D": "Đúng độ lớn nhưng sai dấu: $\\cos(\\pi/12)\\gt0$ nên li độ dương."
+   }
+  }
+ },
+ {
+  "id": 6194,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "[kiem-code] ghi chú nhiễu B sai (u_M = A/2) | Câu \"Tại $t=0$, $u_O = A\\cos(\\omega t)$\" viết lẫn thời điểm với phương trình; ghi chú nhiễu B, C, D bịa lỗi.",
+  "moi": {
+   "distractorNotes": {
+    "B": "Không đúng: với $d=\\lambda/2$, $t=T/2$ thì $u_M=A\\cos0=A$, nên $A=5$ cm chứ không phải 2,5 cm.",
+    "C": "Không đúng: $u_M=A$ nên $A=5$ cm, không phải $5\\sqrt2$ cm.",
+    "D": "Không đúng: $u_M=A$ nên $A=5$ cm, không phải 10 cm."
+   },
+   "question": "<p class=\"text-base leading-relaxed my-2\">Sóng cơ lan truyền từ nguồn O dọc theo một đường thẳng với biên độ không đổi. Phương trình dao động tại O là $u_O = A\\cos(\\omega t)$ cm. Một điểm cách nguồn nửa bước sóng có li độ 5 cm ở thời điểm bằng nửa chu kì. Biên độ sóng là</p>"
+  }
+ },
+ {
+  "id": 6195,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Ghi chú nhiễu B (\"lấy cos(π/6) nhân vào\") và C (\"pha π − 7π/6\") không khớp phép tính; thay bằng lỗi/kiểm số thật.",
+  "moi": {
+   "distractorNotes": {
+    "A": "Dùng nhầm cos thay sin: $A\\cos\\dfrac{\\pi}{3}=\\dfrac{A}{2}=2$ cho $A=4$ cm.",
+    "B": "Không đúng: với $A=2\\sqrt3$ cm thì $u_M=2\\sqrt3\\cdot\\dfrac{\\sqrt3}{2}=3$ cm, khác 2 cm.",
+    "C": "Coi $u_M$ bằng biên độ, bỏ qua hệ số $\\sin\\dfrac{\\pi}{3}$."
+   }
+  }
+ },
+ {
+  "id": 6196,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Ghi chú nhiễu A (\"cos(π/3) = 1/3\") và C (\"đoán số lẻ\") bịa; thay bằng phép kiểm số.",
+  "moi": {
+   "distractorNotes": {
+    "A": "Không đúng: với $A=6$ cm thì $u_M=\\dfrac{A}{2}=3$ cm, khác 2 cm.",
+    "C": "Không đúng: với $A=5$ cm thì $u_M=2{,}5$ cm, khác 2 cm.",
+    "D": "Coi $u_M=A$: bỏ qua độ lệch pha $\\pi/3$ do khoảng cách $\\lambda/6$."
+   }
+  }
+ },
+ {
+  "id": 6197,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Ghi chú nhiễu C gán lỗi \"cos = 1/2\" (thực ra ra $4\\sqrt3$ = D) và D ghi sai lỗi; sửa cho khớp phép tính.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">M cách O $\\dfrac{\\lambda}{2}$ trễ pha $\\pi$ so với O, nên $u_M = A\\cos\\left(\\omega t + \\dfrac{\\pi}{2} - \\pi\\right)$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t = \\dfrac{T}{3}$ ($\\omega t = \\dfrac{2\\pi}{3}$): $u_M = A\\cos\\left(\\dfrac{2\\pi}{3} - \\dfrac{\\pi}{2}\\right) = A\\cos\\dfrac{\\pi}{6} = \\dfrac{A\\sqrt{3}}{2} = 2\\sqrt{3}$ nên $A = 4$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($2\\sqrt3$ cm) là coi $u_M = A$; D ($4\\sqrt3$ cm) là lấy nhầm $\\cos\\dfrac{\\pi}{6}=\\dfrac12$; C (8 cm) không đúng vì khi đó $u_M = 8\\cdot\\dfrac{\\sqrt3}{2} = 4\\sqrt3$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Coi $u_M = A$: bỏ qua hệ số $\\cos(\\pi/6)$ của pha tại $t=T/3$.",
+    "C": "Không đúng: với $A=8$ cm thì $u_M=4\\sqrt3$ cm, khác $2\\sqrt3$ cm.",
+    "D": "Lấy nhầm $\\cos\\dfrac{\\pi}{6}=\\dfrac12$ nên $A=2\\cdot2\\sqrt3=4\\sqrt3$ cm."
+   }
+  }
+ },
+ {
+  "id": 6198,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Ghi chú nhiễu A bịa, D ghi \"dùng cos(π/6)\" nhưng phép đó ra $\\sqrt3$ cm chứ không phải $2\\sqrt3$; thay bằng phép kiểm số.",
+  "moi": {
+   "distractorNotes": {
+    "A": "Không đúng: với $a=2$ cm thì $u_M=\\dfrac a2=1$ cm, khác 1,5 cm.",
+    "C": "Coi $u_M = a$: bỏ qua độ lệch pha $2\\pi/3$ và hệ số $\\cos$.",
+    "D": "Không đúng: với $a=2\\sqrt3$ cm thì $u_M=\\sqrt3$ cm, khác 1,5 cm."
+   }
+  }
+ },
+ {
+  "id": 6199,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Tốc độ 50 cm/s là dữ kiện thừa (lời giải tự nói không dùng); bỏ khỏi đề; ghi chú nhiễu D bịa.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng đến M chậm pha $\\dfrac{2\\pi d}{\\lambda}$ so với O, với $d=\\dfrac{\\lambda}{3}$.</p><p class=\"text-base leading-relaxed my-2\">$u_M = a\\cos\\left(\\omega t - \\dfrac{2\\pi}{3}\\right)$; với $\\omega t = \\dfrac{\\pi}{3}$: $u_M = a\\cos\\left(-\\dfrac{\\pi}{3}\\right) = \\dfrac{a}{2} = 2$ nên $a = 4$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (2 cm) là coi $u_M = a$; C ($\\dfrac{4}{\\sqrt3}$ cm) là lấy nhầm $\\cos\\dfrac{\\pi}{3}=\\dfrac{\\sqrt3}{2}$; D ($2\\sqrt3$ cm) không đúng vì khi đó $u_M = \\sqrt3$ cm, khác 2 cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Coi $u_M = a$: bỏ qua pha $\\pi/3 - 2\\pi/3$ và hệ số $\\cos$.",
+    "C": "Nhầm $\\cos(\\pi/3)$ thành $\\sqrt{3}/2$ nên $a=4/\\sqrt3$ cm.",
+    "D": "Không đúng: với $a=2\\sqrt3$ cm thì $u_M=\\sqrt3$ cm, khác 2 cm."
+   },
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng cơ lan truyền trên một phương truyền sóng. Phương trình sóng tại O là $u_O = a\\cos(\\omega t)$ cm. Ở thời điểm $t = \\dfrac{\\pi}{3\\omega}$, điểm M cách O $\\lambda/3$ có độ dịch chuyển $u_M = 2$ cm. Biên độ sóng a là</p>"
+  }
+ }
+]

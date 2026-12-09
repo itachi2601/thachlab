@@ -54,8 +54,15 @@ export function parseDangHash(hash: string): number | null {
   return m ? Number(m[1]) : null;
 }
 
-export function requestOpenDang(n: number) {
+/** `&meo=1` kèm `dang=N` (link "💡 Mẹo nhìn" ở câu sai khi chữa bài, 9/12/2026): mở sẵn lời giải + khối mẹo của dạng đó. */
+export function parseMeoHash(hash: string): boolean {
+  return /(?:^#|&)meo=1(?:&|$)/.test(hash);
+}
+let pendingMeo = false;
+
+export function requestOpenDang(n: number, meo = false) {
   pendingDang = n;
+  pendingMeo = meo;
   window.dispatchEvent(new CustomEvent<number>(OPEN_DANG_EVENT, { detail: n }));
 }
 
@@ -65,8 +72,14 @@ export function peekPendingDang(): number | null {
   return pendingDang ?? parseDangHash(currentHash());
 }
 
+/** Dạng chờ mở có kèm yêu cầu mở mẹo không (đọc cùng lúc với peekPendingDang). */
+export function peekPendingMeo(): boolean {
+  return pendingDang != null ? pendingMeo : parseMeoHash(currentHash());
+}
+
 export function clearPendingDang() {
   pendingDang = null;
+  pendingMeo = false;
 }
 
 /**

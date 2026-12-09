@@ -1,0 +1,477 @@
+[
+ {
+  "id": 385938,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý phương trình trạng thái pV/T = hằng số, bốn phương án là các tổ hợp p, V, T cùng cấu trúc; khoá B đúng."
+ },
+ {
+  "id": 386750,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Tự giải ra 2,775 ≈ 2,78 (khoá A đúng) nhưng nhiễu 2,24 và 3,2 là số bịa, đề thiếu yêu cầu làm tròn và hằng số 273; thay bằng nhiễu từ ba lỗi cụ thể.",
+  "moi": {
+   "options": [
+    "2,78",
+    "2,50",
+    "2,25",
+    "5,56"
+   ],
+   "question": "Nén 10 lít khí ở nhiệt độ 27°C để thể tích của nó giảm chỉ còn 4 lít, quá trình nén nhanh nên nhiệt độ tăng đến 60°C. Áp suất khí đã tăng bao nhiêu lần (làm tròn kết quả đến chữ số hàng phần trăm)? Lấy $T(\\text{K}) = t(^\\circ\\text{C}) + 273$.",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí xác định, cả $V$ và $T$ đều đổi nên dùng phương trình trạng thái $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ với $T_1=300\\ \\text{K}$, $T_2=333\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{p_2}{p_1}=\\dfrac{V_1}{V_2}\\cdot\\dfrac{T_2}{T_1}=\\dfrac{10}{4}\\cdot\\dfrac{333}{300}\\approx2{,}78$.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì $2{,}50=\\dfrac{10}{4}$ là kết quả khi bỏ qua sự tăng nhiệt độ (coi nén đẳng nhiệt).</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $2{,}25\\approx\\dfrac{10}{4}\\cdot\\dfrac{300}{333}$ là kết quả khi đảo tỉ số nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $5{,}56\\approx\\dfrac{10}{4}\\cdot\\dfrac{60}{27}$ là kết quả khi dùng nhiệt độ Celsius thay cho kelvin.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Bỏ qua sự tăng nhiệt độ, coi quá trình là đẳng nhiệt.",
+    "C": "Đảo tỉ số nhiệt độ: dùng T1/T2 thay cho T2/T1.",
+    "D": "Dùng nhiệt độ Celsius thay cho kelvin."
+   }
+  }
+ },
+ {
+  "id": 387011,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Tính lại: p2 ≈ 5,28.10^5 Pa, ý d ≈ 5,76.10^5 Pa đúng; ý b \"2,11.10^3 Pa\" là số bịa lệch 100 lần, thay bằng 5,07.10^5 Pa (lỗi coi nén đẳng nhiệt).",
+  "moi": {
+   "statements": [
+    {
+     "text": "Tỉ số giữa thể tích khí sau khi đưa vào trong lốp và thể tích khí khi ở ngoài là 0,2.",
+     "answer": true
+    },
+    {
+     "text": "Áp suất khí trong lốp là 5,07.10<sup>5</sup> Pa.",
+     "answer": false
+    },
+    {
+     "text": "Biết phần lốp tiếp xúc với mặt đường có dạng hình chữ nhật, diện tích 205 cm<sup>2</sup>. Áp lực lốp xe lên mặt đường cỡ 1000 N.",
+     "answer": false
+    },
+    {
+     "text": "Sau khi ô tô chạy ở tốc độ cao, nhiệt độ không khí trong lốp tăng lên đến 75°C và thể tích khí bên trong lốp tăng bằng 102% thể tích khi lốp ở 40°C. Áp suất mới của khí trong lốp là xấp xỉ 5,76.10<sup>5</sup> Pa.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí xác định thay đổi cả $p$, $V$, $T$ nên dùng phương trình trạng thái $\\dfrac{pV}{T} = \\text{hằng số}$, với $T_1 = 300\\ \\text{K}$, $T_2 = 313\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Thể tích giảm 80% nên còn 20%: $\\dfrac{V_2}{V_1} = 0{,}2$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $p_2 = p_1\\cdot\\dfrac{V_1}{V_2}\\cdot\\dfrac{T_2}{T_1} = 1{,}013\\cdot10^5\\cdot5\\cdot\\dfrac{313}{300} \\approx 5{,}28\\cdot10^5\\ \\text{Pa}$, không phải $5{,}07\\cdot10^5\\ \\text{Pa}$ (giá trị này chỉ đúng khi bỏ qua sự tăng nhiệt độ).</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Phần áp suất lốp đè lên mặt đường là phần vượt áp suất khí quyển: $F = (p_2 - p_0)S = (5{,}28 - 1{,}013)\\cdot10^5\\cdot205\\cdot10^{-4} \\approx 8{,}8\\cdot10^3\\ \\text{N}$, cỡ $10^4$ N chứ không phải 1000 N.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $T_3 = 348\\ \\text{K}$, $V_3 = 1{,}02V_2$: $p_3 = p_2\\cdot\\dfrac{T_3}{T_2}\\cdot\\dfrac{V_2}{V_3} = 5{,}28\\cdot10^5\\cdot\\dfrac{348}{313}\\cdot\\dfrac{1}{1{,}02} \\approx 5{,}76\\cdot10^5\\ \\text{Pa}$.</p>",
+   "distractorNotes": {
+    "1": "Bỏ qua sự tăng nhiệt độ, coi nén đẳng nhiệt: p2 = 5·1,013·10^5 ≈ 5,07·10^5 Pa.",
+    "2": "Áp lực phải cỡ 10^4 N vì áp suất dư ≈ 4,27·10^5 Pa tác dụng lên 205 cm²."
+   }
+  }
+ },
+ {
+  "id": 387069,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bài tính hai bước (đẳng nhiệt phần không đun, trạng thái phần đun): T2 = 294·30/28·32/30 = 336 K, tăng 42 °C khớp khoá; đề đã cho T = t + 273."
+ },
+ {
+  "id": 387622,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Khoá C đúng (chỉ C thể tích và áp suất trở về giá trị đầu); đề viết \"lý\", lời giải chỉ nêu lướt từng phương án, chưa chỉ ra thông số nào không quay về.",
+  "moi": {
+   "question": "Các quá trình biến đổi trạng thái của một lượng khí lí tưởng xác định nào sau đây là một chu trình?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu trình là chuỗi quá trình đưa khí về đúng trạng thái ban đầu, nên mỗi thông số $p$, $V$, $T$ phải có lúc tăng và lúc giảm.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì dãn đẳng áp, dãn đẳng nhiệt rồi đẳng tích: thể tích chỉ tăng hoặc giữ nguyên nên không trở về $V$ ban đầu.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì đẳng tích, dãn đẳng nhiệt, dãn đẳng áp: thể tích chỉ tăng hoặc giữ nguyên.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì dãn đẳng áp, nén đẳng nhiệt, đun nóng đẳng tích: áp suất chỉ tăng hoặc giữ nguyên nên không trở về $p$ ban đầu.</p><p class=\"text-base leading-relaxed my-2\">C. Đúng vì dãn đẳng nhiệt ($V$ tăng, $p$ giảm), nén đẳng áp ($V$ giảm về $V_1$), đun nóng đẳng tích ($p$ tăng về $p_1$): khí trở lại trạng thái đầu.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Thể tích chỉ tăng hoặc không đổi, không bao giờ giảm về giá trị đầu.",
+    "B": "Thể tích chỉ tăng hoặc không đổi, không bao giờ giảm về giá trị đầu.",
+    "D": "Áp suất chỉ tăng hoặc không đổi, không bao giờ giảm về giá trị đầu."
+   }
+  }
+ },
+ {
+  "id": 387941,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Tự giải: T2 = 320·3/2 = 480 K = 207 °C khớp khoá; lời giải dùng 273 mà đề chưa cho hằng số.",
+  "moi": {
+   "question": "Một khối khí lí tưởng có nhiệt độ ban đầu $t_1$ = 47°C. Sau khi nung nóng, áp suất của khí tăng lên 3 lần, còn thể tích giảm đi 2 lần. Hãy xác định nhiệt độ cuối cùng của khối khí (tính theo độ C, làm tròn kết quả đến chữ số hàng đơn vị). Lấy $T(\\text{K}) = t(^\\circ\\text{C}) + 273$."
+  }
+ },
+ {
+  "id": 388959,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Tính lại 5·327/300 = 5,45 atm (khoá B đúng) nhưng nhiễu 4,55 và 10,45 là số bịa; thay bằng lỗi đảo tỉ số T và lỗi coi áp suất không đổi.",
+  "moi": {
+   "options": [
+    "10 atm",
+    "5,45 atm",
+    "4,59 atm",
+    "5,00 atm"
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích lốp không đổi, lượng khí không đổi nên là quá trình đẳng tích: $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$ với $T$ đo bằng kelvin.</p><p class=\"text-base leading-relaxed my-2\">$T_1=27+273=300\\ \\text{K}$, $T_2=54+273=327\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$p_2=p_1\\dfrac{T_2}{T_1}=5\\cdot\\dfrac{327}{300}=5{,}45\\ \\text{atm}$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $10=5\\cdot\\dfrac{54}{27}$: dùng nhiệt độ Celsius thay cho kelvin.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $4{,}59\\approx5\\cdot\\dfrac{300}{327}$: đảo tỉ số nhiệt độ, trong khi nhiệt độ tăng thì áp suất phải tăng.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì thể tích không đổi không có nghĩa áp suất không đổi; $p$ tỉ lệ thuận với $T$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Dùng nhiệt độ Celsius thay cho kelvin.",
+    "C": "Đảo tỉ số nhiệt độ: p2 = p1·T1/T2.",
+    "D": "Cho rằng thể tích không đổi thì áp suất cũng không đổi."
+   }
+  }
+ },
+ {
+  "id": 389336,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Tự giải: 10^5·(120/40)·(310/300) = 3,1·10^5 Pa khớp khoá; lời giải dùng 273 mà đề chưa cho hằng số.",
+  "moi": {
+   "question": "Một cái bơm chứa 120 cm<sup>3</sup> không khí ở nhiệt độ 27°C và áp suất 10<sup>5</sup> Pa. Áp suất của không khí trong bơm khi nó bị nén xuống còn 40 cm<sup>3</sup> và tăng nhiệt độ lên tới 37°C là x.10<sup>5</sup> Pa. Giá trị của x bằng bao nhiêu (Làm tròn kết quả đến một chữ số thập phân)? Lấy $T(\\text{K}) = t(^\\circ\\text{C}) + 273$."
+  }
+ },
+ {
+  "id": 391167,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Khoá B đúng (từ pV = nRT suy ra pV/T = nR); câu hỏi bỏ lửng thiếu \"là\", phương án còn dấu cách trước dấu chấm, lời giải chưa nêu vì sao A, C, D sai.",
+  "moi": {
+   "options": [
+    "$pVT=nR$",
+    "$\\dfrac{pV}{T}=nR$",
+    "$\\dfrac{pV}{T}=nRT$",
+    "$pV=\\dfrac{nR}{T}$"
+   ],
+   "question": "Một khối khí được đặc trưng bởi các thông số áp suất  $p$ , thể tích  $V$ , nhiệt độ tuyệt đối  $T$ . Với  $n$  là số mol khí,  $R$  hằng số khí lí tưởng. Phương trình trạng thái của một khối lượng khí lí tưởng xác định là",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình Clapeyron–Mendeleev cho $n$ mol khí lí tưởng: $pV=nRT$, chia hai vế cho $T$ được $\\dfrac{pV}{T}=nR$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $pVT=nR$ nhân thêm $T$ vào vế trái, trái với $pV=nRT$.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $\\dfrac{pV}{T}=nRT$ còn thừa $T$ ở vế phải; đó là $pV=nRT^2$.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $pV=\\dfrac{nR}{T}$ đặt $T$ ở mẫu, trong khi $pV$ tỉ lệ thuận với $T$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhân thêm T vào vế trái thay vì chia.",
+    "C": "Còn thừa T ở vế phải sau khi chia hai vế cho T.",
+    "D": "Đặt T ở mẫu, trong khi pV tỉ lệ thuận với T."
+   }
+  }
+ },
+ {
+  "id": 391806,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B6",
+   "B11"
+  ],
+  "ly_do": "Trùng ý với câu 385938 (cùng hỏi phương trình trạng thái của khí lí tưởng, cùng khoá pV/T = hằng số), lại viết P hoa lẫn p và thiếu $…$; giữ câu 385938."
+ },
+ {
+  "id": 395377,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Tự giải R^3 = 0,03·1000·300/200 = 45 nên R ≈ 3,56 m (khoá C đúng); đề ghi \"latm\" thay cho 1 atm và nhiễu 1,78 m không ứng với phép tính nào, thay bằng 3,11 m (bỏ qua tỉ số nhiệt độ).",
+  "moi": {
+   "options": [
+    "2,12 m",
+    "2,71 m",
+    "3,56 m",
+    "3,11 m"
+   ],
+   "question": "Một bóng thám không (coi như hình cầu lí tưởng) được chế tạo để có thể tăng bán kính lên tới 10 m bay ở tầng khí quyển có áp suất 0,03atm và nhiệt độ 200 K. Nếu bóng được bơm khí ở áp suất 1 atm và nhiệt độ 300 K thì bán kính của bóng khi bơm bằng",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối khí xác định thay đổi cả $p$, $V$, $T$ nên dùng phương trình trạng thái $\\dfrac{pV}{T} = \\text{const}$; thể tích hình cầu $V = \\dfrac43\\pi R^3$ nên $V$ tỉ lệ với $R^3$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{1\\cdot R^3}{300} = \\dfrac{0{,}03\\cdot 10^3}{200}$ (vế phải là trạng thái ở tầng khí quyển với $R_0 = 10\\ \\text{m}$).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow R^3 = \\dfrac{0{,}03\\cdot 1000\\cdot 300}{200} = 45 \\Rightarrow R = \\sqrt[3]{45} \\approx 3{,}56\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $2{,}12\\ \\text{m}$ là $10\\sqrt{0{,}045}$, lấy căn bậc hai thay vì căn bậc ba.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì $2{,}71\\ \\text{m}=\\sqrt[3]{20}$ ứng với việc đảo tỉ số nhiệt độ ($200/300$ thay vì $300/200$).</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $3{,}11\\ \\text{m}=\\sqrt[3]{30}$ ứng với việc bỏ qua nhiệt độ (coi đẳng nhiệt).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy căn bậc hai thay vì căn bậc ba của tỉ số thể tích.",
+    "B": "Đảo tỉ số nhiệt độ (200/300 thay vì 300/200).",
+    "D": "Bỏ qua nhiệt độ, coi quá trình là đẳng nhiệt."
+   }
+  }
+ },
+ {
+  "id": 395464,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Tự giải ý d: D_ng ≈ 1,163 kg/m³, D_tr ≈ 0,872 kg/m³, T ≈ 400 K = 127 °C đúng; lời giải dùng R = 8,31 mà đề chưa cho hằng số.",
+  "moi": {
+   "question": "Một khí cầu có thể tích luôn không đổi là 498,6 m<sup>3</sup>; khối lượng vỏ 145 kg được bơm không khí từ ngoài vào đến áp suất bằng áp suất khí quyển bên ngoài. Biết: Không khí bên ngoài có nhiệt độ 27°C, áp suất 10<sup>5</sup> Pa; trước khi bơm, trong khí cầu chưa có khí; phía dưới của khí cầu có chế tạo một lỗ thông hơi với bên ngoài, lỗ này cũng là lỗ cấp nhiệt khi nung nóng không khí bên trong khí cầu; khối lượng mol của không khí là 29 g/mol. Lấy $R = 8{,}31\\ \\text{J}/(\\text{mol}\\cdot\\text{K})$, $T(\\text{K}) = t(^\\circ\\text{C}) + 273$."
+  }
+ },
+ {
+  "id": 395522,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Tự giải: n ≈ 0,02 mol, T = 372 K, p ≈ 1,24·10^5 Pa, F ≈ 5,29 N khớp khoá; lời giải dùng R = 8,31 và 273 mà đề chưa cho hằng số.",
+  "moi": {
+   "question": "Một người đi biển tìm thấy một cái chai kín có nút. Nút chai có mặt cắt ngang diện tích 2,3 cm<sup>2</sup>. Không khí trong chai có áp suất bằng áp suất khí quyển, nhiệt độ 30°C và thể tích là 0,5 lít. Người đi biển đặt cái chai lên trên một nguồn nhiệt, ở nhiệt độ 99°C nút chai được đẩy ra ngoài. Cho biết áp suất khí quyển là 1,01.10<sup>5</sup> Pa. Bỏ qua mọi thay đổi về thể tích của chai và trọng lượng của nút chai. Lấy $R = 8{,}31\\ \\text{J}/(\\text{mol}\\cdot\\text{K})$, $T(\\text{K}) = t(^\\circ\\text{C}) + 273$."
+  }
+ },
+ {
+  "id": 395580,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Tự giải: p = 10^5 + 390·0,01/10^-4 = 1,39·10^5 Pa, T = 417 K = 144 °C khớp khoá; \"lấy đến hàng đơn vị\" chưa đúng thuật ngữ làm tròn, thiếu hằng số 273.",
+  "moi": {
+   "question": "Nồi áp suất có van là 1 lỗ tròn có diện tích 1 cm<sup>2</sup> luôn được ép chặt bởi 1 lò xo có độ cứng 390 N/m và luôn bị nén 1 cm. Ban đầu khí trong nồi ở áp suất khí quyển 10<sup>5</sup> N/m<sup>2</sup> và nhiệt độ 27°C. Để van bắt đầu mở ra thì nhiệt độ trong nồi bằng bao nhiêu °C (làm tròn kết quả đến hàng đơn vị)? Lấy $T(\\text{K}) = t(^\\circ\\text{C}) + 273$."
+  }
+ },
+ {
+  "id": 396713,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B10",
+   "B3"
+  ],
+  "ly_do": "Tự giải T1 = 16/0,08 = 200 K (khoá B đúng) nhưng \"giảm đi 1/10 lần\" mơ hồ, câu trắc nghiệm lại ghi yêu cầu làm tròn, nhiễu 3 613 K và 295 K là số bịa; thay bằng lỗi cộng tỉ lệ, bỏ qua V, nhầm V tăng.",
+  "moi": {
+   "answer": 2,
+   "options": [
+    "160 K",
+    "80 K",
+    "200 K",
+    "50 K"
+   ],
+   "question": "Một khối khí lí tưởng thực hiện quá trình biến đổi trạng thái, khi thể tích của khối khí giảm đi $\\dfrac{1}{10}$ so với thể tích ban đầu và áp suất tăng thêm $\\dfrac{1}{5}$ so với áp suất ban đầu thì nhiệt độ của khối khí tăng thêm 16 °C so với nhiệt độ ban đầu. Nhiệt độ ban đầu của khí là",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cùng một lượng khí mà $p$, $V$, $T$ đều đổi nên dùng phương trình trạng thái $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">Theo đề: $p_2=\\dfrac65p_1$, $V_2=\\dfrac9{10}V_1$, $T_2=T_1+16$ (độ tăng 16 °C cũng là 16 K).</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{T_1+16}{T_1}=\\dfrac65\\cdot\\dfrac9{10}=1{,}08 \\Rightarrow T_1=\\dfrac{16}{0{,}08}=200\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $160\\ \\text{K}=\\dfrac{16}{0{,}1}$: cộng các tỉ lệ ($1+0{,}2-0{,}1=1{,}1$) thay vì nhân.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì $80\\ \\text{K}=\\dfrac{16}{0{,}2}$: bỏ qua sự giảm thể tích.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $50\\ \\text{K}=\\dfrac{16}{0{,}32}$: nhầm thể tích tăng thêm $\\dfrac{1}{10}$ (tỉ số $1{,}2\\cdot1{,}1=1{,}32$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Cộng các tỉ lệ (1 + 0,2 − 0,1) thay vì nhân.",
+    "B": "Bỏ qua sự giảm thể tích.",
+    "D": "Nhầm thể tích tăng thêm 1/10 thay vì giảm."
+   }
+  }
+ },
+ {
+  "id": 397438,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Khoá A đúng (473/373 ≈ 1,27 chứ không gấp đôi); câu phủ định chưa in đậm \"sai\", \"tỷ lệ\" thay cho \"tỉ lệ\", lời giải có đoạn công thức hỏng và ghi 1,26.",
+  "moi": {
+   "question": "Một khối khí lí tưởng chứa trong một bình kín có thể tích không đổi. Tăng nhiệt độ của khối khí từ 100°C lên 200°C. Phát biểu nào sau đây <b>sai</b>?",
+   "options": [
+    "Áp suất của khối khí tăng gấp đôi.",
+    "Các phân tử chuyển động nhanh hơn.",
+    "Mật độ phân tử không đổi.",
+    "Áp suất của khối khí tỉ lệ thuận với nhiệt độ tuyệt đối của nó."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích không đổi nên $\\dfrac{p}{T}=\\text{const}$ với $T$ là nhiệt độ tuyệt đối: $T_1=373\\ \\text{K}$, $T_2=473\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $\\dfrac{p_2}{p_1}=\\dfrac{473}{373}\\approx1{,}27$, không phải 2; nhiệt độ Celsius tăng gấp đôi nhưng nhiệt độ tuyệt đối thì không.</p><p class=\"text-base leading-relaxed my-2\">B. Đúng vì nhiệt độ tăng thì động năng tịnh tiến trung bình của phân tử tăng.</p><p class=\"text-base leading-relaxed my-2\">C. Đúng vì số phân tử và thể tích không đổi nên mật độ $\\mu=\\dfrac{N}{V}$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">D. Đúng theo định luật Charles: $p\\sim T$ khi $V$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Đúng: nhiệt độ tăng thì phân tử chuyển động nhanh hơn.",
+    "C": "Đúng: N và V không đổi nên mật độ phân tử không đổi.",
+    "D": "Đúng: ở thể tích không đổi p tỉ lệ thuận với T."
+   }
+  }
+ },
+ {
+  "id": 397524,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý đẳng tích (T giảm thì p giảm); nhiễu là khối lượng riêng tăng/giảm, hiểu lầm kinh điển; khoá D đúng, lời giải có nêu m, V không đổi."
+ },
+ {
+  "id": 397781,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Khoá D đúng; nhiễu là hoán vị p, V, T cùng cấu trúc; chỉ V1, V2 trong đề chưa bọc $…$.",
+  "moi": {
+   "question": "Một khối khí lí tưởng xác định thực hiện quá trình biến đổi từ trạng thái có nhiệt độ $T_1$, áp suất $p_1$, thể tích $V_1$ sang trạng thái có nhiệt độ $T_2$, áp suất $p_2$, thể tích $V_2$. Hệ thức của quá trình biến đổi trạng thái là"
+  }
+ },
+ {
+  "id": 397952,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: thông số trạng thái của một lượng khí xác định là p, V, T; nhiễu là nhóm có khối lượng (hiểu lầm kinh điển), khoá B đúng."
+ },
+ {
+  "id": 398354,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Tự giải: 2,0685·(1/1,02)·(321/301) ≈ 2,163 nên 2,16 khớp khoá; lời giải dùng 273 mà đề chưa cho hằng số.",
+  "moi": {
+   "question": "Khi xe đứng yên, khối không khí trong lốp xe ô tô con có nhiệt độ 28°C, áp suất 2,0685.10<sup>5</sup> Pa. Khi lốp lăn trên đường thì khối không khí trong lốp có thể tích tăng thêm 2% so với khi đứng yên, nhiệt độ bằng 48°C và áp suất là x.10<sup>5</sup> Pa. Coi không khí trong lốp là lí tưởng. Giá trị của x là bao nhiêu (làm tròn kết quả đến hàng phần trăm)? Lấy $T(\\text{K}) = t(^\\circ\\text{C}) + 273$."
+  }
+ },
+ {
+  "id": 399076,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Ý c kể chuyện đánh bắt (cá chết, giảm độ tươi ngon, giá trị) chứ không kiểm một khái niệm dứt khoát; thay bằng phát biểu thể tích bong bóng tăng khi áp suất nước giảm; các ý a, b, d giữ.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Quá trình biến đổi của khối khí trong bong bóng cá khi cá di chuyển chậm theo phương thẳng đứng được coi là quá trình đẳng tích.",
+     "answer": false
+    },
+    {
+     "text": "Khi con cá bơi lặn xuống sâu hơn, áp suất nước tăng lên làm cho mật độ phân tử khí bên trong bong bóng tăng lên.",
+     "answer": true
+    },
+    {
+     "text": "Khi con cá bị kéo nhanh lên gần mặt nước, áp suất nước tác dụng lên cá giảm nên thể tích bong bóng cá tăng lên.",
+     "answer": true
+    },
+    {
+     "text": "Nếu con cá bơi từ độ sâu 20m lên độ sâu 10m thì áp suất tác dụng lên nó giảm đi một nửa, do đó thể tích bong bóng cá sẽ tăng gấp đôi.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Đề cho nhiệt độ khí không đổi nên quá trình là đẳng nhiệt, chứ không phải đẳng tích (thể tích bong bóng thay đổi).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $p=\\mu kT$ với $T$ không đổi, nên áp suất tăng thì mật độ phân tử $\\mu$ tăng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Áp suất nước giảm, nhiệt độ không đổi nên theo $pV=\\text{const}$ thể tích bong bóng tăng.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Áp suất tại độ sâu $h$ là $p=p_0+\\rho gh$ (có thêm áp suất khí quyển $p_0$), nên từ 20 m lên 10 m áp suất không giảm đúng một nửa và thể tích không tăng đúng gấp đôi. Chỉ kết luận được áp suất giảm và thể tích tăng.</p>",
+   "distractorNotes": {
+    "0": "Nhiệt độ không đổi nên là đẳng nhiệt; thể tích bong bóng thay đổi.",
+    "3": "Áp suất gồm cả p0 nên không giảm đúng một nửa khi độ sâu giảm một nửa."
+   }
+  }
+ },
+ {
+  "id": 399279,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Tự giải: ρ ≈ 1,0287 kg/m³ nên V = 1,5·10^-3/1,0287 ≈ 1458 ml khớp khoá; lời giải dùng 273 mà đề chưa cho hằng số.",
+  "moi": {
+   "question": "Chạy bộ vào mỗi buổi sáng là hoạt động luyện tập rất tốt cho sức khỏe. Một người trưởng thành khi chạy bộ nhẹ nhàng sẽ cần hít vào khoảng 1,5 g không khí ở điều kiện tiêu chuẩn (áp suất 1 Bar và nhiệt độ 0°C) trong mỗi nhịp thở. Biết khối lượng riêng của không khí ở điều kiện tiêu chuẩn là 1,29 kg/m<sup>3</sup> và coi khối lượng không khí hít vào trong mỗi nhịp thở là bằng nhau. Cho 1 Bar = 10<sup>5</sup> Pa. Tính thể tích không khí người đó cần hít vào trong mỗi nhịp thở khi chạy bộ ở Đà Lạt, nơi có áp suất khí quyển khoảng 0,85 Bar và nhiệt độ 18°C theo đơn vị ml (Kết quả làm tròn đến chữ số hàng đơn vị). Lấy $T(\\text{K}) = t(^\\circ\\text{C}) + 273$."
+  }
+ },
+ {
+  "id": 399367,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Khoá D đúng (pV/RT = n), nhiễu là các đại lượng khác của khí; các đại lượng V, p, T, R trong đề chưa bọc $…$.",
+  "moi": {
+   "question": "Một lượng khí lí tưởng đang có thể tích $V$, áp suất $p$ và nhiệt độ tuyệt đối $T$. Biết $R$ là hằng số khí lí tưởng. Đại lượng bằng $\\dfrac{pV}{RT}$ là"
+  }
+ },
+ {
+  "id": 400122,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Khoá C đúng; câu phủ định chưa in đậm \"không\", đơn vị ở phương án C viết \"N.$m_2$\" sai ký hiệu (phải là N·m²), lời giải liệt kê lộn xộn.",
+  "moi": {
+   "options": [
+    "bar (Bar).",
+    "milimét thủy ngân (mmHg).",
+    "niutơn nhân mét bình phương ($\\text{N}\\cdot\\text{m}^2$).",
+    "pascal (Pa)."
+   ],
+   "question": "Đơn vị nào sau đây <b>không</b> phải là đơn vị đo áp suất?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp suất $p=\\dfrac{F}{S}$ nên đơn vị là $\\text{N}/\\text{m}^2$ (pascal), không phải $\\text{N}\\cdot\\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">A. Là đơn vị áp suất: $1\\ \\text{bar}=10^5\\ \\text{Pa}$.</p><p class=\"text-base leading-relaxed my-2\">B. Là đơn vị áp suất: $1\\ \\text{mmHg}\\approx133\\ \\text{Pa}$.</p><p class=\"text-base leading-relaxed my-2\">D. Là đơn vị áp suất trong hệ SI.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Là đơn vị áp suất: 1 bar = 10^5 Pa.",
+    "B": "Là đơn vị áp suất: 1 mmHg ≈ 133 Pa.",
+    "D": "Là đơn vị áp suất trong hệ SI."
+   }
+  }
+ },
+ {
+  "id": 400470,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Tính lại 1 − 293/300 = 7/300 ≈ 2,33% (khoá D đúng); nhiễu 14,9% và 7,93% là số bịa, giữ 2,39% (chia cho khối lượng buổi trưa), thêm hai lỗi dùng °C, đề cần yêu cầu làm tròn và hằng số 273.",
+  "moi": {
+   "options": [
+    "35,0%",
+    "2,39%",
+    "25,9%",
+    "2,33%"
+   ],
+   "question": "Nhiệt độ trong một căn phòng buổi sáng là 20,0°C và buổi trưa tăng đến 27,0°C. Lấy $T(\\text{K}) = t(^\\circ\\text{C}) + 273$. Đến buổi trưa tỉ lệ khối lượng không khí đã thoát ra khỏi phòng so với buổi sáng (làm tròn kết quả đến chữ số hàng phần trăm) là",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phòng thông với bên ngoài nên $p$ và $V$ không đổi; từ $pV=\\dfrac{m}{M}RT$ suy ra $mT=\\text{const}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{m_2}{m_1}=\\dfrac{T_1}{T_2}=\\dfrac{293}{300} \\Rightarrow \\dfrac{\\Delta m}{m_1}=1-\\dfrac{293}{300}=\\dfrac{7}{300}\\approx2{,}33\\%$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $35{,}0\\%=\\dfrac{7}{20}$: dùng nhiệt độ Celsius thay cho kelvin.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì $2{,}39\\%=\\dfrac{7}{293}$: chia cho khối lượng buổi trưa $m_2$, trong khi đề hỏi so với buổi sáng $m_1$.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $25{,}9\\%=\\dfrac{7}{27}$: dùng nhiệt độ Celsius thay cho kelvin.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Dùng nhiệt độ Celsius: 7/20.",
+    "B": "Chia cho khối lượng buổi trưa (7/293) thay vì buổi sáng.",
+    "C": "Dùng nhiệt độ Celsius: 7/27."
+   }
+  }
+ },
+ {
+  "id": 401399,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Tự giải T2 = 9·0,6·300/(1,5·2) = 540 K = 267 °C (khoá C đúng); nhiễu 256 °C và 300 °C là số bịa, thay bằng lỗi dùng °C trong công thức và lỗi cộng 273 thay vì trừ; đề cần hằng số 273.",
+  "moi": {
+   "answer": 0,
+   "options": [
+    "267°C",
+    "540°C",
+    "48,6°C",
+    "813°C"
+   ],
+   "question": "Trong xilanh của một thiết bị chứa 2 lít khí được coi là khí lí tưởng, có áp suất 1,5 atm và nhiệt độ 27°C. Pit-tông nén khí xuống làm cho thể tích của hỗn hợp khí chỉ còn 0,6 lít và áp suất tăng lên tới 9 atm. Nhiệt độ của khí nén khi đó bằng bao nhiêu? Lấy $T(\\text{K}) = t(^\\circ\\text{C}) + 273$.",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí xác định, cả $p$, $V$, $T$ đều đổi nên dùng phương trình trạng thái $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ với $T$ là nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">$T_1=27+273=300\\ \\text{K}$; $T_2=\\dfrac{p_2V_2T_1}{p_1V_1}=\\dfrac{9\\cdot0{,}6\\cdot300}{1{,}5\\cdot2}=540\\ \\text{K}\\Rightarrow t_2=540-273=267\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì 540 là giá trị theo kelvin, chưa đổi về độ Celsius.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $48{,}6=\\dfrac{9\\cdot0{,}6\\cdot27}{1{,}5\\cdot2}$: dùng nhiệt độ Celsius thay cho kelvin trong phương trình trạng thái.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $813=540+273$: cộng 273 thay vì trừ khi đổi từ kelvin sang Celsius.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Quên đổi từ kelvin sang độ Celsius.",
+    "C": "Dùng nhiệt độ Celsius thay cho kelvin trong phương trình trạng thái.",
+    "D": "Cộng 273 thay vì trừ khi đổi từ kelvin sang Celsius."
+   }
+  }
+ },
+ {
+  "id": 401573,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Tự giải: ρ_trong = 1,29 − 450/3000 = 1,14 kg/m³, T = 298·1,29/1,14 ≈ 337,2 K ≈ 64 °C khớp khoá; lời giải dùng 273 mà đề chưa cho hằng số.",
+  "moi": {
+   "question": "Một khinh khí cầu có tổng khối lượng (gồm khinh khí cầu và hành khách) là 450 kg. Phần khí cầu chứa 3,00.10<sup>3</sup> m<sup>3</sup> không khí. Biết khí quyển bên ngoài có nhiệt độ là 25°C và áp suất là 1,03.10<sup>5</sup> Pa. Khi không khí trong khí cầu bị đốt nóng, nó bị giãn nở và một phần bị đẩy ra ngoài thông qua lỗ thoát khí phía trên khí cầu. Biết ở 25°C khối lượng riêng của không khí là 1,29 kg/m<sup>3</sup>, coi vỏ khí cầu mỏng, không giãn và nhẹ. Để khí cầu rời khỏi mặt đất, nhiệt độ khí trong khí cầu phải đạt tối thiểu là bao nhiêu °C (làm tròn kết quả đến chữ số hàng đơn vị)? Lấy $T(\\text{K}) = t(^\\circ\\text{C}) + 273$."
+  }
+ },
+ {
+  "id": 402883,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý Clapeyron p = nRT/V; nhiễu hoán vị n, R, T, V sai tỉ lệ (hiểu lầm kinh điển), 4 phương án cùng cấu trúc, lời giải có \"sai vì\" từng ý."
+ },
+ {
+  "id": 402999,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bối cảnh lốp xe SGK, 4 ý kiểm đẳng tích, mật độ, tích pV, p2 = 2,00·318/300 = 2,12 Bar; ý d sai 2,35 dứt khoát, lời giải đúng định dạng a) Đúng/Sai."
+ },
+ {
+  "id": 404219,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: khinh khí cầu hở phía dưới nên áp suất trong bằng áp suất khí quyển; nhiễu nhỏ hơn/lớn hơn/tỉ lệ thuận T là hiểu lầm kinh điển, khoá A đúng."
+ }
+]

@@ -205,6 +205,7 @@ function AttemptDetail({ resultId, fromParent }: { resultId: number; fromParent:
         questions={detail.questions}
         responses={detail.responses}
         examId={detail.examId}
+        meoExamId={fromParent ? null : detail.examId}
         footer={
           fromParent ? undefined : (
             <ExamNextSteps

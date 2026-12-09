@@ -1,0 +1,356 @@
+[
+ {
+  "id": 673726,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đơn vị trong $…$ chưa tách khoảng/\\text, câu dẫn rườm (\"bằng … bằng\"); lời giải thiếu bước tách và dòng đáp số rõ. Đáp số 89 s kiểm lại đúng.",
+  "moi": {
+   "question": "Một bơm tay có chiều cao $h = 50\\ \\text{cm}$, đường kính $d = 5\\ \\text{cm}$. Người ta dùng bơm này để đưa không khí có áp suất bằng áp suất khí quyển $10^5\\ \\text{N/m}^2$ vào săm xe đạp (ban đầu săm chưa có khí). Mỗi lần bơm mất 2,5 giây và coi nhiệt độ của không khí không đổi trong khi bơm. Để đưa vào săm 7 lít khí có áp suất $5\\cdot10^5\\ \\text{N/m}^2$ thì thời gian bơm là bao nhiêu giây? (làm tròn kết quả đến chữ số hàng đơn vị)",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi nên áp dụng định luật Boyle: $pV=\\text{hằng số}$.</p><p class=\"text-base leading-relaxed my-2\">Thể tích mỗi lần bơm: $V_0=\\pi\\left(\\dfrac{d}{2}\\right)^2h=\\pi\\cdot2{,}5^2\\cdot50\\approx981{,}7\\ \\text{cm}^3\\approx0{,}982$ lít.</p><p class=\"text-base leading-relaxed my-2\">Quy lượng khí đưa vào săm về áp suất khí quyển: $10^5\\cdot V=5\\cdot10^5\\cdot7$ $\\Rightarrow V=35$ lít.</p><p class=\"text-base leading-relaxed my-2\">Số lần bơm $n=\\dfrac{35}{0{,}982}\\approx35{,}65$; thời gian $t=n\\cdot2{,}5\\approx89$ s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 89 giây.</p>"
+  }
+ },
+ {
+  "id": 673776,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp án đúng (p2 = 2,4 MPa; ý d sai); lời giải chỉ ghi \"đúng/sai\" chưa theo dạng \"a) Đúng.\" + lý do và ý sai thiếu giá trị thay thế.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Thể tích không đổi nên $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$ $\\Rightarrow p_2=\\dfrac{2\\cdot360}{300}=2{,}4$ MPa.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Động năng tịnh tiến trung bình $\\overline{E_{\\text{đ}}}=\\dfrac{3}{2}kT$ tỉ lệ thuận với $T$ nên tăng khi nhiệt độ tăng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Thể tích không đổi nên $p$ tỉ lệ thuận với $T$; nhiệt độ tiếp tục tăng thì áp suất tăng, có thể vượt giới hạn chịu đựng của vỏ bình và gây nổ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nội năng của khí lí tưởng chỉ phụ thuộc nhiệt độ; nhiệt độ tăng từ 300 K lên 360 K nên nội năng tăng, chứ không phải không đổi.</p>"
+  }
+ },
+ {
+  "id": 673932,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý khái niệm (nội dung định luật Boyle), 4 phương án cùng cấu trúc, nhiễu là các định luật đẳng quá trình khác và đảo tỉ lệ thuận/nghịch."
+ },
+ {
+  "id": 673986,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: thể tích không đổi, hơ nóng thì chỉ áp suất tăng; nhiễu là các đại lượng không đổi, cùng cấu trúc."
+ },
+ {
+  "id": 674013,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Đề bỏ lửng \"Ta thấy:\" và không nói nhiệt độ không đổi (cần để dùng Boyle); lời giải chỉ chép lại đề.",
+  "moi": {
+   "question": "Một bọt khí do thợ lặn tạo ra ở độ sâu $h$ nổi lên mặt nước. Coi nhiệt độ của bọt khí không đổi. Phát biểu nào sau đây đúng?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi nên bọt khí tuân theo định luật Boyle: $pV=\\text{hằng số}$.</p><p class=\"text-base leading-relaxed my-2\">Khi nổi lên, độ sâu giảm nên áp suất tác dụng lên bọt khí giảm, do đó thể tích bọt khí tăng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B, D: $p$ và $V$ cùng giảm hoặc cùng tăng, trái với $pV=\\text{hằng số}$. Sai vì C: lên gần mặt nước thì áp suất giảm chứ không tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Áp suất giảm thì thể tích phải tăng; hai đại lượng không thể cùng giảm.",
+    "C": "Nổi lên thì áp suất cột nước giảm, không tăng.",
+    "D": "Áp suất tăng thì thể tích giảm; hai đại lượng không cùng tăng."
+   }
+  }
+ },
+ {
+  "id": 674022,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Ý d nói \"giá trị trung bình của tích pV là 148,7\" nhưng đề không có bảng số liệu (130/1,14; 125/1,18…) nên không thể kiểm; hình chỉ là bộ dụng cụ. Cần thầy bổ sung bảng vào đề hoặc đổi ý d (tính được: 147,8)."
+ },
+ {
+  "id": 1473442,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bối cảnh bình khí/lặn có số liệu; đã tự tính: r≈1,15r0 (ý c sai), tối đa 16 phút (ý d sai); 2 đúng 2 sai, lời giải theo từng ý."
+ },
+ {
+  "id": 1475508,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề không cho g, khối lượng riêng nước và thủy ngân (cần để ra 0,09 N); đơn vị viết sát số; lời giải bị xé dòng giữa dấu ngoặc. Đáp số 0,09 đã tự giải lại (x≈47,37 cm).",
+  "moi": {
+   "question": "Một ống thủy tinh có chiều dài  $\\ell = 50\\ \\text{cm}$ , tiết diện  $S = 0{,}5\\ \\text{cm}^2$ , được hàn kín một đầu và chứa đầy không khí. Biết khối lượng ống  $m = 15\\ \\text{g}$ , áp suất khí quyển  $p_0 = 760\\ \\text{mmHg}$ . Ấn ống chìm vào trong nước theo phương thẳng đứng, đầu kín ở trên. Để giữ ống trong nước sao cho đầu trên của ống thấp hơn mặt nước đoạn  $h = 10\\ \\text{cm}$  thì lực F cần đặt lên ống bằng bao nhiêu Newton? Lấy $g = 10\\ \\text{m/s}^2$; khối lượng riêng của nước là $1000\\ \\text{kg/m}^3$, của thủy ngân là $13{,}6\\cdot10^{3}\\ \\text{kg/m}^3$. (Làm tròn kết quả đến chữ số hàng phần trăm.)<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1790616771679-hinh-14.webp\" alt=\"Hình 14\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ khí không đổi nên áp dụng định luật Boyle: $p_1V_1=p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 1: $p_1=p_0=76$ cmHg, $V_1=S\\ell$. Trạng thái 2: cột khí dài $x$, $p_2=p_0+\\dfrac{h+x}{13{,}6}$ cmHg (1 cm nước tương ứng $\\dfrac{1}{13{,}6}$ cmHg), $V_2=Sx$.</p><p class=\"text-base leading-relaxed my-2\">$76\\cdot50=\\left(76+\\dfrac{10+x}{13{,}6}\\right)x$ $\\Rightarrow x\\approx47{,}37$ cm.</p><p class=\"text-base leading-relaxed my-2\">Ống cân bằng: $F+P=F_A$ với $F_A=\\rho_{\\text{nước}}Sxg$.</p><p class=\"text-base leading-relaxed my-2\">$F=\\rho Sxg-mg=1000\\cdot0{,}5\\cdot10^{-4}\\cdot0{,}4737\\cdot10-0{,}015\\cdot10\\approx0{,}09$ N.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,09 N.</p>"
+  }
+ },
+ {
+  "id": 1475588,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Câu yêu cầu làm tròn viết sai chính tả (\"phấy\") và lẫn dấu câu; lời giải cộc, thiếu bước trừ hai phương trình. Đã tự giải: p2S=200 N, ℓ0=1,5 m.",
+  "moi": {
+   "question": "Như hình bên, xi lanh tiết diện  $100\\ \\text{cm}^2$  được đặt cố định thẳng đứng, piston nhẹ được nối với đáy xi lanh bằng lò xo nhẹ có k = 600 N/m bịt kín một lượng khí lí tưởng. Ban đầu, hệ cân bằng, khoảng cách từ piston đến đáy xi lanh là 0,5 m. Bây giờ, giữ nhiệt độ của khí không đổi, dùng một lực F có phương thẳng đứng để nâng piston từ từ đi lên, khi piston cách đáy xi lanh 1,0 m và cân bằng thì F = 500 N. Bỏ qua ma sát của piston với xi lanh, trong quá trình trên lò xo luôn bị nén. Áp suất khí quyển là  $10^5 Pa.$  Chiều dài tự nhiên của lò xo là bao nhiêu mét? (Làm tròn kết quả đến chữ số hàng phần mười.)<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045263467-hinh-7.webp\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn chiều dương hướng lên. Lò xo bị nén đẩy piston lên với lực $k(\\ell_0-\\ell)$, khí đẩy lên $pS$, khí quyển ép xuống $p_0S$.</p><p class=\"text-base leading-relaxed my-2\">Ban đầu: $p_1S+k(\\ell_0-0{,}5)=p_0S$ (1). Khi có $F$: $p_2S+F+k(\\ell_0-1)=p_0S$ (2).</p><p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi: $p_1\\cdot0{,}5=p_2\\cdot1$ nên $p_1=2p_2$ (3).</p><p class=\"text-base leading-relaxed my-2\">Lấy (1) trừ (2) và dùng (3): $p_2S+0{,}5k-F=0$, suy ra $p_2S=500-300=200$ N và $p_1S=400$ N.</p><p class=\"text-base leading-relaxed my-2\">Thay vào (1): $400+600(\\ell_0-0{,}5)=10^5\\cdot0{,}01$ nên $\\ell_0=1{,}5$ m.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,5 m.</p>"
+  }
+ },
+ {
+  "id": 1478239,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đáp số 157 đúng nhưng nhiễu 54 không ứng lỗi tính nào; phương án thiếu đơn vị. Thay bằng 49 °C (coi đẳng tích), giữ 128 (bỏ qua đổi áp suất) và 430 (quên trừ 273), xếp tăng dần.",
+  "moi": {
+   "answer": 2,
+   "options": [
+    "49 °C",
+    "128 °C",
+    "157 °C",
+    "430 °C"
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí nhốt trong ống biến đổi cả $p$, $V$, $T$ nên dùng phương trình trạng thái $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ (khối lượng khí không đổi).</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 1: Hg trong ống cao hơn chậu $5$ cm nên $p_1=760-50=710$ mmHg, cột khí dài $20-5=15$ cm, $T_1=28+273=301$ K.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 2: mực Hg trong và ngoài ống bằng nhau nên $p_2=760$ mmHg, cột khí dài $20$ cm.</p><p class=\"text-base leading-relaxed my-2\">$T_2=\\dfrac{p_2\\ell_2T_1}{p_1\\ell_1}=\\dfrac{760\\cdot20\\cdot301}{710\\cdot15}\\approx429{,}6$ K, suy ra $t=429{,}6-273\\approx156{,}6\\ ^\\circ\\text{C}$, gần nhất với $157\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $430$ là $T_2$ tính bằng kenvin, chưa trừ $273$. $128$ ra khi quên đổi áp suất ($p_1=p_2$): $T_2=\\dfrac{301\\cdot20}{15}\\approx401$ K. $49$ ra khi quên đổi thể tích (coi đẳng tích): $T_2=\\dfrac{301\\cdot760}{710}\\approx322$ K.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Coi quá trình đẳng tích, bỏ qua thay đổi chiều dài cột khí: 301·760/710 ≈ 322 K ≈ 49 °C.",
+    "B": "Bỏ qua thay đổi áp suất: 301·20/15 ≈ 401 K ≈ 128 °C.",
+    "D": "Quên trừ 273: 429,6 K bị đọc thành 430 °C."
+   }
+  }
+ },
+ {
+  "id": 1480060,
+  "ket_luan": "dat",
+  "tieu_chi": [
+   "B1",
+   "B3"
+  ],
+  "ly_do": "Đáp số 250 kPa đúng (10×0,5=5 lít ở 100 kPa nén vào 2 lít), nhưng đề mở bằng đoạn địa lí núi Thần Đinh và hình là ảnh phong cảnh không liên quan; cần thầy quyết bỏ ảnh + đoạn địa lí (không đổi đáp số). · 2026-12-06 giải lại: giữ nguyên"
+ },
+ {
+  "id": 1480451,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi y hệt công thức định luật Boyle (đồng thời phương án \"p/v\" gõ sai chữ). Giữ câu 1493740."
+ },
+ {
+  "id": 1481058,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải khẳng định C và D \"là hệ thức Charles\" — sai với C (p1T1=p2T2 không thuộc định luật nào); D mới tương đương p/T không đổi. Chỉ sửa lời giải, đáp án B giữ nguyên.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Boyle áp dụng cho một lượng khí xác định ở nhiệt độ không đổi: $pV=\\text{hằng số}$, tức $p_1V_1=p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $p_1V_2=p_2V_1$ đổi chỗ chỉ số thể tích, suy ra $\\dfrac{p_1}{p_2}=\\dfrac{V_1}{V_2}$ (tỉ lệ thuận), trái với định luật.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $p_1T_1=p_2T_2$ không là hệ thức của quá trình đẳng nào.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $p_1T_2=p_2T_1$ tương đương $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$, là hệ thức của quá trình đẳng tích.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Đổi chỗ chỉ số thể tích làm áp suất tỉ lệ thuận với thể tích, ngược định luật Boyle.",
+    "C": "Tích pT không đổi không là hệ thức của quá trình nào.",
+    "D": "Tương đương p/T không đổi: quá trình đẳng tích, không phải Boyle."
+   }
+  }
+ },
+ {
+  "id": 1481207,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Giọng đề dùng \"bạn\"; danh sách 5 bước là cần thiết nên giữ; lời giải thiếu \"Sai vì\" cho các trình tự nhiễu.",
+  "moi": {
+   "question": "Một học sinh tiến hành thí nghiệm kiểm chứng định luật Boyle bằng bộ dụng cụ thí nghiệm như hình bên dưới. Để có thể ghi nhận được số liệu, học sinh cần phải sắp xếp các bước tiến hành mà giáo viên đã đề xuất như sau:<br>(a) Đọc và ghi lại giá trị áp suất và thể tích khí tương ứng.<br>(b) Điều chỉnh pittông chậm rãi để thay đổi thể tích khí trong xilanh.<br>(c) Kiểm tra bộ thí nghiệm và đảm bảo xilanh kín hoàn toàn.<br>(d) Điều chỉnh pittông một cách nhanh chóng để thay đổi thể tích khí trong xilanh.<br>(e) Tiến hành lại các bước thí nghiệm với các giá trị thể tích khác nhau.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046388317-hinh-5.jpg\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Trình tự hợp lí để tiến hành thí nghiệm kiểm chứng định luật Boyle là",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cần giữ nhiệt độ khí không đổi để áp dụng định luật Boyle nên phải đổi thể tích chậm rãi.</p><p class=\"text-base leading-relaxed my-2\">Trình tự hợp lí: kiểm tra độ kín (c), đổi thể tích chậm (b), đọc $p$ và $V$ (a), lặp lại với thể tích khác (e).</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: chưa đọc số liệu đã chuyển sang lần đo khác. Sai vì C: phải kiểm tra độ kín trước khi thao tác. Sai vì D: đổi thể tích nhanh làm nhiệt độ khí thay đổi, không còn là quá trình đẳng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lặp lại thí nghiệm trước khi đọc số liệu lần đo hiện tại.",
+    "C": "Chưa kiểm tra độ kín đã thao tác pit-tông.",
+    "D": "Đổi thể tích nhanh làm nhiệt độ khí thay đổi, không còn đẳng nhiệt."
+   }
+  }
+ },
+ {
+  "id": 1481847,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đường kính kính 8 cm là dữ kiện thừa; đơn vị trong $…$ chưa tách; lời giải có phân số \"μ/μ\" sai ký hiệu. Đáp số 713 (81325/1,14·10^-4 ≈ 713·10^6) đúng.",
+  "moi": {
+   "question": "Hình bên là một mô-đun buồng chân không cỡ nhỏ. Ở mặt trước của buồng có một lỗ được gắn kính hình tròn để có thể quan sát ở bên trong. Khi hoạt động, áp suất trong buồng là  $1{,}14\\cdot10^{-4}\\ \\text{Pa}$.  Áp suất khí quyển bên ngoài không đổi và có giá trị là  $101325\\ \\text{Pa}$.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047022679-hinh-4.webp\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Biết rằng cửa sẽ mở ra khi chênh lệch áp suất giữa trong và ngoài buồng là 20 kPa. Cần phải tăng mật độ phân tử khí trong buồng lên bao nhiêu triệu lần để mở cửa ra? Xem nhiệt độ là không đổi. Làm tròn kết quả đến chữ số hàng đơn vị.",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cửa mở khi áp suất trong buồng kém áp suất ngoài $20$ kPa: $p'=p_0-\\Delta p=101325-20\\cdot10^3=81325$ Pa.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi nên mật độ phân tử tỉ lệ thuận với áp suất: $\\dfrac{n'}{n}=\\dfrac{p'}{p}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{n'}{n}=\\dfrac{81325}{1{,}14\\cdot10^{-4}}\\approx713\\cdot10^{6}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 713 (triệu lần).</p>"
+  }
+ },
+ {
+  "id": 1481959,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi y hệt công thức định luật Boyle. Giữ câu 1493740."
+ },
+ {
+  "id": 1493355,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi y hệt công thức định luật Boyle. Giữ câu 1493740."
+ },
+ {
+  "id": 1493678,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: nén chậm thì V giảm, p tăng; nhiễu là khối lượng, áp suất giảm, nhiệt độ giảm, cùng cấu trúc."
+ },
+ {
+  "id": 1493740,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Công thức định luật Boyle, nhiễu là các hệ thức đẳng quá trình khác và p/V; có \"Sai vì\". Giữ làm câu đại diện cho nhóm câu trùng."
+ },
+ {
+  "id": 1493941,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B1",
+   "B8"
+  ],
+  "ly_do": "Ý a nêu chi tiết y sinh (tắc mạch, liệt thần kinh) ngoài yêu cầu cần đạt; thay bằng ý Boyle cho bọt khí. Ý b (294 kPa quên p0) và d (2,9 thay 3,9) tự tính đúng là sai.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Khi thợ lặn nổi lên mặt nước, áp suất xung quanh bọt khí nitrogen giảm nên thể tích bọt khí tăng (coi nhiệt độ không đổi).",
+     "answer": true
+    },
+    {
+     "text": "Áp suất người thợ lặn phải chịu khi ở độ sâu 30 m là 294 kPa.",
+     "answer": false
+    },
+    {
+     "text": "Khi nổi lên mặt nước, áp suất tại mặt nước bằng áp suất khí quyển $1{,}013\\cdot10^5$ Pa.",
+     "answer": true
+    },
+    {
+     "text": "Thể tích của bọt khí nitrogen (coi là khí lí tưởng) khi lên đến mặt nước lớn gấp 2,9 lần thể tích của bọt khí này ở độ sâu 30 m.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nhiệt độ không đổi nên $pV=\\text{hằng số}$; áp suất giảm thì thể tích bọt khí tăng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $p=p_0+\\rho gh=1{,}013\\cdot10^5+1000\\cdot9{,}8\\cdot30\\approx3{,}95\\cdot10^5$ Pa $\\approx395$ kPa, chứ không phải $294$ kPa (số này chưa cộng $p_0$).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Ở mặt nước, áp suất khí bằng áp suất khí quyển $1{,}013\\cdot10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{V_0}{V}=\\dfrac{p}{p_0}=\\dfrac{3{,}953\\cdot10^5}{1{,}013\\cdot10^5}\\approx3{,}9$ lần, chứ không phải $2{,}9$ lần.</p>",
+   "distractorNotes": {
+    "1": "294 kPa chỉ là áp suất cột nước, chưa cộng áp suất khí quyển.",
+    "3": "Tỉ số 2,9 ra khi quên cộng $p_0$ vào áp suất ở độ sâu 30 m."
+   }
+  }
+ },
+ {
+  "id": 1493973,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Đề chưa nói rõ ℓ đo từ đâu (hình cho thấy từ mặt thoáng chậu); lời giải thiếu dòng đáp số. Đáp số 764 mm tự giải lại đúng.",
+  "moi": {
+   "question": "Một phong vũ biểu chỉ sai vì có một ít không khí lọt vào ống. Ở áp suất khí quyển  $p_0=755mmHg$  phong vũ biểu này chỉ  $p_1=748mmHg$ . Khi áp suất khí quyển là  ${p^'}_0=740mmHg$ , phong vũ biểu chỉ  $p_2=736mmHg$ . Coi diện tích mặt thủy ngân trong chậu là lớn, tiết diện ống nhỏ, nhiệt độ không đổi. Chiều dài $\\ell$ của ống phong vũ biểu (tính từ mặt thoáng thủy ngân trong chậu đến đầu kín) bằng bao nhiêu mm?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/sach-1791224428021-hinh-8.webp\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:118.9px;height:auto\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gọi $p_a$ là áp suất không khí lọt vào ống; số chỉ $h$ là chiều cao cột thủy ngân trong ống so với mặt thoáng chậu nên cột khí dài $\\ell-h$. Nhiệt độ không đổi nên áp dụng định luật Boyle cho khí lọt vào.</p><p class=\"text-base leading-relaxed my-2\">Lần 1: $p_a=755-748=7$ mmHg, cột khí dài $\\ell-748$. Lần 2: $p_a'=740-736=4$ mmHg, cột khí dài $\\ell-736$.</p><p class=\"text-base leading-relaxed my-2\">Boyle: $7(\\ell-748)=4(\\ell-736)$ nên $3\\ell=7\\cdot748-4\\cdot736=2292$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $\\ell=764$ mm.</p>"
+  }
+ },
+ {
+  "id": 1493974,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp số 100 cm đúng (p1=120, p2=40 cmHg, h2=60 cm); lời giải gộp một dòng nhiều ⇒, thiếu dòng đáp số.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi: $p_1V_1=p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">Đầu kín ở dưới: $p_1=p_0+h=80+40=120$ cmHg, $h_1=20$ cm. Lật ngược (đầu kín ở trên): $p_2=p_0-h=80-40=40$ cmHg, cột khí dài $h_2$.</p><p class=\"text-base leading-relaxed my-2\">$120\\cdot20=40\\cdot h_2$ nên $h_2=60$ cm.</p><p class=\"text-base leading-relaxed my-2\">Để thủy ngân không chảy ra, ống phải dài ít nhất bằng cột khí cộng cột thủy ngân: $60+40=100$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 100 cm.</p>"
+  }
+ },
+ {
+  "id": 1495547,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi y hệt công thức định luật Boyle. Giữ câu 1493740."
+ },
+ {
+  "id": 1496083,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Câu phủ định chưa in đậm chữ \"không\" và còn ký tự rác \"=\" cuối đề. Đáp án C (p1/p2 = V1/V2) giữ nguyên.",
+  "moi": {
+   "question": "Hệ thức nào sau đây <b>không</b> thỏa mãn định luật Boyle?"
+  }
+ },
+ {
+  "id": 1496135,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi y hệt công thức định luật Boyle. Giữ câu 1493740."
+ },
+ {
+  "id": 1496641,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Yêu cầu làm tròn viết thiếu chuẩn (\"1 chữ số thập phân sau dấu phẩy\"), đại lượng a chưa trong $…$. Đáp số 1,3 tự giải đúng.",
+  "moi": {
+   "question": "Để thuận tiện rút thuốc từ lọ thuốc kín, y tá thường sử dụng ống tiêm để bơm một lượng nhỏ khí vào lọ thuốc như hình vẽ, một chai thuốc có thể tích 0,9 ml và chứa 0,5 ml thuốc, áp suất của khí trong lọ là 10<sup>5</sup> Pa. Một lượng khí trong ống tiêm có tiết diện 0,3 cm<sup>2</sup> dài 0,4 cm và áp suất 10<sup>5</sup> Pa được y tá bơm vào lọ thuốc. Biết nhiệt độ bên trong và bên ngoài lọ thuốc bằng nhau và không thay đổi. Áp suất của lượng khí mới trong lọ thuốc là $a\\cdot10^{5}$ Pa. Tìm $a$ (làm tròn kết quả đến chữ số hàng phần mười).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224554884-hinh-25.png\" alt=\"Hình 25\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:98.9px;height:auto\" />"
+  }
+ },
+ {
+  "id": 1498007,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi y hệt công thức định luật Boyle. Giữ câu 1493740."
+ },
+ {
+  "id": 1550633,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải chỉ nhắc \"Bài nêu…\", thiếu giải thích và dòng chốt; đáp án B giữ nguyên.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trạng thái của một lượng khí xác định được mô tả bởi ba thông số: áp suất $p$, thể tích $V$ và nhiệt độ $T$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng của lượng khí xác định không đổi nên không phải thông số trạng thái.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1550639,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải thiếu dòng chốt \"Chọn D.\" và bước kiểm tra; đáp án giữ nguyên.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ tuyệt đối bằng nhiệt độ Celsius cộng $273$: $T(\\text{K})=t(^\\circ\\text{C})+273$.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: nước đá đang tan ở $0\\ ^\\circ\\text{C}$ ứng với $273$ K.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1550643,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Câu phủ định chưa in đậm \"không\"; lời giải thiếu dòng chốt.",
+  "moi": {
+   "question": "Đơn vị nào sau đây <b>không</b> phải là đơn vị đo áp suất?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Pa, mmHg và atm đều là đơn vị đo áp suất.</p><p class=\"text-base leading-relaxed my-2\">Kenvin (K) là đơn vị nhiệt độ tuyệt đối, không phải đơn vị áp suất.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ }
+]

@@ -8,95 +8,19 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-<style>
-/* Bản chiếu cho TIVI 50 inch: một cột, mỗi màn một ý, cỡ chữ tính theo chiều cao màn (vh)
-   nên lên 1080p hay 4K chữ vẫn chiếm cùng tỉ lệ. Chữ thường = 5,2% chiều cao màn (~3,2 cm trên tivi 50"). */
-/* Màu = token nền sáng của web (app/globals.css, docs/MAU-NEN-SANG.md): ink/muted/primary/ok/warn/danger.
-   Lệch có chủ ý: nền trắng (web #f5f7fa) và đường kẻ đậm hơn (web rgba .10) để rõ trên tivi xa 6–8 m. */
-:root{
-  --bg:#ffffff; --ink:#0f172a; --muted:#475569; --line:rgba(15,23,42,.2);
-  --accent:#1d4ed8; --ok:#047857; --ok-bg:#ecfdf5; --no:#b91c1c; --warn-bg:#fffbeb; --warn:#b45309;
-}
-*{box-sizing:border-box}
-html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro","Segoe UI",system-ui,-apple-system,sans-serif;
-  font-size:min(5.2vh,2.95vw);line-height:1.32}
-.man{height:100vh;scroll-snap-align:start;padding:2.5vh 4vw 2vh;display:flex;flex-direction:column;gap:1.6vh;border-bottom:4px solid var(--line);overflow:hidden}
-.top{display:flex;align-items:center;gap:.8em;font-size:.62em;color:var(--muted);font-weight:700}
-.top .so{color:var(--accent);text-transform:uppercase;letter-spacing:.03em}
-.top .tap{margin-left:auto}
-.tap{display:inline-block;font-weight:800;color:var(--warn);background:var(--warn-bg);border:3px solid #e8b04a;border-radius:999px;padding:.05em .7em;white-space:nowrap;font-size:1.15em}
-h1,h2{margin:0;line-height:1.15}
-h1{font-size:2.4em} h2{font-size:1.3em}
-p{margin:0}
-ul{margin:0;padding-left:1.1em} li{margin:.12em 0}
-.giua{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.6vh}
-.hoi{font-weight:800}
-ol.opt{list-style:none;margin:0;padding:0;display:grid;gap:.7vh}
-ol.opt li{border:4px solid var(--line);border-radius:14px;padding:.12em .55em}
-ol.opt li b{display:inline-block;min-width:1.5em}
-ol.opt.hang{grid-template-columns:repeat(4,1fr);text-align:center}
-ol.opt.hang li b{min-width:0;margin-right:.3em}
-.lo .dung{border-color:var(--ok);background:var(--ok-bg)}
-button.mo,a.mo,button.vn{align-self:flex-start;display:inline-block;text-decoration:none;font:inherit;font-size:.68em;font-weight:800;color:#fff;background:var(--accent);
-  border:0;border-radius:999px;padding:.35em 1.1em;cursor:pointer;min-height:44px}
-button.mo[aria-expanded="true"]{background:#94a3b8}
-button.vn.phu{background:#64748b}
-.nut{display:flex;gap:.6em;flex-wrap:wrap}
-.an[hidden]{display:none}
-.an{border-left:10px solid var(--ok);background:var(--ok-bg);border-radius:0 14px 14px 0;padding:.25em .7em}
-.an.nhap{border-color:var(--warn);background:var(--warn-bg)}
-.nho{font-size:.7em;color:var(--muted)}
-.fig{display:flex;justify-content:center;min-height:0}
-.fig svg{height:100%;width:auto;max-width:100%;color:var(--ink)}
-.f1{height:78vh} .f3{height:80vh}
-/* nhãn trong hình vẽ cho điện thoại: phóng lên để chữ trong hình ≈ 0,75 cỡ chữ thường */
-.f1 svg text[font-size="14"]{font-size:15px} .fh svg text[font-size="15.6"]{font-size:17px} .fs svg text{font-size:22px}
+<style><!--CSS-->
+/* riêng bài (chuyen-khung.py tách từ CSS cũ) */
+.f1{height:78vh}
+.f3{height:80vh}
+.f1 svg text[font-size="14"]{font-size:15px}
+.fh svg text[font-size="15.6"]{font-size:17px}
+.fs svg text{font-size:22px}
 .ki{font-size:4.6em;margin:0;text-align:center;line-height:1}
 .fk{align-items:center}
-table.mh td{font-size:.86em;vertical-align:top;width:29%} table.mh th{font-size:.8em}
+table.mh td{font-size:.82em;vertical-align:top;width:29%}
+table.mh th{font-size:.8em}
 table.gon td,table.gon th{font-size:.8em;padding:.04em .35em}
-/* chữ gạch chân xanh = đúng chữ của ô trống trong Tập (mục 19 góp ý) */
-.o{color:var(--accent);text-decoration:underline;text-decoration-thickness:.1em;text-underline-offset:.14em}
-.hai{flex:1;min-height:0;display:flex;gap:3vw;align-items:center}
-.hai>.fig{flex:none;width:44%;height:100%;align-items:center}
-.hai>.ben{gap:1.6vh}
-ol.opt.hai-cot{grid-template-columns:1fr 1fr}
-.gian{flex:1;min-height:0} .gian svg{height:100%}
-.f4 svg{height:100%}
-.fx{font-size:1.45em;text-align:center;border:4px solid var(--accent);border-radius:16px;padding:.15em .4em}
-table{border-collapse:collapse;width:100%}
-th,td{border:3px solid var(--line);padding:.12em .4em;text-align:left;vertical-align:middle}
-th{background:#eef2f7;font-size:.8em}
-td.trong{min-width:4.5em;font-weight:800;color:var(--accent);text-align:center;outline:none}
-td.trong:focus{background:#eef4ff}
-td.ns{color:var(--ok);font-weight:800;text-align:center}
-/* màn clip: video dọc 9:16 bên trái cao hết màn, cột phải chữ to (câu hỏi ở điểm dừng) — N8, V2, V12 */
-.vg{flex:1;min-height:0;display:flex;gap:3vw}
-.vg video{height:100%;aspect-ratio:9/16;flex:none;background:#000;border-radius:12px;cursor:pointer}
-.ben{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center}
-.buoc{display:none;flex-direction:column;gap:2vh} .buoc.hien{display:flex}
-.nhin{font-weight:800;border-left:10px solid var(--accent);padding-left:.5em}
-.so-lon{font-size:1.45em;font-weight:800;color:var(--accent)}
-.bang td,.bang th{text-align:center}
-.vnut{display:flex;align-items:center;gap:.6em}
-.moc{display:flex;gap:.35em;margin-left:.4em} .moc i{width:.5em;height:.5em;border-radius:50%;border:3px solid var(--accent)} .moc i.qua{background:var(--accent)}
-.qr svg{display:block;height:62vh;width:auto;margin:0 auto}
-.made{font-size:1.5em;text-align:center}
-.made b{color:var(--accent)}
-.dk{position:fixed;right:12px;bottom:10px;font-size:14px;color:var(--muted);background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:8px;padding:4px 8px}
-@media (max-width:760px){
-  html{scroll-snap-type:none}
-  body{font-size:18px}
-  .man{height:auto;min-height:0;padding:18px 16px 22px;overflow:visible}
-  .f1,.f2,.f3,.f4,.gian{height:auto;flex:none} .hai{flex-direction:column} .hai>.fig{width:100%;height:auto} .fig svg{width:100%;height:auto}
-  .vg{flex-direction:column} .vg video{height:70vh;align-self:center}
-  ol.opt.hang{grid-template-columns:1fr 1fr}
-  .qr svg{height:auto;width:100%;max-width:320px}
-  .top{flex-wrap:wrap}
-  .dk{display:none}
-}
-@media print{html{scroll-snap-type:none}.man{height:auto;page-break-after:always}button.mo,a.mo,.dk,video,.vnut{display:none}.buoc{display:flex}.an[hidden]{display:block}}
+@media (max-width:760px){.f1,.f2,.f3,.f4,.gian{height:auto;flex:none}}
 </style>
 </head>
 <body>
@@ -106,13 +30,13 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
   <div class="top"><span class="so">Vật lí 12 · Bài 17 (web: Bài 14)</span><span>6 điểm dừng · 15 phút cuối làm đề</span><span class="tap">Tập bài 17 · tr.1</span></div>
   <div class="giua">
     <h1>Hạt nhân và mô hình nguyên tử</h1>
-    <p class="hoi">Hôm nay trả lời được:</p>
+    <p class="nho">Hôm nay trả lời được:</p>
     <ul>
-      <li>Vì sao vài hạt alpha bật ngược khỏi lá vàng mỏng?</li>
-      <li>Hạt nhân gồm gì? Đọc kí hiệu ${}^{A}_{Z}\mathrm{X}$ thế nào?</li>
-      <li>Đồng vị là gì? Hạt nhân nhỏ cỡ nào, nặng bao nhiêu u?</li>
+      <li>Vì sao vài hạt alpha bật ngược?</li>
+      <li>Hạt nhân gồm gì? Đọc ${}^{A}_{Z}\mathrm{X}$ ra sao?</li>
+      <li>Đồng vị là gì? Hạt nhân cỡ nào?</li>
     </ul>
-    <p>Đoán trước, giơ tay A/B/C/D, rồi mới mở đáp án.</p>
+    <p class="nho">Đoán trước, giơ tay A/B/C/D, rồi mới mở đáp án.</p>
   </div>
   <p class="nho">Mô phỏng: PhET Interactive Simulations, ĐH Colorado Boulder (CC BY 4.0) · Phím → ← sang màn · Enter mở ô kế tiếp</p>
 </section>
@@ -156,12 +80,12 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
   <div class="top"><span class="so">2/6 · Hạt nhân</span><span>phút 3–9</span><span class="tap">tr.1 · ô 1·4 · dòng 1–2</span></div>
   <h2>Hạt nhân gồm gì? Vì sao không vỡ?</h2>
   <div class="giua">
-    <p>Hạt nhân gồm <b class="o">prôtôn</b> ($+e$) và <b class="o">nơtron</b> (không mang điện),<br>gọi chung là <b class="o">nuclôn</b>.</p>
-    <p class="nho">Nguyên tử trung hoà: số êlectron ở vỏ = số prôtôn.</p>
-    <p>Các prôtôn đẩy nhau. Thứ giữ chúng lại: <b>lực hạt nhân</b></p>
+    <p class="kw">🔑 <span class="o">Proton</span> · <span class="o">Neutron</span> · <span class="o">Nuclôn</span> · Lực hạt nhân rất <span class="o">mạnh</span></p>
+    <p class="nho">Proton $+e$, neutron không mang điện, gọi chung là nuclôn. Nguyên tử trung hoà: số êlectron ở vỏ = số prôtôn. Các prôtôn đẩy nhau, thứ giữ chúng lại:</p>
+    <p><b>Lực hạt nhân</b></p>
     <ul>
-      <li>rất <b class="o">mạnh</b>, thắng lực <b class="o">đẩy tĩnh điện</b></li>
-      <li>tầm tác dụng cỡ 10<sup><b class="o">−15</b></sup> m (cỡ kích thước hạt nhân)</li>
+      <li>thắng lực <b class="o">đẩy tĩnh điện</b></li>
+      <li>tầm cỡ 10<sup><b class="o">−15</b></sup> m <span class="nho">(cỡ hạt nhân)</span></li>
     </ul>
   </div>
 </section>
@@ -171,9 +95,9 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
   <div class="hai">
     <div class="fig fk"><p class="ki">${}^{A}_{Z}\mathrm{X}$</p></div>
     <div class="ben">
-      <p>$A$ (trên) = số <b class="o">nuclôn</b> = <b class="o">$Z$</b> + <b class="o">$N$</b></p>
+      <p>$A$ (trên) = số <b class="o">nuclôn</b></p>
       <p>$Z$ (dưới) = số <b class="o">prôtôn</b></p>
-      <p>$N$ = <b class="o">$A$</b> − <b class="o">$Z$</b> &nbsp;(số nơtron)</p>
+      <div class="fx">$A$ = <b class="o">$Z$</b> + <b class="o">$N$</b><br>$\Leftrightarrow$ $N$ = <b class="o">$A$</b> − <b class="o">$Z$</b></div>
       <p class="nho">Trên là tổng, dưới là prôtôn. X: kí hiệu hoá học. $A, Z, N$ không có đơn vị.</p>
     </div>
   </div>
@@ -199,7 +123,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 
 <section class="man" id="m2d">
   <div class="top"><span class="so">2/6 · Chốt kí hiệu</span><span>phút 3–9</span><span class="tap">tr.1 · ô 1·4</span></div>
-  <div class="fig f1"><!--FIG1--></div>
+  <div class="fig f1"><!--HINH2--></div>
 </section>
 
 
@@ -209,8 +133,8 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
   <div class="hai">
     <div class="fig fh"><svg viewBox="0 0 320 128" role="img" aria-label="Ba đồng vị của hiđrô"><circle cx="50" cy="46" r="34" fill="none" stroke="#8a94ad" stroke-width="1.6" stroke-dasharray="4 4"/><circle cx="50" cy="46" r="11" fill="#b3261e"/><text x="50" y="51.5" fill="#fff" font-size="16.5" text-anchor="middle" font-weight="700">+</text><text font-size="15.6" fill="#1c2540" font-weight="700" text-anchor="end"><tspan x="41.048" y="106.3">1</tspan><tspan x="41.048" y="124.5">1</tspan></text><text x="43.048" y="118" font-size="26" fill="#1c2540" font-weight="700">H</text><circle cx="160" cy="46" r="34" fill="none" stroke="#8a94ad" stroke-width="1.6" stroke-dasharray="4 4"/><circle cx="148" cy="46" r="11" fill="#b3261e"/><text x="148" y="51.5" fill="#fff" font-size="16.5" text-anchor="middle" font-weight="700">+</text><circle cx="172" cy="46" r="11" fill="#fff" stroke="#1f5fa8" stroke-width="2.8"/><text font-size="15.6" fill="#1c2540" font-weight="700" text-anchor="end"><tspan x="151.048" y="106.3">2</tspan><tspan x="151.048" y="124.5">1</tspan></text><text x="153.048" y="118" font-size="26" fill="#1c2540" font-weight="700">H</text><circle cx="270" cy="46" r="34" fill="none" stroke="#8a94ad" stroke-width="1.6" stroke-dasharray="4 4"/><circle cx="270" cy="34" r="11" fill="#b3261e"/><text x="270" y="39.5" fill="#fff" font-size="16.5" text-anchor="middle" font-weight="700">+</text><circle cx="256" cy="58" r="11" fill="#fff" stroke="#1f5fa8" stroke-width="2.8"/><circle cx="284" cy="58" r="11" fill="#fff" stroke="#1f5fa8" stroke-width="2.8"/><text font-size="15.6" fill="#1c2540" font-weight="700" text-anchor="end"><tspan x="261.048" y="106.3">3</tspan><tspan x="261.048" y="124.5">1</tspan></text><text x="263.048" y="118" font-size="26" fill="#1c2540" font-weight="700">H</text></svg></div>
     <div class="ben">
-      <p>Đồng vị: cùng số <b class="o">prôtôn</b>, khác số <b class="o">nơtron</b>;<br>tính chất <b class="o">hoá học</b> giống nhau.</p>
-      <p class="nho">Cùng $Z$ → cùng số êlectron ở vỏ → cùng hoá học; chỉ khác khối lượng.</p>
+      <p class="kw">🔑 Cùng <span class="o">$Z$</span> · Khác <span class="o">$N$</span> · Cùng tính chất <span class="o">hoá học</span></p>
+      <p class="nho">Đồng vị: cùng số prôtôn, khác số nơtron. Cùng $Z$ → cùng số êlectron ở vỏ → cùng hoá học; chỉ khác khối lượng.</p>
       <p>${}^{2}_{1}\mathrm{H}$ (<b class="o">đơteri</b>), ${}^{3}_{1}\mathrm{H}$ (<b class="o">triti</b>): cùng <b class="o">1</b> prôtôn, nơtron <b class="o">0</b> / <b class="o">1</b> / <b class="o">2</b></p>
     </div>
   </div>
@@ -265,7 +189,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m4a">
   <div class="top"><span class="so">4/6 · Thí nghiệm ảo PhET</span><span>phút 13–20</span><span class="tap">tr.5 · ô 5·4 · dòng "Bắn hạt alpha"</span></div>
   <div class="giua">
-    <p class="hoi">Màn "Mẫu Nguyên tử bánh pudding" (Thomson): bắn hạt alpha.<br>Có hạt nào lệch rõ hay bật ngược không?</p>
+    <p class="hoi">Màn "Mẫu Nguyên tử bánh pudding" (Thomson): bắn hạt alpha.<br>Có hạt nào bật ngược?</p>
     <p class="hoi">Sang "Mẫu Nguyên tử Rutherford": hạt nào lệch mạnh? Nó đi gần cái gì?</p>
     <p class="nho">Ghi "Dự đoán" vào Tập trước khi xem.</p>
         <div class="nut">
@@ -301,12 +225,13 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 
 <section class="man" id="m4c">
   <div class="top"><span class="so">4/6 · Ba mô hình</span><span>phút 13–20</span><span class="tap">tr.2 · ô 2·2</span></div>
-  <div class="fig f3"><!--FIG3--></div>
+  <div class="fig f3"><!--HINH4--></div>
 </section>
 
 <section class="man" id="m4d">
   <div class="top"><span class="so">4/6 · Ba mô hình</span><span>phút 13–20</span><span class="tap">tr.2 · ô 2·2 · dòng 1–2 + bảng</span></div>
-  <p>Rutherford: hạt nhân rất nhỏ mang điện <b class="o">dương</b>, êlectron ở vỏ.<br>Bohr thêm: êlectron chỉ ở những quỹ đạo có <b class="o">năng lượng xác định</b>.</p>
+  <p class="kw">🔑 Vỏ electron · Hạt nhân nhỏ nặng · Nguyên tử gần như trống</p>
+  <p>Rutherford: hạt nhân <b class="o">dương</b> · Bohr: quỹ đạo có <b class="o">năng lượng xác định</b></p>
   <table class="mh">
     <thead><tr><th></th><th>Thomson 1904</th><th>Rutherford 1911</th><th>Bohr 1913</th></tr></thead>
     <tbody>
@@ -365,12 +290,12 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m5a">
   <div class="top"><span class="so">5/6 · Hạt nhân nhỏ cỡ nào?</span><span>phút 20–27</span><span class="tap">tr.2 · ô 2·3 · dòng 1–2</span></div>
   <div class="giua">
-    <div class="fx">$R=1{,}2\cdot10^{-15}\,A^{1/3}$ (m)</div>
-    <p class="nho">$A$: số khối (số nguyên). Hệ số $1{,}2$ chỉ gần đúng: công thức thực nghiệm.</p>
-    <p>Nguyên tử cỡ 10<sup><b class="o">−10</b></sup> m · hạt nhân cỡ 10<sup><b class="o">−15</b></sup> m → nhỏ hơn <b class="o">100 000</b> lần</p>
-    <p class="hoi">$A$ gấp 27 lần (${}^{1}_{1}\mathrm{H}$ → ${}^{27}_{13}\mathrm{Al}$) thì $R$ gấp mấy lần?</p>
+    <p class="kw">🔑 Đo bằng u · $R$ theo căn bậc ba $A$</p>
+    <div class="fx" style="font-size:1.2em"><p class="ten">Bán kính hạt nhân</p>$R=1{,}2\cdot10^{-15}\,A^{1/3}$ (m)</div>
+    <p>Nguyên tử 10<sup><b class="o">−10</b></sup> m · hạt nhân 10<sup><b class="o">−15</b></sup> m → nhỏ hơn <b class="o">100 000</b> lần</p>
+    <p class="hoi">${}^{1}_{1}\mathrm{H}$ → ${}^{27}_{13}\mathrm{Al}$: $R$ gấp mấy lần?</p>
     <button class="mo" data-mo="g5">Mở</button>
-    <div class="an" id="g5" hidden><p>$27=3\cdot3\cdot3$ nên $27^{1/3}=3$: chỉ gấp <b>3</b> lần. $R$ tăng chậm, theo căn bậc ba của $A$.</p></div>
+    <div class="an" id="g5" hidden><p>$27^{1/3}=3$: chỉ gấp <b>3</b> lần ($R$ theo căn bậc ba của $A$).</p><p class="nho">$A$: số khối. Hệ số $1{,}2$ gần đúng (thực nghiệm).</p></div>
   </div>
 </section>
 
@@ -378,7 +303,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
   <div class="top"><span class="so">5/6 · Đơn vị u</span><span>phút 20–27</span><span class="tap">tr.2 · ô 2·3 · dòng 3–5</span></div>
   <div class="giua">
     <p>$1\ \mathrm{u}$ = <b class="o">$\tfrac{1}{12}$</b> khối lượng nguyên tử <b class="o">${}^{12}_{6}\mathrm{C}$</b></p>
-    <div class="fx">$1\ \mathrm{u}\approx$ <b class="o">$1{,}66054\cdot10^{-27}$</b> kg $\approx$ <b class="o">$931{,}5$</b> $\mathrm{MeV}/c^2$</div>
+    <div class="fx"><p class="ten">Đơn vị khối lượng nguyên tử</p>$1\ \mathrm{u}\approx$ <b class="o">$1{,}66054\cdot10^{-27}$</b> kg $\approx$ <b class="o">$931{,}5$</b> $\mathrm{MeV}/c^2$</div>
     <p>$1\ \mathrm{MeV}=$ <b class="o">$1{,}6\cdot10^{-13}$</b> J &nbsp;<span class="nho">($\mathrm{MeV}/c^2$ suy từ $E=mc^2$)</span></p>
     <p>Một nguyên tử: $m\approx$ <b class="o">$A$</b> u · một mol: $M\approx$ <b class="o">$A$</b> g/mol</p>
   </div>
@@ -433,19 +358,19 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m6a">
   <div class="top"><span class="so">6/6 · Ba cái bẫy</span><span>phút 27–30 · 20 giây</span><span class="tap">tr.3 · ô 3·1</span></div>
   <div class="giua">
-    <p class="hoi">Đánh dấu ☐ bẫy em từng sập:</p>
+    <div class="bay"><p class="nhan">Bẫy: đánh dấu ☐ bẫy em từng sập</p>
     <ul>
-      <li><b>Lấy số khối làm khối lượng.</b> Nhôm: $A=27$, nhưng $26{,}98$ u.</li>
-      <li><b>"Đồng vị khác số prôtôn".</b> Sai: đồng vị phải <b>cùng</b> $Z$.</li>
-      <li><b>Êlectron quay ở khoảng cách nào cũng được.</b> Bohr: chỉ ở quỹ đạo có năng lượng xác định.</li>
-    </ul>
+      <li><b>Lấy số khối làm khối lượng.</b> <span class="nho">Nhôm: $A=27$, nhưng $26{,}98$ u.</span></li>
+      <li><b>"Đồng vị khác số prôtôn".</b> <span class="nho">Sai: đồng vị phải cùng $Z$.</span></li>
+      <li><b>Êlectron quay ở khoảng cách nào cũng được.</b> <span class="nho">Bohr: chỉ ở quỹ đạo có năng lượng xác định.</span></li>
+    </ul></div>
   </div>
 </section>
 
 <section class="man" id="m6b">
   <div class="top"><span class="so">6/6 · Trả bài</span><span>phút 27–30 · viết 1 phút rồi mới mở</span><span class="tap">tr.3 · ô 3·2 · câu 3, 5</span></div>
   <div class="giua">
-    <p class="hoi">3. Đồng vị là gì? Kể tên ba đồng vị của hiđrô, chúng giống và khác nhau ở đâu?</p>
+    <p class="hoi">3. Đồng vị là gì? Ba đồng vị của hiđrô giống, khác nhau ở đâu?</p>
     <button class="mo" data-mo="t3">Mở câu 3</button>
     <div class="an" id="t3" hidden><p>Cùng $Z$, khác $N$ · ${}^{1}_{1}\mathrm{H}$, ${}^{2}_{1}\mathrm{H}$, ${}^{3}_{1}\mathrm{H}$: cùng 1 prôtôn (cùng hoá học), nơtron 0, 1, 2 (khác khối lượng).</p></div>
     <p class="hoi">5. Đơn vị u là gì? Viết công thức bán kính hạt nhân.</p>
@@ -457,7 +382,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m6c">
   <div class="top"><span class="so">6/6 · Quay lại lá vàng</span><span>phút 29–30</span><span class="tap">tr.1 · ô 1·3</span></div>
   <div class="hai">
-    <div class="fig fv"><svg viewBox="0 0 320 196" role="img" aria-label="Thí nghiệm lá vàng của Rutherford"><defs><marker id="al" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L7,3.5 L0,7 z" fill="context-stroke"/></marker></defs><rect x="4" y="78" width="66" height="40" rx="4" fill="#fff" stroke="#1c2540" stroke-width="2.8"/><text x="37" y="105" fill="#1c2540" font-size="18" text-anchor="middle" font-weight="400">nguồn</text><rect x="186" y="14" width="9" height="150" fill="#fff" stroke="#1c2540" stroke-width="2.8"/><text x="190" y="190" fill="#1c2540" font-size="18" text-anchor="middle" font-weight="400">lá vàng</text><line x1="70" y1="98" x2="312" y2="98" stroke="#1c2540" stroke-width="2.8" marker-end="url(#al)"/><text x="312" y="128" fill="#1c2540" font-size="18" text-anchor="end" font-weight="400">hầu hết</text><text x="312" y="148" fill="#1c2540" font-size="18" text-anchor="end" font-weight="400">bay thẳng</text><path d="M70,90 L190,74 L306,20" fill="none" stroke="#1c2540" stroke-width="2.8" stroke-dasharray="6 4" marker-end="url(#al)"/><text x="80" y="46" fill="#1c2540" font-size="18" text-anchor="start" font-weight="400">vài hạt lệch</text><path d="M70,106 L190,122 L96,174" fill="none" stroke="#b3261e" stroke-width="2.8" marker-end="url(#al)"/><text x="8" y="160" fill="#b3261e" font-size="18" text-anchor="start" font-weight="400">rất hiếm:</text><text x="8" y="180" fill="#b3261e" font-size="18" text-anchor="start" font-weight="400">bật ngược</text><circle cx="190" cy="74" r="5" fill="#b3261e"/><circle cx="190" cy="122" r="5" fill="#b3261e"/></svg></div>
+    <div class="fig fv"><!--HINH1--></div>
     <div class="ben">
       <p class="nhin">Cứ khoảng 8 000 hạt mới có 1 hạt lệch quá $90^\circ$.</p>
       <button class="mo" data-mo="a8">Mở đáp án</button>
@@ -474,7 +399,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
   <p class="nho" style="text-align:center">thachlab → Quét mã, hoặc gõ số đề 1191 · làm một mình, nộp xong mới cất máy</p>
 </section>
 
-<section class="man" id="m6e">
+<section class="man ve-nha" id="m6e">
   <div class="top"><span class="so">Về nhà theo Tập bài 17</span><span class="tap">chụp lại màn này</span></div>
   <ul>
     <li><b>tr.1</b> ô 1·3 dòng "điều em hiểu sai" · ô 1·1 đánh dấu mục tiêu</li>
@@ -487,88 +412,6 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 
 <div class="dk" aria-hidden="true">← → sang màn · Enter mở ô</div>
 
-<script>
-(function(){
-  function toggle(btn){
-    var id=btn.getAttribute('data-mo'), box=document.getElementById(id), open=btn.getAttribute('aria-expanded')==='true';
-    if(box){ box.hidden=open; }
-    document.querySelectorAll('.an-o[data-o="'+id+'"]').forEach(function(s){ s.style.visibility=open?'hidden':'visible'; });
-    btn.setAttribute('aria-expanded', open?'false':'true');
-    btn.textContent = open ? btn.dataset.label : btn.dataset.label.replace(/^Mở:?\s*/, 'Ẩn ');
-    // mở đáp án của câu biểu quyết thì tô phương án đúng trong cùng màn
-    var sec=btn.closest('.man');
-    if(sec && /^(a|r|m5c)/.test(id)){ sec.querySelectorAll('ol.opt li[data-dung]').forEach(function(li){ li.classList.toggle('dung', !open); }); }
-  }
-  document.querySelectorAll('[data-chep]').forEach(function(d){ var s=document.querySelector('#'+d.dataset.chep+' .fig svg'); if(s) d.appendChild(s.cloneNode(true)); });
-  document.querySelectorAll('button.mo').forEach(function(b){
-    b.dataset.label=b.textContent; b.setAttribute('aria-expanded','false');
-    var id=b.getAttribute('data-mo'); if(document.getElementById(id)) b.setAttribute('aria-controls',id);
-    b.addEventListener('click',function(){toggle(b)});
-  });
-  document.querySelectorAll('.an-o').forEach(function(s){ s.style.visibility='hidden'; });
-  var mans=[].slice.call(document.querySelectorAll('.man'));
-  function cur(){ var y=window.scrollY+window.innerHeight*0.35, k=0; mans.forEach(function(s,i){ if(s.offsetTop<=y) k=i; }); return k; }
-  function go(d){ var k=Math.max(0,Math.min(mans.length-1,cur()+d)); mans[k].scrollIntoView({behavior:'smooth'}); }
-  // clip có điểm dừng: bắt đầu từ data-bat, tự dừng ở mỗi .buoc[data-dung] và ở data-het; Enter/Space/bấm video = phát tiếp
-  var vgs=[].slice.call(document.querySelectorAll('.vg')).map(function(g){
-    var v=g.querySelector('video'), sec=g.closest('.man'), bs=[].slice.call(g.querySelectorAll('.buoc'));
-    var bat=+g.dataset.bat, het=+g.dataset.het, raf=0, chay=false, o=-1;
-    var dung=bs.filter(function(b){return b.hasAttribute('data-dung')}).map(function(b){return +b.dataset.t}).concat([het]);
-    var qua=dung.map(function(){return false});
-    var moc=sec.querySelector('.moc'), nutTiep=sec.querySelector('[data-v="tiep"]');
-    dung.forEach(function(){ moc.appendChild(document.createElement('i')); });
-    function ve(){
-      var t=chay?v.currentTime:-1, hien=bs[0];
-      if(o>=0) t=dung[o];   // đang đứng ở điểm dừng: hiện đúng ô của điểm đó
-      bs.forEach(function(b){ if(+b.dataset.t<=t+0.001) hien=b; });
-      bs.forEach(function(b){ b.classList.toggle('hien', b===hien); });
-      [].forEach.call(moc.children,function(c,i){ c.classList.toggle('qua', qua[i]); });
-      nutTiep.textContent = qua[qua.length-1] ? '→ Sang màn sau' : (!chay ? '▶ Phát' : (v.paused ? '▶ Phát tiếp' : '❚❚ Tạm dừng'));
-    }
-    function lap(){
-      var t=v.currentTime;
-      for(var i=0;i<dung.length;i++){ if(!qua[i] && t>=dung[i]-0.02){ qua[i]=true; o=i; v.pause(); break; } }
-      ve(); if(!v.paused) raf=requestAnimationFrame(lap);
-    }
-    v.addEventListener('play',function(){ o=-1; cancelAnimationFrame(raf); raf=requestAnimationFrame(lap); ve(); });
-    v.addEventListener('pause',ve);
-    function tiep(){
-      if(qua[qua.length-1]){ go(1); return; }
-      if(!chay){ chay=true; v.currentTime=bat; }
-      if(v.paused) v.play(); else v.pause();
-    }
-    function lai(){
-      if(!chay) return;
-      var t=v.currentTime, tu=bat;
-      dung.forEach(function(d,i){ if(qua[i] && d<t-0.3) tu=d; });
-      dung.forEach(function(d,i){ if(d>tu+0.001) qua[i]=false; });
-      o=-1; v.currentTime=tu; v.play();
-    }
-    v.addEventListener('click',tiep);
-    nutTiep.addEventListener('click',tiep);
-    sec.querySelector('[data-v="lai"]').addEventListener('click',lai);
-    ve();
-    return {sec:sec, tiep:tiep};
-  });
-  document.addEventListener('keydown',function(e){
-    var t=e.target;
-    if(t.isContentEditable){ if(e.key==='Enter'||e.key==='Escape'){ e.preventDefault(); t.blur(); } return; }
-    if(t.closest && (t.closest('button')||t.closest('video')) && (e.key==='Enter'||e.key===' ')) return;
-    var vg=vgs.filter(function(x){return x.sec===mans[cur()]})[0];
-    if(vg && (e.key==='Enter'||e.key===' ')){ e.preventDefault(); vg.tiep(); return; }
-    if(e.key==='ArrowRight'||e.key==='PageDown'){ e.preventDefault(); go(1); }
-    else if(e.key==='ArrowLeft'||e.key==='PageUp'){ e.preventDefault(); go(-1); }
-    else if(e.key==='Enter'){ var b=mans[cur()].querySelector('button.mo[aria-expanded="false"]'); if(b){ e.preventDefault(); toggle(b); } }
-  });
-  // rời màn thì dừng clip đang chạy
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){ es.forEach(function(en){ if(!en.isIntersecting) en.target.pause(); }); },{threshold:.2});
-    document.querySelectorAll('video').forEach(function(v){ io.observe(v); });
-  }
-  document.addEventListener('DOMContentLoaded',function(){
-    if(window.renderMathInElement) renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});
-  });
-})();
-</script>
+<script><!--JS--></script>
 </body>
 </html>

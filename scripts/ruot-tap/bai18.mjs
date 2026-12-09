@@ -30,13 +30,17 @@ ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 ${h3(4, 'II.1 · Tia phóng xạ gây hại thế nào', '1·4')}
 <div class="card" style="padding:1.2mm 3mm">
-<div>Không nhìn ${f(10)}; ${f(10)} hoá môi trường, phá huỷ phân tử sinh học, hỏng ${f(10)}; nặng nhất ở tế bào phân chia ${f(10)}.</div>
+<div class="kw">Không ${f(10)} · ${f(10)} hoá · Phá ${f(12)}</div>
+<div>Ion hoá môi trường, phá huỷ phân tử sinh học; nặng nhất ở tế bào phân chia ${f(10)}.</div>
 <div>Bốn yếu tố: ${f(22)}, khả năng ${f(12)}, khả năng ${f(14)}, ${f(14)} chiếu.</div></div>
 ${h3(5, 'II.2 · Liều hấp thụ và liều tương đương', '1·5')}
 <div class="card" style="padding:1.2mm 3mm">
-<div>${m('D=')} ${f(8)} / ${f(8)} (đơn vị ${f(8)}); ${m('1\\ \\mathrm{Gy}=')} ${nw(`${f(10)}&nbsp;J/kg`)}</div>
-<div>${m('H=')} ${f(8)} · ${f(8)} (đơn vị ${f(8)}); ${m('w_R')}: X, γ, β = ${f(6)}; α = ${f(6)}; nơtron ${f(10)}</div>
-<div>Suất liều ${hd} (${nw('µSv/h')}): ${m('H=')} ${f(8)} · ${f(8)} &nbsp;<span class="hint">đổi phút ra giờ trước</span></div></div>
+<div class="kw">Gy đo năng lượng · Sv đo nguy cơ</div>
+<div class="two" style="gap:3mm">
+<div class="fx" style="margin:2.4mm 0 .6mm"><div class="ten">Liều hấp thụ</div>${m('D=')} ${f(8)} / ${f(8)} (đơn vị ${f(8)})</div>
+<div class="fx" style="margin:2.4mm 0 .6mm"><div class="ten">Liều tương đương</div>${m('H=')} ${f(8)} · ${f(8)} (đơn vị ${f(8)})</div></div>
+<div>${m('1\\ \\mathrm{Gy}=')} ${nw(`${f(10)}&nbsp;J/kg`)} &nbsp;·&nbsp; ${m('w_R')}: X, γ, β = ${f(6)}; α = ${f(6)}; nơtron ${f(10)}</div>
+<div class="fx" style="margin:2.4mm 0 .6mm"><div class="ten">Liều từ suất liều</div>${m('H=')} ${f(8)} · ${f(8)} &nbsp;<span class="hint">suất liều ${hd} (${nw('µSv/h')}); đổi phút ra giờ trước</span></div></div>
 ${foot(1)}</section>`;
 
 const p2 = `<section class="page">
@@ -50,8 +54,10 @@ ${h3(1, 'Mốc liều nên nhớ (mSv)', '2·1')}
 ${hinh.bacLieu('Thang logarit, đơn vị mSv.')}</div>
 ${h3(2, 'II.3 · Thời gian – khoảng cách – che chắn', '2·2')}
 <div class="card fig-side" style="${fs(56)};padding:1.2mm 3mm"><div>
+<div class="kw">Nhanh · Xa · Chắn đủ</div>
 <div>Thời gian: liều tỉ lệ ${f(10)} với ${m('t')}. &nbsp;${m('H=')} ${f(8)} · ${f(8)}</div>
-<div>Khoảng cách: ${m('\\dot H\\sim')} ${f(8)}; ${m('\\dfrac{\\dot H_2}{\\dot H_1}=')} ${f(16)}</div>
+<div>Khoảng cách: ${m('\\dot H\\sim')} ${f(8)}</div>
+<div class="fx" style="margin:2.4mm 0 .6mm"><div class="ten">Suất liều theo khoảng cách (nguồn điểm)</div>${m('\\dfrac{\\dot H_2}{\\dot H_1}=')} ${f(16)}</div>
 <div>Che chắn: α ${f(10)}; β ${f(10)}; γ, X ${f(18)}.</div></div>
 ${hinh.xuyen('Mỗi tia dừng ở một tấm chắn khác nhau.')}</div>
 ${h3(3, 'Thí nghiệm: suất liều theo khoảng cách', '2·3')}
@@ -61,15 +67,18 @@ ${h3(3, 'Thí nghiệm: suất liều theo khoảng cách', '2·3')}
 <div class="hint" style="margin:.5mm 0 0">Hàng cuối gần như không đổi ⇒ ${hd} tỉ lệ nghịch với ${f(8)}. Lùi xa là cách giảm liều ${f(10)} nhất.</div>
 ${h3(4, 'II.4 – II.6 · Biển, liều kế, y tế, chất thải', '2·4')}
 <div class="card" style="padding:1.2mm 3mm">
+<div class="kw">Ba cánh · Nền vàng · Đeo liều kế</div>
 <div>Biển ba cánh: đặt ở nơi ${f(18)}; liều kế đeo ở ${f(10)}, đọc định kì.</div>
-<div>Y tế: liều ${f(8)} để xem (chẩn đoán), liều ${f(8)} để diệt (điều trị ung thư).</div>
-<div>Chất thải: phân loại theo ${f(18)} → giảm thể tích → ${f(10)} → ${f(10)}; không ${f(10)} loãng.</div></div>
+<div class="kw">Chẩn đoán · Điều trị ung thư</div>
+<div>Liều ${f(8)} để xem (chẩn đoán), liều ${f(8)} để diệt (điều trị ung thư).</div>
+<div class="kw">Phân loại → giảm thể tích → ${f(10)} → ${f(10)}</div>
+<div>Chất thải: phân loại theo ${f(18)}; không ${f(10)} loãng rồi xả ra môi trường.</div></div>
 ${foot(2)}</section>`;
 
 const p3 = `<section class="page">
 ${head('BẪY · TRẢ BÀI · KẾT QUẢ TỰ KIỂM TRA')}
 ${h3(1, 'III · Ba cái bẫy hay sập', '3·1')}
-<div class="card" style="padding:1mm 3mm">
+<div class="bay" style="margin-top:2.6mm"><div class="nhan">Bẫy 1–3 · đánh dấu bẫy em đã nghĩ như vậy</div>
 <div class="trap">${ck}<span><b>“Gy và Sv là một.”</b> Gy đo năng lượng mô nhận; Sv đo mức nguy hiểm: ${m('H=w_R D')}.</span></div>
 <div class="trap">${ck}<span><b>“Xa gấp đôi thì liều giảm một nửa.”</b> Tỉ lệ nghịch ${m('r^2')}: xa gấp 2 ⇒ còn ${m('1/4')}.</span></div>
 <div class="trap">${ck}<span><b>“Alpha bị giấy chắn nên vô hại.”</b> Chỉ đúng khi nguồn ở ngoài; hít, nuốt vào thì nguy hiểm nhất.</span></div></div>

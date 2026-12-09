@@ -67,6 +67,7 @@ ${H.sanBang()}</div>
 ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f(12)} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(2)}</div>
 ${h3(4, 'II.1 · Chuyển động, chất điểm, quỹ đạo', '1·4')}
+<div class="kw">Vị trí ${f(14)} theo ${f(16)} · so với vật mốc</div>
 <div class="card" style="padding:1.2mm 3mm">
 <div><b>Chuyển động cơ:</b> vị trí của vật ${f(25)} so với vật khác theo ${f(25)}.</div>
 <div><b>Tính tương đối:</b> ngồi trên xe buýt, em đứng yên so với ${f(25)} nhưng chuyển động so với ${f(25)}.</div>
@@ -79,24 +80,28 @@ ${foot(1)}</section>`;
 const p2 = `<section class="page">
 ${head('HỆ QUY CHIẾU · ĐỘ DỊCH CHUYỂN · QUÃNG ĐƯỜNG')}
 ${h3(1, 'II.2 · Hệ quy chiếu: Mốc – Trục – Giờ', '2·1')}
-<div class="card fig-side" style="${fs(46)};padding:1.2mm 3mm"><div>
-<div>Hệ quy chiếu = ${f(25)} gắn với vật mốc + ${f(25)} và đồng hồ.</div>
+<div class="kw">Vật mốc + ${f(18)} + đồng hồ</div>
+<div class="card fig-side" style="${fs(42)};padding:1.2mm 3mm"><div>
+<div>Hệ quy chiếu = ${f(20)} gắn với vật mốc + ${f(20)} và đồng hồ.</div>
 <div>Toạ độ ${m('x=\\overline{OM}')}: M ở phía dương của O thì ${nw(`${m('x=')} ${f(12)}`)}; ở phía âm thì ${nw(`${m('x=')} ${f(12)}`)}.</div>
 <div>Trong hình: ${nw(`${m('x_M=')} ${f(12)}&nbsp;m`)} ; ${nw(`${m('x_N=')} ${f(12)}&nbsp;m`)}</div>
-<div>“Lúc 7 giờ” là ${f(25)}; “từ 7 giờ đến 7 giờ 45 phút” là ${f(25)}, ${nw(`${m('\\Delta t=')} ${f(12)}&nbsp;phút`)}.</div>
-<div>Đổi gốc thời gian: ${f(25)} đổi, ${f(25)} giữ nguyên.</div></div>
+<div>“Lúc 7 giờ” là ${f(20)}; “từ 7 giờ đến 7 giờ 45 phút” là ${f(20)}, ${nw(`${m('\\Delta t=')} ${f(12)}&nbsp;phút`)}.</div>
+<div>Đổi gốc thời gian: ${f(16)} đổi, ${f(16)} giữ nguyên.</div></div>
 ${H.trucToaDo()}</div>
 ${h3(2, 'II.3 · Độ dịch chuyển', '2·2')}
-<div class="card fig-side" style="${fs(50)};padding:1.2mm 3mm"><div>
-<div>Độ dịch chuyển ${vd} là đại lượng ${f(25)}, cho biết ${f(25)} và ${f(25)} của sự thay đổi vị trí.</div>
-<div>Vẽ: mũi tên nối ${f(25)} tới ${f(25)}.</div>
-<div style="margin:.6mm 0">Trên trục ${m('Ox')}: ${nw(`${m('d=\\Delta x=')} ${f(25)}`)}; dấu của ${m('d')} cho biết ${f(25)}.</div>
+<div class="kw">Mũi tên ${f(12)} → ${f(12)} · ${f(14)} · ${m('d=')} ${f(16)}</div>
+<div class="fx" style="margin:1.4mm 0 .6mm;padding:.6mm 7mm .4mm 3mm"><span class="ten">Độ dịch chuyển trên đường thẳng:</span> &nbsp;${nw(`${m('d=\\Delta x=')} ${f(20)}`)}</div>
+<div class="card fig-side" style="${fs(46)};padding:1.2mm 3mm"><div>
+<div>Độ dịch chuyển ${vd} là đại lượng ${f(20)}, cho biết ${f(20)} và ${f(20)} của sự thay đổi vị trí.</div>
+<div>Vẽ: mũi tên nối ${f(20)} tới ${f(20)}.</div>
+<div>Dấu của ${m('d')} cho biết ${f(20)}.</div>
 <div><b>Ví dụ (hình bên):</b> xe đi từ ${so('20\\ \\mathrm{cm}')} tới ${so('80\\ \\mathrm{cm}')} rồi lùi về ${so('50\\ \\mathrm{cm}')}.</div>
 <div>Đoạn đã chạy ${nw(`${f(12)}&nbsp;cm`)}; ${nw(`${m('d=')} ${f(12)}&nbsp;cm`)}. Nếu lùi về ${so('10\\ \\mathrm{cm}')}: ${nw(`${m('d=')} ${f(12)}&nbsp;cm`)}.</div></div>
 ${H.xeToiLui()}</div>
 ${h3(3, 'II.4 · Quãng đường đi được', '2·3')}
+<div class="kw">${m('s')} cộng dồn · luôn ${f(12)} · ${m('|d|')} ${f(8)} ${m('s')}</div>
 <div class="card" style="padding:1.2mm 3mm">
-<div>Quãng đường ${m('s')}: ${f(25)} vật đi được trong suốt quá trình; đại lượng ${f(25)}, không ${f(25)}.</div>
+<div>Quãng đường ${m('s')}: ${f(20)} vật đi được trong suốt quá trình; đại lượng ${f(20)}, không ${f(20)}.</div>
 <div>Thẳng, không đổi chiều: ${nw(`${m('|d|')} ${f(12)} ${m('s')}`)} · Đổi chiều hoặc đi đường cong: ${nw(`${m('|d|')} ${f(12)} ${m('s')}`)} · Quay về chỗ cũ: ${nw(`${m('d=')} ${f(12)}`)}</div></div>
 ${h3(4, 'Làm nhanh', '2·4')}
 ${box(`<div style="padding-top:1mm;line-height:1.35"><b>Câu 1.</b> Cùng trục như hình II.3: xe đi từ ${so('70\\ \\mathrm{cm}')} tới ${so('90\\ \\mathrm{cm}')} rồi lùi về ${so('40\\ \\mathrm{cm}')}.</div>
@@ -119,15 +124,16 @@ ${H.rayUon()}</div>
 <div>Tính theo hình: nửa vòng ${nw(`${m('s=\\pi r\\approx')} ${f(12)}&nbsp;cm`)}, ${nw(`${m('d=')} ${f(12)}&nbsp;cm`)}; chữ L ${nw(`${m('d=')} ${f(12)}&nbsp;cm`)}; trọn vòng ${nw(`${m('s=2\\pi r\\approx')} ${f(12)}&nbsp;cm`)}.</div>
 <div><b>Rút ra:</b> chỉ ray ${f(25)} cho ${m('d\\approx s')}; vòng kín cho ${nw(`${m('d=')} ${f(12)}`)}. Vì sao cột ${m('s')} lệch nhiều hơn cột ${m('d')}?</div>${lines(1)}</div>
 ${h3(2, 'II.5 · Tốc độ trung bình', '3·2')}
-<div class="card" style="padding:1.2mm 3mm">
-<div>${nw(`${vtb}${m('=')}`)} <span class="fill" style="min-width:16mm;height:9mm"></span> &nbsp;(${m('s')}: ${f(25)}, ${m('t')}: thời gian đi hết quãng đường đó)</div>
+<div class="kw" style="margin:.4mm 0 0">${f(18)} chia ${f(18)} · không âm</div>
+<div class="fx" style="margin:1.4mm 0 .6mm;padding:.6mm 7mm .4mm 3mm">${nw(`${vtb}${m('=')}`)} <span class="fill" style="min-width:16mm;height:9mm"></span> &nbsp;<span style="font-size:var(--fs-sm)">${m('s')}: ${f(25)} · ${m('t')}: thời gian đi hết quãng đường đó</span></div>
+<div>
 <div>Đơn vị ${m('\\mathrm{m/s}')} hoặc ${m('\\mathrm{km/h}')}: ${nw(`${m('1\\ \\mathrm{m/s}=')} ${f(12)}&nbsp;km/h`)}, vì ${nw(`${m('1\\ \\mathrm h=')} ${f(12)}&nbsp;s`)}. Cho biết nhanh hay chậm, ${ck}có &nbsp;${ck}không cho biết hướng.</div>
 <div><b>Sân băng:</b> một vòng ${so('60\\ \\mathrm m')} hết ${so('20\\ \\mathrm s')}: ${nw(`${m('d=')} ${f(12)}`)}; ${nw(`${vtb}${m('=')} ${f(12)}&nbsp;m/s`)} ${nw(`${m('=')} ${f(12)}&nbsp;km/h`)}.</div></div>
 ${h3(3, 'III · Ba cái bẫy hay sập', '3·3')}
-<div class="card fig-side" style="${fs(40)};padding:1mm 3mm"><div>
-<div class="trap">${ck}<span><b>“Đi bao nhiêu thì dịch chuyển bấy nhiêu.”</b> Chỉ đúng khi chuyển động ${f(25)}, không ${f(25)}.</span></div>
-<div class="trap">${ck}<span><b>“Dấu âm là sai, gạch bỏ.”</b> ${m('d\\lt 0')}: vật dịch chuyển ${f(25)} chiều dương; còn ${m('s')} luôn ${f(25)}.</span></div>
-<div class="trap">${ck}<span><b>“Cộng độ dịch chuyển như cộng số.”</b> Hai đoạn vuông góc: ${nw(`${m('d=')} ${f(25)}`)}; cùng phương, ngược chiều: ${nw(`${m('d=')} ${f(25)}`)}.</span></div></div>
+<div class="fig-side" style="${fs(36)}"><div>
+<div class="bay" style="margin:1mm 0 .3mm;padding:.7mm 7mm .5mm 2.5mm"><span class="nhan">${ck}Bẫy 1: “Đi bao nhiêu thì dịch chuyển bấy nhiêu.”</span> Chỉ đúng khi chuyển động ${f(20)}, không ${f(20)}.</div>
+<div class="bay" style="margin:1mm 0 .3mm;padding:.7mm 7mm .5mm 2.5mm"><span class="nhan">${ck}Bẫy 2: “Thấy dấu âm là gạch bỏ.”</span> ${m('d\\lt 0')}: vật dịch chuyển ${f(20)} chiều dương; còn ${m('s')} luôn ${f(20)}.</div>
+<div class="bay" style="margin:1mm 0 .3mm;padding:.7mm 7mm .5mm 2.5mm"><span class="nhan">${ck}Bẫy 3: “Cộng độ dịch chuyển như cộng số.”</span> Hai đoạn vuông góc: ${nw(`${m('d=')} ${f(20)}`)}; cùng phương, ngược chiều: ${nw(`${m('d=')} ${f(20)}`)}.</div></div>
 ${H.vuongGoc()}</div>
 ${h3(4, 'Kết quả tự kiểm tra (đề chiếu trên lớp)', '3·4')}
 ${rkHai([1, 2, 3], [4, 5, 6])}

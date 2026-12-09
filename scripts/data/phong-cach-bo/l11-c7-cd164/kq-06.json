@@ -1,0 +1,169 @@
+[
+ {
+  "id": 1550936,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1232981 (cùng hỏi khoảng cách hai điểm gần nhất ngược pha = λ/2)"
+ },
+ {
+  "id": 1550939,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải dẫn 'Bài ghi', không thẻ <p>, không 'Sai vì' cho nhiễu 2πf, 2π/f, không 'Chọn B.'",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kì là thời gian thực hiện một dao động, tần số là số dao động trong một giây, nên hai đại lượng là nghịch đảo của nhau.</p><p class=\"text-base leading-relaxed my-2\">$T = \\dfrac{1}{f}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $2\\pi f$ là tần số góc $\\omega$; $\\dfrac{2\\pi}{f}$ do đặt $f$ vào chỗ $\\omega$ trong $T = \\dfrac{2\\pi}{\\omega}$; $T = f$ sai cả đơn vị (s và Hz).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1550941,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải gộp một dòng, không tách 'a) Đúng./b) Sai.'; distractorNotes có cả khoá ý đúng 0, 2.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Tần số sóng do nguồn quyết định; nguồn giữ nhịp cũ nên tần số không đổi khi đổi môi trường.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Chu kì $T = \\dfrac{1}{f}$ cũng do nguồn quyết định nên không đổi, chứ không giảm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Tốc độ truyền sóng do môi trường quyết định; âm trong nước nhanh hơn trong không khí.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $v$ giảm còn $f$ giữ nguyên nên $\\lambda = \\dfrac{v}{f}$ giảm, chứ không giữ nguyên.</p>",
+   "distractorNotes": {
+    "1": "Chu kì $T = \\dfrac{1}{f}$ do nguồn quyết định giống tần số, nên không đổi khi đổi môi trường.",
+    "3": "$v$ đổi còn $f$ giữ nguyên nên $\\lambda = \\dfrac{v}{f}$ bắt buộc đổi theo."
+   }
+  }
+ },
+ {
+  "id": 1550942,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải gộp một dòng, không xét từng ý a)–d); distractorNotes có cả khoá ý đúng 0, 1.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Tốc độ truyền sóng do môi trường quyết định, không do nguồn.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Phần tử dao động điều hoà, tốc độ lớn nhất khi qua vị trí cân bằng: $v_{max} = \\omega A$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $v_{max} = \\omega A$ phụ thuộc nguồn còn $v$ phụ thuộc môi trường; không có quy luật $v_{max}$ luôn nhỏ hơn $v$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Tăng biên độ chỉ làm $v_{max}$ tăng; tốc độ truyền sóng không đổi vì môi trường không đổi.</p>",
+   "distractorNotes": {
+    "2": "Hai đại lượng do hai yếu tố khác nhau quyết định, không có quy luật cái nào luôn nhỏ hơn.",
+    "3": "Lẫn hai chữ v; biên độ chỉ làm tăng tốc độ dao động cực đại, còn tốc độ truyền do môi trường quyết định."
+   }
+  }
+ },
+ {
+  "id": 1550944,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B9",
+   "B12"
+  ],
+  "ly_do": "Ý định nghĩa và ý biến đổi công thức (nhận biết) đứng sau ý tỉ lệ (vận dụng) → xếp lại; lời giải gộp một dòng; distractorNotes có khoá ý đúng.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Trong một chu kì, sóng truyền được quãng đường bằng một bước sóng.",
+     "answer": true
+    },
+    {
+     "text": "Từ $v = \\lambda f$ suy ra tần số $f = v\\lambda$.",
+     "answer": false
+    },
+    {
+     "text": "Giữ nguyên tần số, nếu tốc độ truyền tăng gấp đôi thì bước sóng tăng gấp đôi.",
+     "answer": true
+    },
+    {
+     "text": "Giữ nguyên tốc độ truyền, nếu chu kì tăng gấp đôi thì bước sóng giảm một nửa.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Bước sóng là quãng đường sóng truyền được trong một chu kì.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Chia hai vế của $v = \\lambda f$ cho $\\lambda$ được $f = \\dfrac{v}{\\lambda}$, chứ không phải $f = v\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Với $f$ không đổi, $\\lambda = \\dfrac{v}{f}$ tỉ lệ thuận với $v$ nên $v$ gấp đôi thì $\\lambda$ gấp đôi.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Với $v$ không đổi, $\\lambda = vT$ tỉ lệ thuận với $T$ nên chu kì gấp đôi thì bước sóng gấp đôi, chứ không giảm một nửa.</p>",
+   "distractorNotes": {
+    "1": "Biến đổi sai khi chuyển vế; chia hai vế cho $\\lambda$ phải được $f = \\dfrac{v}{\\lambda}$.",
+    "3": "Đảo tỉ lệ; $\\lambda = vT$ tỉ lệ thuận với $T$."
+   }
+  }
+ },
+ {
+  "id": 1550945,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B9",
+   "B12"
+  ],
+  "ly_do": "Ý c ('v tăng, T gần như không đổi nên λ tăng') lộ đáp án ý d ('chu kì tăng'); viết lại ý đó thành 'bước sóng tăng', đổi chỗ c↔d; distractorNotes có khoá ý đúng.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Bước sóng được đo bằng khoảng cách giữa hai đỉnh sóng liên tiếp.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ truyền sóng tính bằng $v = \\lambda T$.",
+     "answer": false
+    },
+    {
+     "text": "Kéo căng lò xo hơn thì chu kì sóng tăng theo.",
+     "answer": false
+    },
+    {
+     "text": "Kéo căng lò xo hơn thì bước sóng tăng.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Hai đỉnh sóng liên tiếp là hai điểm gần nhất dao động cùng pha, cách nhau một bước sóng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Trong một chu kì sóng truyền được một bước sóng nên $v = \\dfrac{\\lambda}{T}$, chứ không phải $v = \\lambda T$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Chu kì sóng do nhịp gảy tay (nguồn) quyết định, không do độ căng của lò xo.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Kéo căng hơn làm tốc độ truyền $v$ tăng, chu kì $T$ giữ theo nhịp tay nên $\\lambda = vT$ tăng.</p>",
+   "distractorNotes": {
+    "1": "Nhân thay vì chia; tích $\\lambda T$ không có đơn vị tốc độ, đúng là $v = \\dfrac{\\lambda}{T}$.",
+    "2": "Lẫn vai trò môi trường và nguồn; chu kì do nhịp gảy tay quyết định, không do sức căng."
+   }
+  }
+ },
+ {
+  "id": 1552565,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1550941 (cùng bối cảnh và 4 ý, chỉ đảo thứ tự)"
+ },
+ {
+  "id": 1552566,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1550942 (cùng bối cảnh và 4 ý, chỉ đảo thứ tự)"
+ },
+ {
+  "id": 1552568,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1550944 (cùng 4 ý, chỉ đảo thứ tự)"
+ },
+ {
+  "id": 1552569,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1550945 (cùng thí nghiệm lò xo và 4 ý, chỉ đảo thứ tự)"
+ },
+ {
+  "id": 1556260,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "f = N/t = 300 Hz trong ngưỡng nghe; nhiễu 1200 Hz là nhân thay vì chia, hai nhiễu còn lại nhầm hạ âm/siêu âm."
+ },
+ {
+  "id": 1556261,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bối cảnh dao động kí (bài thực hành đo tần số âm): chu kì 2 ô < 4 ô nên B cao hơn, biên độ 3 ô > 2 ô nên B to hơn; nhiễu đảo từng cặp."
+ },
+ {
+  "id": 1556262,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bối cảnh có cho ngưỡng nghe 20 Hz–20 000 Hz; ý c f = 3000/0,1 = 30 000 Hz là siêu âm, đã kiểm; 2 đúng 2 sai, lời giải từng ý."
+ }
+]

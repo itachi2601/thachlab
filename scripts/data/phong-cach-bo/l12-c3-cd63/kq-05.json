@@ -1,0 +1,220 @@
+[
+ {
+  "id": 1480215,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Đáp số 1,865 L đúng; nhiễu 1,061, 2,062, 2,561 L không ứng với lỗi tính nào (lời giải cũ chỉ loại bằng ước lượng). Thay bằng 1,943 L (chỉ xét áp suất), 1,488 L (chỉ xét nhiệt độ), 2,024 L (đảo tỉ số nhiệt độ); đưa đáp án đúng lên A.",
+  "moi": {
+   "answer": 0,
+   "options": [
+    "1,865 L.",
+    "1,943 L.",
+    "1,488 L.",
+    "2,024 L."
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng khí mỗi nhịp thở không đổi nên dùng $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$, với $V_1=\\dfrac{m}{\\rho}=\\dfrac{2\\cdot10^{-3}}{1{,}29}\\approx1{,}550\\cdot10^{-3}\\ \\text{m}^3=1{,}550$ L, $T_1=25+273=298$ K, $T_2=13+273=286$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_2=V_1\\dfrac{p_1T_2}{p_2T_1}=1{,}550\\cdot\\dfrac{10^{5}\\cdot286}{79{,}8\\cdot10^{3}\\cdot298}\\approx1{,}865$ L.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (1,943 L) chỉ tính áp suất giảm, bỏ qua nhiệt độ: $1{,}550\\cdot\\dfrac{100}{79{,}8}\\approx1{,}943$. C (1,488 L) chỉ tính nhiệt độ giảm, bỏ qua áp suất: $1{,}550\\cdot\\dfrac{286}{298}\\approx1{,}488$. D (2,024 L) đảo tỉ số nhiệt độ: $1{,}550\\cdot\\dfrac{100}{79{,}8}\\cdot\\dfrac{298}{286}\\approx2{,}024$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Chỉ xét áp suất giảm từ 100 kPa xuống 79,8 kPa, bỏ qua nhiệt độ.",
+    "C": "Chỉ xét nhiệt độ giảm từ 298 K xuống 286 K, bỏ qua áp suất.",
+    "D": "Đảo tỉ số nhiệt độ (lấy 298/286 thay vì 286/298)."
+   }
+  }
+ },
+ {
+  "id": 1481733,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Giải lại: p1 = p0, n = 0,080 mol, h = 2x = 0,20 m nên p2 = 1,02.10^5 Pa, lò xo nén 0,10 m, ℓ' = 0,60 m, T2 = 459 K khớp hình (lò xo treo phía trên pit-tông); bối cảnh SGK, ý khái niệm lẫn tính."
+ },
+ {
+  "id": 1481973,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (p = (N/V)kT, N ∼ 1/m0 nên p1 = 2p2), bốn phương án cùng cấu trúc, nhiễu là hiểu lầm kinh điển; lời giải có \"Sai vì\"."
+ },
+ {
+  "id": 1496160,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B7"
+  ],
+  "ly_do": "Gần y hệt 672721 (đại lượng nào không phải thông số trạng thái, đáp án khối lượng); giữ 672721 (đã in đậm chữ \"không\")."
+ },
+ {
+  "id": 1496790,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đáp án pV/T đúng; ký hiệu p, V, T và \"pVT\" chưa đặt trong công thức; lời giải có dòng \"Thay số\" vô nghĩa với câu khái niệm. Đưa đáp án đúng lên B, viết lại lời giải.",
+  "moi": {
+   "answer": 1,
+   "options": [
+    "$\\frac{VT}{p}$.",
+    "$\\frac{pV}{T}$.",
+    "$\\frac{p^2 V}{T}$.",
+    "$pVT$."
+   ],
+   "question": "Một khối khí lí tưởng xác định có các thông số trạng thái áp suất $p$, thể tích $V$ và nhiệt độ $T$. Khi khối khí thực hiện quá trình biến đổi trạng thái, hệ thức nào sau đây không đổi?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với một lượng khí xác định, phương trình trạng thái cho $\\dfrac{pV}{T}=\\text{hằng số}$ trong mọi quá trình biến đổi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: ba biểu thức còn lại thay đổi khi khí chuyển trạng thái. Khi đun nóng đẳng áp ($V$ và $T$ cùng gấp đôi, $p$ không đổi) thì $pVT$ và $\\dfrac{VT}{p}$ đều tăng gấp bốn lần; khi nén đẳng nhiệt ($p$ gấp đôi, $V$ giảm một nửa) thì $\\dfrac{p^2V}{T}$ tăng gấp đôi.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1550653,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với 668236 (ba thông số trạng thái là p, V, T); giữ 668236."
+ },
+ {
+  "id": 1550654,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý khái niệm (định nghĩa quá trình đẳng tích); nhiễu là hai đẳng quá trình còn lại và \"tích pV không đổi\" của đẳng nhiệt, hiểu lầm kinh điển."
+ },
+ {
+  "id": 1550655,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (đẳng tích: p tỉ lệ thuận với T tuyệt đối); nhiễu \"nhiệt độ Celsius\", \"tỉ lệ nghịch\" là hiểu lầm kinh điển."
+ },
+ {
+  "id": 1550656,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (phương trình trạng thái chỉ dùng cho lượng khí không đổi); ba nhiễu là điều kiện của ba đẳng quá trình, cùng cấu trúc câu."
+ },
+ {
+  "id": 1550657,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B6",
+   "B12"
+  ],
+  "ly_do": "Đáp án đúng (đường thẳng qua gốc toạ độ) nhưng lời giải nhắc \"Hình 3 của bài\" không có trong câu và thiếu \"Sai vì\"; đưa đáp án đúng xuống D, viết lại lời giải.",
+  "moi": {
+   "options": [
+    "đường thẳng song song với trục nhiệt độ T",
+    "đường hypebol nằm ở góc phần tư thứ nhất",
+    "đường thẳng song song với trục áp suất p",
+    "đường thẳng có phần kéo dài qua gốc toạ độ"
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi $V$ không đổi thì $p$ tỉ lệ thuận với $T$, nên trên đồ thị $p$ – $T$ đường đẳng tích là đường thẳng có phần kéo dài đi qua gốc toạ độ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đường thẳng song song với trục $T$ ứng với $p$ không đổi (đẳng áp); đường thẳng song song với trục $p$ ứng với $T$ không đổi (đẳng nhiệt); đường hypebol là dạng đồ thị $p$ theo $V$ của quá trình đẳng nhiệt, không phải của quá trình đẳng tích.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1550658,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (hai đường đẳng tích p–T, dốc hơn ứng với V nhỏ hơn vì p/T = nR/V); nhiễu thể tích lớn hơn, lượng khí nhiều hơn, nhiệt độ cao hơn."
+ },
+ {
+  "id": 1550659,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (hằng số pV/T = nR chỉ phụ thuộc lượng khí); nhiễu là các đại lượng dễ nhầm, cùng cấu trúc câu."
+ },
+ {
+  "id": 1550660,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (hằng số p/T = nR/V phụ thuộc lượng khí và thể tích); phương án đúng ghép hai đại lượng nên hơi dài hơn nhưng nhiễu vẫn là hiểu lầm kinh điển."
+ },
+ {
+  "id": 1550661,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với 658409 (chọn phương trình pV/T = hằng số); lời giải một dòng; giữ 658409."
+ },
+ {
+  "id": 1550667,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bối cảnh SGK quen thuộc (quả bóng bàn bẹp trong nước nóng), bốn ý khái niệm dứt khoát, 2 đúng + 2 sai, nhiễu là hiểu lầm \"lượng khí tăng\" và \"chỉ nhiệt độ đổi\"."
+ },
+ {
+  "id": 1550668,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đề dùng tên riêng \"Bạn An\" và câu \"cho vơi bình\" lối nói thường; viết trung tính như đề thi. Bốn ý Đ/S giữ nguyên (S, Đ, Đ, S).",
+  "moi": {
+   "question": "Một bình khí nén có thể tích không đổi. Một học sinh xả bớt khí trong bình, đóng van lại rồi đem bình phơi nắng."
+  }
+ },
+ {
+  "id": 1550669,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bốn ý cùng kiểm một khái niệm (rút các đẳng quá trình từ pV/T = hằng số), 2 đúng + 2 sai, ý sai là hệ thức của quá trình khác."
+ },
+ {
+  "id": 1552192,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Y hệt 1550667 (cùng đề bóng bàn, cùng bốn ý, chỉ đổi thứ tự); giữ 1550667."
+ },
+ {
+  "id": 1552193,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Y hệt 1550668 (cùng đề bình khí nén, cùng bốn ý, chỉ đổi thứ tự); giữ 1550668."
+ },
+ {
+  "id": 1552194,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Y hệt 1550669 (cùng đề, cùng bốn ý, chỉ đổi thứ tự); giữ 1550669."
+ },
+ {
+  "id": 1558426,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Đáp số 3,5.10^5 Pa đúng; nhiễu 2,4 và 1,7.10^5 Pa không ứng với lỗi tính nào. Thay bằng 3,3.10^5 (bỏ qua nhiệt độ tăng) và 4,9.10^5 (dùng độ Celsius), giữ 3,2.10^5 (đảo tỉ số nhiệt độ); sửa ký hiệu ℃ và dấu thập phân.",
+  "moi": {
+   "answer": 1,
+   "options": [
+    "$4{,}9\\cdot10^5$ Pa.",
+    "$3{,}5\\cdot10^5$ Pa.",
+    "$3{,}3\\cdot10^5$ Pa.",
+    "$3{,}2\\cdot10^5$ Pa."
+   ],
+   "question": "Một cái bơm chứa 100 cm<sup>3</sup> không khí ở nhiệt độ $27\\ ^\\circ\\text{C}$ và áp suất $10^5$ Pa. Áp suất của không khí trong bơm khi nó bị nén xuống còn 30 cm<sup>3</sup> và nhiệt độ tăng lên đến $40\\ ^\\circ\\text{C}$ là",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí xác định thay đổi cả $p$, $V$, $T$ nên dùng $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ với $T$ tính bằng kelvin: $T_1=300$ K, $T_2=313$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_2=\\dfrac{p_1V_1T_2}{V_2T_1}=\\dfrac{10^5\\cdot100\\cdot313}{30\\cdot300}\\approx3{,}5\\cdot10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($4{,}9\\cdot10^5$ Pa) dùng nhiệt độ Celsius: $10^5\\cdot\\dfrac{100}{30}\\cdot\\dfrac{40}{27}$. C ($3{,}3\\cdot10^5$ Pa) bỏ qua nhiệt độ tăng: $10^5\\cdot\\dfrac{100}{30}$. D ($3{,}2\\cdot10^5$ Pa) đảo tỉ số nhiệt độ: $10^5\\cdot\\dfrac{100}{30}\\cdot\\dfrac{300}{313}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Dùng nhiệt độ Celsius thay cho nhiệt độ tuyệt đối.",
+    "C": "Chỉ xét thể tích giảm, bỏ qua nhiệt độ tăng từ 27 °C lên 40 °C.",
+    "D": "Đảo tỉ số nhiệt độ (lấy T1/T2 thay vì T2/T1)."
+   }
+  }
+ },
+ {
+  "id": 1559503,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B2",
+   "B3"
+  ],
+  "ly_do": "Đề mất phần đầu: không nêu xi lanh I chứa khí gì, thể tích V1 và áp suất p1 nên không giải được; hình trong lời giải chỉ là ảnh công thức p = (p1V1 + p2V2)/(V1 + V2) = 2,65.10^5 Pa chép từ trang web (có dòng tên website), không phải hình đề. Cần thầy bổ sung dữ kiện cylinder I hoặc ẩn."
+ }
+]

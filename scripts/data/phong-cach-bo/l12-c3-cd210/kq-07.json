@@ -1,0 +1,386 @@
+[
+ {
+  "id": 672881,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý bình oxygen y tế, tính số lần dùng; kiểm lại 314,4 lần x 15 phút = 78,6 giờ khớp, đề ghi rõ làm tròn."
+ },
+ {
+  "id": 672948,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi lại đúng phương trình pV = nRT như 1550662 (giữ 1550662, có sẵn distractorNotes); 673791 cũng trùng."
+ },
+ {
+  "id": 673226,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 51,8 g, 5,17 g là gấp 100 và 10 lần, 0,41 g không ứng với lỗi nào; đề viết lỗi (molM=2) và thiếu R; thay nhiễu bằng kết quả lỗi thật (dùng 27 thay 300 K, quên lấy hiệu).",
+  "moi": {
+   "answer": 2,
+   "options": [
+    "5,94 g",
+    "16,04 g",
+    "0,518 g",
+    "15,53 g"
+   ],
+   "question": "Một bình cầu chứa khí hydrogen ($\\text{H}_2$) có thể tích 200 lít ở nhiệt độ $27\\ ^\\circ\\text{C}$ và áp suất $10^5$ Pa. Khi nung nóng khí, vì bình hở nên một phần khí thoát ra ngoài, phần còn lại có nhiệt độ $37\\ ^\\circ\\text{C}$, áp suất vẫn như cũ. Coi thể tích bình không đổi, khí hydrogen là khí lí tưởng có khối lượng mol $M=2$ g/mol. Lấy $R=8{,}31\\ \\text{J/(mol·K)}$. Khối lượng khí hydrogen đã thoát ra ngoài gần giá trị nào sau đây nhất?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí lí tưởng: $pV=\\dfrac{m}{M}RT$. Bình có $V$ và $p$ không đổi nên $m=\\dfrac{pVM}{RT}$; khối lượng thoát ra bằng hiệu khối lượng khí trước và sau khi nung.</p><p class=\"text-base leading-relaxed my-2\">$m_1=\\dfrac{10^{5}\\cdot0{,}2\\cdot2}{8{,}31\\cdot300}\\approx16{,}04$ g (với $T_1=300$ K, $V=0{,}2\\ \\text{m}^3$).</p><p class=\"text-base leading-relaxed my-2\">$m_2=\\dfrac{10^{5}\\cdot0{,}2\\cdot2}{8{,}31\\cdot310}\\approx15{,}53$ g (với $T_2=310$ K).</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m=m_1-m_2\\approx0{,}518$ g.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 5,94 g ra từ $16{,}04\\cdot\\dfrac{10}{27}$, tức dùng nhiệt độ °C thay cho kelvin; 16,04 g là khối lượng khí ban đầu; 15,53 g là khối lượng khí còn lại, chưa lấy hiệu.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy ΔT/T với T = 27 (°C) thay cho 300 K: 16,04·10/27 ≈ 5,94 g.",
+    "B": "Khối lượng khí ban đầu, chưa trừ phần còn lại.",
+    "D": "Khối lượng khí còn lại trong bình, chưa lấy hiệu."
+   }
+  }
+ },
+ {
+  "id": 673228,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án và đề viết \"$28 g/mol$\" (đơn vị chạy chữ nghiêng), thiếu R; chỉ chỉnh hình thức, đáp án 32 g/mol (31,9) giữ nguyên.",
+  "moi": {
+   "options": [
+    "28 g/mol",
+    "44 g/mol",
+    "2 g/mol",
+    "32 g/mol"
+   ],
+   "question": "Một bình có dung tích 5 lít chứa $12{,}8$ g một chất khí lí tưởng; khi nhiệt độ khí trong bình là $27\\ ^\\circ\\text{C}$ thì áp suất là 200 kPa. Lấy $R=8{,}31\\ \\text{J/(mol·K)}$. Khối lượng mol của khí này gần giá trị nào sau đây nhất?"
+  }
+ },
+ {
+  "id": 673256,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Dấu phẩy thập phân và dấu nhân trong $…$ viết kiểu 8,31 / 1,38.10, chỉnh sang {,} và \\cdot; đáp án giữ nguyên (T = 1200 K, 6,21e-21 J, thoát 0,25 mol).",
+  "moi": {
+   "question": "Một bình kín chứa 1 mol nitrogen, áp suất khí là  $10^5 Pa$ , ở nhiệt độ  $27^{^{\\circ}}C$ . Biết hằng số khí lí tưởng là  $R=8{,}31( J/mol.K)$ ; Hằng số Boltzmann  $k=1{,}38\\cdot 10^{−23}( J/K)$ .",
+   "statements": [
+    {
+     "text": "Công thức liên hệ giữa áp suất P , thể tích V , số mol n và nhiệt độ T của khối khí là  $PV=nRT$ .",
+     "answer": true
+    },
+    {
+     "text": "Nung bình đến khi áp suất khí bằng  $4\\cdot 10^5 Pa$ . Nhiệt độ của khối khí khi đó là  $927^{^{\\circ}}C$ .",
+     "answer": true
+    },
+    {
+     "text": "Động năng trung bình của phân tử khí ở nhiệt độ  $27^{^{\\circ}}C$  bằng  $6{,}21\\cdot 10^{−23} J$ .",
+     "answer": false
+    },
+    {
+     "text": "Giả sử một lượng khí thoát ra ngoài nên áp suất khí trong bình giảm còn  $1{,}5\\cdot10^5 Pa$ , nhiệt độ khí lúc này là  $327^{^{\\circ}}C$ . Lượng khí đã thoát ra ngoài có số mol là  $0{,}75 mol$ .",
+     "answer": false
+    }
+   ]
+  }
+ },
+ {
+  "id": 673393,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề không cho R và khối lượng mol H2 mà lời giải dùng R = 0,082 atm·lít/(mol·K), M = 2 g/mol; bổ sung hằng số, đáp án a đúng, b–d sai (8,91 g; 3,09 atm; 24 quả) khớp.",
+  "moi": {
+   "question": "Một bình khí hyđrogen nén có dung tích 30 lít, ở áp suất 4,5 atm và nhiệt độ 27 °C. Người ta mở khóa của bình này để bơm khí hyđrogen vào những quả bóng bay có thể tích 4,2 lít (khi căng phồng đầy đủ). Khí hyđrogen trong các quả bóng bay có áp suất 1,01 atm và nhiệt độ 27 °C. Cho rằng nhiệt độ của khí hyđrogen trong bình thay đổi không đáng kể sau các lần bơm. Biết khối lượng mol của hydrogen là 2 g/mol; lấy $R=0{,}082$ atm·lít/(mol·K)."
+  }
+ },
+ {
+  "id": 673537,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Lời giải dùng dấu chấm làm phép nhân, tách ⇒ ra dòng riêng, đơn vị lệch; đề không cho R; kết quả 0,58 g đúng.",
+  "moi": {
+   "question": "Một người mỗi nhịp thở hít vào 0,50 lít không khí ở áp suất  $10^5 Pa$  và nhiệt độ  $27^{^{\\circ}}C$ . Biết khối lượng mol của không khí là $29$ g/mol; lấy $R=8{,}31\\ \\text{J/(mol·K)}$. Mỗi nhịp thở người này hít vào khối lượng không khí là bao nhiêu gam? (làm tròn kết quả đến chữ số hàng phần trăm).",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Coi không khí là khí lí tưởng: $pV=\\dfrac{m}{M}RT$ nên $m=\\dfrac{pVM}{RT}$.</p><p class=\"text-base leading-relaxed my-2\">$V=0{,}5\\ \\text{lít}=0{,}5\\cdot10^{-3}\\ \\text{m}^3$; $T=27+273=300$ K; $M=29$ g/mol.</p><p class=\"text-base leading-relaxed my-2\">$m=\\dfrac{10^{5}\\cdot0{,}5\\cdot10^{-3}\\cdot29}{8{,}31\\cdot300}\\approx0{,}58$ g.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,58 g.</p>"
+  }
+ },
+ {
+  "id": 673609,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Hình cho p2 = 3/2 p1, V2 = 5/4 V1 nên T2 = 15/8 T1 (ý d sai đúng); lời giải cũ ghi nhầm 3/4 p1 và không theo định dạng \"a) Đúng/Sai\"; \"T2\" chưa trong $…$.",
+  "moi": {
+   "question": "Cho 1 mol khí lí tưởng thực hiện quá trình biến đổi từ trạng thái (1) đến trạng thái (2) có đồ thị như hình vẽ, hai đường cong là hai đường đẳng nhiệt ứng với nhiệt độ $T_1$ và $T_2$ . Biết ở điều kiện tiêu chuẩn 0 °C và 1 atm, khối khí có thể tích 22,4 lít. Lấy 1 atm = 101325 Pa.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047196561-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Với một khối khí xác định: $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ chứ không phải $\\dfrac{p_1T_1}{V_1}=\\dfrac{p_2T_2}{V_2}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Từ $pV=nRT$ suy ra $R=\\dfrac{pV}{nT}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Ở điều kiện tiêu chuẩn: $R=\\dfrac{101325\\cdot22{,}4\\cdot10^{-3}}{1\\cdot273}\\approx8{,}31\\ \\text{J/(mol·K)}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Theo hình, $p_2=\\dfrac32p_1$ và $V_2=\\dfrac54V_1$ nên $T_2=T_1\\cdot\\dfrac{p_2V_2}{p_1V_1}=\\dfrac{15}{8}T_1$ chứ không phải $\\dfrac43T_1$.</p>"
+  }
+ },
+ {
+  "id": 673722,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Công thức hỏng (\"$sinh0,5 mol$\" thành hàm sinh, \"$5psi(…)$\" dính chữ); lời giải không dùng $…$; đáp số a–d giữ nguyên (34474 Pa; 0,835 mol; 13,9 g).",
+  "moi": {
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047230494-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tTúi khí xe ô tô là một phần của hệ thống an toàn được thiết kế để bảo vệ người lái và hành khách trong trường hợp va chạm vượt ngưỡng nguy hiểm. Cấu tạo túi khí ô tô Hình 2.2 được xây dựng từ ba thành phần chính: hệ thống cảm biến, bộ phận kích nổ và túi khí (được làm từ sợi tổng hợp, co giãn tốt, chịu lực cao, chống nhiệt và chống cháy tốt). Khi có sự va chạm xảy ra, những tín hiệu từ hệ thống cảm biến được truyền tới bộ điều khiển túi khí. Bộ phận kích nổ sẽ tạo ra một lượng lớn khí  $N_2$  để làm phồng túi khí nhanh chóng, bảo vệ an toàn cho người ngồi trên xe, đồng thời khí bên trong túi cũng xì hơi nhanh qua các lỗ thoát khí để tránh gây áp lực lên cơ thể.<br>Một túi khí tiêu chuẩn có thể tích xấp xỉ 60 lít khi được bơm căng ở  $25^{^{\\circ}}C$  và chịu được áp suất tối đa lên đến  $5\\ \\text{psi}$ ($1\\ \\text{psi}\\approx6894{,}8\\ \\text{Pa}$) . Lấy $R=8{,}31\\ \\text{J/(mol·K)}$.",
+   "statements": [
+    {
+     "text": "Khi xảy ra va chạm, hệ thống túi khí sẽ phồng lên rất nhanh để tạo thành đệm hơi giúp làm giảm chấn thương cho người ngồi trong xe.",
+     "answer": true
+    },
+    {
+     "text": "Áp suất tối đa mà túi khí tiêu chuẩn chịu được có giá trị xấp xỉ 34474 Pa .",
+     "answer": true
+    },
+    {
+     "text": "Cần sản sinh $0{,}5$ mol khí $N_2$ để bơm căng túi khí này đến áp suất 5 psi ở nhiệt độ $25\\ ^\\circ\\text{C}$.",
+     "answer": false
+    },
+    {
+     "text": "Để bơm túi khí trên đến áp suất 3 psi ở nhiệt độ  $27^{^{\\circ}}C$  cần tạo ra 13,9 gam khí  $N_2$ . Biết khối lượng mol của khí  $N_2$  là  $28 g/mol$ .",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Khi va chạm, bộ phận kích nổ tạo khí $N_2$ làm túi khí phồng lên rất nhanh, tạo đệm hơi giảm chấn thương cho người ngồi trong xe.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $p=5\\cdot6894{,}8=34474\\ \\text{Pa}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $n=\\dfrac{pV}{RT}=\\dfrac{34474\\cdot60\\cdot10^{-3}}{8{,}31\\cdot(25+273)}\\approx0{,}835$ mol chứ không phải $0{,}5$ mol.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $p=3\\cdot6894{,}8\\approx20684\\ \\text{Pa}$; $n=\\dfrac{20684\\cdot60\\cdot10^{-3}}{8{,}31\\cdot300}\\approx0{,}498$ mol; $m=nM=0{,}498\\cdot28\\approx13{,}9$ g.</p>"
+  }
+ },
+ {
+  "id": 673791,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi lại đúng phương trình trạng thái n mol khí; giữ 1550662 (đã có distractorNotes), 672948 cũng trùng."
+ },
+ {
+  "id": 673903,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: R = pV/(nT); nhiễu là nghịch đảo, thiếu n, thừa n, cùng cấu trúc."
+ },
+ {
+  "id": 673949,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B2",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Câu rời khỏi đề chung nên thiếu đơn vị của p, V (lời giải ngầm V lít, p Pa); bổ sung đơn vị vào đề, viết lại lời giải; đáp án C giữ nguyên.",
+  "moi": {
+   "options": [
+    "$n=\\dfrac{pV}{RT}\\ (\\text{mol})$",
+    "$n=\\dfrac{10^{3}pV}{RT}\\ (\\text{mol})$",
+    "$n=\\dfrac{pV}{10^{3}RT}\\ (\\text{mol})$",
+    "$n=\\dfrac{pV}{RT}\\ (\\text{kmol})$"
+   ],
+   "question": "Một lượng khí lí tưởng chứa trong bình có áp suất $p$ (Pa), thể tích $V$ (lít) và nhiệt độ tuyệt đối $T$ (K). Số mol $n$ của lượng khí đó được xác định bằng biểu thức nào sau đây?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $R=8{,}31\\ \\text{J/(mol·K)}$, $p$ tính bằng Pa thì $V$ phải tính bằng $\\text{m}^3$; $1$ lít $=10^{-3}\\ \\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">$pV\\cdot10^{-3}=nRT\\Rightarrow n=\\dfrac{pV}{10^{3}RT}\\ (\\text{mol})$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A quên đổi lít sang $\\text{m}^3$; B nhân $10^{3}$ thay vì chia; D ghi đơn vị kmol cho kết quả tính theo mol.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Quên đổi lít sang m³, thiếu hệ số 10⁻³.",
+    "B": "Nhân 10³ thay vì chia khi đổi lít sang m³.",
+    "D": "Kết quả tính theo mol nhưng ghi đơn vị kmol."
+   }
+  }
+ },
+ {
+  "id": 673977,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: bình kín xả bớt khí thì p/(nT) = R/V không đổi; nhiễu đảo chéo T hoặc quên n, cùng cấu trúc."
+ },
+ {
+  "id": 674005,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B2",
+   "B7"
+  ],
+  "ly_do": "Đề bỏ lửng \"luôn có áp suất, nhiệt độ, thể tích bằng\" và nhiễu 11,4 lít, 270 K bịa; viết lại thành phát biểu đúng về điều kiện tiêu chuẩn, nhiễu là nhầm °C/K, lít/m³, thể tích mol phụ thuộc loại khí.",
+  "moi": {
+   "answer": 1,
+   "options": [
+    "Nhiệt độ là $273\\ ^\\circ\\text{C}$.",
+    "Áp suất là $1{,}013\\cdot10^{5}$ Pa.",
+    "Một mol khí chiếm thể tích $22{,}4\\ \\text{m}^3$.",
+    "Thể tích của một mol khí phụ thuộc vào loại khí."
+   ],
+   "question": "Ở điều kiện tiêu chuẩn, phát biểu nào sau đây đúng?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điều kiện tiêu chuẩn: $p=1$ atm $=1{,}013\\cdot10^{5}$ Pa, $T=273$ K ($0\\ ^\\circ\\text{C}$); khi đó 1 mol khí lí tưởng bất kì chiếm $22{,}4$ lít.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A nhầm 273 K với $273\\ ^\\circ\\text{C}$; C nhầm đơn vị lít thành $\\text{m}^3$; D sai vì ở cùng điều kiện, 1 mol khí lí tưởng nào cũng có cùng thể tích.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhầm 273 K với 273 °C.",
+    "C": "22,4 lít, không phải 22,4 m³.",
+    "D": "Cùng p, T thì 1 mol khí lí tưởng nào cũng chiếm cùng thể tích."
+   }
+  }
+ },
+ {
+  "id": 735825,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10"
+  ],
+  "ly_do": "Phần III ghi \"(đáp số, dấu phẩy)\" thay vì yêu cầu làm tròn; thêm yêu cầu làm tròn đến hàng phần mười, 22,4 vẫn khớp.",
+  "moi": {
+   "question": "Ở điều kiện tiêu chuẩn ($0\\ ^\\circ\\text{C}$, 1 atm), 1 mol khí lí tưởng chiếm thể tích bao nhiêu lít? (làm tròn kết quả đến chữ số hàng phần mười)"
+  }
+ },
+ {
+  "id": 735829,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: giá trị và đơn vị của R; nhiễu là thể tích mol, hằng số Boltzmann, đơn vị thiếu mol·K — đều là nhầm lẫn thật."
+ },
+ {
+  "id": 735830,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý biến đổi n = pV/(RT); nhiễu đảo tử mẫu, nhân thay chia, cùng cấu trúc."
+ },
+ {
+  "id": 735832,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bốn ý khái niệm n = m/M, R, pV/T = nR, pV/T không phụ thuộc lượng khí; 3 đúng 1 sai, lời giải từng ý đã có."
+ },
+ {
+  "id": 1475900,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp số B (giảm 25%) đúng; lời giải cũ hỏng công thức (\"T.T\", hệ tách ngoài thẻ <p>); viết lại có \"Sai vì\" cho phương án nhiễu.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bình có thể tích cố định, khí lí tưởng: $pV=nRT$ nên $p\\sim nT$ (số mol $n$ tỉ lệ với khối lượng khí).</p><p class=\"text-base leading-relaxed my-2\">Khối lượng khí còn một nửa nên $n_2=\\dfrac12n_1$; nhiệt độ tuyệt đối tăng $50\\%$ nên $T_2=\\dfrac32T_1$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{p_2}{p_1}=\\dfrac{n_2T_2}{n_1T_1}=\\dfrac12\\cdot\\dfrac32=\\dfrac34=0{,}75$, tức áp suất giảm $25\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lấy phần còn lại $0{,}75$ làm mức giảm; C chỉ đúng khi $n_2T_2=n_1T_1$ nhưng tích này là $0{,}75$; D chỉ đúng khi tích là $1{,}25$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1476130,
+  "ket_luan": "dat",
+  "tieu_chi": [
+   "B12",
+   "B11"
+  ],
+  "ly_do": "Hình 1 là ảnh bình AI có màn hiển thị gần như \"7,26 L\" khác V = 7 l trong đề; ảnh lời giải mang watermark trang khác (thukhoadaihoc.vn); lời giải lấy Δp = ±0,2.10^5 Pa trong khi nửa ô sai số theo cùng quy ước ΔT là ±0,1.10^5 Pa; thầy quyết giữ/đổi hình. · 2026-12-06 giải lại: giữ nguyên"
+ },
+ {
+  "id": 1477892,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: đơn vị SI của các đại lượng trong pV = nRT với R = 8,31; nhiễu °C, gam, lít là nhầm đơn vị kinh điển, đáp án B không trùng đáp án khác."
+ },
+ {
+  "id": 1478700,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Dùng \"Helium, cylinder, piston\" lẫn tiếng Anh và thiếu R; đổi sang xilanh, pít-tông, thêm R; T1 = 361 K khớp (hình p–V, 1 → 2).",
+  "moi": {
+   "question": "Một mol khí heli chứa trong xilanh đậy kín bởi pít-tông nhẹ, khí biến đổi từ trạng thái (1) sang trạng thái (2) như đồ thị bên dưới. Biết V<sub>1</sub> = 2V<sub>2</sub> = 20 dm<sup>3</sup>, p<sub>1</sub> = 1,5.10<sup>5</sup> Pa, p<sub>2</sub> = 3,0.10<sup>5</sup> Pa. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259883722-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Lấy $R=8{,}31\\ \\text{J/(mol·K)}$. Nhiệt độ tại trạng thái (1) bằng bao nhiêu kelvin? (Làm tròn kết quả đến chữ số hàng đơn vị)"
+  }
+ },
+ {
+  "id": 1478822,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: pV/T = nR; nhiễu là nk, nN_A, n/N_A — nhầm hằng số thật, cùng cấu trúc."
+ },
+ {
+  "id": 1478982,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề thiếu R và công thức hoá học viết \"O2/CO2\" không chỉ số dưới; lời giải dùng dấu chấm nhân; 22,9 mol đúng.",
+  "moi": {
+   "question": "Trong môi trường kín như tàu ngầm, người ta bổ sung Oxygen (O<sub>2</sub>) và loại bỏ Carbon dioxide (CO<sub>2</sub>) để hàm lượng O<sub>2</sub> và CO<sub>2</sub> không đổi. Biết rằng trung bình mỗi ngày, mỗi thuyền viên tiêu thụ 565 lít O2 và thải ra 465 lít CO2 ở áp suất 1,01.10<sup>5</sup> Pa và nhiệt độ 27,0 °C, khối lượng mol của CO<sub>2</sub> là 44,0 g/mol; lấy $R=8{,}31\\ \\text{J/(mol·K)}$.<br>Trung bình trong mỗi ngày một thuyền viên trên tàu tiêu thụ bao nhiêu mol khí O2 (làm tròn kết quả đến chữ số hàng phần mười)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Coi $\\text{O}_2$ là khí lí tưởng: $pV=nRT$ nên $n=\\dfrac{pV}{RT}$.</p><p class=\"text-base leading-relaxed my-2\">$T=27+273=300$ K; $V=565\\ \\text{lít}=565\\cdot10^{-3}\\ \\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{1{,}01\\cdot10^{5}\\cdot565\\cdot10^{-3}}{8{,}31\\cdot300}\\approx22{,}9$ mol.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 22,9 mol.</p>"
+  }
+ },
+ {
+  "id": 1478983,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Như 1478982: thiếu R, công thức hoá học không chỉ số dưới, lời giải dùng dấu chấm nhân; 31,4 kg đúng.",
+  "moi": {
+   "question": "Trong môi trường kín như tàu ngầm, người ta bổ sung Oxygen (O<sub>2</sub>) và loại bỏ Carbon dioxide (CO<sub>2</sub>) để hàm lượng O<sub>2</sub> và CO<sub>2</sub> không đổi. Biết rằng trung bình mỗi ngày, mỗi thuyền viên tiêu thụ 565 lít O2 và thải ra 465 lít CO2 ở áp suất 1,01.10<sup>5</sup> Pa và nhiệt độ 27,0 °C, khối lượng mol của CO<sub>2</sub> là 44,0 g/mol; lấy $R=8{,}31\\ \\text{J/(mol·K)}$.<br>Để loại bỏ CO2, người ta sử dụng hệ thống lọc chứa hóa chất chuyên dụng. Biết rằng mỗi kilôgam hóa chất có khả năng hấp thụ tối đa 15 mol CO2. Trong một ngày, khối lượng hóa chất tối thiểu cần để xử lý toàn bộ lượng CO2 do 25 thuyền viên thải ra là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần mười)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số mol $\\text{CO}_2$ một thuyền viên thải ra mỗi ngày: $n_1=\\dfrac{pV}{RT}=\\dfrac{1{,}01\\cdot10^{5}\\cdot465\\cdot10^{-3}}{8{,}31\\cdot300}\\approx18{,}84$ mol.</p><p class=\"text-base leading-relaxed my-2\">Với 25 thuyền viên: $n=25\\cdot18{,}84\\approx470{,}9$ mol.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng hóa chất tối thiểu: $m=\\dfrac{470{,}9}{15}\\approx31{,}4$ kg.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 31,4 kg.</p>"
+  }
+ },
+ {
+  "id": 1479812,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Lời giải sai đơn vị (ghi kg trong khi M tính g/mol, đáp số 2,51 g) và ký hiệu R_1 lạ; đề không cho R; đáp số 2,51 g giữ nguyên.",
+  "moi": {
+   "question": "Khi trời lạnh cơ thể chúng ta dễ mất nhiệt lượng vào môi trường dẫn đến các hệ quả như cơ thể bị run rẩy, kiệt sức. Một người thể dục buổi sáng và hít thở sâu sau bài tập chạy và bắt đầu cảm thấy kiệt sức sau khi tiêu hao năng lượng khoảng  $9.10^5 J$ . Biết rằng nhiệt độ của không khí bên trong phổi luôn được duy trì ở  $37^∘C$  trong suốt quá trình, áp suất không khí ở bên ngoài và trong phổi luôn bằng 101325 Pa. Không khí được xem như khí lí tưởng với khối lượng mol là $29$ g/mol; lấy $R=8{,}31\\ \\text{J/(mol·K)}$.<br>Ban đầu, thể tích phổi của người này là 2,8 lít và sau khi hít vào thì thể tích phổi là 5 lít. Khối lượng không khí đi vào phổi trong quá trình hít vào bằng bao nhiêu gam? (Làm tròn kết quả đến chữ số hàng phần trăm).",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí trong phổi coi là khí lí tưởng, $p$ và $T$ không đổi: $pV=\\dfrac{m}{M}RT$ nên $m=\\dfrac{pVM}{RT}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m=\\dfrac{Mp(V_2-V_1)}{RT}=\\dfrac{29\\cdot101325\\cdot(5-2{,}8)\\cdot10^{-3}}{8{,}31\\cdot(37+273)}\\approx2{,}51$ g.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,51 g.</p>"
+  }
+ },
+ {
+  "id": 1479960,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Dùng \"khối lượng phân tử 32 amu\" thay cho khối lượng mol 32 g/mol, thiếu R, dấu phẩy trong $…$; đáp án A (2696 g) và nhiễu (M = 16, T = 273) khớp.",
+  "moi": {
+   "question": "Một bình chứa khí oxygen sử dụng trong y tế có thể tích 14 lít, áp suất 15.10<sup>6</sup> Pa và ở nhiệt độ 27 °C. Biết khối lượng mol của oxygen là 32 g/mol; lấy $R=8{,}31\\ \\text{J/(mol·K)}$; áp suất khí quyển là 10<sup>5</sup> Pa.<br>Khối lượng khí oxygen có trong bình oxygen đó xấp xỉ bằng",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biết $p$, $V$, $T$ của khí lí tưởng nên dùng phương trình Clapeyron với $M = 32$ g/mol (phân tử O₂): $pV = \\dfrac{m}{M}RT$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m = \\dfrac{pVM}{RT} = \\dfrac{15\\cdot10^{6}\\cdot 14\\cdot10^{-3}\\cdot 32}{8{,}31\\cdot 300} \\approx 2696$ g.</p><p class=\"text-base leading-relaxed my-2\">C (1348 g) sai vì lấy $M = 16$ g/mol của nguyên tử O thay cho phân tử O₂.</p><p class=\"text-base leading-relaxed my-2\">B (2962 g) sai vì lấy $T = 273$ K, quên cộng 27 °C.</p><p class=\"text-base leading-relaxed my-2\">D (1481 g) sai vì mắc cả hai lỗi trên.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1480331,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề gõ \"thể khí\", \"x.1021 hạt\" và thiếu R, N_A; lời giải thiếu giải thích; hình minh hoạ (đồ thị 120/80) khác số liệu 135/76 nhưng số đề rõ nên giữ; x = 3,17 đúng.",
+  "moi": {
+   "question": "Quá trình và nguyên lí hoạt động của máy đo huyết áp mô tả như hình vẽ. Khi đo huyết áp, người ta thực hiện các thao tác sau: (1) bơm không khí vào túi khí sao cho áp suất khí ép lên động mạch, ngắt hoàn toàn sự lưu thông của động mạch; (2) xả van khí để áp suất khí giảm, khi bắt đầu nghe được nhịp đập là lúc số chỉ của đồng hồ bằng huyết áp tâm thu (huyết áp lớn nhất); (3) tiếp tục xả khí đến khi bắt đầu không nghe được nhịp đập nữa là lúc số chỉ của đồng hồ bằng huyết áp tâm trương (huyết áp nhỏ nhất). Lưu ý rằng: số chỉ của đồng hồ là phần áp suất khí tăng thêm so với áp suất khí quyển. Một người được đo huyết áp và thu được huyết áp tâm thu và huyết áp tâm trương lần lượt là 135 mmHg và 76 mmHg. Biết rằng trong cả quá trình đo, nhiệt độ khí trong túi không đổi bằng 27 °C, áp suất khí quyển là 760 mmHg, 1 mmHg = 133,3 Pa, thời điểm đọc huyết áp tâm thu, thể tích khí là 110 ml. Lấy $R=8{,}31\\ \\text{J/(mol·K)}$, $N_A=6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045717128-hinh-8.jpg\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Số phân tử khí có trong túi khí tại thời điểm đọc huyết áp tâm thu là $x\\cdot10^{21}$ hạt. Giá trị của x là bao nhiêu (kết quả làm tròn đến phần trăm)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số chỉ đồng hồ là phần áp suất tăng thêm so với áp suất khí quyển nên $p=760+135=895$ mmHg $=895\\cdot133{,}3\\approx1{,}193\\cdot10^{5}$ Pa.</p><p class=\"text-base leading-relaxed my-2\">$pV=nRT=\\dfrac{N}{N_A}RT\\Rightarrow N=\\dfrac{pVN_A}{RT}=\\dfrac{1{,}193\\cdot10^{5}\\cdot110\\cdot10^{-6}\\cdot6{,}02\\cdot10^{23}}{8{,}31\\cdot300}\\approx3{,}17\\cdot10^{21}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $x=3{,}17$.</p>"
+  }
+ },
+ {
+  "id": 1480414,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề không cho R; dấu phẩy trong $…$ ở lời giải; 115 giờ khớp (75,7 mol / 0,011 mol/phút).",
+  "moi": {
+   "question": "Một bình chứa khí oxygen (O<sub>2</sub>) được sử dụng trong y tế có thể tích 14 lít, nhiệt độ 30 °C và áp suất 15.10<sup>6</sup> Pa.<br>Bình khí oxygen trên được sử dụng cho một bệnh nhân. Người bệnh cần được cung cấp khí oxygen với tốc độ cần thiết là 0,011 mol/phút. Khi áp suất khí oxygen trong bình giảm còn 1,38.10<sup>6</sup> Pa thì không đạt yêu cầu cho bệnh nhân nên phải thay bình. Coi rằng trong quá trình sử dụng, nhiệt độ của bình không đổi. Lấy $R=8{,}31\\ \\text{J/(mol·K)}$. Nếu bệnh nhân này sử dụng bình oxygen liên tục với tốc độ cần thiết thì thời gian từ lúc bắt đầu sử dụng đến khi phải thay bình là bao nhiêu giờ (kết quả làm tròn đến chữ số hàng đơn vị)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045759332-hinh-8.jpg\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi nên số mol khí đã dùng tính từ độ giảm áp suất theo phương trình Clapeyron: $\\Delta n = \\dfrac{(p_1 - p_2)V}{RT} = \\dfrac{(15 - 1{,}38)\\cdot10^{6}\\cdot 14\\cdot10^{-3}}{8{,}31\\cdot 303} \\approx 75{,}7$ mol.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t = \\dfrac{\\Delta n}{0{,}011} = \\dfrac{75{,}7}{0{,}011} \\approx 6884$ phút $\\approx 114{,}7$ giờ $\\approx 115$ giờ.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 115 giờ.</p>"
+  }
+ },
+ {
+  "id": 1480415,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề không cho R; dấu phẩy trong $…$ ở lời giải; 83,4 mol khớp.",
+  "moi": {
+   "question": "Một bình chứa khí oxygen (O<sub>2</sub>) được sử dụng trong y tế có thể tích 14 lít, nhiệt độ 30 °C và áp suất 15.10<sup>6</sup> Pa.<br>Lấy $R=8{,}31\\ \\text{J/(mol·K)}$. Số mol oxygen trong bình là bao nhiêu mol (kết quả làm tròn đến chữ số hàng phần mười)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí trong bình coi là khí lí tưởng nên dùng phương trình Clapeyron: $pV=nRT$.</p><p class=\"text-base leading-relaxed my-2\">Đổi: $V=14\\ \\text{lít}=14\\cdot 10^{-3}\\ \\text{m}^3$; $T=30+273=303\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{pV}{RT}=\\dfrac{15\\cdot 10^{6}\\cdot 14\\cdot 10^{-3}}{8{,}31\\cdot 303}\\approx 83{,}4\\ \\text{mol}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 83,4 mol.</p>"
+  }
+ }
+]

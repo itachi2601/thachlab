@@ -40,6 +40,8 @@ const fs = (w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
 const tb = (s) => `<div><b>${s}</b><span class="ck" style="float:right;margin:0"></span></div>`;
 const cau = (s, k) => `<div style="padding-top:1mm;line-height:1.35">${s}</div>${lines(k)}`;
 const fr = (w = 16) => `<span style="display:inline-block;width:${w}mm;height:9mm;border:.3mm solid var(--navy);border-radius:.6mm;background:#fff;vertical-align:middle;margin:0 .5mm"></span>`;
+// Dòng từ khoá 🔑 của web (khung .kw): đặt cùng dòng với tiêu đề mục (h3 inline-block) để không tốn chiều cao trang.
+const kw = (s) => `<div class="kw" style="display:inline-block;margin:0 0 0 3mm">${s}</div>`;
 const dong = (s) => `<div style="margin:.3mm 0">${s}</div>`;
 const FAB = m('\\vec F_{AB}'), FBA = m('\\vec F_{BA}');
 const ms2 = (s) => nw(m(`${s}\\ \\mathrm{m/s^2}`));
@@ -66,64 +68,66 @@ ${H.thanhSan()}</div>
 </div>
 ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f(12)} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(3)}</div>
-${h3(4, 'II.1 · Lực và phản lực', '1·4')}
+${h3(4, 'II.1 · Lực và phản lực', '1·4')}${kw('Đẩy là bị đẩy lại · luôn đi theo cặp')}
 <div class="card fig-side" style="${fs(46)};padding:1.2mm 3mm"><div>
-<div>A tác dụng lên B một lực thì B cũng ${f(25)} lên A một lực.</div>
+<div>A tác dụng lên B một lực thì B cũng ${f(20)} lên A.</div>
 <div>Hai lực này gọi là ${f(25)} và ${f(25)}.</div>
 <div>Về phương: ${f(28)}</div>
 <div>Về chiều: ${f(28)}</div>
-<div>Về độ lớn: ${f(28)}</div>
-<div style="margin:1mm 0"><b>Định luật 3 Newton:</b> ${nw(`${m('\\vec F_{AB}=')} ${f(16)}`)}</div>
-<div>${FAB}: lực ${f(12)} tác dụng lên ${f(12)}</div>
-<div>${FBA}: lực ${f(12)} tác dụng lên ${f(12)}</div></div>
-${H.boiBe()}</div>
+<div>Về độ lớn: ${f(28)}</div></div>
+${H.boiBe()}
+<div class="fx" style="grid-column:1/-1;margin:1.2mm 0 0"><div class="ten" style="display:inline">Định luật III Newton:</div> ${nw(`${m('\\vec F_{AB}=')} ${f(16)}`)}
+<ul class="dn"><li><span class="ky">${FAB}</span><span>lực ${f(12)} tác dụng lên ${f(12)} (N)</span></li><li><span class="ky">${FBA}</span><span>lực ${f(12)} tác dụng lên ${f(12)} (N)</span></li></ul></div></div>
 ${foot(1)}</section>`;
 
 const p2 = `<section class="page">
 ${head('BỐN ĐẶC ĐIỂM · HAI LỰC KẾ · BẪY 1')}
 ${h3(1, 'II.2 · Bốn đặc điểm của cặp lực – phản lực', '2·1')}
-<table><tr><th style="width:42mm">Đặc điểm</th><th>Nghĩa là</th><th style="width:40mm">Ví dụ</th></tr>
+<table><tr><th style="width:42mm"><span class="kw" style="margin:0">Đặc điểm</span></th><th>Nghĩa là</th><th style="width:40mm">Ví dụ</th></tr>
 <tr><td>Cùng ${f(25)}</td><td>cùng xuất hiện, cùng mất đi</td><td>hai kim lực kế cùng nhích</td></tr>
 <tr><td>Cùng ${f(25)}</td><td>cùng loại lực (hấp dẫn, đàn hồi…)</td><td>Trái Đất hút táo, táo hút ${f(25)}</td></tr>
 <tr><td>Cùng ${f(25)},<br>cùng phương, ngược ${f(25)}</td><td>${m('F_{AB}=F_{BA}')} dù vật nặng nhẹ khác nhau; chiều ngược nhau</td><td>xe tải đâm xe con; em đẩy thành, thành đẩy em</td></tr>
 <tr><td>Khác ${f(25)}</td><td>mỗi lực đặt lên một vật</td><td>lực em đẩy đặt lên ${f(25)}</td></tr></table>
 ${h3(2, 'II.3 · Thí nghiệm: hai lực kế kéo nhau', '2·2')}
 <div class="card fig-side" style="${fs(52)};padding:1.2mm 3mm"><div>
-<div><b>Làm:</b> móc hai lực kế ${nw('5 N')} (đã chỉnh số 0) vào nhau, đặt nằm ngang. Giữ đầu lực kế 1, kéo đầu lực kế 2 chậm, tăng dần qua 5 lần; mỗi lần đọc cả hai số chỉ.</div>
-<div style="margin-top:.6mm"><b>Đọc được tới</b> ${nw(m('\\pm 0{,}1\\ \\mathrm N'))}.</div></div>
+<div><b>Làm:</b> móc hai lực kế ${nw('5 N')} (đã chỉnh số 0) vào nhau, đặt nằm ngang. Giữ đầu lực kế 1, kéo đầu lực kế 2 chậm, tăng dần qua 5 lần; mỗi lần đọc cả hai số chỉ. <b>Đọc được tới</b> ${nw(m('\\pm 0{,}1\\ \\mathrm N'))}.</div></div>
 ${H.lucKe()}</div>
 <div class="fig-side" style="${fs(62)}">
-<table class="tbl-ct"><tr><th>Lần</th><th>Lực kế 1 (N)</th><th>Lực kế 2 (N)</th></tr>
+<table class="rk"><tr><th>Lần</th><th>Lực kế 1 (N)</th><th>Lực kế 2 (N)</th></tr>
 <tr><td>1</td><td>1,0</td><td>1,0</td></tr><tr><td>2</td><td>2,0</td><td>2,0</td></tr><tr><td>3</td><td>3,0</td><td>3,1</td></tr>
 <tr><td>4</td><td>4,1</td><td>4,0</td></tr><tr><td>5</td><td>5,0</td><td>5,0</td></tr></table>
 ${box(`<div style="line-height:1.35"><b>Trước khi làm:</b> kéo lực kế 2 tới ${nw('2,0 N')}, lực kế 1 chỉ bao nhiêu?</div><div style="margin-top:1mm">${chon(10)}</div><div class="hint" style="margin-top:1mm">Lớp đo có thể khác bảng này. Lần 3, 4 lệch ${nw('0,1 N')}: trả lời ở Câu 1 (ô 40·1).</div>`)}</div>
-<div class="card" style="margin-top:1.2mm;padding:1mm 3mm"><b>Rút ra:</b> lực và phản lực có độ lớn ${f(25)}, xuất hiện ${f(25)}; mỗi lực kế chỉ đo lực đặt lên ${f(25)}.</div>
+<div class="card" style="margin-top:1.2mm;padding:1mm 3mm"><span class="kw">Kéo nhẹ, kéo mạnh · hai số chỉ vẫn ${f(20)}</span> &nbsp;<b>Rút ra:</b> lực và phản lực có độ lớn ${f(20)}, xuất hiện ${f(20)}; mỗi lực kế chỉ đo lực đặt lên ${f(20)}.</div>
 ${h3(3, 'III · Bẫy 1 · “Bằng nhau, ngược chiều thì triệt tiêu”', '2·3')}
-<div class="fig-side" style="${fs(44)}"><div>
+<div class="bay fig-side" style="${fs(44)};margin:1.2mm 0 .6mm;padding:.8mm 6mm .6mm 3mm"><div>
 <table><tr><th></th><th>Hai lực cân bằng</th><th>Lực – phản lực</th></tr>
 <tr><td>Đặt lên</td><td>${f(12)} vật</td><td>${f(12)} vật</td></tr>
 <tr><td>Triệt tiêu?</td><td>${f(25)}</td><td>${f(25)}</td></tr>
 <tr><td>Loại lực</td><td>${f(25)}</td><td>${f(25)}</td></tr></table>
-<div style="margin-top:1mm">Hai lực cân bằng: ${f(12)} và ${f(12)} · Lực – phản lực: ${f(12)} và ${f(12)}</div></div>
-${H.sachBan()}</div>
+<div class="kw" style="margin:.4mm 0 0">Cùng một vật: cân bằng · hai vật: lực – phản lực</div>
+</div>
+${H.sachBan()}
+<div style="grid-column:1/-1">Hai lực cân bằng: ${f(12)} và ${f(12)} · Lực – phản lực: ${f(12)} và ${f(12)}</div></div>
 ${foot(2)}</section>`;
 
 const p3 = `<section class="page">
 ${head('NHẮC NHANH · HAI CÁI BẪY · TRẢ BÀI')}
 ${h3(1, 'Nhắc nhanh kiến thức cần dùng', '3·1')}
 <div class="card soft" style="padding:1mm 3mm">
-<div>Định luật 2: ${m('\\vec a=\\dfrac{\\vec F}{m}')}, ${m('\\vec a')} cùng hướng hợp lực, hợp lực chỉ gồm các lực <b>đặt lên chính vật đó</b>.</div>
+<div>Định luật 2: ${m('\\vec a=\\vec F/m')}, ${m('\\vec a')} cùng hướng hợp lực, hợp lực chỉ gồm các lực <b>đặt lên chính vật đó</b>.</div>
 <div>Vectơ đối ${m('-\\vec F')}: cùng độ lớn, cùng phương, ngược chiều với ${m('\\vec F')}. &nbsp;Từ nghỉ, gia tốc không đổi: ${nw(m('v=at'))}; ${nw(m('a=\\Delta v/\\Delta t'))}.</div></div>
 ${h3(2, 'Bẫy 2 · “Xe nặng đâm xe nhẹ thì lực lớn hơn”', '3·2')}
+<div class="bay" style="margin:1.2mm 0 .6mm;padding:.8mm 6mm .6mm 3mm"><div class="kw" style="margin:0 0 .4mm">Va chạm hai vật · so lực, so gia tốc</div>
 <table><tr><th style="width:44mm"></th><th>Xe tải ${nw('8000 kg')}</th><th>Xe con ${nw('1000 kg')}</th></tr>
 <tr><td>Lực xe kia tác dụng lên nó</td><td>${f(25)}</td><td>${nw('40 000 N')}</td></tr>
 <tr><td>Gia tốc ${m('a=F/m')}</td><td>${f(25)}</td><td>${f(25)}</td></tr></table>
-<div style="margin-top:.6mm">Xe con hỏng nặng hơn vì ${f(25)} của nó lớn hơn, không phải vì ${f(25)} lớn hơn. Khi lực tương tác là hợp lực lên mỗi vật: ${nw(`${m('m_Aa_A=')} ${f(16)}`)}</div>
+<div style="margin-top:.6mm">Xe con hỏng nặng hơn vì ${f(25)} của nó lớn hơn, không phải vì ${f(25)} lớn hơn. Khi lực tương tác là hợp lực lên mỗi vật: ${nw(`${m('m_Aa_A=')} ${f(16)}`)}</div></div>
 ${h3(3, 'Bẫy 3 · “Phải có thứ gì bên ngoài để đẩy” (về nhà)', '3·3')}
-<div class="fig-side" style="${fs(36)}"><div>
-${cau('<b>Trong chân không, tên lửa đẩy vào cái gì? Cái gì đẩy tên lửa đi lên?</b>', 2)}
+<div class="bay fig-side" style="${fs(36)};margin:1.2mm 0 .6mm;padding:.8mm 6mm .6mm 3mm"><div>
+<div class="kw" style="margin:0">Đẩy cái gì · cái đó đẩy lại</div>
+${cau('<b>Trong chân không, tên lửa đẩy vào cái gì? Cái gì đẩy tên lửa đi lên?</b>', 1)}
 ${cau('<b>Phi hành gia đứng yên ngoài không gian ném búa về phía trước. Người sẽ thế nào? Vì sao?</b>', 2)}</div>
-${H.tenLua()}</div>
+${H.tenLua('Tên lửa rời bệ phóng, khí nóng phụt xuống. <span style="font-size:.85em">Ảnh: Bill Ingalls · Wikimedia · PD</span>')}</div>
 ${h3(4, 'IV · Trả bài 6 câu', '3·4')}
 ${box(`${tb('1. Phát biểu định luật 3 Newton.')}${lines(1)}
 ${tb('2. Viết biểu thức, nói rõ từng kí hiệu.')}${lines(1)}
@@ -173,7 +177,7 @@ ${h3(3, 'VI · Đời sống: ai đẩy lại ta?', '5·3')}
 <tr><td>Bắn súng</td><td>súng đẩy đạn về trước</td><td></td></tr>
 <tr><td>Đá bóng</td><td>chân đẩy bóng về trước</td><td></td></tr></table>
 ${h3(4, 'Mang về: điều em dễ quên nhất', '5·4')}
-${box(wl('1.', 2) + wl('2.', 2) + wl('3.', 2))}
+<div class="chot" style="margin:1.2mm 0 0;padding:.6mm 7mm .4mm 3mm"><div class="nhan">Chốt bài</div>${wl('1.', 2) + wl('2.', 2) + wl('3.', 2)}</div>
 ${foot(5)}</section>`;
 
 const dang = [

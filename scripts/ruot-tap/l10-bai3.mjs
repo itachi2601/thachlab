@@ -56,7 +56,7 @@ ${dong(`${ck}Ghi ${m('A=\\overline{A}\\pm\\Delta A')} đúng <b>chữ số có n
 ${h3(2, 'Dự đoán trước khi học', '1·2')}
 <div class="card">
 <p style="margin:0 0 1mm">Hai bạn cùng đo một cục tẩy: A dùng thước kẻ vạch 1 mm đọc “12 mm”; B dùng thước điện tử đọc “12,05 mm”. Hai con số khác nhau. Điều nào hợp lí nhất?</p>
-<div class="fig-side" style="${fs(46)}"><div>
+<div class="fig-side" style="${fs(40)}"><div>
 ${opt('A', 'Một bạn chắc chắn đọc sai, vì kích thước thật chỉ có một con số')}
 ${opt('B', 'Cả hai có thể đúng: dụng cụ chia nhỏ hơn thì sát giá trị thật hơn')}
 ${opt('C', 'Bạn A ghi thành 12,00 mm là chính xác ngang bạn B')}
@@ -67,8 +67,9 @@ ${H.haiThuoc()}</div>
 ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 ${h3(4, 'II.1 · Bảy đơn vị cơ bản của hệ SI', '1·4')}
+<div class="kw" style="margin:.6mm 0 .8mm">7 đơn vị cơ bản · còn lại là dẫn xuất</div>
 <table><tr><th>Đại lượng</th><th style="width:34mm">Đơn vị</th><th style="width:22mm">Kí hiệu</th></tr>
-${kyHieu.map((x) => `<tr><td style="height:6mm">${x}</td><td></td><td></td></tr>`).join('')}</table>
+${kyHieu.map((x) => `<tr><td style="height:4.8mm">${x}</td><td></td><td></td></tr>`).join('')}</table>
 ${foot(1)}</section>`;
 
 // ---------- Trang 2: thứ nguyên · loại sai số · sai số dụng cụ ----------
@@ -82,22 +83,24 @@ ${h3(2, 'II.2 · Thứ nguyên: kiểm công thức', '2·2')}
 <div class="card" style="padding:1.2mm 3mm">
 <div>Thứ nguyên ${m('[X]')} cho biết đơn vị của ${m('X')} dựng từ đơn vị cơ bản thế nào. Kí hiệu: ${m('\\mathrm L')} chiều dài · ${m('\\mathrm M')} khối lượng · ${m('\\mathrm T')} thời gian.</div>
 <div class="hint" style="margin:.4mm 0">Cho sẵn: ${nw(`${m('[v]=\\mathrm{L\\,T^{-1}}')}`)} · ${nw(`${m('[a]=\\mathrm{L\\,T^{-2}}')}`)} · hệ số như ${m('\\tfrac12')}, ${m('2')} không có thứ nguyên.</div>
-<div>Hai vế của công thức phải ${f(22)} thứ nguyên; các số hạng cộng, trừ nhau cũng phải ${f(22)} thứ nguyên.</div></div>
+<div>Các số hạng cộng, trừ nhau cũng phải ${f(22)} thứ nguyên.</div></div>
+<div class="kw">Thứ nguyên ${m('[X]')} · hai vế ${f(22)} thứ nguyên</div>
 <table><tr><th style="width:44mm">Công thức</th><th>[vế trái]</th><th>[vế phải]</th><th style="width:30mm">Cùng thứ nguyên?</th></tr>
-<tr><td style="height:9mm">${m('v=a\\,t^{2}')}</td><td></td><td></td>${yn}</tr>
-<tr><td style="height:9mm">${m('s=\\tfrac12\\,a\\,t^{2}')}</td><td></td><td></td>${yn}</tr>
-<tr><td style="height:9mm">${m('v^{2}=v_0^{2}+a\\,s')}</td><td></td><td></td>${yn}</tr></table>
+<tr><td style="height:8mm">${m('v=a\\,t^{2}')}</td><td></td><td></td>${yn}</tr>
+<tr><td style="height:8mm">${m('s=\\tfrac12\\,a\\,t^{2}')}</td><td></td><td></td>${yn}</tr>
+<tr><td style="height:8mm">${m('v^{2}=v_0^{2}+a\\,s')}</td><td></td><td></td>${yn}</tr></table>
 <div style="margin-top:1mm">Công thức thứ ba cùng thứ nguyên mà vẫn sai (còn thiếu một hệ số): hệ số cần thêm là ${f(14)}. Kiểm thứ nguyên chỉ bắt được lỗi ${f(25)}, không bắt được thiếu ${f(25)}.</div>
 ${h3(3, 'II.3 · Phép đo và hai loại sai số', '2·3')}
+<div class="kw">${f(18)} · ${f(18)} · hệ thống · ngẫu nhiên</div>
 <div class="fig-side" style="${fs(44)}"><div>
 <div>Đo ${f(25)}: đọc ngay trên dụng cụ (cân khối lượng, bình chia độ). Đo ${f(25)}: qua công thức với các đại lượng đo trực tiếp (tốc độ, khối lượng riêng).</div>
 <div class="hint" style="margin:.4mm 0">ĐCNN: độ chia nhỏ nhất của dụng cụ. Sai số dụng cụ ${nw(m('\\Delta A_{\\mathrm{dc}}'))}: dụng cụ có vạch chia lấy ${f(14)} ĐCNN; dụng cụ hiện số lấy ${f(14)} ĐCNN.</div>
 <div>Mép cục tẩy nằm đúng vạch 12: ${nw(`${m('A=(12{,}0\\pm')} ${f(12)}${m(')\\ \\mathrm{mm}')}`)}, vì ĐCNN của thước là ${f(12)} mm.</div></div>
 ${H.thuocDoc()}</div>
 <table style="margin-top:1mm"><tr><th style="width:34mm"></th><th>Sai số hệ thống</th><th>Sai số ngẫu nhiên</th></tr>
-<tr><td style="height:9mm">Lệch thế nào?</td><td></td><td></td></tr>
-<tr><td style="height:9mm">Do đâu?</td><td></td><td></td></tr>
-<tr><td style="height:9mm">Đo nhiều lần có giảm?</td><td></td><td></td></tr></table>
+<tr><td style="height:8mm">Lệch thế nào?</td><td></td><td></td></tr>
+<tr><td style="height:8mm">Do đâu?</td><td></td><td></td></tr>
+<tr><td style="height:8mm">Đo nhiều lần có giảm?</td><td></td><td></td></tr></table>
 <div style="margin-top:1mm">Thước mòn đầu luôn đo thiếu: ${f(25)}. &nbsp;Bấm đồng hồ lúc sớm lúc muộn: ${f(25)}.</div>
 ${foot(2)}</section>`;
 
@@ -106,9 +109,9 @@ const tdo = [20.19, 19.85, 20.14, 19.94, 20.23];
 const p3 = `<section class="page">
 ${head('ĐO NHIỀU LẦN · SAI SỐ TUYỆT ĐỐI · SAI SỐ TỈ ĐỐI')}
 ${h3(1, 'II.4 · Sai số tuyệt đối của phép đo trực tiếp', '3·1')}
-<div class="card" style="padding:1.2mm 3mm">
-<div>${m('\\overline{A}=\\dfrac{A_1+A_2+\\dots+A_n}{n}')} · ${m('\\Delta A_i=|\\overline{A}-A_i|')} · ${m('\\Delta A=\\overline{\\Delta A}+\\Delta A_{\\mathrm{dc}}')}</div>
-<div>Chỉ đo 1 lần thì ${nw(`${m('\\Delta A=')} ${f(14)}`)}. Ở đây ${m('\\overline{\\Delta A}')} là trung bình của các ${m('\\Delta A_i')}.</div></div>
+<div class="kw" style="margin:.4mm 0 0">Lệch trung bình + sai số dụng cụ</div>
+<div class="fx" style="margin:1.6mm 0 .8mm;padding:.8mm 7mm .6mm 3mm">${m('\\overline{A}=\\tfrac{A_1+A_2+\\dots+A_n}{n}')} · ${m('\\Delta A_i=|\\overline{A}-A_i|')} · ${m('\\Delta A=\\overline{\\Delta A}+\\Delta A_{\\mathrm{dc}}')}</div>
+<div>Chỉ đo 1 lần thì ${nw(`${m('\\Delta A=')} ${f(14)}`)}. Ở đây ${m('\\overline{\\Delta A}')} là trung bình của các ${m('\\Delta A_i')}.</div>
 ${h3(2, 'Thí nghiệm: 10 dao động của con lắc đơn, đo 5 lần', '3·2')}
 <div class="fig-side" style="${fs(46)}"><div>
 <div><b>Làm:</b> con lắc dài ${nw('1,000 m')}, lệch ${nw(m('5^\\circ'))} rồi thả; đồng hồ số (ĐCNN ${nw('0,01 s')}) bấm thời gian ${m('t')} của 10 dao động, 5 lần.</div>
@@ -121,10 +124,9 @@ ${H.diemDo()}</div>
 <div>${nw(`${m('\\overline{t}=')} ${f(16)} s`)} · ${nw(`${m('\\overline{\\Delta t}=')} ${f(16)} s`)} · ${nw(`${m('\\Delta t_{\\mathrm{dc}}=')} ${f(12)} s`)}</div>
 <div>${nw(`${m('\\Delta t=')} ${f(16)} s`)} · ghi kết quả: ${nw(`${m('t=(')} ${f(16)} ± ${f(12)}${m(')\\ \\mathrm s')}`)}</div></div>
 ${h3(3, 'II.5 · Sai số tỉ đối: mức độ chính xác', '3·3')}
-<div class="card" style="padding:1.2mm 3mm">
-<div>${m('\\delta A=\\dfrac{\\Delta A}{\\overline{A}}\\cdot 100\\,\\%')}. Cùng ${dA}, đại lượng đo càng ${f(14)} thì ${dl} càng lớn.</div>
-<div style="margin-top:.6mm">Con lắc: ${nw(`${m('\\delta t=')} ${f(16)} %`)}. Nghĩa là cứ ${nw('100 s')} đo thì sai chừng ${f(12)} s.</div>
-<div style="margin-top:.6mm">Đo ${nw('2 s')} mà sai ${nw('0,15 s')}: ${nw(`${m('\\delta=')} ${f(14)} %`)}</div></div>
+<div class="kw" style="margin:.4mm 0 0">Sai số tỉ đối: ${dA} chia ${Ab}</div>
+<div class="fx" style="margin:1.6mm 0 .8mm;padding:.8mm 7mm .6mm 3mm">${m('\\delta A=\\tfrac{\\Delta A}{\\overline{A}}\\cdot 100\\,\\%')} &nbsp;· Cùng ${dA}, đại lượng đo càng ${f(14)} thì ${dl} càng lớn.</div>
+<div style="margin-top:.6mm">Con lắc: ${nw(`${m('\\delta t=')} ${f(16)} %`)}. Nghĩa là cứ ${nw('100 s')} đo thì sai chừng ${f(12)} s. &nbsp;Đo ${nw('2 s')} mà sai ${nw('0,15 s')}: ${nw(`${m('\\delta=')} ${f(14)} %`)}</div>
 ${h3(4, 'IV · Trả bài 6 câu', '3·4')}
 ${box(`${tb('1. Bảy đơn vị cơ bản SI; thứ nguyên và hai quy tắc kiểm công thức?')}${lines(1)}
 ${tb('2. Hệ thống khác ngẫu nhiên thế nào? Đo nhiều lần giảm loại nào?')}${lines(1)}
@@ -138,23 +140,26 @@ ${foot(3)}</section>`;
 const p4 = `<section class="page">
 ${head('PHÉP ĐO GIÁN TIẾP · CHỮ SỐ CÓ NGHĨA · BA CÁI BẪY')}
 ${h3(1, 'II.6 · Sai số của phép đo gián tiếp', '4·1')}
-<table><tr><th style="width:46mm">Phép tính</th><th>Sai số tìm được</th></tr>
-<tr><td style="height:11mm">${m('F=X\\pm Y\\pm Z')} (trừ cũng vậy)</td><td>${m('\\Delta F=')} ${f(40)}</td></tr>
-<tr><td style="height:11mm">${m('A=X\\,\\dfrac{Y}{Z}')}</td><td>${m('\\delta A=')} ${f(40)}</td></tr>
-<tr><td style="height:11mm">${m('A=X^{n}\\dfrac{Y^{m}}{Z^{k}}')}</td><td>${m('\\delta A=')} ${f(40)}</td></tr></table>
+<div class="kw" style="margin:.3mm 0 .5mm">Cộng/trừ: ${f(12)} ${dA} · nhân/chia: ${f(12)} ${m('\\delta')} · mũ: ${f(12)} ${m('\\delta')}</div>
+<table><tr><th style="width:56mm">Phép tính</th><th>Sai số tìm được</th></tr>
+<tr><td style="height:9.5mm">${m('F=X\\pm Y\\pm Z')} (trừ cũng vậy)</td><td>${m('\\Delta F=')} ${f(40)}</td></tr>
+<tr><td style="height:9.5mm">${m('A=X\\,\\dfrac{Y}{Z}')}</td><td>${m('\\delta A=')} ${f(40)}</td></tr>
+<tr><td style="height:9.5mm">${m('A=X^{n}\\dfrac{Y^{m}}{Z^{k}}')}</td><td>${m('\\delta A=')} ${f(40)}</td></tr></table>
 <div style="margin-top:1mm">Hình lập phương ${m('V=a^{3}')}, đo được ${nw(`${m('\\delta a=0{,}5\\,\\%')}`)}: ${nw(`${m('\\delta V=')} ${f(16)} %`)}</div>
 ${h3(2, 'II.7 · Ghi kết quả và chữ số có nghĩa', '4·2')}
-<div class="card" style="padding:1.2mm 3mm">
-<div>${m('A=\\overline{A}\\pm\\Delta A')}. ${dA} giữ 1–2 chữ số có nghĩa: chữ số đầu là ${f(12)} hoặc ${f(12)} thì giữ ${f(12)} chữ số, còn lại giữ ${f(12)}.</div>
+<div class="kw" style="margin:.4mm 0 0">Ghi ${m('A=\\overline{A}\\pm\\Delta A')}</div>
+<div class="fx" style="margin:1.2mm 0 .5mm;padding:.6mm 7mm .4mm 3mm"><span class="ten">Kết quả đo</span> &nbsp;${m('A=\\overline{A}\\pm\\Delta A')}</div>
+<div>
+<div>${dA} giữ 1–2 chữ số có nghĩa: chữ số đầu là ${f(12)} hoặc ${f(12)} thì giữ ${f(12)} chữ số, còn lại giữ ${f(12)}.</div>
 <div>${Ab} viết đến cùng ${f(25)} với ${dA}. &nbsp;Số 0 đứng đầu ${ck}có ${ck}không có nghĩa; số 0 cuối phần thập phân ${ck}có ${ck}không có nghĩa.</div></div>
 <table style="text-align:center;margin-top:1mm"><tr><th style="text-align:center">Số</th><th style="text-align:center">${nw(m('0{,}0620'))}</th><th style="text-align:center">${m('1007')}</th><th style="text-align:center">${m('0{,}00040')}</th><th style="text-align:center">${m('2{,}50')}</th></tr>
 <tr><td style="height:7mm"><b>Số CSCN</b></td><td></td><td></td><td></td><td></td></tr></table>
 <div style="margin-top:1mm">Đo quãng đường nhiều lần được ${nw(m('\\overline{s}=2{,}3856\\ \\mathrm m'))}, ${nw(m('\\Delta s=0{,}013\\ \\mathrm m'))}. Ghi: ${nw(`${m('s=(')} ${f(16)} ± ${f(14)}${m(')\\ \\mathrm m')}`)}</div>
 ${h3(3, 'III · Ba cái bẫy hay sập', '4·3')}
-<div class="fig-side" style="${fs(46)}"><div class="card" style="padding:1mm 3mm;margin:0">
-<div class="trap">${ck}<span><b>“Đo nhiều lần thì sai số nào cũng nhỏ đi.”</b> Chỉ giảm sai số ${f(22)}; cân luôn chỉ thừa ${nw('0,3 g')} thì trung bình 5 lần vẫn thừa ${f(12)} g.</span></div>
-<div class="trap">${ck}<span><b>“Sai số tuyệt đối nhỏ là đo chính xác.”</b> So ${f(12)}, không so ${f(12)}: tấm bìa ${nw(m('(250{,}0\\pm0{,}5)\\ \\mathrm{mm}'))} có ${nw(`${m('\\delta=')} ${f(12)} %`)}, cục tẩy ${nw(m('(12{,}0\\pm0{,}5)\\ \\mathrm{mm}'))} có ${nw(`${m('\\delta=')} ${f(12)} %`)}.</span></div>
-<div class="trap">${ck}<span><b>“Ghi thêm số 0 cho đẹp.”</b> ${nw(m('1{,}5\\ \\mathrm m'))} và ${nw(m('1{,}500\\ \\mathrm m'))} khác nhau: dụng cụ đo tới ${f(16)} và tới ${f(16)}.</span></div></div>
+<div class="fig-side" style="${fs(36)}"><div>
+<div class="bay" style="margin:1.4mm 0 .4mm;padding:.8mm 7mm .6mm 2.5mm"><span class="nhan">${ck}Bẫy 1: “Đo nhiều lần thì sai số nào cũng nhỏ đi.”</span> Chỉ giảm sai số ${f(22)}; cân luôn chỉ thừa ${nw('0,3 g')} thì trung bình 5 lần vẫn thừa ${f(12)} g.</div>
+<div class="bay" style="margin:1.4mm 0 .4mm;padding:.8mm 7mm .6mm 2.5mm"><span class="nhan">${ck}Bẫy 2: “Sai số tuyệt đối nhỏ là đo chính xác.”</span> So ${f(12)}, không so ${f(12)}: tấm bìa ${nw(m('(250{,}0\\pm0{,}5)\\ \\mathrm{mm}'))} có ${nw(`${m('\\delta=')} ${f(12)} %`)}, cục tẩy ${nw(m('(12{,}0\\pm0{,}5)\\ \\mathrm{mm}'))} có ${nw(`${m('\\delta=')} ${f(12)} %`)}.</div>
+<div class="bay" style="margin:1.4mm 0 .4mm;padding:.8mm 7mm .6mm 2.5mm"><span class="nhan">${ck}Bẫy 3: “Ghi thêm số 0 cho đẹp.”</span> ${nw(m('1{,}5\\ \\mathrm m'))} và ${nw(m('1{,}500\\ \\mathrm m'))} khác nhau: dụng cụ đo tới ${f(16)} và tới ${f(16)}.</div></div>
 ${H.haiHang('Dãy 1 và dãy 2: năm lần đo cùng một vật; nét đứt là giá trị thật.')}</div>
 ${h3(4, 'Làm nhanh', '4·4')}
 <div class="card" style="padding:1.2mm 3mm"><div>Cân điện tử có ĐCNN ${nw('0,1 g')} chỉ ${nw('25,3 g')}. Đo một lần: ghi ${nw(`${m('m=(')} ${f(14)} ± ${f(12)}${m(')\\ \\mathrm g')}`)}</div></div>

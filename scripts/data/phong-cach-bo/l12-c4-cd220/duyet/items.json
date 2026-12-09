@@ -1,0 +1,141 @@
+[
+ {
+  "id": 2063,
+  "ghiChu": "SỬA (máy chưa cho qua) · B3, B11, B12 · Đề dài, viết 'U0; I0' bằng dấu chấm phẩy; lời giải đặt các đoạn 'Sai vì' sau dòng chốt. · MÁY BÁO: lời giải 'Chọn X' lệch answer",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 3,
+   "options": [
+    "$U_0=I_0\\sqrt{\\dfrac{u_2-u_1}{i_2-i_1}}$",
+    "$U_0=I_0\\sqrt{\\dfrac{u_2^2-u_1^2}{i_1^2-i_2^2}}$",
+    "$U_0=I_0\\sqrt{\\dfrac{i_2^2-i_1^2}{u_2^2-u_1^2}}$",
+    "$U_0=I_0\\sqrt{\\dfrac{u_2^2-u_1^2}{i_2^2-i_1^2}}$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đoạn mạch xoay chiều có điện áp và cường độ dòng điện vuông pha nhau, giá trị cực đại lần lượt là $U_0$ và $I_0$. Tại thời điểm $t_1$ và $t_2$, điện áp và cường độ dòng điện có giá trị lần lượt là $u_1$, $i_1$ và $u_2$, $i_2$. Hệ thức xác định $U_0$ là</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$u$ và $i$ vuông pha nên tại mọi thời điểm $\\dfrac{u^2}{U_0^2}+\\dfrac{i^2}{I_0^2}=1$.</p><p class=\"text-base leading-relaxed my-2\">Viết cho $t_1$, $t_2$ rồi trừ vế: $\\dfrac{u_2^2-u_1^2}{U_0^2}=\\dfrac{i_1^2-i_2^2}{I_0^2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow U_0=I_0\\sqrt{\\dfrac{u_2^2-u_1^2}{i_1^2-i_2^2}}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A không bình phương $u$, $i$, trong khi hệ thức vuông pha liên hệ $u^2$ và $i^2$; C đảo tử và mẫu nên vế phải có đơn vị A²/V chứ không phải V; D có mẫu $i_2^2-i_1^2$ trái dấu tử số (khi $|u|$ tăng thì $|i|$ giảm) nên biểu thức dưới căn âm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên bình phương $u$, $i$; hệ thức vuông pha liên hệ $u^2$ và $i^2$.",
+    "C": "Đảo ngược tỉ số: $\\dfrac{U_0^2}{I_0^2}$ bằng hiệu bình phương của $u$ chia hiệu bình phương của $i$, không phải ngược lại.",
+    "D": "Sai dấu ở mẫu: khi $u^2$ tăng thì $i^2$ giảm, nên mẫu phải là $i_1^2-i_2^2$ để biểu thức dưới căn dương."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5155,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Mơ hồ: phương án A (cường độ và chiều thay đổi tuần hoàn) cũng đúng với dòng xoay chiều, hai phương án đúng."
+ },
+ {
+  "id": 5168,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B2 · Đáp án 'đèn luôn sáng' dựa vào quán tính nhiệt dây tóc (ngoài yêu cầu cần đạt) và mơ hồ với phương án 'tắt rồi sáng 100 lần'; số liệu 200 V lệch 220 V."
+ },
+ {
+  "id": 5181,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B8 · Ý c (Đúng) và ý d (Sai) gần như cùng một phát biểu 'cứ sau một khoảng thời gian thì đổi chiều', đúng/sai không dứt khoát; không có bối cảnh."
+ },
+ {
+  "id": 457431,
+  "ghiChu": "VIẾT LẠI · B12 · Đã đọc hình, đáp án 4 ý đúng (B đi lên từ (1), dòng trong BC từ B đến C); nhưng lời giải chữ vụn bằng <br> và 2 ảnh lời giải (hình 15, 16) mang watermark 'thukhoadaihoc.vn' — cần thầy quyết bỏ/vẽ lại ảnh trước khi viết lại. · 2026-12-06 giải lại: sửa · MÁY BÁO: mất/đổi hình",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "question": "Mô hình nguyên lý cấu tạo và hoạt động của máy phát điện xoay chiều gồm khung dây hình chữ nhật ABCD có thể quay trong từ trường đều có phương ngang như hình vẽ bên. Khung dây quay theo chiều mũi tên quanh trục đối xứng nằm ngang. Chọn gốc thời gian (t = 0) khi điểm B đi qua vị trí (1). <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260062888-hinh-14.jpg\" alt=\"Hình 14\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Tại thời điểm t = 0, từ thông qua khung dây bằng không.",
+     "answer": true
+    },
+    {
+     "text": "Rotor là phần ứng, stato là phần cảm.",
+     "answer": true
+    },
+    {
+     "text": "Tại thời điểm t = 0, dòng điện qua cạnh BC có chiều từ C đến B.",
+     "answer": false
+    },
+    {
+     "text": "Trong giai đoạn điểm B di chuyển từ vị trí (1) đến (3) thì dòng điện chạy qua điện trở R đổi chiều một lần.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Tại $t=0$ khung nằm ngang, mặt phẳng khung song song với các đường sức từ nằm ngang nên không có đường sức xuyên qua khung, $\\Phi=0$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Rôto (khung dây quay) là phần ứng, nơi sinh ra suất điện động; stato (nam châm đứng yên) là phần cảm, tạo ra từ trường.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Khi B rời vị trí (1) đi lên, cạnh AB chuyển động lên trên trong từ trường hướng từ N sang S, cạnh CD chuyển động xuống. Từ thông qua khung tăng từ $0$; áp dụng định luật Lenz (hoặc quy tắc bàn tay phải cho cạnh AB) được dòng điện trong khung có chiều A → B → C → D, nên trong cạnh BC dòng điện đi từ B đến C, không phải từ C đến B.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Từ (1) đến (3) khung đi qua vị trí (2), tại đó mặt khung vuông góc với đường sức, $|\\Phi|$ cực đại, $e=0$ và dòng điện đổi chiều. Trong giai đoạn này dòng điện qua $R$ đổi chiều đúng một lần.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 464049,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B2 · Mẹo đếm '2f − 1 lần trong giây đầu' phụ thuộc cách đếm điểm t = 0 và t = 1 s, mơ hồ và ngoài yêu cầu cần đạt."
+ },
+ {
+  "id": 1478980,
+  "ghiChu": "HỎI THẦY · B3, B11, B12 · Đã đọc hình b (cực đại ở t = 0, 15, 30 ms nên T = 15 ms, đáp số 67 đúng). Câu 'B = 8,00.10 T' mất số mũ và B, d, N không dùng cho câu hỏi tần số → bỏ; lời giải viết '15.10^{-3}', thiếu dòng chốt. | kiem-code: số mũ trục thời gian hình b mờ; đáp số 67 Hz chỉ đúng nếu đơn vị là ms."
+ },
+ {
+  "id": 1479840,
+  "ghiChu": "HỎI THẦY · B1, B8 · Đề bị cụt: biểu thức i1, i2, i3 mất (chỉ còn ma trận rỗng), 'bằng (ith = 0)' sai câu; không dựng lại từ lời giải. Lời giải cho i1 = 8cos(100πt), i2 = 8cos(100πt + 2π/3) → 4√3 ≈ 6,9 A đúng nếu đề vậy — thầy xác nhận biểu thức gốc."
+ },
+ {
+  "id": 1481736,
+  "ghiChu": "VIẾT LẠI · B10 · Đã đọc hình: biên độ 3 ô và 2 ô, khi đường nhỏ cực đại thì đường lớn ở 2/3 biên → cos Δφ = 2/3, Δφ ≈ 48,2° đúng. Nhưng ảnh lời giải hinh-19 in chìm 'thukhoadaihoc.vn' (bản quyền, như #457431) — không được đổi ảnh, thầy quyết thay/bỏ ảnh. · 2026-12-06 giải lại: sửa · MÁY BÁO: mất/đổi hình",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": "48,2",
+   "question": "Hình vẽ bên là đồ thị biểu diễn hiệu điện thế và cường độ dòng điện tức thời chạy qua mạch theo thời gian (các đường hình sin). Độ lệch pha giữa hiệu điện thế và cường độ dòng điện trong mạch bằng bao nhiêu độ? (kết quả làm tròn đến chữ số hàng phần mười)<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224542215-hinh-18.png\" alt=\"Hình 18\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:221px;height:auto\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ đồ thị: một đường có biên độ $3$ ô, đường kia có biên độ $2$ ô, cùng chu kì.</p><p class=\"text-base leading-relaxed my-2\">Tại điểm hai đường cắt nhau ở phía trên, đường biên độ nhỏ đang ở cực đại ($2$ ô) còn đường biên độ lớn có giá trị $2$ ô $=\\dfrac{2}{3}$ biên độ của nó và đang giảm.</p><p class=\"text-base leading-relaxed my-2\">Trên vòng tròn lượng giác, hai vectơ quay lệch nhau góc $\\Delta\\varphi$ với $\\cos\\Delta\\varphi=\\dfrac{2}{3}$, suy ra $\\Delta\\varphi\\approx 48,2^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: lấy tỉ số ngược $\\dfrac{3}{2}$ hoặc dùng sin thay cos ($\\sin\\Delta\\varphi=\\dfrac23$ cho $41,8^\\circ$) đều không khớp vị trí hai đường trên đồ thị.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549186,
+  "ghiChu": "SỬA (máy chưa cho qua) · B1, B11, B12 · Đề ghi '(u đo bằng vôn)' cho biểu thức i, 'túc thời'; lời giải tính sai pha ở 1/400 s (ghi π/2, đúng là 3π/4). Đáp án A đúng (pha 7π/4). · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 0,
+   "options": [
+    "3/200 s",
+    "1/400 s",
+    "1/100 s",
+    "1/800 s"
+   ],
+   "question": "Cường độ dòng điện xoay chiều có biểu thức $i=I_0\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)$ ($t$ tính bằng s). Cường độ dòng điện tức thời có giá trị bằng giá trị hiệu dụng vào thời điểm nào sau đây?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$i=I=\\dfrac{I_0}{\\sqrt{2}}$ khi $\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)=\\dfrac{\\sqrt{2}}{2}$, tức pha bằng $\\pm\\dfrac{\\pi}{4}+k2\\pi$.</p><p class=\"text-base leading-relaxed my-2\">Với $t=\\dfrac{3}{200}$ s: pha $=\\dfrac{3\\pi}{2}+\\dfrac{\\pi}{4}=\\dfrac{7\\pi}{4}=-\\dfrac{\\pi}{4}+2\\pi$, thoả mãn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $t=\\dfrac{1}{400}$ s cho pha $\\dfrac{3\\pi}{4}$; $t=\\dfrac{1}{100}$ s cho pha $\\dfrac{5\\pi}{4}$; $t=\\dfrac{1}{800}$ s cho pha $\\dfrac{3\\pi}{8}$ — đều có $\\cos\\neq\\dfrac{\\sqrt{2}}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549190,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đáp án B đúng (pha −π/4 + 2008π → t = 24097/1200 s). Đề dùng chữ I hoa cho giá trị tức thời, 'cos' không dấu \\, (A) trong công thức; thiếu Sai vì, chốt. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "$\\dfrac{12049}{1440}$ s",
+    "$\\dfrac{24097}{1200}$ s",
+    "$\\dfrac{24113}{1440}$ s",
+    "$\\dfrac{22049}{1440}$ s"
+   ],
+   "question": "Dòng điện xoay chiều qua một đoạn mạch có biểu thức $i=I_0\\cos\\left(100\\pi t-\\dfrac{\\pi}{3}\\right)$ (A) ($t$ tính bằng s). Thời điểm lần thứ 2009 cường độ dòng điện tức thời $i=\\dfrac{I_0}{\\sqrt{2}}$ là",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$i=\\dfrac{I_0}{\\sqrt{2}}\\Rightarrow$ pha $100\\pi t-\\dfrac{\\pi}{3}=\\pm\\dfrac{\\pi}{4}+k2\\pi$; mỗi chu kì có 2 lần.</p><p class=\"text-base leading-relaxed my-2\">Pha bắt đầu từ $-\\dfrac{\\pi}{3}$ và tăng, nên các lần lẻ (thứ 1, 3, 5, …) có pha $-\\dfrac{\\pi}{4}+n2\\pi$; lần thứ 2009 ứng với $n=1004$.</p><p class=\"text-base leading-relaxed my-2\">$100\\pi t=2008\\pi+\\dfrac{\\pi}{3}-\\dfrac{\\pi}{4}=2008\\pi+\\dfrac{\\pi}{12}\\Rightarrow t=20{,}08+\\dfrac{1}{1200}=\\dfrac{24097}{1200}$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: các phương án mẫu 1440 không ứng với pha $\\pm\\dfrac{\\pi}{4}$ nào của dòng điện này (chẳng hạn $\\dfrac{12049}{1440}$ s $\\approx8{,}37$ s chỉ khoảng 837 lần).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

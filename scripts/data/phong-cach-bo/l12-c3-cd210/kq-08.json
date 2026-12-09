@@ -1,0 +1,281 @@
+[
+ {
+  "id": 1480461,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 0,19 không ứng với lỗi nào; thay bằng 0,65 (lấy tỉ số góc 28/43); 0,57 (tan 28°/tan 43°) vẫn đúng.",
+  "moi": {
+   "options": [
+    "0,65",
+    "1,75",
+    "0,57",
+    "0,69"
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai bình cùng thể tích, cùng loại khí nên $p=\\dfrac{mR}{MV}T$: đồ thị $p$–$T$ là đường thẳng qua gốc, hệ số góc $\\tan\\alpha=\\dfrac{mR}{MV}$ tỉ lệ với khối lượng khí.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{m_1}{m_2}=\\dfrac{\\tan28^\\circ}{\\tan43^\\circ}\\approx\\dfrac{0{,}532}{0{,}933}\\approx0{,}57$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (0,65) lấy tỉ số hai góc $\\dfrac{28^\\circ}{43^\\circ}$; B (1,75) đảo tử và mẫu; D (0,69) lấy tỉ số $\\sin$ thay cho $\\tan$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy tỉ số hai góc 28°/43° thay cho tỉ số tan.",
+    "B": "Đảo tử và mẫu: tan 43°/tan 28°.",
+    "D": "Lấy tỉ số sin thay cho tan."
+   }
+  }
+ },
+ {
+  "id": 1481909,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi lại n = pV/(RT) như 735830 (giữ 735830); lời giải còn viết công thức ngoài $…$."
+ },
+ {
+  "id": 1481984,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề không cho R, N_A (lời giải đi vòng qua k và 1,013.10^5 Pa); viết lại gọn n = N/N_A rồi p = nRT/V, 6 atm không đổi.",
+  "moi": {
+   "question": "Một bình oxygen y tế giúp bệnh nhân thở trong giai đoạn phục hồi sức khỏe, bệnh nhân cần di chuyển thường xuyên hoặc bệnh nhân thở tại nhà có thể tích cố định là 10 lít chứa khí oxygen với áp suất ban đầu là 150 atm ở nhiệt độ  $20^{^{\\circ}}C$ . Biết khí trong bình tuân theo các định luật của chất khí lí tưởng. Lấy $R=0{,}082$ atm·lít/(mol·K), $N_A=6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$.<br>Giả sử một người sử dụng bình oxygen và giảm số phân tử oxygen trong bình còn  $1{,}505\\cdot10^{24}$  phân tử ở nhiệt độ  $20^{^{\\circ}}C$ . Khi đó, áp suất của oxygen trong bình là bao nhiêu atm? (Làm tròn kết quả đến chữ số hàng đơn vị).",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số mol khí còn lại: $n_2=\\dfrac{N_2}{N_A}=\\dfrac{1{,}505\\cdot10^{24}}{6{,}02\\cdot10^{23}}=2{,}5$ mol.</p><p class=\"text-base leading-relaxed my-2\">Thể tích $V=10$ lít và nhiệt độ $T=20+273=293$ K không đổi: $p_2=\\dfrac{n_2RT}{V}=\\dfrac{2{,}5\\cdot0{,}082\\cdot293}{10}\\approx6{,}0$ atm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 6 atm.</p>"
+  }
+ },
+ {
+  "id": 1482182,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề không cho R; đáp án B (12,5.10^5 Pa, V = 2 lít, T = 300 K đọc từ hình) khớp.",
+  "moi": {
+   "question": "Một mol khí hydrogen (xem là khí lí tưởng) thực hiện quá trình biến đổi từ trạng thái (1) sang trạng thái (2), được biểu diễn trên đồ thị như hình vẽ.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047247101-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Lấy $R=8{,}31\\ \\text{J/(mol·K)}$. Áp suất của khối khí ở trạng thái (1) xấp xỉ bằng"
+  }
+ },
+ {
+  "id": 1482279,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Dấu phẩy, \\times, Pa/mol viết trong $…$ lệch chuẩn, đề không cho R; 5,5 (x 10^-5 mol) khớp.",
+  "moi": {
+   "question": "Trong khoa học vật liệu, người ta sử dụng công nghệ phún xạ. Để phún xạ, người ta sử dụng các buồng chân không để lắng đọng hơi kim loại tạo thành các màng kim loại mỏng vài nanomét. Xét một buồng chân không có thể tích 0,45 m<sup>3</sup>, nhiệt độ khí trong buồng là 22 $^{\\circ}C.$  Ở trạng thái không sử dụng, áp suất trong buồng là  $p=4{,}45\\cdot10^{-6}$ Pa.  Khi sử dụng, người ta cần tăng áp suất trong buồng lên đến 0,30 Pa bằng cách xả một lượng khí Argon vào trong buồng. Coi nhiệt độ của khí trong buồng luôn được giữ không đổi và biết rằng các chất khí không tham gia phản ứng hóa học với nhau.<br>Lấy $R=8{,}31\\ \\text{J/(mol·K)}$. Số mol khí Argon được xả vào trong buồng là bao nhiêu theo đơn vị $10^{-5}$ mol? Làm tròn kết quả đến chữ số hàng phần chục.",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích và nhiệt độ không đổi; theo phương trình Clapeyron số mol khí tỉ lệ với áp suất, nên lượng Argon xả vào ứng với độ tăng áp suất: $\\Delta n=\\dfrac{V\\Delta p}{RT}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta n=\\dfrac{0{,}45\\cdot(0{,}30-4{,}45\\cdot 10^{-6})}{8{,}31\\cdot 295}\\approx 5{,}5\\cdot 10^{-5}$ mol.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 5,5 (đơn vị $10^{-5}$ mol).</p>"
+  }
+ },
+ {
+  "id": 1517861,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề thiếu M và R; phương án trộn K với °C làm lộ đáp án và 27 °C, 600 °C bịa; thay bằng nhiễu cùng đơn vị K ứng lỗi thật (R = 8,31 với atm·lít; ±273).",
+  "moi": {
+   "answer": 2,
+   "options": [
+    "3,95 K",
+    "127 K",
+    "400 K",
+    "673 K"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Có $4{,}4$ g khí $\\text{CO}_2$ ở áp suất 2 atm có thể tích $1{,}64$ lít. Biết khối lượng mol của $\\text{CO}_2$ là 44 g/mol; lấy $R=0{,}082$ atm·lít/(mol·K). Nhiệt độ tuyệt đối của khối khí là</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí $\\text{CO}_2$ coi là khí lí tưởng: $pV=\\dfrac{m}{M}RT$ nên $T=\\dfrac{pVM}{mR}$ ($p$ tính bằng atm, $V$ bằng lít thì dùng $R=0{,}082$ atm·lít/(mol·K)).</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{2\\cdot1{,}64\\cdot44}{4{,}4\\cdot0{,}082}=400$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 3,95 K ra từ $R=8{,}31$ J/(mol·K) dùng cho áp suất atm, thể tích lít; 127 K là lấy $400-273$; 673 K là lấy $400+273$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Dùng R = 8,31 J/(mol·K) với p tính bằng atm và V bằng lít.",
+    "B": "Lấy 400 − 273: nhầm K với °C.",
+    "D": "Cộng thêm 273 vào 400 K."
+   }
+  }
+ },
+ {
+  "id": 1549069,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi lại giá trị R như 735829 (giữ 735829, đã có nhiễu thể tích mol, hằng số Boltzmann)."
+ },
+ {
+  "id": 1549070,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B6",
+   "B7"
+  ],
+  "ly_do": "Nhiễu \"chặt chẽ/chính xác/đúng hơn\" là từ đồng nghĩa không ứng hiểu lầm vật lí; ý \"cho tính được khối lượng, số mol\" đã có ở 735830 và 673903."
+ },
+ {
+  "id": 1549963,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề không cho khối lượng mol H2, CO2, N2 và lời giải trống; thêm M, viết lời giải (n = 2; 0,5; 0,25 mol), đáp án a–d giữ nguyên.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Cho 3 bình có cùng dung tích ở cùng nhiệt độ chứa các khí như sau:</p><p class=\"text-base leading-relaxed my-2\">I.  Bình (1) chứa 4 gam khí hiđrô.</p><p class=\"text-base leading-relaxed my-2\">II. Bình (2) chứa 22 gam khí cacbonic.</p><p class=\"text-base leading-relaxed my-2\">III. Bình (3) chứa 7 gam khí nitơ.</p><p class=\"text-base leading-relaxed my-2\">Biết khối lượng mol của hiđrô, cacbonic, nitơ lần lượt là 2 g/mol, 44 g/mol, 28 g/mol.</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ba bình cùng dung tích, cùng nhiệt độ nên $p=\\dfrac{nRT}{V}$ tỉ lệ thuận với số mol $n=\\dfrac{m}{M}$.</p><p class=\"text-base leading-relaxed my-2\">Bình (1): $n_1=\\dfrac{4}{2}=2$ mol; bình (2): $n_2=\\dfrac{22}{44}=0{,}5$ mol; bình (3): $n_3=\\dfrac{7}{28}=0{,}25$ mol.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Số mol bình (2) là $0{,}5$ mol chứ không phải $0{,}05$ mol.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Số mol bình (3) là $0{,}25$ mol.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Bình (1) có số mol lớn nhất ($2$ mol) nên áp suất lớn nhất.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Bình (3) có số mol nhỏ nhất ($0{,}25$ mol) nên có áp suất nhỏ nhất, bình (2) có $0{,}5$ mol.</p>"
+  }
+ },
+ {
+  "id": 1549964,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề không cho M(He), R, N_A, 1 atm; ý a–d giữ đáp án (56,25 mol; 3,39.10^25; 6,8.10^6 Pa; 6,8 atm sai vì ≈ 67 atm); chỉnh dấu nhân, thêm lời giải.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một thùng có dung tích 20 lít chứa 0,225 kg heli tại nhiệt độ là 18$^{∘}$C. Biết khối lượng mol của heli là 4 g/mol; lấy $R=8{,}31\\ \\text{J/(mol·K)}$, $N_A=6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$, $1\\ \\text{atm}=1{,}013\\cdot10^{5}\\ \\text{Pa}$.</p>",
+   "statements": [
+    {
+     "text": "Có 56,25 mol heli trong thùng",
+     "answer": true
+    },
+    {
+     "text": "Số phân tử khí heli trong thùng là $3{,}39\\cdot10^{25}$",
+     "answer": true
+    },
+    {
+     "text": "Áp suất trong thùng là $6{,}8\\cdot10^{6}$ Pa",
+     "answer": true
+    },
+    {
+     "text": "Áp suất trong thùng là 6,8 atm",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $n=\\dfrac{m}{M}=\\dfrac{225}{4}=56{,}25$ mol.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $N=nN_A=56{,}25\\cdot6{,}02\\cdot10^{23}\\approx3{,}39\\cdot10^{25}$ phân tử.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $p=\\dfrac{nRT}{V}=\\dfrac{56{,}25\\cdot8{,}31\\cdot(18+273)}{20\\cdot10^{-3}}\\approx6{,}8\\cdot10^{6}$ Pa.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $6{,}8\\cdot10^{6}$ Pa $\\approx\\dfrac{6{,}8\\cdot10^{6}}{1{,}013\\cdot10^{5}}\\approx67$ atm chứ không phải $6{,}8$ atm.</p>"
+  }
+ },
+ {
+  "id": 1549965,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B1",
+   "B8"
+  ],
+  "ly_do": "Cần định luật Dalton (áp suất riêng phần) không có trong yêu cầu cần đạt VL12; cả 4 ý đều đúng; dùng mmHg, \"ôxi/nitơ\" cũ; lời giải trống."
+ },
+ {
+  "id": 1549966,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề không cho M và R, ký tự \"𝑙\" lạ trong ý; lời giải trống; viết lời giải (4 lít; 800 K = 527 °C; 2,5 g/lít; 1 g/lít), đáp án a–d giữ nguyên.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Có 10 g khí ôxi ở 47°C, áp suất 2,05 atm. Sau khi đun nóng đẳng áp thể tích khí là 10 lít. Biết khối lượng mol của oxi là 32 g/mol; lấy $R=0{,}082$ atm·lít/(mol·K).</p>",
+   "statements": [
+    {
+     "text": "Thể tích khí trước khi đun ≈ 4 lít",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ sau khi đun ≈ 527°C",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng riêng của khí trước khi đun là 1 g/lít",
+     "answer": false
+    },
+    {
+     "text": "Khối lượng riêng của khí sau khi đun là 1 g/lít",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $n=\\dfrac{10}{32}=0{,}3125$ mol; $V_1=\\dfrac{nRT_1}{p}=\\dfrac{0{,}3125\\cdot0{,}082\\cdot320}{2{,}05}\\approx4$ lít.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Đẳng áp: $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}\\Rightarrow T_2=320\\cdot\\dfrac{10}{4}=800$ K $=527\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\rho_1=\\dfrac{m}{V_1}=\\dfrac{10}{4}=2{,}5$ g/lít chứ không phải $1$ g/lít.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\rho_2=\\dfrac{m}{V_2}=\\dfrac{10}{10}=1$ g/lít.</p>"
+  }
+ },
+ {
+  "id": 1549971,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề không cho R, k; ghi \"3,42. 10^5\" lệch chuẩn; lời giải trống; viết lời giải (224 mol; 3,9.10^5 Pa; 8,1.10^-22 J), đáp án a–d giữ nguyên.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chiếc xe tải vượt qua sa mạc Sahara. Chuyến đi bắt đầu vào sáng sớm khi nhiệt độ là 3,0$^{o}$C. Thể tích khí chứa trong mỗi lốp xe là 1,50 m$^{3}$ và áp suất trong các lốp xe là $3{,}42\\cdot10^{5}$ Pa. Coi khí trong lốp xe có nhiệt độ như ngoài trời, không thoát ra ngoài và thể tích lốp không thay đổi. Đến giữa trưa, nhiệt độ tăng lên đến 42$^{∘}$C. Lấy $R=8{,}31\\ \\text{J/(mol·K)}$, $k=1{,}38\\cdot10^{-23}\\ \\text{J/K}$.</p>",
+   "statements": [
+    {
+     "text": "Các phân tử khí trong lốp xe chuyển động liên tục và va chạm với thành lốp xe gây ra áp suất lên thành lốp.",
+     "answer": true
+    },
+    {
+     "text": "Trong mỗi lốp xe có 164 mol khí",
+     "answer": false
+    },
+    {
+     "text": "Khi đến giữa trưa, áp suất trong lốp là $3{,}9\\cdot10^{5}$ Pa",
+     "answer": true
+    },
+    {
+     "text": "Từ sáng sớm cho đến giữa trưa, độ tăng động năng tịnh tiến trung bình của một phân tử không khí là $9{,}5\\cdot10^{-21}$ J",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Các phân tử khí chuyển động nhiệt hỗn loạn, va chạm với thành lốp và gây ra áp suất lên thành lốp.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $n=\\dfrac{pV}{RT}=\\dfrac{3{,}42\\cdot10^{5}\\cdot1{,}5}{8{,}31\\cdot(3+273)}\\approx224$ mol chứ không phải $164$ mol.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Thể tích không đổi: $p_2=p_1\\dfrac{T_2}{T_1}=3{,}42\\cdot10^{5}\\cdot\\dfrac{315}{276}\\approx3{,}9\\cdot10^{5}$ Pa.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\Delta\\overline{W}_d=\\dfrac32k\\Delta T=\\dfrac32\\cdot1{,}38\\cdot10^{-23}\\cdot39\\approx8{,}1\\cdot10^{-22}$ J chứ không phải $9{,}5\\cdot10^{-21}$ J.</p>"
+  }
+ },
+ {
+  "id": 1550662,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp án B đúng, nhiễu cùng cấu trúc; lời giải chỉ một dòng chữ trơn, chưa theo định dạng (mỗi bước một <p>, dòng \"Chọn B.\").",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $n$ mol khí lí tưởng, phương trình Clapeyron – Mendeleev là $pV=nRT$, trong đó $R=8{,}31\\ \\text{J/(mol·K)}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1550663,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Phương án A (lít) và C (dm³) cùng một đơn vị nên nhiễu lặp; thay C bằng mm³, viết lại lời giải theo định dạng và ghi đủ nhiễu.",
+  "moi": {
+   "options": [
+    "lít (L)",
+    "xentimét khối (cm³)",
+    "milimét khối (mm³)",
+    "mét khối (m³)"
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $R=8{,}31\\ \\text{J/(mol·K)}$ (J = Pa·$\\text{m}^3$), áp suất tính bằng Pa thì thể tích phải tính bằng $\\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: lít, $\\text{cm}^3$, $\\text{mm}^3$ đều chưa phải đơn vị SI đi cùng Pa; dùng chúng phải đổi sang $\\text{m}^3$ ($1$ lít $=10^{-3}\\ \\text{m}^3$).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lít quen dùng cho thể tích mol nhưng 1 lít = 10⁻³ m³, cần đổi.",
+    "B": "Quên đổi cm³ sang m³ (1 cm³ = 10⁻⁶ m³).",
+    "C": "Quên đổi mm³ sang m³ (1 mm³ = 10⁻⁹ m³)."
+   }
+  }
+ },
+ {
+  "id": 1550671,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Bốn ý khái niệm đúng/sai dứt khoát, 2 đúng 2 sai; lời giải một đoạn chữ trơn, chưa theo định dạng \"a) Đúng./Sai.\" từng ý.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $n=\\dfrac{m}{M}$ với $m$ và $M$ cùng đơn vị (cùng gam hoặc cùng kilôgam).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Hằng số khí $R=8{,}31\\ \\text{J/(mol·K)}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Ở điều kiện tiêu chuẩn (0 °C, 1 atm), 1 mol khí chiếm 22,4 lít; 24,79 lít là thể tích ở điều kiện chuẩn (25 °C, 1 bar).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Từ $pV=nRT$ suy ra $\\dfrac{pV}{T}=nR$ chứ không phải $\\dfrac{n}{R}$.</p>"
+  }
+ },
+ {
+  "id": 1552196,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Cùng đề và cùng bốn ý với 1550671, chỉ xáo thứ tự; giữ 1550671."
+ }
+]

@@ -82,6 +82,7 @@ import {
   TOC_READ_STORE,
   clearPendingDang,
   parseDangHash,
+  parseMeoHash,
   parseTabHash,
   requestOpenDang,
   currentHash,
@@ -402,7 +403,7 @@ function LessonLoader() {
       // Chỉ giữ dạng chờ mở khi link thật sự đưa sang tab Bài mẫu — không để số dạng "kẹt" cho grid bài khác.
       clearPendingDang();
       const dang = parseDangHash(hash);
-      if (dang && parsed.kind === "bai_tap_mau") requestOpenDang(dang);
+      if (dang && parsed.kind === "bai_tap_mau") requestOpenDang(dang, parseMeoHash(hash));
       if (parsed.kind) selectTab(parsed.kind);
     }
     window.addEventListener("hashchange", applyHash);

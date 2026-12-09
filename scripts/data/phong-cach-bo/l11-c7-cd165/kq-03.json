@@ -1,0 +1,781 @@
+[
+ {
+  "id": 7147,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Biến u, x trong câu dẫn và ý d viết chữ trơn; đưa vào công thức, khoá đúng.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng truyền trên một dây rất dài có phương trình $u=10\\cos(2\\pi t+0{,}01\\pi x)$, trong đó $u$ và $x$ tính bằng cm, $t$ tính bằng s.</p>",
+   "statements": [
+    {
+     "text": "Chu kì của sóng là 1 s.",
+     "answer": true
+    },
+    {
+     "text": "Biên độ của sóng là 10 m.",
+     "answer": false
+    },
+    {
+     "text": "Bước sóng của sóng là 2 m.",
+     "answer": true
+    },
+    {
+     "text": "Tại điểm có $x = 50$ cm, ở thời điểm $t = 4$ s, li độ $u$ là 10 cm.",
+     "answer": false
+    }
+   ]
+  }
+ },
+ {
+  "id": 7148,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B8"
+  ],
+  "ly_do": "Ý b viết \"tần số truyền sóng\"; lời giải dồn bốn ý vào một đoạn.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Bước sóng của sóng là 50 cm.",
+     "answer": true
+    },
+    {
+     "text": "Nếu chu kì sóng là 1 s thì tần số của sóng bằng 1 Hz.",
+     "answer": true
+    },
+    {
+     "text": "Nếu chu kì sóng là 1 s thì tốc độ truyền sóng bằng 50 m/s.",
+     "answer": false
+    },
+    {
+     "text": "Nếu tần số tăng lên 5 Hz và tốc độ truyền sóng không đổi thì bước sóng là 25 cm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc hình: hai đỉnh liên tiếp ở $x = 0$ và $x = 50$ cm.</p><p class=\"text-base leading-relaxed my-2\">a) $\\lambda = 50$ cm. Đúng.</p><p class=\"text-base leading-relaxed my-2\">b) $f = \\dfrac{1}{T} = \\dfrac{1}{1} = 1$ Hz. Đúng.</p><p class=\"text-base leading-relaxed my-2\">c) $v = \\dfrac{\\lambda}{T} = \\dfrac{50}{1} = 50$ cm/s $= 0{,}5$ m/s, không phải 50 m/s. Sai.</p><p class=\"text-base leading-relaxed my-2\">d) $\\lambda' = \\dfrac{v}{f'} = \\dfrac{50}{5} = 10$ cm, không phải 25 cm. Sai.</p>"
+  }
+ },
+ {
+  "id": 7149,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "\"f = 1 Hz\" chữ trơn, ý c viết $u_{0}$ với dấu phẩy thập phân trần trong công thức.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đầu O của một sợi dây đàn hồi nằm ngang dao động điều hoà theo phương thẳng đứng với biên độ 3,6 cm và tần số $f = 1$ Hz; sau 6 s sóng truyền được 6 m. Coi đầu O bắt đầu dao động từ vị trí cân bằng theo chiều dương.</p>",
+   "statements": [
+    {
+     "text": "Vận tốc truyền sóng là 1 m/s.",
+     "answer": true
+    },
+    {
+     "text": "Bước sóng của sóng là 1 m.",
+     "answer": true
+    },
+    {
+     "text": "Phương trình dao động của đầu O là $u_O = 3{,}6\\cos\\left(2\\pi t + \\dfrac{\\pi}{2}\\right)$ (cm).",
+     "answer": false
+    },
+    {
+     "text": "Li độ của điểm M trên dây cách O đoạn 2,5 m tại thời điểm 2 s là 3,6 cm.",
+     "answer": false
+    }
+   ]
+  }
+ },
+ {
+  "id": 7151,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "u, x và \"x = 25 cm\" ở ý d viết chữ trơn; khoá đúng.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng ngang truyền trên một dây rất dài có phương trình $u=6\\cos(4\\pi t-0{,}02\\pi x)$, trong đó $u$, $x$ tính bằng cm, $t$ tính bằng s.</p>",
+   "statements": [
+    {
+     "text": "Biên độ sóng là 6 cm.",
+     "answer": true
+    },
+    {
+     "text": "Bước sóng là 100 cm.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ lan truyền của sóng là 200 cm/s.",
+     "answer": true
+    },
+    {
+     "text": "Tại điểm có toạ độ $x = 25$ cm, lúc $t = 4$ s, li độ $u$ là 6 cm.",
+     "answer": false
+    }
+   ]
+  }
+ },
+ {
+  "id": 7158,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Phương trình sóng trong câu dẫn chữ trơn; ghi chú nhiễu A, B bịa lỗi \"tính sai k/λ\", C nói \"hơn gấp 10 lần\" không khớp.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Xét một sóng truyền dọc theo trục Ox với phương trình $u = 4\\cos(240t - 80x)$ (cm), trong đó $x$ tính bằng cm, $t$ tính bằng s. Tốc độ truyền của sóng này bằng</p>",
+   "distractorNotes": {
+    "A": "Không đúng: $\\dfrac{\\omega}{k} = \\dfrac{240}{80} = 3$ cm/s, không phải 6 cm/s.",
+    "B": "Nhầm biên độ 4 cm trong phương trình với tốc độ truyền sóng.",
+    "C": "Lật ngược tỉ số: $\\dfrac{k}{\\omega} = \\dfrac{80}{240} \\approx 0{,}33$ rồi gán đơn vị m/s."
+   }
+  }
+ },
+ {
+  "id": 7163,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Viết \"vận tốc\" truyền sóng, MN chữ trơn, phương trình $u_{0}…(cm)$ dính đơn vị trong công thức.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng ngang truyền từ M đến O rồi đến N trên cùng một phương truyền sóng với tốc độ 18 m/s. Biết $MN = 3$ m và $MO = ON$, phương trình sóng tại O là $u_O = 5\\cos\\left(4\\pi t - \\dfrac{\\pi}{6}\\right)$ (cm).</p>",
+   "statements": [
+    {
+     "text": "Tần số của sóng là 2 Hz.",
+     "answer": true
+    },
+    {
+     "text": "Biên độ của sóng là 5 cm.",
+     "answer": true
+    },
+    {
+     "text": "Bước sóng là 10 m.",
+     "answer": false
+    },
+    {
+     "text": "Phương trình sóng tại M là $u_M = 5\\cos\\left(4\\pi t + \\dfrac{\\pi}{6}\\right)$ (cm).",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1227140,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "\"Acos\", ω, λ, x viết chữ trơn; lời giải thừa dòng \"Kết luận\", không có \"Sai vì\", ghi chú nhiễu trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một nguồn dao động đặt tại điểm O trên mặt chất lỏng nằm ngang phát ra dao động điều hoà theo phương thẳng đứng với phương trình $u_O = A\\cos(\\omega t)$, với $A$ là biên độ sóng, $\\omega$ là tần số góc. Sóng do nguồn này tạo ra truyền trên mặt chất lỏng có bước sóng $\\lambda$ đến điểm M cách O một khoảng $x$. Coi biên độ sóng và tốc độ truyền sóng không đổi. Phương trình dao động tại điểm M là</p>",
+   "options": [
+    "$u_M = A\\cos\\left(\\omega t - \\dfrac{\\pi x}{2\\lambda}\\right)$.",
+    "$u_M = A\\cos\\left(\\omega t - \\dfrac{\\pi x}{\\lambda}\\right)$.",
+    "$u_M = A\\cos\\left(\\omega t + \\dfrac{\\pi x}{\\lambda}\\right)$.",
+    "$u_M = A\\cos\\left(\\omega t - \\dfrac{2\\pi x}{\\lambda}\\right)$."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng truyền từ O đến M nên dao động tại M trễ pha hơn O một lượng $\\Delta\\varphi = \\dfrac{2\\pi x}{\\lambda}$; biên độ và tần số góc giữ nguyên.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow u_M = A\\cos\\left(\\omega t - \\dfrac{2\\pi x}{\\lambda}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B viết độ lệch pha thiếu thừa số ($\\dfrac{\\pi x}{2\\lambda}$ và $\\dfrac{\\pi x}{\\lambda}$ thay cho $\\dfrac{2\\pi x}{\\lambda}$); C vừa thiếu thừa số 2 vừa lấy dấu cộng, tức coi M sớm pha hơn nguồn.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Quên thừa số 2 và chia thêm cho 2: độ lệch pha thành $\\dfrac{\\pi x}{2\\lambda}$.",
+    "B": "Quên thừa số 2 trong độ lệch pha $\\dfrac{2\\pi x}{\\lambda}$.",
+    "C": "Lấy dấu cộng (coi M sớm pha hơn nguồn) và quên thừa số 2."
+   }
+  }
+ },
+ {
+  "id": 1227497,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B8"
+  ],
+  "ly_do": "Đã xem hình (A, B ở VTCB, 2 đỉnh 2 hõm, M và N cùng trên sườn đi lên): khoá đúng; sửa \"f=20Hz\", \"50cm\" chữ trơn và lời giải nói \"ngược chiều dương trục Ox\" khi hình không có trục.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trên một sợi dây đang có sóng với tần số $f = 20$ Hz. Hai điểm A và B trên dây có vị trí cân bằng cách nhau 50 cm. Tại thời điểm sợi dây có dạng như hình vẽ, phần tử tại M đang đi lên.</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218119425-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Phần tử tại N đang đi xuống.",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ truyền sóng là 5 m/s.",
+     "answer": true
+    },
+    {
+     "text": "Giữa A và B có hai đỉnh sóng và hai hõm sóng.",
+     "answer": true
+    },
+    {
+     "text": "Độ dài đoạn AB bằng hai lần bước sóng.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc hình: từ A đến B dây có 2 đỉnh và 2 hõm, đoạn AB gồm đúng hai bước sóng: $AB = 2\\lambda = 50$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\lambda = 25$ cm.</p><p class=\"text-base leading-relaxed my-2\">M nằm trên sườn đi lên (bên phải hõm thứ nhất) mà M đang đi lên, nên M lặp lại trạng thái của điểm bên phải nó: sóng truyền từ B về A.</p><p class=\"text-base leading-relaxed my-2\">a) N cũng nằm trên sườn đi lên (bên trái đỉnh thứ hai), cùng kiểu với M, nên N đang đi lên. Sai.</p><p class=\"text-base leading-relaxed my-2\">b) $v = \\lambda f = 0{,}25\\cdot 20 = 5$ m/s. Đúng.</p><p class=\"text-base leading-relaxed my-2\">c) Giữa A và B có 2 đỉnh và 2 hõm. Đúng.</p><p class=\"text-base leading-relaxed my-2\">d) $AB = 50$ cm $= 2\\lambda$. Đúng.</p>"
+  }
+ },
+ {
+  "id": 1227503,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "\"5cos\" trong phương trình và t, x viết chữ trơn; đáp số 6 m/s đúng.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng cơ truyền dọc theo trục Ox có phương trình $u = 5\\cos(6\\pi t - \\pi x)$ (cm), với $t$ đo bằng s, $x$ đo bằng m. Tốc độ truyền sóng này là bao nhiêu m/s?</p>"
+  }
+ },
+ {
+  "id": 1228079,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B8"
+  ],
+  "ly_do": "Đã xem hình (đỉnh ở 0 và 50 cm, sóng sang phải): khoá đúng; ý b nói \"cách nguồn 60 cm\" trong khi hình không có nguồn, đổi thành toạ độ $x = 60$ cm, đơn vị trong lời giải để ngoài công thức.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hình dưới mô tả hình dạng của một sóng hình sin có tần số $f = 10$ Hz tại thời điểm $t$.</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218138373-hinh-4.webp\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Biên độ sóng là 6 cm.",
+     "answer": true
+    },
+    {
+     "text": "Tại thời điểm $t$, phần tử môi trường ở $x = 60$ cm đang đi xuống.",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ truyền sóng bằng 5 m/s.",
+     "answer": true
+    },
+    {
+     "text": "Hai phần tử trên cùng một phương truyền sóng, cách nhau 75 cm, dao động cùng pha.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: biên độ 6 cm; hai đỉnh liên tiếp ở $x = 0$ và $x = 50$ cm nên $\\lambda = 50$ cm; sóng truyền theo chiều dương trục Ox.</p><p class=\"text-base leading-relaxed my-2\">a) $A = 6$ cm. Đúng.</p><p class=\"text-base leading-relaxed my-2\">b) Phần tử ở $x = 60$ cm nằm ngay sau đỉnh $x = 50$ cm, trên sườn đi xuống của đồ thị; điểm bên trái nó cao hơn nên phần tử này đang đi lên. Sai.</p><p class=\"text-base leading-relaxed my-2\">c) $v = \\lambda f = 0{,}5\\cdot 10 = 5$ m/s. Đúng.</p><p class=\"text-base leading-relaxed my-2\">d) $\\dfrac{75}{50} = 1{,}5$ nên $\\Delta\\varphi = 2\\pi\\cdot 1{,}5 = 3\\pi$: hai phần tử dao động ngược pha. Sai.</p>"
+  }
+ },
+ {
+  "id": 1228406,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đã xem hình (đỉnh 15 cm, hõm 60 cm, λ = 90 cm): khoá đúng; \"60cm\", \"40Hz\" dính chữ, câu dẫn thừa \"xét tính đúng-sai\", đơn vị trong lời giải nằm trong công thức.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hình vẽ là đồ thị li độ – toạ độ ($u$–$x$) của một sóng truyền trên mặt nước tại một thời điểm.</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218150214-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Bước sóng là quãng đường mà sóng truyền đi được trong một chu kì.",
+     "answer": true
+    },
+    {
+     "text": "Bước sóng có giá trị là 60 cm.",
+     "answer": false
+    },
+    {
+     "text": "Nếu tần số sóng là 40 Hz thì tốc độ truyền sóng trên mặt nước là 36 m/s.",
+     "answer": true
+    },
+    {
+     "text": "Nếu tần số là 90 Hz (tốc độ truyền sóng không đổi) thì bước sóng bằng 40 cm.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: mỗi ô ngang 15 cm; đỉnh tại $x = 15$ cm, hõm kế tiếp cách đỉnh 3 ô (45 cm) nên $\\dfrac{\\lambda}{2} = 45$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\lambda = 90$ cm.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng theo định nghĩa bước sóng.</p><p class=\"text-base leading-relaxed my-2\">b) $\\lambda = 90$ cm, không phải 60 cm. Sai.</p><p class=\"text-base leading-relaxed my-2\">c) $v = \\lambda f = 0{,}9\\cdot 40 = 36$ m/s. Đúng.</p><p class=\"text-base leading-relaxed my-2\">d) $\\lambda' = \\dfrac{v}{f'} = \\dfrac{36}{90} = 0{,}4$ m $= 40$ cm. Đúng.</p>"
+  }
+ },
+ {
+  "id": 1229273,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B3"
+  ],
+  "ly_do": "Câu dẫn mở bằng \"(1,0 điểm)\" và phương trình là ảnh (đã xem: $u = 4cos(5t - 0{,}4x)$); chuyển thành công thức, khoá đúng.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Sóng truyền trên mặt nước ở một hồ được mô tả bởi phương trình $u = 4\\cos(5t - 0{,}4x)$, trong đó $u$ và $x$ tính bằng cm, $t$ tính bằng s.</p>",
+   "statements": [
+    {
+     "text": "Biên độ sóng bằng 4 cm.",
+     "answer": true
+    },
+    {
+     "text": "Trong một môi trường, tốc độ truyền sóng là đại lượng biến đổi theo thời gian.",
+     "answer": false
+    },
+    {
+     "text": "Chu kì của sóng bằng 1,26 s.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ truyền sóng bằng 20 cm/s.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">So sánh với $u = A\\cos\\left(\\omega t - \\dfrac{2\\pi x}{\\lambda}\\right)$: $A = 4$ cm, $\\omega = 5$ rad/s, $\\dfrac{2\\pi}{\\lambda} = 0{,}4$ rad/cm.</p><p class=\"text-base leading-relaxed my-2\">a) $A = 4$ cm. Đúng.</p><p class=\"text-base leading-relaxed my-2\">b) Tốc độ truyền sóng phụ thuộc môi trường; trong một môi trường xác định, nó không đổi theo thời gian. Sai.</p><p class=\"text-base leading-relaxed my-2\">c) $T = \\dfrac{2\\pi}{\\omega} = \\dfrac{2\\pi}{5} \\approx 1{,}26$ s. Đúng.</p><p class=\"text-base leading-relaxed my-2\">d) $\\lambda = \\dfrac{2\\pi}{0{,}4} = 5\\pi$ cm nên $v = \\dfrac{\\lambda}{T} = \\dfrac{\\omega}{0{,}4} = \\dfrac{5}{0{,}4} = 12{,}5$ cm/s, không phải 20 cm/s. Sai.</p>"
+  }
+ },
+ {
+  "id": 1229399,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Dùng <sub> và \"6cos\" chữ trơn, ý b gọi phần tử là \"vật\", \"vận tốc\" truyền sóng; khoá đúng.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng cơ lan truyền trên một phương truyền sóng với tốc độ 5 m/s. Phương trình sóng tại điểm O trên phương truyền đó là $u_O = 6\\cos\\left(5\\pi t + \\dfrac{\\pi}{2}\\right)$ (cm).</p>",
+   "statements": [
+    {
+     "text": "Chu kì sóng là $T = 2{,}5$ s.",
+     "answer": false
+    },
+    {
+     "text": "Tại thời điểm ban đầu, phần tử tại O có li độ $u = 0$.",
+     "answer": true
+    },
+    {
+     "text": "Bước sóng là $\\lambda = 12{,}5$ m.",
+     "answer": false
+    },
+    {
+     "text": "Phương trình sóng tại M nằm trước O và cách O một khoảng 0,5 m là $u_M = 6\\cos(5\\pi t + 0{,}08\\pi)$ (cm).",
+     "answer": false
+    }
+   ]
+  }
+ },
+ {
+  "id": 1229608,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "\"4cos\" chữ trơn, \"khoảng cách giữa 3 điểm\" mơ hồ; ghi chú nhiễu trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng cơ lan truyền dọc theo trục Ox với phương trình li độ $u = 4\\cos(10\\pi t - 0{,}5\\pi x)$ ($u$ và $x$ tính bằng cm, $t$ tính bằng s). Khoảng cách giữa điểm đầu và điểm cuối của ba điểm liên tiếp dao động cùng pha trên trục Ox là</p>",
+   "distractorNotes": {
+    "A": "Đếm ba điểm thành ba khoảng: $3\\lambda = 12$ cm.",
+    "B": "Không đúng: 10 cm $= 2{,}5\\lambda$, hai điểm cách nhau như vậy dao động ngược pha.",
+    "D": "Không đúng: 6 cm $= 1{,}5\\lambda$, hai điểm cách nhau như vậy dao động ngược pha."
+   }
+  }
+ },
+ {
+  "id": 1231031,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B8",
+   "B11"
+  ],
+  "ly_do": "Đã xem hình (AB = λ/2, C là hõm cách A 3λ/4): khoá đúng; lời giải trình bày theo thứ tự a, c, b, d và đơn vị nằm trong công thức.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hình bên là hình dạng của một sóng trên dây đàn hồi tại một thời điểm xác định; các phần tử dây dao động theo phương thẳng đứng. Thời gian ngắn nhất để điểm A đi từ vị trí cân bằng rồi trở lại vị trí này là 0,5 s; khoảng cách AB bằng 20 cm.</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218230294-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thời gian ngắn nhất để A đi từ vị trí cân bằng rồi trở lại vị trí đó là nửa chu kì: $\\dfrac{T}{2} = 0{,}5$ s.</p><p class=\"text-base leading-relaxed my-2\">Trên hình, B là vị trí cân bằng kế tiếp của A nên $AB = \\dfrac{\\lambda}{2} = 20$ cm, tức $\\lambda = 40$ cm.</p><p class=\"text-base leading-relaxed my-2\">a) $T = 1$ s, không phải 0,5 s. Sai.</p><p class=\"text-base leading-relaxed my-2\">b) C là hõm sóng cách A một khoảng $\\dfrac{3\\lambda}{4}$ nên $\\Delta\\varphi = \\dfrac{2\\pi d}{\\lambda} = \\dfrac{3\\pi}{2}$: A và C dao động vuông pha. Đúng.</p><p class=\"text-base leading-relaxed my-2\">c) $\\lambda = 40$ cm. Đúng.</p><p class=\"text-base leading-relaxed my-2\">d) Các phần tử dao động theo phương thẳng đứng, vuông góc với phương truyền sóng dọc theo dây: sóng ngang. Đúng.</p>"
+  }
+ },
+ {
+  "id": 1231347,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đã xem hình (A, C, E là ba VTCB liên tiếp, AC = λ/2): khoá đúng; lời giải dùng \\frac, thiếu \"Sai vì\", ghi chú nhiễu trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng ngang truyền trên mặt nước có tần số $f$. Tại một thời điểm, một phần mặt nước có dạng như hình vẽ. Dao động của phần tử tại A và tại C lệch pha nhau một lượng là</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218242567-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "options": [
+    "$\\dfrac{\\pi}{4}$.",
+    "0.",
+    "$\\pi$.",
+    "$\\dfrac{\\pi}{2}$."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trên hình, A, C, E là ba vị trí cân bằng liên tiếp, B là đỉnh, D là hõm; AE là một bước sóng nên $AC = \\dfrac{\\lambda}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\varphi_{AC} = \\dfrac{2\\pi\\cdot AC}{\\lambda} = \\dfrac{2\\pi}{\\lambda}\\cdot\\dfrac{\\lambda}{2} = \\pi$: A và C dao động ngược pha.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{\\pi}{4}$ ứng với khoảng cách $\\dfrac{\\lambda}{8}$; 0 ứng với hai điểm cách nhau một bước sóng như A và E; $\\dfrac{\\pi}{2}$ ứng với $\\dfrac{\\lambda}{4}$, như A và B.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Không đúng: $\\dfrac{\\pi}{4}$ ứng với khoảng cách $\\dfrac{\\lambda}{8}$, trong khi $AC = \\dfrac{\\lambda}{2}$.",
+    "B": "Nhầm C với E: hai điểm cách nhau một bước sóng mới cùng pha.",
+    "D": "Lấy khoảng cách từ A tới đỉnh B ($\\dfrac{\\lambda}{4}$) thay cho AC."
+   }
+  }
+ },
+ {
+  "id": 1232746,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #70"
+ },
+ {
+  "id": 1232825,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đã xem hình (M, N cùng trên sườn đi lên, sóng từ B về A): khoá đúng; \"T/2\" chữ trơn, lời giải thiếu \"Sai vì\", ghi chú nhiễu trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng cơ truyền trên một sợi dây theo phương ngang AB. Tại một thời điểm, hình dạng sợi dây như hình bên và phần tử tại M đang đi lên về vị trí cân bằng. Sau đó một khoảng thời gian $\\dfrac{T}{2}$ ($T$ là chu kì sóng), phần tử tại N đang</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218295179-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">M đang đi lên và nằm trên sườn đi lên của đồ thị (xét từ A đến B), nên M lặp lại trạng thái của điểm bên phải nó: sóng truyền từ B về A.</p><p class=\"text-base leading-relaxed my-2\">N cũng nằm trên sườn đi lên, ngay dưới đỉnh: hiện tại N có li độ dương và đang đi lên.</p><p class=\"text-base leading-relaxed my-2\">Sau $\\dfrac{T}{2}$ trạng thái dao động đảo ngược: N có li độ âm và đang đi xuống.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: \"đi lên\" là trạng thái hiện tại của N, không phải sau nửa chu kì; N không ở vị trí cân bằng nên tốc độ không cực đại; phần tử có sóng truyền qua luôn dao động, không nằm yên.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy trạng thái hiện tại của N, quên rằng sau $\\dfrac{T}{2}$ chiều chuyển động đảo ngược.",
+    "B": "Không đúng: sau $\\dfrac{T}{2}$ li độ của N khác 0 nên tốc độ chưa cực đại.",
+    "D": "Không đúng: phần tử có sóng truyền qua luôn dao động."
+   }
+  }
+ },
+ {
+  "id": 1232837,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B8",
+   "B11"
+  ],
+  "ly_do": "Đã xem hình (M ở hõm, hai đỉnh cách 25 cm): khoá đúng; \"sóng truyền dọc trên sợi dây\" dễ hiểu nhầm là sóng dọc, đơn vị trong lời giải nằm trong công thức.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hình bên là đồ thị li độ – toạ độ của một sóng hình sin truyền trên một sợi dây tại một thời điểm xác định. Biên độ sóng bằng 0,40 cm, khoảng cách giữa hai đỉnh sóng liên tiếp trên dây bằng 25 cm, tốc độ truyền sóng trên dây bằng 80,0 cm/s.</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218296288-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo đề: $A = 0{,}40$ cm, $\\lambda = 25$ cm, $v = 80$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">a) $\\lambda = 25$ cm $= 0{,}25$ m. Đúng.</p><p class=\"text-base leading-relaxed my-2\">b) $T = \\dfrac{\\lambda}{v} = \\dfrac{25}{80} \\approx 0{,}31$ s. Đúng.</p><p class=\"text-base leading-relaxed my-2\">c) M đang ở hõm sóng; lần tiếp theo M xuống thấp nhất là sau một chu kì $T \\approx 0{,}31$ s, không phải 0,15 s. Sai.</p><p class=\"text-base leading-relaxed my-2\">d) Từ hõm ($u = -A$) tới $u = +0{,}2$ cm $= +\\dfrac{A}{2}$, pha dao động tăng từ $\\pi$ tới $\\dfrac{5\\pi}{3}$, tức thêm $\\dfrac{2\\pi}{3}$, ứng với $\\dfrac{T}{3}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t_{\\min} = \\dfrac{T}{3} = \\dfrac{0{,}3125}{3} \\approx 0{,}10$ s. Đúng.</p>"
+  }
+ },
+ {
+  "id": 1232955,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Đã xem hình (A đỉnh, B sườn xuống, C hõm, D sườn lên): khoá đúng; câu dẫn hỏi \"chiều chuyển động của A, B, C, D và E là\" không khớp phương án, ghi chú nhiễu trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng truyền theo chiều dương trục Ox. Hình vẽ là hình dạng sợi dây tại một thời điểm. Ngay sau thời điểm đó, phát biểu nào sau đây đúng?</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218303881-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng truyền theo chiều dương trục Ox: mỗi phần tử lặp lại trạng thái của phần tử ngay bên trái nó.</p><p class=\"text-base leading-relaxed my-2\">B nằm trên sườn đi xuống (bên trái cao hơn) nên B đang đi lên.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ở đỉnh, bên trái thấp hơn nên A sắp đi xuống; C ở hõm nên chỉ có thể đi lên; D nằm trên sườn đi lên, bên trái thấp hơn nên D đang đi xuống.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Không đúng: C ở hõm sóng nên ngay sau đó chỉ có thể đi lên.",
+    "B": "Không đúng: A ở đỉnh, phần tử bên trái thấp hơn nên A sắp đi xuống.",
+    "D": "Xét điểm bên phải thay vì bên trái: D trên sườn đi lên nên thực ra đang đi xuống."
+   }
+  }
+ },
+ {
+  "id": 1235180,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đã xem hình (λ = 12 ô, M ô 2, N ô 7): đáp số 2,62 rad đúng; sửa \"rad ?\" và lời giải thiếu dấu chấm.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng ngang hình sin truyền trên một sợi dây dài. Hình vẽ bên là hình dạng của một đoạn dây tại một thời điểm xác định. Trong quá trình lan truyền sóng, hai phần tử M và N lệch pha nhau một góc bao nhiêu rad? Làm tròn kết quả đến hai chữ số sau dấu phẩy.</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218392048-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc hình: một bước sóng (từ đỉnh tại $x=0$ đến đỉnh kế tiếp) chiếm 12 ô lưới, nên mỗi ô ứng với $\\dfrac{\\lambda}{12}$.</p><p class=\"text-base leading-relaxed my-2\">M nằm ở ô thứ 2, N nằm ở ô thứ 7.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\Delta x = MN = 5\\cdot\\dfrac{\\lambda}{12}=\\dfrac{5\\lambda}{12}$.</p><p class=\"text-base leading-relaxed my-2\">Kiểm lại bằng li độ: $u_M = A\\cos 60^\\circ = \\dfrac{A}{2}$, $u_N = A\\cos 210^\\circ \\approx -0{,}87A$, khớp với hình.</p><p class=\"text-base leading-relaxed my-2\">Độ lệch pha giữa hai phần tử: $\\Delta\\varphi = \\dfrac{2\\pi\\,\\Delta x}{\\lambda}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\Delta\\varphi = \\dfrac{2\\pi\\cdot 5}{12}=\\dfrac{5\\pi}{6}\\approx 2{,}62$ rad.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,62 rad.</p>"
+  }
+ },
+ {
+  "id": 1236318,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B10"
+  ],
+  "ly_do": "Ảnh \"Hình 17\" thực chất chỉ là chữ \"O\", không có hình sợi dây nên không đọc được biên độ, bước sóng; lời giải trống, ý a \"biên độ −10 cm\" vô nghĩa."
+ },
+ {
+  "id": 1237381,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đã xem hình (λ/2 = 3 m): khoá đúng; phương án \"3m\" dính đơn vị, lời giải gộp \"Chọn\" với lý do, ghi chú nhiễu trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng cơ lan truyền trên trục Ox, li độ sóng được biểu diễn như đồ thị bên. Bước sóng của sóng này là</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218464596-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:272.3px;height:auto\" />",
+   "options": [
+    "3 m.",
+    "1,5 m.",
+    "6 m.",
+    "3 mm."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị bắt đầu ở $x = 0$ tại vị trí cân bằng và cắt trục lần đầu tại $x = 3$ m: đoạn này là nửa bước sóng.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{\\lambda}{2} = 3$ m, tức $\\lambda = 6$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 3 m chỉ là nửa bước sóng; 1,5 m là một phần tư bước sóng; 3 mm vừa là nửa bước sóng vừa sai đơn vị của trục $x$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy khoảng giữa hai vị trí cân bằng liên tiếp ($\\dfrac{\\lambda}{2}$) làm bước sóng.",
+    "B": "Lấy khoảng từ vị trí cân bằng tới đỉnh ($\\dfrac{\\lambda}{4}$) làm bước sóng.",
+    "D": "Đọc nhầm đơn vị trục $x$ (m) thành mm và lấy nửa bước sóng."
+   }
+  }
+ },
+ {
+  "id": 1237383,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #38"
+ },
+ {
+  "id": 1237790,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "\"vận tốc\" truyền sóng thay cho tốc độ, đơn vị m nằm trong công thức ở lời giải; đáp số 4,7 rad đúng.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Sóng cơ có tần số 80 Hz lan truyền trong một môi trường với tốc độ 4 m/s. Dao động của các phần tử vật chất tại hai điểm trên một phương truyền sóng, cách nguồn sóng lần lượt 18,75 cm và 15 cm, lệch pha nhau bao nhiêu rad? Làm tròn kết quả đến một chữ số sau dấu phẩy.</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điểm trên cùng phương truyền cách nhau $\\Delta d$ dao động lệch pha $\\Delta\\varphi = \\dfrac{2\\pi\\Delta d}{\\lambda}$, với $\\lambda = \\dfrac{v}{f}$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda = \\dfrac{v}{f} = \\dfrac{4}{80} = 0{,}05$ m $= 5$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta d = 18{,}75 - 15 = 3{,}75$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta\\varphi = \\dfrac{2\\pi\\cdot 3{,}75}{5} = 1{,}5\\pi \\approx 4{,}7$ rad.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 4,7 rad.</p>"
+  }
+ },
+ {
+  "id": 1238954,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B1",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "[kiem-code] bỏ bối cảnh giao thoa, đổi ngữ cảnh câu | Câu dẫn đặt trong \"giao thoa hai nguồn\" nhưng hỏi pha so với một nguồn (lệch bối cảnh); phương án D thiếu \"d =\", lời giải gọi 5,5π là \"lệch π/2\" lẫn lộn; ghi chú nhiễu trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Sóng cơ lan truyền từ một nguồn điểm với bước sóng $\\lambda$. Một điểm trên phương truyền sóng dao động cùng pha với nguồn thì cách nguồn một khoảng có thể là</p>",
+   "options": [
+    "$d = 2{,}5\\lambda$.",
+    "$d = 3\\lambda$.",
+    "$d = 3{,}25\\lambda$.",
+    "$d = 2{,}75\\lambda$."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng từ nguồn tới điểm cách nguồn $d$ trễ pha $\\dfrac{2\\pi d}{\\lambda}$; cùng pha với nguồn khi độ trễ pha bằng $2k\\pi$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{2\\pi d}{\\lambda} = 2k\\pi \\Rightarrow d = k\\lambda$; trong các phương án chỉ $3\\lambda$ là số nguyên lần $\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $2{,}5\\lambda$ cho độ lệch pha $5\\pi$ (ngược pha); $3{,}25\\lambda$ và $2{,}75\\lambda$ cho $6{,}5\\pi$ và $5{,}5\\pi$ (vuông pha).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhầm điều kiện ngược pha $d = (k + 0{,}5)\\lambda$ với cùng pha.",
+    "C": "Không đúng: $3{,}25\\lambda$ cho độ lệch pha $6{,}5\\pi$, hai dao động vuông pha.",
+    "D": "Không đúng: $2{,}75\\lambda$ cho độ lệch pha $5{,}5\\pi$, hai dao động vuông pha."
+   }
+  }
+ },
+ {
+  "id": 1238961,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "\"trên 1 phương Ox\" viết số thay chữ; nội dung và đáp số 5 cm đúng.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng hình sin lan truyền trên phương Ox với bước sóng 10 cm. Khoảng cách ngắn nhất giữa hai điểm dao động ngược pha trên Ox là bao nhiêu cm?</p>"
+  }
+ },
+ {
+  "id": 1239240,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1227503"
+ },
+ {
+  "id": 1239250,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đã xem hình (ô 8 cm, λ = 64 cm, N ở x = 64 cm): đáp số −19 cm/s đúng; \"t1\" chữ trơn, câu dẫn thiếu thẻ đoạn.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng hình sin lan truyền trên một sợi dây đàn hồi theo chiều từ M đến O. Hình vẽ bên mô tả hình dạng sợi dây tại thời điểm $t_1$. Tốc độ truyền sóng trên dây bằng 64 cm/s. Vận tốc của phần tử tại N ở thời điểm $t_2 = t_1 + \\dfrac{5}{24}$ s bằng bao nhiêu cm/s? Làm tròn kết quả đến phần nguyên.</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218525065-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:201px;height:auto\" />"
+  }
+ },
+ {
+  "id": 1239253,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Dùng <sub>, \"5cos\", λ, MN = λ/12 viết chữ trơn; đáp số 78,5 cm/s đúng.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hai điểm M và N nằm trên trục Ox, ở cùng một phía so với O. Một sóng cơ hình sin truyền trên trục Ox theo chiều từ M đến N với bước sóng $\\lambda$. Biết $MN = \\dfrac{\\lambda}{12}$ và phương trình dao động của phần tử tại M là $u_M = 5\\cos(10\\pi t)$ (cm), $t$ tính bằng s. Tốc độ dao động của phần tử tại N ở thời điểm $t = \\dfrac{1}{3}$ s bằng bao nhiêu cm/s? Làm tròn kết quả đến một chữ số sau dấu phẩy.</p>"
+  }
+ },
+ {
+  "id": 1241992,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đã xem hình (OM = λ/4 = 12 cm, N trên sườn xuống, sóng sang trái) và ảnh ý d ($40\\pi$ cm/s): khoá đúng; thay ảnh công thức bằng chữ, sửa \"4mm\", \"24cm\", \"24m/s\" dính đơn vị.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Sóng truyền trên một sợi dây đàn hồi theo chiều âm trục Ox. Tại một thời điểm, hình dạng sợi dây như hình vẽ; các điểm O, M, N nằm trên dây. Tốc độ truyền sóng trên dây là 24 m/s.</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218593910-hinh-53.png\" alt=\"Hình 53\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:264.5px;height:auto\" />",
+   "statements": [
+    {
+     "text": "Biên độ sóng trên dây là 4 mm.",
+     "answer": true
+    },
+    {
+     "text": "Bước sóng có giá trị là 24 cm.",
+     "answer": false
+    },
+    {
+     "text": "Phần tử dây tại N đang đi xuống.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ dao động cực đại của mỗi phần tử trên dây là $40\\pi$ cm/s.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1243859,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đã xem hình (đỉnh 1 mm, λ = 12 cm): khoá đúng; hình gắn lớp \"eq\" như công thức, lời giải dùng \"Không đúng vì\" thay \"Sai vì\", ghi chú nhiễu trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hình vẽ bên là hình dạng của một đoạn dây có sóng ngang hình sin chạy qua; các phần tử dao động theo phương Ou, vị trí cân bằng có li độ $u = 0$. Biên độ của sóng này bằng</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218632260-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:244.5px;height:auto\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biên độ sóng là độ lệch cực đại của phần tử so với vị trí cân bằng $u = 0$, đọc trên trục $u$.</p><p class=\"text-base leading-relaxed my-2\">Trên đồ thị, trục $u$ tính bằng mm: đỉnh ở $u = 1$ mm và đáy ở $u = -1$ mm.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A = 1$ mm</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 2 mm là khoảng cách đỉnh–đáy ($1-(-1)$), gấp đôi biên độ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 12 cm là số ghi trên trục $x$; trên hình sóng đi hết một chu kì từ $x = 0$ đến $x = 12$ cm nên 12 cm là bước sóng, không phải biên độ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 1 cm $= 10$ mm, khác 1 mm; đây là nhầm đơn vị mm với cm của trục $x$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lấy khoảng cách đỉnh – hõm ($2A$) làm biên độ.",
+    "C": "Lấy bước sóng 12 cm đọc trên trục $x$ làm biên độ.",
+    "D": "Đọc nhầm đơn vị trục $u$ (mm) thành cm."
+   }
+  }
+ },
+ {
+  "id": 1246844,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Đã xem ảnh phương trình ($u = 4\\cos(200\\pi t - 2\\pi x/\\lambda)$ cm); hai nhiễu \"f = 200s\", \"f = 100s\" chỉ sai đơn vị, thay bằng lỗi thật (lấy ω làm f, nhầm chu kì).",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Tại điểm M cách tâm sóng một khoảng $x$, phương trình dao động là $u = 4\\cos\\left(200\\pi t - \\dfrac{2\\pi x}{\\lambda}\\right)$ (cm), $t$ tính bằng s. Tần số của sóng là</p>",
+   "options": [
+    "$f = 200$ Hz.",
+    "$f = 100$ Hz.",
+    "$f = 200\\pi$ Hz.",
+    "$f = 0{,}01$ Hz."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình sóng có dạng $u = a\\cos\\left(\\omega t - \\dfrac{2\\pi x}{\\lambda}\\right)$ với $\\omega = 2\\pi f$; ở đây $\\omega = 200\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow f = \\dfrac{\\omega}{2\\pi} = \\dfrac{200\\pi}{2\\pi} = 100$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 200 Hz là $\\dfrac{\\omega}{\\pi}$ (quên thừa số 2); $200\\pi$ là tần số góc $\\omega$, không phải tần số; 0,01 là chu kì $T = \\dfrac{1}{f}$ tính bằng s.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Chia $\\omega$ cho $\\pi$ thay vì $2\\pi$.",
+    "C": "Lấy tần số góc $\\omega = 200\\pi$ rad/s làm tần số.",
+    "D": "Nhầm tần số với chu kì $T = \\dfrac{1}{100} = 0{,}01$ s."
+   }
+  }
+ },
+ {
+  "id": 1247585,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B1",
+   "B10"
+  ],
+  "ly_do": "Đã xem hình dao động kí (trục ngang là thời gian, a–c đúng); ý d lại coi O, N trên màn là hai điểm trong không gian cách nhau 5 cm để tính bước sóng, sai bản chất, sửa phải thêm dữ kiện."
+ },
+ {
+  "id": 1248402,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #7147"
+ },
+ {
+  "id": 1345607,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Tần số là ảnh (đã xem: $f = 4$ Hz) chuyển thành chữ; \"xen-ti-mét(Làm tròn\" dính chữ, lời giải viết 8,5 trong công thức không có {,}; đáp số 34,4 cm đúng.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một nguồn phát sóng dao động điều hòa theo phương thẳng đứng với tần số $f = 4$ Hz tạo ra sóng tròn đồng tâm tại O truyền trên mặt chất lỏng có tốc độ 0,2 m/s. Hai điểm M và N thuộc mặt chất lỏng mà phần tử tại M dao động ngược pha với phần tử chất lỏng tại O còn phần tử N dao động đồng pha với phần tử dao động tại O. Không kể phần tử chất lỏng tại O, số phần tử chất lỏng dao động cùng pha với phần tử chất lỏng tại O trên đoạn MO là 8, trên đoạn NO là 5 và trên MN là 4. Khoảng cách lớn nhất từ vị trí cân bằng của M tới vị trí cân bằng của N bằng bao nhiêu xen-ti-mét? Làm tròn kết quả đến hàng phần mười.</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bước sóng: $\\lambda=\\dfrac vf=\\dfrac{20}{4}=5$ cm. Các điểm cùng pha với O nằm trên các đường tròn bán kính $k\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">M ngược pha O, trên MO có 8 điểm cùng pha</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow OM=8{,}5\\lambda$; N cùng pha O, trên NO có 5 điểm (kể cả N)</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow ON=5\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Trên MN có 4 điểm cùng pha: khoảng cách từ O tới các điểm của MN phải tăng đơn điệu từ $5\\lambda$ tới $8{,}5\\lambda$ (cắt các vòng $5\\lambda,6\\lambda,7\\lambda,8\\lambda$), tức chân đường vuông góc từ O không nằm trong MN.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ MN lớn nhất khi $\\widehat{ONM}=90^\\circ$: $MN=\\sqrt{OM^2-ON^2}=\\sqrt{8{,}5^2-5^2}\\cdot 5\\approx 34{,}37$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $MN_{max}\\approx 34{,}4$ cm.</p>"
+  }
+ },
+ {
+  "id": 1475248,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đã xem hình và 4 ảnh phương án (A = 4 mm, λ = 16 cm): khoá đúng; phương án là ảnh chữ, chuyển thành văn bản; lời giải thiếu \"Sai vì\", ghi chú nhiễu trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng hình sin truyền theo phương Ox. Tại một thời điểm, hình dạng sóng như hình vẽ. Biên độ và bước sóng của sóng này lần lượt là</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791224846618-hinh-24.png\" alt=\"Hình 24\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:296px;height:auto\" />",
+   "options": [
+    "4 mm; 16 cm.",
+    "4 mm; 36 cm.",
+    "8 mm; 16 cm.",
+    "16 cm; 8 mm."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biên độ là li độ cực đại: đồ thị đạt đỉnh $u = 4$ mm nên $A = 4$ mm.</p><p class=\"text-base leading-relaxed my-2\">Từ O đến điểm $x = 36$ cm có 9 ô; mỗi ô ứng với khoảng từ vị trí cân bằng tới biên, tức $\\dfrac{\\lambda}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 9\\cdot\\dfrac{\\lambda}{4} = 36$ cm, tức $\\lambda = 16$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 36 cm là cả đoạn dài $2{,}25\\lambda$, không phải một bước sóng; 8 mm là khoảng cách đỉnh – hõm ($2A$), không phải biên độ; D vừa lấy $2A$ vừa đảo thứ tự biên độ và bước sóng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lấy cả đoạn 36 cm ghi trên hình (gồm $2{,}25\\lambda$) làm bước sóng.",
+    "C": "Lấy khoảng đỉnh – hõm ($2A = 8$ mm) làm biên độ.",
+    "D": "Đảo thứ tự biên độ và bước sóng, lại lấy $2A$ làm biên độ."
+   }
+  }
+ },
+ {
+  "id": 1507229,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đã xem hình (u từ −30 đến 30 cm, λ = 0,4 m): khoá đúng; phương án để cả đơn vị trong công thức và dấu phẩy trần, lời giải dùng \"Không đúng vì\", ghi chú nhiễu trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hình vẽ là hình dạng của một sóng truyền theo trục Ox ở hai thời điểm $t_1$ và $t_2$. Biên độ của sóng là</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218939760-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:484.5px;height:auto\" />",
+   "options": [
+    "0,4 m.",
+    "0,1 m.",
+    "15 cm.",
+    "30 cm."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biên độ sóng là độ lớn li độ cực đại của phần tử, đọc trên trục $u$ tại đỉnh đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Cả hai thời điểm $t_1$ và $t_2$ cho $u$ biến thiên giữa $-30$ cm và $+30$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A = 30$ cm</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,4 m là bước sóng (đọc trên trục $x$: các điểm $u = 0$ của $t_1$ ở $x = 0;\\ 0{,}2;\\ 0{,}4$ m), không phải biên độ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,1 m $= 10$ cm là toạ độ $x$ của đỉnh $t_1$ đầu tiên, còn 15 cm chỉ bằng một nửa biên độ, ứng với một vạch ngang của lưới.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lấy bước sóng 0,4 m đọc trên trục $x$ làm biên độ.",
+    "B": "Lấy toạ độ đỉnh đầu tiên $x = 0{,}1$ m làm biên độ.",
+    "C": "Lấy giá trị 15 ghi trên trục $u$ (một nửa biên độ) làm biên độ."
+   }
+  }
+ },
+ {
+  "id": 1507245,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đã xem hình (VTCB ở 40 và 100 cm, λ = 120 cm): khoá đúng; phương án để đơn vị trong công thức, lời giải dùng \"Không đúng vì\", ghi chú nhiễu trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng cơ truyền theo trục Ox có đồ thị như hình vẽ. Bước sóng của sóng này là</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218940664-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:362.8px;height:auto\" />",
+   "options": [
+    "120 cm.",
+    "140 cm.",
+    "100 cm.",
+    "160 cm."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trên đồ thị $u(x)$, hai điểm cân bằng liên tiếp cách nhau $\\dfrac{\\lambda}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Hai chấm trên trục tại $x = 40$ cm (đang đi xuống) và $x = 100$ cm (đang đi lên), cách nhau một đáy sóng.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\lambda}{2} = 100 - 40 = 60$ cm</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\lambda = 120$ cm</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 100 cm là toạ độ của một chấm, không phải khoảng cách giữa hai điểm cùng pha.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 140 cm và 160 cm khác $2\\cdot60 = 120$ cm, không khớp với hai chấm trên hình.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Không đúng: hai vị trí cân bằng liên tiếp cách nhau 60 cm nên $\\lambda = 120$ cm, không phải 140 cm.",
+    "C": "Lấy toạ độ 100 cm của một chấm làm bước sóng.",
+    "D": "Lấy toạ độ vị trí cân bằng tiếp theo ($x = 160$ cm) làm bước sóng."
+   }
+  }
+ },
+ {
+  "id": 1509427,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #38"
+ }
+]

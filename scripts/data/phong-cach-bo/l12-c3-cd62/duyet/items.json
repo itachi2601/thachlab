@@ -1,0 +1,168 @@
+[
+ {
+  "id": 523814,
+  "ghiChu": "HỎI THẦY · B8 · Ý b) và c) dùng số liệu ở \"bảng bên\" (p = 10^5 Pa, V = 3 mL) nhưng ảnh chỉ có ảnh dụng cụ, không có bảng; số liệu chỉ nằm trong lời giải. Cần thầy bổ sung bảng hoặc đưa số vào đề."
+ },
+ {
+  "id": 568872,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu 160 lần không ứng với lỗi nào, lời giải \"kiểm bằng n·V0\" gượng; tự giải n = 4·6,28/2,513 ≈ 10. Thay bằng lỗi thật: quên π (126), nhầm bán kính/đường kính (40), dùng p−p0 (7,5 ≈ 8).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 0,
+   "options": [
+    "10 lần.",
+    "126 lần.",
+    "8 lần.",
+    "40 lần."
+   ],
+   "question": "Người ta dùng một bơm tay có ống bơm dạng hình trụ dài 50 cm và bán kính trong 4 cm để bơm không khí vào một túi cao su sao cho túi phồng lên, có thể tích là 6,28 lít và áp suất không khí trong túi là 4 atm. Biết áp suất khí quyển là 1 atm và coi nhiệt độ của không khí được bơm vào túi không đổi. Số lần đẩy bơm xấp xỉ là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi nên áp dụng định luật Boyle cho toàn bộ không khí bơm vào túi (túi ban đầu coi như chưa có khí): $n\\,p_0V_0=pV$.</p><p class=\"text-base leading-relaxed my-2\">Thể tích một lần bơm: $V_0=\\pi r^2h=\\pi\\cdot4^2\\cdot50\\approx2513\\ \\text{cm}^3=2{,}513$ lít.</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{pV}{p_0V_0}=\\dfrac{4\\cdot6{,}28}{1\\cdot2{,}513}\\approx10$ lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "B": "Quên hệ số $\\pi$ khi tính thể tích ống bơm ($V_0=4\\cdot50=200\\ \\text{cm}^3$) nên ra 126 lần.",
+    "C": "Dùng áp suất chênh $p-p_0=3$ atm thay vì $p=4$ atm: $n\\approx7{,}5$, làm tròn thành 8.",
+    "D": "Lấy 4 cm là đường kính (r = 2 cm), $V_0=628\\ \\text{cm}^3$ nên ra 40 lần."
+   }
+  }
+ },
+ {
+  "id": 570412,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B8 · Bối cảnh trích sách Vật lí vui, nêu tên nhà khoa học và năm 1685 (ngoài yêu cầu cần đạt); ý a), b) dựa vào đoạn đọc, \"chủ yếu\" mơ hồ, ba ý đúng một ý sai."
+ },
+ {
+  "id": 592533,
+  "ghiChu": "VIẾT LẠI · B7, B11 · Phương án B có \"\\sqrtT\" lỗi KaTeX và là biểu thức bịa; D (T1V1 = T2V2) cũng bịa. Thay bằng ba hệ thức của đẳng quá trình khác; sửa \"khí lý tưởng\".",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 2,
+   "options": [
+    "$\\dfrac{p_1}{V_1}=\\dfrac{p_2}{V_2}$",
+    "$\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$",
+    "$p_1V_1=p_2V_2$",
+    "$\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$"
+   ],
+   "question": "Gọi $p$, $V$ và $T$ lần lượt là áp suất, thể tích và nhiệt độ tuyệt đối của một khối khí lí tưởng xác định. Biểu thức nào sau đây đúng với định luật Boyle?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Boyle áp dụng cho khối khí xác định ở nhiệt độ không đổi: $pV=\\text{hằng số}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_1V_1=p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A đảo thành $p\\sim V$; B là định luật Charles (đẳng áp); D là hệ thức đẳng tích.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Đảo tỉ lệ nghịch thành tỉ lệ thuận giữa $p$ và $V$.",
+    "B": "Là hệ thức của quá trình đẳng áp, không phải đẳng nhiệt.",
+    "D": "Là hệ thức của quá trình đẳng tích, không phải đẳng nhiệt."
+   }
+  }
+ },
+ {
+  "id": 601550,
+  "ghiChu": "HỎI THẦY · B8 · Đề nói số liệu \"ở bảng sau đây\" và \"đồ thị như hình vẽ\" nhưng ảnh chỉ có dụng cụ, không có bảng p–T; ý b) và d) chỉ giải được nhờ số trong lời giải (1090 kPa, 310 K). Cần bổ sung bảng."
+ },
+ {
+  "id": 615834,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B8 · Dùng đơn vị \"mét nước biển\" ngoài chương trình, ý d) phải suy tốc độ tiêu thụ khí theo mức giảm áp lẫn độ sâu, cách hiểu mơ hồ; lời giải rối, chữ không dấu, LaTeX hỏng."
+ },
+ {
+  "id": 619509,
+  "ghiChu": "HỎI THẦY · B8 · Ý a) dùng số liệu \"bảng dưới\" (1,3·15; 1·20; 0,8·25; 0,6·30; 0,5·35) nhưng ảnh chỉ có dụng cụ (1) áp kế, (2) pit-tông, (3) tay cầm, không có bảng. Cần bổ sung bảng vào đề."
+ },
+ {
+  "id": 648280,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Cùng tình huống, cùng kết luận (bóng bàn móp phồng lại khi gặp nước nóng: nhiệt độ tăng, áp suất tăng) với câu 673225; giữ câu 673225 (có hình, phương án cùng cặp đại lượng)."
+ },
+ {
+  "id": 648302,
+  "ghiChu": "HỎI THẦY · B8, B12 · Đề nói \"kết quả ở bảng bên dưới\" nhưng ảnh chỉ có bộ dụng cụ (áp kế, xilanh, cảm biến), không có bảng số liệu; ý b (65,3→27,3 °C giảm 0,13 bar) không kiểm được; lời giải cụt ở \"Xử lý số liệu:\". Cần thầy bổ sung bảng."
+ },
+ {
+  "id": 651018,
+  "ghiChu": "HỎI THẦY · B10, B12 · Ảnh chỉ có bộ thí nghiệm (áp kế, cảm biến 23,5 °C, xilanh), không có bảng kết quả 5 lần đo mà đáp số 7,3 dựa vào (pV trung bình 22,948 bar·cm³); không kiểm lại được. Cần thầy bổ sung bảng số liệu."
+ },
+ {
+  "id": 652266,
+  "ghiChu": "HỎI THẦY · B2 · Đề hỏi trình tự các bước (a)–(e) nhưng danh sách bước không có trong đề (không có hình hay đoạn nào); phương án không kiểm được. Cần thầy bổ sung các bước."
+ },
+ {
+  "id": 658085,
+  "ghiChu": "VIẾT LẠI · B12 · Tính lại: p_Ar=3p/5, p_H2=2p/5 nên n_Ar:n_H2=3:2; m_H2/m_Ar=(2·2)/(3·40)=1/30≈0,03. Đáp án lưu 0,33 (cả lời giải ghi \"1/30 = 0,33\") sai; nếu đề gốc là helium M=4 g/mol thì tỉ số 1/3=0,33. Thầy xác nhận đề gốc. · 2026-12-06 giải lại: sửa · MÁY BÁO: mất/đổi hình",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": "0,03",
+   "question": "Một bình kín được chia làm hai phần có thể tích bằng nhau bằng vách xốp. Ban đầu, phần bên trái có hỗn hợp hai chất khí argon (Ar) và hydro (H2) ở áp suất toàn phần p; phần bên phải là chân không và chỉ có hydro mới khuếch tán được qua vách xốp. Sau khi quá trình khuếch tán kết thúc, áp suất trong phần bên trái là p' =  $\\frac{4}{5}$ p. Cho biết các khí argon và khí hydro không tương tác hóa học với nhau; khối lượng mol của argon và hydro lần lượt là MAr = 40 g/mol<br>và MH2 = 2 g/mol. Coi quá trình là đẳng nhiệt. Tỉ số khối lượng của khí hydro so với khối lượng khí argon trong hỗn hợp ban đầu phần bên trái bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046497629-hinh-21.png\" alt=\"Hình 21\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ban đầu: $p=p_{Ar}+p_{H_2}$ (1). Sau khi $H_2$ khuếch tán sang phần chân không có thể tích bằng phần bên trái, nhiệt độ không đổi nên thể tích $H_2$ tăng 2 lần và $p_{H_2}'=\\dfrac{p_{H_2}}{2}$; argon không qua được vách nên $p_{Ar}$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">$p'=p_{Ar}+\\dfrac{p_{H_2}}{2}=\\dfrac45p$ (2). Lấy (1) trừ (2): $\\dfrac{p_{H_2}}{2}=\\dfrac p5\\Rightarrow p_{H_2}=\\dfrac25p$, $p_{Ar}=\\dfrac35p$.</p><p class=\"text-base leading-relaxed my-2\">Cùng thể tích, cùng nhiệt độ nên $\\dfrac{n_{Ar}}{n_{H_2}}=\\dfrac{p_{Ar}}{p_{H_2}}=\\dfrac32$.</p><p class=\"text-base leading-relaxed my-2\">Tỉ số khối lượng: $\\dfrac{m_{H_2}}{m_{Ar}}=\\dfrac{n_{H_2}M_{H_2}}{n_{Ar}M_{Ar}}=\\dfrac{2\\cdot2}{3\\cdot40}=\\dfrac1{30}\\approx0{,}03$. Đáp số: 0,03.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 663490,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B2 · Hỏi hiệu ứng phun khí tạo vùng áp suất thấp hút không khí (kiểu Bernoulli/Venturi) — ngoài yêu cầu cần đạt Vật lí 12; \"lưu lượng lớn hơn\" không nói so với gì nên mơ hồ."
+ },
+ {
+  "id": 669941,
+  "ghiChu": "HỎI THẦY · B8, B12 · Ảnh chỉ có bộ thí nghiệm (bình, nhiệt kế, áp kế), không có bảng số liệu p–T mà ý b (330 Pa/K), c (0,04 mol) và d (lần đo 2/lần đo 1) dựa vào; không kiểm được. Cần thầy bổ sung bảng."
+ },
+ {
+  "id": 673132,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Cùng số liệu và kết quả (27 °C → 177 °C, p tăng 1,5 lần, đẳng tích) với câu 673227; nhiễu 155 K lẫn đơn vị; giữ câu 673227."
+ },
+ {
+  "id": 673303,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Gần như y hệt 650351 (chọn công thức định luật Boyle, cùng loại nhiễu p/V, V/p); giữ câu 650351."
+ },
+ {
+  "id": 674022,
+  "ghiChu": "HỎI THẦY · B8 · Ý d nói \"giá trị trung bình của tích pV là 148,7\" nhưng đề không có bảng số liệu (130/1,14; 125/1,18…) nên không thể kiểm; hình chỉ là bộ dụng cụ. Cần thầy bổ sung bảng vào đề hoặc đổi ý d (tính được: 147,8)."
+ },
+ {
+  "id": 1480451,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Hỏi y hệt công thức định luật Boyle (đồng thời phương án \"p/v\" gõ sai chữ). Giữ câu 1493740."
+ },
+ {
+  "id": 1481959,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Hỏi y hệt công thức định luật Boyle. Giữ câu 1493740."
+ },
+ {
+  "id": 1493355,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Hỏi y hệt công thức định luật Boyle. Giữ câu 1493740."
+ },
+ {
+  "id": 1493973,
+  "ghiChu": "SỬA (máy chưa cho qua) · B3, B12 · Đề chưa nói rõ ℓ đo từ đâu (hình cho thấy từ mặt thoáng chậu); lời giải thiếu dòng đáp số. Đáp số 764 mm tự giải lại đúng. · MÁY BÁO: KaTeX: {p^'}_0=740mmHg — KaTeX parse error: Expected group after '^' at position 3: {p^̲'}_0=740mmHg",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": "764",
+   "question": "Một phong vũ biểu chỉ sai vì có một ít không khí lọt vào ống. Ở áp suất khí quyển  $p_0=755mmHg$  phong vũ biểu này chỉ  $p_1=748mmHg$ . Khi áp suất khí quyển là  ${p^'}_0=740mmHg$ , phong vũ biểu chỉ  $p_2=736mmHg$ . Coi diện tích mặt thủy ngân trong chậu là lớn, tiết diện ống nhỏ, nhiệt độ không đổi. Chiều dài $\\ell$ của ống phong vũ biểu (tính từ mặt thoáng thủy ngân trong chậu đến đầu kín) bằng bao nhiêu mm?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/sach-1791224428021-hinh-8.webp\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:118.9px;height:auto\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gọi $p_a$ là áp suất không khí lọt vào ống; số chỉ $h$ là chiều cao cột thủy ngân trong ống so với mặt thoáng chậu nên cột khí dài $\\ell-h$. Nhiệt độ không đổi nên áp dụng định luật Boyle cho khí lọt vào.</p><p class=\"text-base leading-relaxed my-2\">Lần 1: $p_a=755-748=7$ mmHg, cột khí dài $\\ell-748$. Lần 2: $p_a'=740-736=4$ mmHg, cột khí dài $\\ell-736$.</p><p class=\"text-base leading-relaxed my-2\">Boyle: $7(\\ell-748)=4(\\ell-736)$ nên $3\\ell=7\\cdot748-4\\cdot736=2292$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $\\ell=764$ mm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1495547,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Hỏi y hệt công thức định luật Boyle. Giữ câu 1493740."
+ },
+ {
+  "id": 1496135,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Hỏi y hệt công thức định luật Boyle. Giữ câu 1493740."
+ },
+ {
+  "id": 1498007,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Hỏi y hệt công thức định luật Boyle. Giữ câu 1493740."
+ },
+ {
+  "id": 1552175,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Cùng bối cảnh bơm xe đạp, cùng bốn ý, chỉ đổi thứ tự. Giữ câu 1550650."
+ }
+]

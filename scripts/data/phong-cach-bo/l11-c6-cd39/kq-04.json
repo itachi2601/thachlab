@@ -1,0 +1,335 @@
+[
+ {
+  "id": 1241983,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án viết lẫn dấu gạch '–', '-' và thiếu khoảng cách '20cm/s'; chuẩn hoá thành $…$ và đơn vị cách số, đáp án D giữ nguyên.",
+  "moi": {
+   "options": [
+    "$-80$ cm/s.",
+    "$0$ cm/s.",
+    "$20$ cm/s.",
+    "$-40$ cm/s."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vận tốc $v=-\\omega A\\sin(\\omega t+\\varphi)$ biến thiên giữa $-\\omega A$ và $+\\omega A$; \"vận tốc cực tiểu\" là giá trị đại số nhỏ nhất.</p><p class=\"text-base leading-relaxed my-2\">Từ phương trình $x=2\\cos\\left(20t+\\dfrac{\\pi}{2}\\right)$ cm: $A=2$ cm, $\\omega=20$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$v_{\\min}=-\\omega A=-20\\cdot2=-40$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $0$ cm/s: đó là tốc độ ở biên, nhầm \"vận tốc cực tiểu\" với tốc độ nhỏ nhất. Sai vì $-80$ cm/s: dùng chiều dài quỹ đạo $2A=4$ cm thay cho biên độ. Sai vì $20$ cm/s: chỉ lấy $\\omega$, quên nhân $A$ và dấu trừ.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lấy chiều dài quỹ đạo $2A$ thay cho biên độ: $-20\\cdot4=-80$ cm/s.",
+    "B": "Nhầm vận tốc cực tiểu (giá trị đại số) với tốc độ nhỏ nhất ở biên.",
+    "C": "Chỉ lấy $\\omega=20$, quên nhân biên độ và dấu trừ."
+   }
+  }
+ },
+ {
+  "id": 1245673,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đáp số 400 đúng (A = 10 cm, T = 1 s đọc từ hình); chỉ sửa 'π2 = 10' thành $\\pi^2=10$ và ghi đơn vị kết quả gọn.",
+  "moi": {
+   "question": "Một vật dao động điều hoà trên trục Ox. Đồ thị biểu diễn sự phụ thuộc vào thời gian của li độ có dạng như hình vẽ. Lấy $\\pi^2=10$.<br>Độ lớn gia tốc cực đại của vật bằng bao nhiêu cm/s²?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218682345-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:201.9px;height:auto\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc cực đại của dao động điều hoà: $a_{max}=\\omega^2A$, với $\\omega=\\dfrac{2\\pi}{T}$.</p><p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: biên độ $A=10$ cm; vật xuất phát từ $x=0$ đi lên và qua $x=0$ lần tiếp theo ở $t=0{,}5$ s, tức $\\dfrac{T}{2}=0{,}5$ s nên $T=1$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=\\dfrac{2\\pi}{T}=2\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$a_{max}=\\omega^2A=4\\pi^2\\cdot10=4\\cdot10\\cdot10=400$ cm/s².</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 400 cm/s².</p>"
+  }
+ },
+ {
+  "id": 1246833,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 50π cm/s và 50 cm/s không ứng với lỗi tính nào; thay bằng 250π cm/s (quên hệ số 2 trong ω = 2πf) và 250 cm/s (lấy ω = f), giữ 5π cm/s (quên đổi đơn vị).",
+  "moi": {
+   "question": "Một vật dao động điều hoà với tần số 50 Hz, biên độ 5 cm. Tốc độ cực đại của vật là",
+   "options": [
+    "5<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218705573-hinh-1.png\" alt=\"Hình 1\" class=\"eq\" style=\"width:15.1px;height:11.4px\" /> m/s.",
+    "250<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218705937-hinh-2.png\" alt=\"Hình 2\" class=\"eq\" style=\"width:15.1px;height:11.4px\" /> cm/s.",
+    "5<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218706109-hinh-3.png\" alt=\"Hình 3\" class=\"eq\" style=\"width:15.1px;height:11.4px\" /> cm/s.",
+    "250 cm/s."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dao động điều hoà có tốc độ cực đại $v_{max}=\\omega A$, với tần số góc $\\omega=2\\pi f$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi f=2\\pi\\cdot50=100\\pi$ rad/s; $A=5$ cm $=0{,}05$ m.</p><p class=\"text-base leading-relaxed my-2\">$v_{max}=\\omega A=100\\pi\\cdot0{,}05=5\\pi$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $250\\pi$ cm/s: dùng $\\omega=\\pi f=50\\pi$ rad/s (quên hệ số 2), được $50\\pi\\cdot5=250\\pi$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $5\\pi$ cm/s: tính đúng $100\\pi\\cdot0{,}05=5\\pi$ nhưng ghi đơn vị cm/s, quên rằng $A$ đã đổi ra mét.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $250$ cm/s: lấy $\\omega=f=50$ rad/s, được $50\\cdot5=250$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Quên hệ số 2: lấy $\\omega=\\pi f=50\\pi$ rad/s nên ra $250\\pi$ cm/s.",
+    "C": "Đã đổi $A$ ra mét nhưng ghi kết quả theo cm/s.",
+    "D": "Nhầm tần số góc với tần số: lấy $\\omega=f=50$ rad/s."
+   }
+  }
+ },
+ {
+  "id": 1249243,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (tốc độ bằng 0 tại hai biên), nhiễu là vị trí cân bằng theo hai chiều và li độ A/2, lời giải đủ."
+ },
+ {
+  "id": 1249244,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1342684 (độ lớn gia tốc tăng khi vật đi từ vị trí cân bằng ra biên); câu này diễn đạt 'chỉ tăng/chỉ giảm' gượng hơn."
+ },
+ {
+  "id": 1249263,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Đáp số 0 là chính xác nên yêu cầu 'làm tròn tới hàng đơn vị' thừa; đưa A, T vào $…$, đáp số giữ nguyên.",
+  "moi": {
+   "question": "Một vật dao động điều hoà với biên độ $A=4$ cm và chu kì $T=2$ s. Vận tốc trung bình của vật trong một chu kì dao động bằng bao nhiêu cm/s?"
+  }
+ },
+ {
+  "id": 1249264,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đáp số 576 đúng; sửa 'π2 = 10' thành $\\pi^2=10$, ghi đơn vị m/s² và câu làm tròn theo lối đề Bộ.",
+  "moi": {
+   "question": "Trong một dao cạo điện, lưỡi dao chuyển động tới lui trên một đoạn dài 2,0 mm. Coi chuyển động của lưỡi dao là dao động điều hoà với tần số 120 Hz. Lấy $\\pi^2=10$. Độ lớn gia tốc cực đại của lưỡi dao bằng bao nhiêu m/s² (làm tròn kết quả đến hàng đơn vị)?"
+  }
+ },
+ {
+  "id": 1249932,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Câu hỏi phát biểu sai nhưng chữ 'sai' chưa in đậm.",
+  "moi": {
+   "question": "Phát biểu nào sau đây <b>sai</b> khi nói về dao động điều hoà của chất điểm?"
+  }
+ },
+ {
+  "id": 1249944,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #3711 (cùng phép tính a_max = (2πf)²A từ f và A cho sẵn, không bối cảnh)."
+ },
+ {
+  "id": 1249946,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #3711 (cùng số liệu f = 4 Hz, A = 10 cm; bản này lại ghi đáp số 64 trái yêu cầu làm tròn một chữ số thập phân)."
+ },
+ {
+  "id": 1249948,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Câu mở 'Nhật Bản được biết đến…' và dữ kiện g = 10 m/s² thừa (không dùng); bỏ đi, đáp số 1,91 giữ nguyên.",
+  "moi": {
+   "question": "Một trận động đất làm một tảng đá nhỏ dao động điều hoà với tần số 2,2 Hz và biên độ 1,0 cm. Độ lớn gia tốc cực đại của tảng đá bằng bao nhiêu m/s² (làm tròn kết quả đến chữ số hàng phần trăm)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc cực đại của dao động điều hoà: $a_{max}=\\omega^2A=(2\\pi f)^2A$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $A=1{,}0$ cm $=0{,}01$ m.</p><p class=\"text-base leading-relaxed my-2\">$a_{max}=(2\\pi\\cdot2{,}2)^2\\cdot0{,}01\\approx191{,}08\\cdot0{,}01\\approx1{,}91$ m/s².</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,91 m/s².</p>"
+  }
+ },
+ {
+  "id": 1252166,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1170289 (vị trí vận tốc, gia tốc cực đại/bằng 0 tại biên và vị trí cân bằng)."
+ },
+ {
+  "id": 1253587,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đã xem 5 ảnh: x = 4cos(5πt − π/3), v = 20πcos(5πt + π/6), 10π√3, 5π khớp lời giải; 2 đúng 2 sai, ý d) kiểm ngược đúng 10π√3 ≠ 5π."
+ },
+ {
+  "id": 1254994,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1157366 (công thức vận tốc/tốc độ cực đại ωA); phương án 'A', 'ω2A' còn lỗi định dạng."
+ },
+ {
+  "id": 1255503,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1155438 (biểu thức v = −ωAsin(ωt + φ)); nhiễu A, B thiếu φ, D hệ số 2ωA bịa."
+ },
+ {
+  "id": 1255505,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1154329 (đại lượng tại vị trí cân bằng); phương án B 'vận tốc cực tiểu V_min = ωA' tự mâu thuẫn."
+ },
+ {
+  "id": 1255506,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #3638 (từ biên về vị trí cân bằng vật chuyển động nhanh dần); phương án D 'gia tốc lớn tăng dần' lỗi chữ."
+ },
+ {
+  "id": 1255507,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 1 m/s² và 2,5 m/s² là số bịa; thay bằng 4,93 m/s² (ω = πf, quên hệ số 2) và 315,8 m/s² (lấy 0,5 làm chu kì), giữ 6,28 m/s² (ωA).",
+  "moi": {
+   "question": "Một chất điểm dao động điều hoà với tần số 0,5 Hz và biên độ 2 m. Gia tốc cực đại của chất điểm là",
+   "options": [
+    "6,28 m/s².",
+    "19,74 m/s².",
+    "315,8 m/s².",
+    "4,93 m/s²."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc cực đại của dao động điều hoà: $a_{max}=\\omega^2A$, với $\\omega=2\\pi f$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi\\cdot0{,}5=\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$a_{max}=\\omega^2A=\\pi^2\\cdot2\\approx19{,}74$ m/s².</p><p class=\"text-base leading-relaxed my-2\">Sai vì 6,28 m/s²: $\\omega A=\\pi\\cdot2\\approx6{,}28$ là tốc độ cực đại (m/s), thiếu một thừa số $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 315,8 m/s²: coi 0,5 là chu kì, $\\omega=\\dfrac{2\\pi}{0{,}5}=4\\pi$ rad/s nên $(4\\pi)^2\\cdot2\\approx315{,}8$ m/s².</p><p class=\"text-base leading-relaxed my-2\">Sai vì 4,93 m/s²: quên hệ số 2, lấy $\\omega=\\pi f=\\dfrac{\\pi}{2}$ rad/s nên $\\dfrac{\\pi^2}{4}\\cdot2\\approx4{,}93$ m/s².</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Tính $\\omega A=6{,}28$ là tốc độ cực đại, thiếu một thừa số $\\omega$.",
+    "C": "Coi 0,5 là chu kì nên $\\omega=4\\pi$ rad/s, ra $315{,}8$ m/s².",
+    "D": "Quên hệ số 2 trong $\\omega=2\\pi f$, ra $4{,}93$ m/s²."
+   }
+  }
+ },
+ {
+  "id": 1341731,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Đã xem đồ thị: đỉnh 0,4 m/s, mốc 1,2 s trên trục thời gian; khối lượng 2 kg là dữ kiện thừa, bỏ khỏi đề và lời giải.",
+  "moi": {
+   "question": "Một vật dao động điều hoà có đồ thị vận tốc theo thời gian như hình vẽ. Vận tốc cực đại của dao động bằng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791224715324-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:180.9px;height:auto\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vận tốc cực đại là biên độ của đồ thị $v(t)$, tức giá trị lớn nhất của $v$ trên trục tung.</p><p class=\"text-base leading-relaxed my-2\">Trên đồ thị, các đỉnh của đường hình sin chạm vạch $0{,}4$ m/s, nên $v_{max}=0{,}4$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì 1,2 m/s: 1,2 là giá trị ghi trên trục thời gian (s), không phải vận tốc. Không đúng vì 0,8 m/s: đó là khoảng từ đỉnh tới đáy ($0{,}4-(-0{,}4)$), không phải biên độ. Không đúng vì 0,16 m/s: bằng $0{,}4^2$, không có ý nghĩa vận tốc.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1342684,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án viết hoa đầu dòng dù nối tiếp câu dẫn '…thì'; hạ chữ thường, đáp án A giữ nguyên.",
+  "moi": {
+   "options": [
+    "gia tốc của vật có độ lớn tăng dần.",
+    "vận tốc của vật tăng dần.",
+    "thế năng của vật giảm dần.",
+    "chuyển động của vật là chậm dần đều."
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": 1342687,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Phương trình mất pha ban đầu ('10πt - )'); đáp án C a_max = 40 m/s² chỉ đúng khi lấy π² = 10 (4π² ≈ 39,5) mà đề không cho — cần thêm 'Lấy π² = 10' và sửa phương trình, thầy quyết.",
+  "moi": {
+   "question": "Một vật dao động theo phương trình $x=0{,}04\\cos(10\\pi t+\\varphi)$ (m). Lấy $\\pi^2=10$. Tốc độ cực đại và gia tốc cực đại của vật lần lượt là"
+  }
+ },
+ {
+  "id": 1342885,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (v_min = −2Aω với tần số góc 2ω), nhiễu là quên hệ số 2, nhầm với tốc độ ở biên và lấy giá trị dương."
+ },
+ {
+  "id": 1342893,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tốc độ trung bình sau 5 chu kì = 20A/5T = 40 cm/s, đáp số nguyên chính xác, đơn vị ghi rõ."
+ },
+ {
+  "id": 1472561,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #3642 (gia tốc biến thiên đơn điệu khi vật đi giữa hai biên; câu này chỉ đảo chiều đi)."
+ },
+ {
+  "id": 1477961,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1155438 (biểu thức v = −ωAsin(ωt + φ)), chỉ đổi φ thành φ₀."
+ },
+ {
+  "id": 1477962,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Phương án viết 'ω2A' không có số mũ, ngoài $…$; lời giải thiếu 'Sai vì' cho nhiễu. Đáp án C giữ nguyên.",
+  "moi": {
+   "question": "Một vật dao động điều hoà với li độ $x=A\\cos(\\omega t+\\varphi_0)$, $A\\gt0$. Gia tốc của vật có biểu thức",
+   "options": [
+    "$a=\\omega^2A\\sin(\\omega t+\\varphi_0)$.",
+    "$a=-\\omega^2A\\sin(\\omega t+\\varphi_0)$.",
+    "$a=\\omega^2A\\cos(\\omega t+\\pi+\\varphi_0)$.",
+    "$a=\\omega^2A\\cos(\\omega t+\\varphi_0)$."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc là đạo hàm bậc hai của li độ theo thời gian: $a=x''=-\\omega^2A\\cos(\\omega t+\\varphi_0)$.</p><p class=\"text-base leading-relaxed my-2\">Vì $-\\cos\\alpha=\\cos(\\alpha+\\pi)$ nên $a=\\omega^2A\\cos(\\omega t+\\pi+\\varphi_0)$: gia tốc ngược pha với li độ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: thiếu dấu trừ, gia tốc khi đó cùng pha với li độ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A, B: đổi côsin thành sin như khi đạo hàm một lần; đó là dạng của vận tốc, không phải gia tốc.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Đạo hàm sai, đổi côsin thành sin và bỏ dấu trừ.",
+    "B": "Chỉ đạo hàm một lần rồi nhân thêm $\\omega$; dạng sin là của vận tốc.",
+    "D": "Quên dấu trừ trong $a=-\\omega^2x$, cho gia tốc cùng pha li độ."
+   }
+  }
+ },
+ {
+  "id": 1505132,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1155438 (biểu thức v = −ωAsin(ωt + φ)); đã xem ảnh, các phương án cùng nội dung."
+ },
+ {
+  "id": 1505389,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đã xem ảnh: đáp án C v = ωAcos(ωt + φ₀ + π/2) kiểm ý vận tốc sớm pha π/2; nhiễu là cùng pha, ngược pha, dạng sin."
+ },
+ {
+  "id": 1505390,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1154322 (biểu thức a = −ω²Acos(ωt + φ)); đã xem ảnh."
+ },
+ {
+  "id": 1505391,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1238747 (viết phương trình vận tốc từ x = Acos4πt dạng số); đã xem ảnh."
+ }
+]

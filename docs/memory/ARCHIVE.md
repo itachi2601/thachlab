@@ -113,3 +113,9 @@ Chuyển ra khỏi MEMORY.md 28/9/2026 để giảm ~40% token index mỗi phiê
 ## Chuyển từ MEMORY.md khi rút gọn 18/11/2026
 - [Video thí nghiệm tự dựng](project_thachlab_video_thi_nghiem_tu_dung.md) — lô 1–9 + sửa hộp exp đã đăng 18/11
 - [L11 5 đề: tên chủ đề trong đề](project_thachlab_l11_5_de_chu_de_exams.md) — xong 22/11: 126/129 khớp, không cần vá
+## Chuyển từ MEMORY.md 7/12/2026
+- [ABET thu dữ liệu PI](project_abet_thu_du_lieu_pi.md) — ĐÃ CHUYỂN sang ck-caothang 01/12/2026; thachlab chỉ còn trang chuyển hướng
+- [Đề thi thử trường/sở](project_thachlab_de_thi_thu_truong_so.md) — 304 file CHƯA ĐĂNG
+- [Rà quiz + độ dài theo chương](project_thachlab_ra_soat_quiz_do_dai.md) — L12 Ch.3 xong
+- [CNC thi tiện + bảng điểm SV](project_thachlab_cnc_thi_tien_diem.md) — đã deploy 28/11
+- [Website Khoa Cơ khí mới](project_ck_caothang_website.md) — chờ thầy tạo repo + tên miền

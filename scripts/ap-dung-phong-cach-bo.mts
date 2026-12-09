@@ -3,12 +3,13 @@
 //   npx tsx scripts/ap-dung-phong-cach-bo.mts <đợt>                 # DRY-RUN: kiểm máy, in thống kê, ghi <đợt>/duyet/items.json + ke-hoach.json
 //   npx tsx scripts/ap-dung-phong-cach-bo.mts <đợt> --apply         # ghi nhóm CHẮC (ket_luan "sua", đáp án không đổi, qua kiểm máy)
 //   npx tsx scripts/ap-dung-phong-cach-bo.mts <đợt> --apply --duyet # ghi các câu thầy chọn "Sửa theo đề xuất" trong <đợt>/duyet/phan-hoi.json
+//   npx tsx scripts/ap-dung-phong-cach-bo.mts <đợt> --dong-bo-de    # chép lời giải/ghi chú nhiễu đang có ở ngân hàng sang bản sao trong đề
 //   npx tsx scripts/ap-dung-phong-cach-bo.mts --rollback scripts/logs/phong-cach-bo-<đợt>-<giờ>.backup.json
 // kq-NN.json: [{ id, ket_luan: "dat"|"sua"|"viet_lai"|"an"|"hoi_thay", tieu_chi: ["B6",…], ly_do, moi?: { question?, options?, answer?, statements?, explanation?, distractorNotes? } }]
 //   "sua"      = chỉnh hình thức, KHÔNG đổi đáp án đúng → ghi thẳng sau khi qua kiểm máy (+ kiem-code soát mẫu).
 //   "viet_lai" = đổi nội dung phương án/ý/số liệu → luôn đưa thầy duyệt.   "an"/"hoi_thay" → đưa thầy duyệt (Bỏ = ap-dung-duyet.mts).
 // Ghi qua RPC bank_apply_question_fix (ngân hàng + content_hash + mọi đề dùng câu đó). Chỉ đổi lời giải/ghi chú nhiễu (hash không đổi)
-// → chỉ ghi question_bank. Câu do trigger sync_exam_to_bank chép lại trong lúc chạy được lưu trữ ở cuối. --apply ngoài 22h–6h cần --ngay.
+// → RPC bank_apply_explanation_fix (ngân hàng + bản sao đề, không kích sync). --dong-bo-de: chép lời giải ngân hàng sang đề. Câu do trigger sync_exam_to_bank chép lại trong lúc chạy được lưu trữ ở cuối. --apply ngoài 22h–6h cần --ngay.
 import { createClient } from "@supabase/supabase-js";
 import fs from "node:fs";
 import path from "node:path";
@@ -27,6 +28,7 @@ if (rb >= 0) {
   const bk = JSON.parse(fs.readFileSync(process.argv[rb + 1], "utf8")) as { pairs: { id: number; old: Q; new: Q; cach: string }[] };
   for (const p of bk.pairs) {
     if (p.cach === "rpc") { const { data, error } = await sb.rpc("bank_apply_question_fix", { p_old: p.new, p_new: p.old }); console.log(p.id, error?.message ?? JSON.stringify(data)); }
+    else if (p.cach === "loi_giai") { const { data, error } = await sb.rpc("bank_apply_explanation_fix", { p_bank_id: p.id, p_new: { explanation: p.old.explanation ?? "", distractorNotes: p.old.distractorNotes ?? null } }); console.log(p.id, error?.message ?? JSON.stringify(data)); }
     else { const { error } = await sb.from("question_bank").update({ question: p.old }).eq("id", p.id); console.log(p.id, error?.message ?? "ok (chỉ ngân hàng)"); }
   }
   process.exit(0);
@@ -140,6 +142,22 @@ if (DUYET) {
   console.log(`Theo phản hồi: ghi ${ghi.length} câu "Sửa theo đề xuất"; "Bỏ" chạy scripts/ap-dung-duyet.mts ${path.relative(process.cwd(), dDuyet)}; chưa quyết ${duyet.filter((k) => !fb[k.id]?.action).length}`);
   if (yThay.length) console.log("Sửa theo ý thầy (Claude sửa tay rồi chạy lại):\n  " + yThay.join("\n  "));
 }
+// --dong-bo-de: chép lời giải + ghi chú nhiễu ĐANG CÓ trong ngân hàng sang mọi bản sao trong đề cho mọi câu của đợt (chữa các câu
+// trước đây chỉ ghi question_bank). Không đổi dòng ngân hàng; chạy lại bao nhiêu lần cũng được.
+if (process.argv.includes("--dong-bo-de")) {
+  let de = 0, loi = 0;
+  for (const [id, r] of cur) {
+    if (r.archived) continue;
+    const p_new: Q = { explanation: r.question.explanation ?? "" };
+    if (r.question.distractorNotes && typeof r.question.distractorNotes === "object") p_new.distractorNotes = r.question.distractorNotes;
+    const { data, error } = await sb.rpc("bank_apply_explanation_fix", { p_bank_id: id, p_new });
+    if (error) { console.error(`#${id}`, error.message); loi++; continue; }
+    const d = data as { status: string; exams: number };
+    if (d.exams) { de += d.exams; console.log(`#${id}: sửa ${d.exams} bản sao trong đề`); }
+  }
+  console.log(`Đồng bộ lời giải sang đề: ${de} bản sao đã sửa, ${loi} lỗi.`);
+  process.exit(loi ? 1 : 0);
+}
 if (!APPLY) { console.log(`\nDRY-RUN: chưa ghi DB. Sẽ ghi ${ghi.length} câu.`); process.exit(0); }
 const gio = new Date().getHours();
 if (gio >= 6 && gio < 22 && ghi.length > 200 && !process.argv.includes("--ngay")) { console.error(`Đang ${gio}h, ${ghi.length} câu: RPC quét mọi đề → chạy sau 22h, hoặc thêm --ngay khi thầy cho phép.`); process.exit(1); }
@@ -159,13 +177,14 @@ for (const [i, v] of ghi.entries()) {
   kqGhi[st] = (kqGhi[st] ?? 0) + 1;
   if ((i + 1) % 25 === 0) console.log(`… ${i + 1}/${ghi.length}`);
 }
-// Hash không đổi → chỉ ghi question_bank. Phải làm SAU mọi RPC: RPC sửa exams.questions làm trigger sync_exam_to_bank chép bản sao đề
-// (lời giải cũ) đè lên các câu khác cùng đề trong ngân hàng (3/12/2026: #736028 bị trả lời giải cũ khi ghi xen kẽ).
+// Hash không đổi (chỉ đổi lời giải / ghi chú nhiễu) → RPC bank_apply_explanation_fix ghi ngân hàng + mọi bản sao trong đề, không kích
+// trigger sync (migration 20261205090000). Trước 5/12/2026 chỉ ghi question_bank nên lần lưu đề sau chép lời giải cũ đè lại.
 for (const v of chiBank) {
-  const u = await sb.from("question_bank").update({ question: v.nw }).eq("id", v.id);
-  if (u.error) { console.error(`#${v.id}`, u.error.message); kqGhi.loi = (kqGhi.loi ?? 0) + 1; continue; }
-  backup.pairs.push({ id: v.id, old: v.old, new: v.nw, cach: "bank" }); fs.writeFileSync(bkFile, JSON.stringify(backup));
-  kqGhi.chi_ngan_hang = (kqGhi.chi_ngan_hang ?? 0) + 1;
+  const { data, error } = await sb.rpc("bank_apply_explanation_fix", { p_bank_id: v.id, p_new: v.nw });
+  const st = error ? "loi" : (data as { status: string }).status;
+  if (error || !["fixed", "unchanged"].includes(st)) { console.error(`#${v.id} loi giai: ${error?.message ?? JSON.stringify(data)}`); kqGhi.loi = (kqGhi.loi ?? 0) + 1; continue; }
+  backup.pairs.push({ id: v.id, old: v.old, new: v.nw, cach: "loi_giai" }); fs.writeFileSync(bkFile, JSON.stringify(backup));
+  kqGhi.chi_loi_giai = (kqGhi.chi_loi_giai ?? 0) + 1;
 }
 console.log("Kết quả ghi:", JSON.stringify(kqGhi));
 // đối chiếu lại bản đã ghi

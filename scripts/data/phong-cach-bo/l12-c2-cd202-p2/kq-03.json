@@ -1,0 +1,372 @@
+[
+ {
+  "id": 735773,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Ba ý a, b, c cùng đúng và chỉ là ba bước một chuỗi tính (3 đúng 1 sai); đổi ý c thành hiểu lầm chia cho khối lượng nước ban đầu để được 2 đúng 2 sai.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Khối lượng đã hoá hơi là 0,050 kg.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt bếp truyền là $340\\ 200\\ \\text{J}$.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt hoá hơi riêng đo được khoảng $2{,}27 \\times 10^6\\ \\text{J/kg}$.",
+     "answer": false
+    },
+    {
+     "text": "Giá trị đo được nhỏ hơn giá trị tra bảng $2{,}26 \\times 10^6\\ \\text{J/kg}$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $m = 0{,}150 - 0{,}100 = 0{,}050\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $Q = P\\tau = 420 \\cdot 810 = 340\\,200\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Trong $L = \\dfrac{Q}{m}$, $m$ là khối lượng đã hoá hơi $0{,}050$ kg chứ không phải $0{,}150$ kg: $L = \\dfrac{340\\,200}{0{,}050} \\approx 6{,}80 \\times 10^6\\ \\text{J/kg}$. Giá trị $2{,}27 \\times 10^6$ J/kg là kết quả khi chia cho khối lượng nước ban đầu.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Giá trị đo $6{,}80 \\times 10^6$ lớn hơn giá trị tra bảng $2{,}26 \\times 10^6$ J/kg (khoảng 3 lần) chứ không nhỏ hơn, vì nhiệt bếp còn truyền vào không khí, thành bình.</p>"
+  }
+ },
+ {
+  "id": 735775,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý m trong L=Q/m là khối lượng hoá hơi; 0,300−0,250=0,05 kg chính xác nên không cần yêu cầu làm tròn, đáp số 4 ký tự."
+ },
+ {
+  "id": 1473317,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý hoàn toàn với câu 674051 (cùng số liệu 0,8 kg, 1,44.10^5 J, đáp số 180 kJ/kg); giữ 674051."
+ },
+ {
+  "id": 1473401,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Ý nghĩa λ của đồng: đáp án D đúng, nhiễu là lỗi toả/thu và thiếu mốc 1 kg; chỉ sửa số thập phân dấu chấm và đơn vị J nằm trong $…$.",
+  "moi": {
+   "options": [
+    "1 kg đồng toả ra nhiệt lượng $1{,}8\\cdot10^{5}$ J khi hoá lỏng hoàn toàn.",
+    "Khối đồng cần thu nhiệt lượng $1{,}8\\cdot10^{5}$ J để hoá lỏng.",
+    "Khối đồng sẽ toả ra nhiệt lượng $1{,}8\\cdot10^{5}$ J khi nóng chảy hoàn toàn.",
+    "1 kg đồng cần thu nhiệt lượng $1{,}8\\cdot10^{5}$ J để hoá lỏng hoàn toàn ở nhiệt độ nóng chảy."
+   ],
+   "question": "Nhiệt nóng chảy riêng của đồng là $1{,}8\\cdot10^{5}$ J/kg có ý nghĩa gì?"
+  }
+ },
+ {
+  "id": 1475669,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đồ thị: AB từ 28 °C đến 78 °C ứng 125 kJ nên m=1 kg, BC=1025−125=900 kJ, L=900 kJ/kg đúng; lời giải chỉ là chuỗi công thức, thiếu giải thích và dòng Đáp số.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ đồ thị: đoạn AB nước lỏng nóng từ $28\\,^\\circ$C đến $78\\,^\\circ$C (nhiệt độ sôi) ứng với $Q_1=125$ kJ; đoạn BC là hoá hơi, $Q_2=1025-125=900$ kJ.</p><p class=\"text-base leading-relaxed my-2\">$Q_1=mc\\Delta t$ nên $125\\cdot10^{3}=m\\cdot2500\\cdot(78-28)$, suy ra $m=1$ kg.</p><p class=\"text-base leading-relaxed my-2\">$Q_2=Lm$ nên $L=\\dfrac{900\\cdot10^{3}}{1}=900\\cdot10^{3}$ J/kg $=900$ kJ/kg.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 900 kJ/kg.</p>"
+  }
+ },
+ {
+  "id": 1475922,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Câu phủ định 'là sai' chưa in đậm; đáp án C (đơn vị của nhiệt hoá hơi là J/kg, đúng ra là J) vẫn đúng.",
+  "moi": {
+   "question": "Phát biểu nào sau đây là <b>sai</b> khi nói về nhiệt hoá hơi?"
+  }
+ },
+ {
+  "id": 1475949,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý đơn vị của L, nhiễu là các đơn vị nhầm kinh điển (J, J/độ, J/kg.độ), A đúng."
+ },
+ {
+  "id": 1475979,
+  "ket_luan": "dat",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Hình đồ thị ghi trục đứng là p(Pa) thay cho t(°C) và không rõ mốc 250 kJ ứng cột lưới nào; suy ra 125 kJ→m=0,37 kg khớp đáp án A nhưng cần thầy xem lại hình. · 2026-12-06 giải lại: giữ nguyên"
+ },
+ {
+  "id": 1475995,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Hình ghi trục đứng p(Pa) (đúng ra t °C); tự giải ra a S, b Đ (P≈997 W), c S (≈15 phút), d Đ (t≈80 °C) khớp đáp án nhưng lời giải ghi 'd) sai', mâu thuẫn đáp án Đúng. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Đoạn OA nước đá nóng chảy hết: $m_{da}=\\dfrac{Q_{OA}}{\\lambda}=\\dfrac{66{,}8\\cdot10^{3}}{3{,}34\\cdot10^{5}}=0{,}2$ kg. Khối lượng nước ban đầu là $2-0{,}2=1{,}8$ kg, không phải 0,2 kg.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $P=\\dfrac{Q_{OA}}{t_{OA}}=\\dfrac{66{,}8\\cdot10^{3}}{67}\\approx1000$ W.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Đến khi sôi: $Q=Q_{OA}+m_{hh}c_n\\Delta T=66800+2\\cdot4200\\cdot100=906800$ J nên $t=\\dfrac{906800}{1000}\\approx907$ s $\\approx15$ phút, không phải 13 phút.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Nước sôi $100^\\circ$C, thêm 0,25 kg đá ở $-5^\\circ$C: $2\\cdot4200(100-t_{cb})=0{,}25\\cdot2100\\cdot5+3{,}34\\cdot10^{5}\\cdot0{,}25+0{,}25\\cdot4200\\,t_{cb}\\Rightarrow t_{cb}\\approx80^\\circ$C.</p>"
+  }
+ },
+ {
+  "id": 1476052,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Hình đồ thị làm lạnh AB 8→0 °C, BC 0 °C, CD 0→−4 °C khớp lời giải; b Đ (46,7 W>11,7 W), d Đ (188 kJ), a và c sai dứt khoát."
+ },
+ {
+  "id": 1476158,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B11"
+  ],
+  "ly_do": "Ý a 'nóng chảy hoàn toàn là 660 kJ' sai chỉ vì 668≠660 (đồ thị bắt đầu theo dõi giữa chừng) nên không dứt khoát; thay bằng ý đọc đồ thị 840 kJ và sửa '0 C' thành '0 °C'.",
+  "moi": {
+   "question": "Một học sinh dùng ấm điện có công suất không đổi để cung cấp nhiệt lượng cho một khối nước đá ở $0\\,^\\circ$C, có khối lượng m (kg). Sau khi đun được một khoảng thời gian ngắn, học sinh bắt đầu theo dõi và thu được đồ thị biểu diễn sự phụ thuộc của nhiệt độ của nước đá theo nhiệt lượng cung cấp như hình bên dưới. Bỏ qua sự truyền nhiệt ra môi trường và ấm điện. Xem sự bay hơi của nước trong quá trình nóng chảy và tăng nhiệt độ là không đáng kể. Biết nhiệt nóng chảy riêng của nước đá là $3{,}34\\cdot10^{5}$ J/kg; nhiệt dung riêng và nhiệt hoá hơi riêng của nước lần lượt là 4200 J/(kg.K) và $2{,}3\\cdot10^{6}$ J/kg.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045604800-hinh-9.webp\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Nhiệt lượng nước nhận vào để tăng nhiệt độ từ $0\\,^\\circ$C đến $100\\,^\\circ$C là 840 kJ.",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng nước đá ban đầu m = 2 kg.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt lượng nước nhận vào để hóa hơi hoàn toàn (tính từ thời điểm nước bắt đầu sôi) là 600 kJ.",
+     "answer": false
+    },
+    {
+     "text": "Nếu công suất của ấm điện là 1 000 W thì khoảng thời gian từ thời điểm bắt đầu đun đến thời điểm nước vừa hóa hơi hoàn toàn là 2 100 giây.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: nước tăng từ $0\\,^\\circ$C đến $100\\,^\\circ$C ứng với Q từ 660 kJ đến 1500 kJ.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $Q = 1500 - 660 = 840$ kJ.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $Q=mc\\Delta t$ nên $m=\\dfrac{840\\,000}{4200\\cdot100}=2$ kg (bằng khối lượng nước đá ban đầu).</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $Q_{hh}=Lm=2{,}3\\cdot10^{6}\\cdot2=4{,}6\\cdot10^{6}$ J $=4600$ kJ; 600 kJ chỉ là phần hiện trên đồ thị, chưa hoá hơi hết.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nhiệt nóng chảy $\\lambda m=3{,}34\\cdot10^{5}\\cdot2=668\\,000$ J; tổng $Q=668\\,000+840\\,000+4\\,600\\,000=6\\,108\\,000$ J nên $t=\\dfrac{Q}{P}=6108$ s chứ không phải 2100 s (2100 là mốc kJ trên trục hoành).</p>"
+  }
+ },
+ {
+  "id": 1477227,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý nhiệt nóng chảy riêng trong ứng dụng đúc, nhiễu là các đại lượng nhiệt kinh điển, bốn phương án cùng cấu trúc, lời giải chỉ cần định nghĩa."
+ },
+ {
+  "id": 1477609,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Q=167 kJ đúng nhưng B (167 MJ) và C (167.10^3 kJ) là cùng một giá trị, thành hai nhiễu trùng nhau; thay C bằng 334 kJ (quên nhân khối lượng).",
+  "moi": {
+   "answer": 1,
+   "options": [
+    "167 MJ.",
+    "167 kJ.",
+    "334 kJ.",
+    "1,67 kJ."
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước đá ở đúng nhiệt độ nóng chảy $0\\,^\\circ$C nên $Q=\\lambda m$.</p><p class=\"text-base leading-relaxed my-2\">$Q=\\lambda m=3{,}34\\cdot10^{5}\\cdot0{,}5=1{,}67\\cdot10^{5}\\ \\text{J}=167\\ \\text{kJ}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 167 MJ là kết quả khi quên đổi $500$ g sang kg ($3{,}34\\cdot10^{5}\\cdot500=1{,}67\\cdot10^{8}$ J). 334 kJ là $\\lambda\\cdot1$ kg, quên nhân khối lượng 0,5 kg. 1,67 kJ $=1670$ J nhỏ hơn kết quả đúng 100 lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên đổi 500 g sang kg.",
+    "C": "Lấy Q cho 1 kg, quên nhân khối lượng 0,5 kg.",
+    "D": "Sai bậc luỹ thừa, nhỏ hơn kết quả đúng 100 lần."
+   }
+  }
+ },
+ {
+  "id": 1478364,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "16 200 kg/1020≈15,9 m³ đúng; câu lỗi gõ 'chữ hàng phần chục' (thiếu 'số'), đơn vị m³ nên đặt trong $…$.",
+  "moi": {
+   "question": "Nước biển chứa 3% muối theo khối lượng và có khối lượng riêng 1020 kg/m$^3$. Để thu được 486 kg muối, cần làm bay hơi hoàn toàn lượng nước có trong bao nhiêu mét khối nước biển? (Làm tròn kết quả đến chữ số hàng phần chục.)"
+  }
+ },
+ {
+  "id": 1478399,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Hình: chảy ở 80 °C từ phút 6 đến 12 nên λ=750·360/1,8=150 kJ/kg đúng; nhưng A (150 000 kJ/kg) và B (150 MJ/kg) bằng nhau, thành hai nhiễu trùng; thay A bằng 300 kJ/kg (lấy cả 12 phút).",
+  "moi": {
+   "options": [
+    "300 kJ/kg.",
+    "150 MJ/kg.",
+    "150 kJ/kg.",
+    "150 J/kg."
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi chất rắn đang nóng chảy, nhiệt độ không đổi và toàn bộ nhiệt cung cấp dùng để nóng chảy: $P\\,\\Delta t=m\\lambda$ (bỏ qua mất mát nhiệt).</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị, chất X nóng chảy ở $80\\,^\\circ$C từ phút thứ $6$ đến phút thứ $12$, nên $\\Delta t=6\\cdot60=360$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{P\\,\\Delta t}{m}=\\dfrac{750\\cdot360}{1{,}8}=1{,}5\\cdot10^{5}$ J/kg $=150$ kJ/kg.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 300 kJ/kg ứng với $\\Delta t=720$ s, tính cả 12 phút thay vì đoạn nằm ngang 6 phút. 150 MJ/kg lớn hơn $1000$ lần (nhầm kJ với MJ). 150 J/kg nhỏ hơn $1000$ lần (nhầm kJ với J).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy thời gian 12 phút thay vì đoạn nằm ngang 6 phút.",
+    "B": "Nhầm đổi J ra MJ, lớn hơn 1000 lần.",
+    "D": "Nhầm đổi J ra kJ, nhỏ hơn 1000 lần."
+   }
+  }
+ },
+ {
+  "id": 1478454,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đồ thị t từ 0 đến 5 °C trong phút 50–60 nên P=2,6·4200·5/600=91 W đúng; nhiễu là lỗi đổi 600 s và 3600 s, hình ảnh mưa đá chỉ minh hoạ."
+ },
+ {
+  "id": 1478455,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Từ P=91 W: đá ban đầu 91·3000/3,4.10^5≈0,80 kg, tan sau 30 phút 0,48 kg nên còn 0,32 kg đúng; nhiễu là cộng thay trừ, lượng ban đầu, lượng đã tan."
+ },
+ {
+  "id": 1478506,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đáp số 5 K đúng (độ chia Celsius bằng Kelvin), đề dính đơn vị ('400kg', 'J/kg.K', '5°C') nên chỉ sửa cách ghi đơn vị.",
+  "moi": {
+   "question": "Máy lạnh sử dụng một hệ thống làm lạnh bằng chất lỏng. Chất lỏng này được bơm qua ống làm mát, nơi nó hấp thụ nhiệt từ không khí trong phòng và sau đó bay hơi thành khí. Sau đó, khí này được nén và chuyển vào dàn nóng để giải phóng nhiệt ra ngoài môi trường. Mỗi giờ có 400 kg chất lỏng được bơm qua máy. Biết nhiệt dung riêng của chất lỏng là 3600 J/(kg.K), và nhiệt độ của chất lỏng tăng thêm $5\\,^\\circ$C khi hấp thụ nhiệt từ không khí trong phòng.<br>Nhiệt độ của chất lỏng tăng bao nhiêu Kelvin (K) khi đi qua ống làm mát?"
+  }
+ },
+ {
+  "id": 1478507,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Q=400·3600·5=7,2 MJ chính xác nên không cần làm tròn; chỉ sửa cách ghi đơn vị dính ('400kg', 'J/kg.K', '5°C').",
+  "moi": {
+   "question": "Máy lạnh sử dụng một hệ thống làm lạnh bằng chất lỏng. Chất lỏng này được bơm qua ống làm mát, nơi nó hấp thụ nhiệt từ không khí trong phòng và sau đó bay hơi thành khí. Sau đó, khí này được nén và chuyển vào dàn nóng để giải phóng nhiệt ra ngoài môi trường. Mỗi giờ có 400 kg chất lỏng được bơm qua máy. Biết nhiệt dung riêng của chất lỏng là 3600 J/(kg.K), và nhiệt độ của chất lỏng tăng thêm $5\\,^\\circ$C khi hấp thụ nhiệt từ không khí trong phòng.<br>Nhiệt lượng mà chất lỏng hấp thụ được trong mỗi giờ là bao nhiêu mega-joule (MJ)?"
+  }
+ },
+ {
+  "id": 1478599,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 1475949 (cùng hỏi đơn vị của nhiệt hoá hơi riêng, đáp án J/kg); giữ 1475949."
+ },
+ {
+  "id": 1478727,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Q nóng chảy=33,82−21,32=12,5 kJ, m=12500/0,25.10^5=0,5 kg=500 g đúng, đề nêu rõ đơn vị gam, một ý đọc dữ kiện hai mốc."
+ },
+ {
+  "id": 1478869,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "t=9250/1260≈7,3 °C đúng; lời giải gõ lẫn chữ không dấu (Qtoa, '3, 4.10^5', '7,3 C'), thiếu bước kiểm đá tan hết trình bày gọn; viết lại bố cục.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lớn nhất nước toả ra khi hạ xuống $0\\,^\\circ$C: $Q_{toả\\,max}=m_1c\\Delta t=0{,}25\\cdot4200\\cdot25=26\\,250$ J; nhiệt cần để 50 g đá tan hết: $Q=m_2\\lambda=0{,}05\\cdot3{,}4\\cdot10^{5}=17\\,000$ J.</p><p class=\"text-base leading-relaxed my-2\">$26\\,250>17\\,000$ nên đá tan hết và nhiệt độ cân bằng $t>0\\,^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">Cân bằng nhiệt: $m_1c(25-t)=m_2\\lambda+m_2c\\,t$, tức $0{,}25\\cdot4200\\cdot(25-t)=17\\,000+0{,}05\\cdot4200\\cdot t$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 1260\\,t=9250\\Rightarrow t\\approx7{,}3\\,^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 7,3 $^\\circ$C.</p>"
+  }
+ },
+ {
+  "id": 1478895,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Đề chỉ còn một câu hỏi 'chất lỏng này', mất toàn bộ bối cảnh (đèn cồn, khối lượng chất lỏng, thời gian đun...); đáp án 891 kJ/kg chỉ kiểm được qua lời giải."
+ },
+ {
+  "id": 1478923,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Đề nói '20 tấn thép đó' nhưng không còn nhiệt độ đầu, nhiệt dung riêng, nhiệt nóng chảy riêng, năng suất toả nhiệt khí đốt; lời giải dùng Q=5,6.10^9 J và 4.10^7 J/kg không có trong đề."
+ },
+ {
+  "id": 1479280,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B1",
+   "B3"
+  ],
+  "ly_do": "Đề nhắc 'thiết bị (hình vẽ)' nhưng không có hình; dùng °F và cal (ngoài SI, cần đổi 3 °F=5/3 °C). Tự giải: Q=30·1000·5/3=50000 cal, 86,2 g, 4,31 g/phút khớp A, nhưng cần thầy quyết giữ hay bỏ. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Một đứa trẻ bị sốt, người mẹ đã dùng nhiệt kế để đo nhiệt độ kết quả máy đo hiển thị  $101^∘F$  (do máy hỏng thang đo Celsius).<br>Đứa trẻ được mẹ cho uống thuốc hạ sốt, cơn sốt hạ xuống  $98^∘F$  trong 20 phút. Giả sử cơ chế bay hơi của mồ hôi là cách duy nhất để làm giảm nhiệt độ cơ thể. Khối lượng của đứa trẻ là 30 kg . Nhiệt dung riêng của cơ thể con người gần bằng nhiệt dung riêng của nước là  $1000cal/kg^∘C$  và nhiệt hoá hơi của nước khoảng  $580cal/g$ , thì tốc độ bay hơi trung bình do thuốc gây ra là bao nhiêu?"
+  }
+ },
+ {
+  "id": 1479662,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Q=3,4.10^5·0,4=136.10^3 J đúng; nhiễu 36, 13,6, 273 (.10^3) là số bịa, dấu chấm thập phân và đơn vị nằm trong $…$; thay bằng kết quả của lỗi quên đổi g→kg, quên nhân m, chia thay nhân.",
+  "moi": {
+   "options": [
+    "$1{,}36\\cdot10^{8}$ J.",
+    "$3{,}4\\cdot10^{5}$ J.",
+    "$8{,}5\\cdot10^{5}$ J.",
+    "$1{,}36\\cdot10^{5}$ J."
+   ],
+   "question": "Biết nhiệt nóng chảy riêng của nước đá là $3{,}4\\cdot10^{5}$ J/kg. Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn một cục nước đá có khối lượng 400 g ở $0\\,^\\circ$C là",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước đá đã ở nhiệt độ nóng chảy nên $Q=\\lambda m$, với $m$ tính bằng kg.</p><p class=\"text-base leading-relaxed my-2\">Đổi $m=400$ g $=0{,}4$ kg; $Q=3{,}4\\cdot10^{5}\\cdot0{,}4=1{,}36\\cdot10^{5}$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1{,}36\\cdot10^{8}$ J ứng với $m=400$ chưa đổi gam ra kg. $3{,}4\\cdot10^{5}$ J chính là $\\lambda$, quên nhân khối lượng. $8{,}5\\cdot10^{5}$ J là $\\dfrac{3{,}4\\cdot10^{5}}{0{,}4}$, chia thay vì nhân.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Giữ m = 400 (gam), chưa đổi ra kg.",
+    "B": "Lấy Q = λ, quên nhân khối lượng.",
+    "C": "Chia λ cho 0,4 kg thay vì nhân."
+   }
+  }
+ },
+ {
+  "id": 1480246,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đồ thị: OA=33 kJ→m=100 g, AB=42 kJ, BC=46 kJ→20 g; a S, b Đ, c S, d Đ đúng; lời giải chỉ gõ chuỗi công thức, 'nhiệt hóa hơi' thiếu 'riêng'. Viết lại lời giải.",
+  "moi": {
+   "question": "Một học sinh tiến hành đun một lượng nước đá đựng trong nhiệt lượng kế từ 0°C đến khi tan thành nước và hóa hơi ở 100°C. Hình bên là đồ thị biểu diễn sự phụ thuộc của nhiệt lượng mà khối nước đá nhận được từ lúc đun đến lúc hóa hơi và sự thay đổi nhiệt độ của nó. Biết nhiệt nóng chảy riêng của nước đá là 3,3.10<sup>5</sup> J/kg, nhiệt hóa hơi riêng của nước là 2,3.10<sup>6</sup> J/kg, bỏ qua nhiệt dung của nhiệt lượng kế.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/ve-1791224405030-hinh-3.webp\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:214px;height:auto\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: OA là nóng chảy (0–33 kJ), AB là nước nóng từ 0 °C đến 100 °C (33–75 kJ), BC là hoá hơi (75–121 kJ).</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Nhiệt lượng cho quá trình hoá hơi là $121-75=46$ kJ chứ không phải 121 kJ.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Từ khi nóng chảy xong đến lúc sôi, nước nhận $75-33=42$ kJ.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $33\\cdot10^{3}=m\\cdot3{,}3\\cdot10^{5}$ nên $m=0{,}1$ kg $=100$ g chứ không phải 80 g.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $46\\cdot10^{3}=m'\\cdot2{,}3\\cdot10^{6}$ nên $m'=0{,}02$ kg $=20$ g.</p>"
+  }
+ },
+ {
+  "id": 1480545,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B7",
+   "B11"
+  ],
+  "ly_do": "t=92950/750≈123,9 s đúng; đề dài có đoạn về tần số 2500 MHz thừa, nhiễu 120 s và 90,5 s là số bịa, định dạng lẫn; thay bằng lỗi chỉ nóng chảy, dùng c nước, chỉ giai đoạn nóng lên.",
+  "moi": {
+   "options": [
+    "12,6 s.",
+    "111,3 s.",
+    "123,9 s.",
+    "136,5 s."
+   ],
+   "question": "Một lò vi sóng có công suất 750 W rã đông hoàn toàn 0,25 kg súp đông ở $-18\\,^\\circ$C. Coi súp làm hoàn toàn bằng nước và toàn bộ năng lượng của chùm vi sóng dùng để rã đông súp. Nhiệt dung riêng của nước đá là 2100 J/(kg.K); nhiệt lượng cần thiết để làm nóng chảy 1 kg nước đá ở $0\\,^\\circ$C thành nước ở $0\\,^\\circ$C là 334 kJ. Thời gian để rã đông hoàn toàn súp là",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Rã đông hoàn toàn gồm hai giai đoạn: đá nóng từ $-18\\,^\\circ$C lên $0\\,^\\circ$C, rồi nóng chảy ở $0\\,^\\circ$C; điện năng vi sóng chuyển hết thành nhiệt, $Q=Pt$.</p><p class=\"text-base leading-relaxed my-2\">$Q_1=0{,}25\\cdot2100\\cdot18=9450$ J; $Q_2=m\\lambda=0{,}25\\cdot334\\,000=83\\,500$ J.</p><p class=\"text-base leading-relaxed my-2\">$Q=Q_1+Q_2=92\\,950$ J nên $t=\\dfrac{Q}{P}=\\dfrac{92\\,950}{750}\\approx123{,}9$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 12,6 s chỉ tính giai đoạn nóng lên ($9450/750$). 111,3 s chỉ tính giai đoạn nóng chảy ($83\\,500/750$). 136,5 s dùng $c=4200$ J/(kg.K) của nước thay cho nước đá ($(18\\,900+83\\,500)/750$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Chỉ tính giai đoạn đá nóng lên, bỏ nóng chảy.",
+    "B": "Chỉ tính giai đoạn nóng chảy, bỏ phần đá nóng lên.",
+    "D": "Dùng nhiệt dung riêng của nước (4200) thay cho của nước đá (2100)."
+   }
+  }
+ },
+ {
+  "id": 1480751,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 674034 (cùng hỏi đơn vị SI của nhiệt nóng chảy riêng, đáp án J/kg); giữ 674034."
+ },
+ {
+  "id": 1481062,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý nhận diện đại lượng có đơn vị J/kg, nhiễu (nhiệt hoá hơi, nhiệt nóng chảy là J; khối lượng riêng kg/m³) là hiểu lầm kinh điển, D đúng."
+ }
+]

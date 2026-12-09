@@ -8,8 +8,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-<style>
-/* Bản chiếu cho TIVI 50 inch: một cột, mỗi màn một ý, cỡ chữ tính theo chiều cao màn (vh)
+<style>/* Bản chiếu cho TIVI 50 inch: một cột, mỗi màn một ý, cỡ chữ tính theo chiều cao màn (vh)
    nên lên 1080p hay 4K chữ vẫn chiếm cùng tỉ lệ. Chữ thường = 5,2% chiều cao màn (~3,2 cm trên tivi 50"). */
 /* Màu = token nền sáng của web (app/globals.css, docs/MAU-NEN-SANG.md): ink/muted/primary/ok/warn/danger.
    Lệch có chủ ý: nền trắng (web #f5f7fa) và đường kẻ đậm hơn (web rgba .10) để rõ trên tivi xa 6–8 m. */
@@ -49,16 +48,6 @@ button.vn.phu{background:#64748b}
 .nho{font-size:.7em;color:var(--muted)}
 .fig{display:flex;justify-content:center;min-height:0}
 .fig svg{height:100%;width:auto;max-width:100%;color:var(--ink)}
-.f1{height:100%} .f2{height:84vh}
-/* nhãn trong hình vẽ cho điện thoại: phóng lên để chữ trong hình ≈ 0,75 cỡ chữ thường */
-.f1 svg text[font-size="14"],.f1 svg text[font-size="15"]{font-size:16.5px} .hai>.fig.flo,.hai>.fig.fph{width:50%}
-.f2 svg text[font-size="11"]{font-size:13px} .f2 svg text[font-size="13"]{font-size:14px}
-.fph svg text[font-size="13.2"]{font-size:14px} .fnh{height:30vh}
-.ki{font-size:4.6em;margin:0;text-align:center;line-height:1}
-.fk{align-items:center}
-table.mh td{font-size:.86em;vertical-align:top;width:29%} table.mh th{font-size:.8em}
-table.gon td,table.gon th{font-size:.8em;padding:.04em .35em}
-@media (min-width:761px){table.gon th{white-space:nowrap}}
 /* chữ gạch chân xanh = đúng chữ của ô trống trong Tập (mục 19 góp ý) */
 .o{color:var(--accent);text-decoration:underline;text-decoration-thickness:.1em;text-underline-offset:.14em}
 .hai{flex:1;min-height:0;display:flex;gap:3vw;align-items:center}
@@ -67,7 +56,24 @@ table.gon td,table.gon th{font-size:.8em;padding:.04em .35em}
 ol.opt.hai-cot{grid-template-columns:1fr 1fr}
 .gian{flex:1;min-height:0} .gian svg{height:100%}
 .f4 svg{height:100%}
-.fx{font-size:1.45em;text-align:center;border:4px solid var(--accent);border-radius:16px;padding:.15em .4em}
+/* Khung "phải nhớ" giống trang bài trên web (app/globals.css .tl-fx/.tl-keep, thầy chốt 21/10/2026): viền màu mực,
+   nền surface-2, huy hiệu tròn 📌 ở góc phải trên. Nét viền 4px thay 2px của web để rõ trên tivi.
+   .fx = công thức (tuỳ chọn .ten tên công thức, ul.dn bảng "trong đó" như .tl-fx-def) · .chot = Chốt mục (.nhan + 🎯 .chot-h)
+   .bay = bẫy ⚠️ (.tl-trap, màu warn) · .kw = dòng 🔑 từ khoá in đậm ngay dưới tiêu đề mục, chép đúng chữ của web. */
+.fx,.chot,.bay{position:relative;border:4px solid var(--ink);border-radius:16px;background:#eef1f6;padding:.12em .6em .1em;margin-top:.32em}
+.fx{padding-left:1em;padding-right:1em}  /* chừa chỗ huy hiệu 📌, công thức vẫn giữa khung */
+.fx::before,.chot::before,.bay::before{content:"📌";position:absolute;top:-.5em;right:.5em;width:1.24em;height:1.24em;display:grid;place-items:center;
+  border-radius:50%;background:#fff;border:4px solid var(--ink);font-size:.82em;line-height:1;transform:rotate(8deg)}
+.bay{border-color:var(--warn);background:#fff8ec} .bay::before{content:"⚠️";border-color:var(--warn)}
+.fx{font-size:1.45em;text-align:center}
+.fx .ten,.chot .nhan,.bay .nhan{font-size:.62em;font-weight:800;text-align:left;padding-right:2em}
+.fx ul.dn{list-style:none;font-size:.62em;margin:.3em 0 0;padding:.3em 0 0;border-top:3px dashed var(--line);display:grid;grid-template-columns:max-content 1fr;gap:.15em .5em;text-align:left}
+.fx ul.dn>li{display:contents} .fx ul.dn .ky{text-align:right;white-space:nowrap} .fx ul.dn .ky::after{content:" :"}
+.chot .chot-h{font-weight:700;margin:.15em 0 .3em}
+.kw{font-weight:800}
+/* Hình lấy từ trang bài (<!--HINHn-->, build.py): ảnh <img> cũng vừa khung như SVG; .hso = "Hình n" đúng số trên web */
+.fig img{height:100%;width:auto;max-width:100%;object-fit:contain}
+.fig{position:relative} .hso{position:absolute;left:0;bottom:0;font-size:.55em;color:var(--muted);font-weight:700}
 table{border-collapse:collapse;width:100%}
 th,td{border:3px solid var(--line);padding:.12em .4em;text-align:left;vertical-align:middle}
 th{background:#eef2f7;font-size:.8em}
@@ -77,6 +83,8 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 /* màn clip: video dọc 9:16 bên trái cao hết màn, cột phải chữ to (câu hỏi ở điểm dừng) — N8, V2, V12 */
 .vg{flex:1;min-height:0;display:flex;gap:3vw}
 .vg video{height:100%;aspect-ratio:9/16;flex:none;background:#000;border-radius:12px;cursor:pointer}
+.vg.ngang{gap:2.5vw}
+.vg.ngang video{height:auto;width:min(60vw,calc(78vh*16/9));aspect-ratio:16/9;align-self:center}
 .ben{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center}
 .buoc{display:none;flex-direction:column;gap:2vh} .buoc.hien{display:flex}
 .nhin{font-weight:800;border-left:10px solid var(--accent);padding-left:.5em}
@@ -87,20 +95,41 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 .qr svg{display:block;height:62vh;width:auto;margin:0 auto}
 .made{font-size:1.5em;text-align:center}
 .made b{color:var(--accent)}
+/* N1, N4: dòng giáo viên + màn dự phòng ẩn trên tivi, phím G bật (khung.js gắn .gv-chi) */
+.top .gv-chi,.man.du-phong{display:none}
+body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
+.dk{display:none} body.gv .dk{display:block}  /* dòng gợi ý phím đè chữ đáy màn → chỉ hiện ở chế độ G */
+.man.du-phong .top .so::before{content:"Dự phòng · "}
 .dk{position:fixed;right:12px;bottom:10px;font-size:14px;color:var(--muted);background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:8px;padding:4px 8px}
 @media (max-width:760px){
   html{scroll-snap-type:none}
   body{font-size:18px}
   .man{height:auto;min-height:0;padding:18px 16px 22px;overflow:visible}
-  .f1,.f2,.f3,.f4,.fnh,.gian{height:auto;flex:none} .hai{flex-direction:column} .hai>.fig{width:100%;height:auto} .fig svg{width:100%;height:auto}
-  .vg{flex-direction:column} .vg video{height:70vh;align-self:center}
+  .fig,.gian{height:auto!important;flex:none} .hai{flex-direction:column} .hai>.fig{width:100%;height:auto} .fig svg{width:100%;height:auto}
+  .vg{flex-direction:column} .vg video{height:70vh;align-self:center} .vg.ngang video{height:auto;width:100%}
   ol.opt.hang{grid-template-columns:1fr 1fr}
   .qr svg{height:auto;width:100%;max-width:320px}
   .top{flex-wrap:wrap}
   .dk{display:none}
 }
-@media print{html{scroll-snap-type:none}.man{height:auto;page-break-after:always}button.mo,a.mo,.dk,video,.vnut{display:none}.buoc{display:flex}.an[hidden]{display:block}}
-/* bài 18: chữ nhãn hình lý thuyết phóng lên cho tivi */
+@media print{html{scroll-snap-type:none}.man{height:auto;page-break-after:always}button.mo,a.mo,.dk,video,.vnut{display:none}.buoc{display:flex}.an[hidden]{display:block}.top .gv-chi{display:inline}.man.du-phong{display:flex}}
+
+/* riêng bài (chuyen-khung.py tách từ CSS cũ) */
+.f1{height:100%}
+.f2{height:84vh}
+.f1 svg text[font-size="14"],.f1 svg text[font-size="15"]{font-size:16.5px}
+.hai>.fig.flo,.hai>.fig.fph{width:50%}
+.f2 svg text[font-size="11"]{font-size:13px}
+.f2 svg text[font-size="13"]{font-size:14px}
+.fph svg text[font-size="13.2"]{font-size:14px}
+.fnh{height:30vh}
+.ki{font-size:4.6em;margin:0;text-align:center;line-height:1}
+.fk{align-items:center}
+table.mh td{font-size:.86em;vertical-align:top;width:29%}
+table.mh th{font-size:.8em}
+table.gon td,table.gon th{font-size:.8em;padding:.04em .35em}
+@media (min-width:761px){table.gon th{white-space:nowrap}}
+@media (max-width:760px){.f1,.f2,.f3,.f4,.fnh,.gian{height:auto;flex:none}}
 .f1 svg text[font-size="13"],.f1 svg text[font-size="14"]{font-size:17px}
 .f2 svg text[font-size="13"],.f2 svg text[font-size="14"]{font-size:16px}
 .fnsc svg,.fxu svg{width:100%;height:auto;max-height:100%}
@@ -115,13 +144,13 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
   <div class="top"><span class="so">Vật lí 12 · Bài 21 trong Tập (web: Bài 18)</span><span>6 điểm dừng · 15 phút cuối làm đề</span><span class="tap">Tập bài 21 · tr.49</span></div>
   <div class="giua">
     <h1>An toàn phóng xạ</h1>
-    <p class="hoi">Hôm nay trả lời được:</p>
+    <p class="hoi">Hôm nay:</p>
     <ul>
-      <li>Tia phóng xạ gây hại thế nào? Gy khác Sv ra sao?</li>
-      <li>Lùi xa, đứng ngắn, che chắn: mỗi cách giảm liều bao nhiêu?</li>
-      <li>Chất thải phóng xạ xử lí thế nào?</li>
+      <li>Tác hại của tia phóng xạ · Gy khác Sv</li>
+      <li>Ba cách giảm liều</li>
+      <li>Xử lí chất thải phóng xạ</li>
     </ul>
-    <p>Đoán trước, giơ tay A/B/C/D, rồi mới mở đáp án.</p>
+    <p class="nho">Đoán trước, giơ tay A/B/C/D, rồi mới mở đáp án.</p>
   </div>
   <p class="nho">Phím → ← sang màn · Enter mở ô kế tiếp</p>
 </section>
@@ -147,9 +176,10 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m1b">
   <div class="top"><span class="so">1/6 · Tia phóng xạ gây hại</span><span>phút 3–5</span><span class="tap">tr.49 · ô 49·4</span></div>
   <div class="giua">
-    <p>Không nhìn <b class="o">thấy</b>; <b class="o">ion</b> hoá môi trường, phá huỷ phân tử sinh học, hỏng <b class="o">tế bào</b>.</p>
+    <p class="kw">🔑 Không <span class="o">thấy</span> · <span class="o">Ion</span> hoá · Phá <span class="o">tế bào</span></p>
+    <p class="nho">Không nhìn thấy; ion hoá môi trường, phá huỷ phân tử sinh học, hỏng tế bào.</p>
     <p>Nặng nhất ở tế bào phân chia <b class="o">nhanh</b>.</p>
-    <p>Bốn yếu tố: <b class="o">cường độ</b> chùm tia, khả năng <b class="o">ion hoá</b>, khả năng <b class="o">đâm xuyên</b>, <b class="o">thời gian</b> chiếu.</p>
+    <p>Bốn yếu tố: <b class="o">cường độ</b> chùm tia · <b class="o">ion hoá</b> · <b class="o">đâm xuyên</b> · <b class="o">thời gian</b> chiếu</p>
     <p class="nho">Liều thấp: đỏ da, rụng tóc. Liều cao: bỏng xạ, suy tuỷ xương.</p>
   </div>
 </section>
@@ -158,11 +188,11 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m2a">
   <div class="top"><span class="so">2/6 · Gy và Sv</span><span>phút 5–10</span><span class="tap">tr.49 · ô 49·5</span></div>
   <div class="giua">
-    <div class="fx">$D=\dfrac{E}{m}$ <b class="o">(Gy)</b> &nbsp;·&nbsp; $1\ \mathrm{Gy}=1$ <b class="o">J/kg</b></div>
-    <div class="fx">$H=w_R\cdot D$ <b class="o">(Sv)</b></div>
+    <p class="kw">🔑 Gy đo năng lượng · Sv đo nguy cơ</p>
+    <div class="fx"><p class="ten">Liều hấp thụ</p>$D=\dfrac{E}{m}$ <b class="o">(Gy)</b> &nbsp;·&nbsp; $1\ \mathrm{Gy}=1$ <b class="o">J/kg</b></div>
+    <div class="fx"><p class="ten">Liều tương đương</p>$H=w_R\cdot D$ <b class="o">(Sv)</b></div>
     <p>$w_R$: tia X, $\gamma$, $\beta$ = <b class="o">1</b> · $\alpha$ = <b class="o">20</b> · nơtron <b class="o">5–20</b></p>
-    <p>Suất liều $\dot H$ (µSv/h): $H=\dot H\cdot t$, <b>đổi phút ra giờ trước</b>.</p>
-    <p class="nho">Gy đo năng lượng mô nhận · Sv đo mức nguy hiểm.</p>
+    <p>Suất liều: $H=\dot H\cdot t$ <span class="nho">(µSv/h; <b>đổi phút ra giờ trước</b>)</span></p>
   </div>
 </section>
 
@@ -185,25 +215,28 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m2c">
   <div class="top"><span class="so">2/6 · Mốc liều nên nhớ</span><span>phút 5–10</span><span class="tap">tr.50 · ô 50·1</span></div>
   <div class="giua">
-    <p>Phông tự nhiên: <b class="o">2,4</b> mSv/năm</p>
-    <p>X-quang ngực: <b class="o">0,1</b> mSv · chụp CT: <b class="o">7</b> mSv</p>
-    <p>Giới hạn nghề nghiệp: <b class="o">20</b> mSv/năm · dân thường: <b class="o">1</b> mSv/năm</p>
-    <p>Toàn thân <b class="o">4 000</b> mSv: chết <b class="o">một nửa</b> số người.</p>
+    <table class="bang">
+      <tr><th>Phông tự nhiên</th><td><b class="o">2,4</b> mSv/năm</td></tr>
+      <tr><th>X-quang ngực · chụp CT</th><td><b class="o">0,1</b> mSv · <b class="o">7</b> mSv</td></tr>
+      <tr><th>Giới hạn nghề nghiệp · dân thường</th><td><b class="o">20</b> · <b class="o">1</b> mSv/năm</td></tr>
+      <tr><th>Toàn thân <b class="o">4 000</b> mSv</th><td>chết <b class="o">một nửa</b> số người</td></tr>
+    </table>
   </div>
 </section>
 
 <section class="man" id="m2d">
   <div class="top"><span class="so">2/6 · Thang liều lôgarit</span><span>phút 5–10</span><span class="tap">tr.50 · hình cạnh ô 50·1</span></div>
-  <div class="fig f2"><svg viewBox="0 0 440 230" role="img" aria-label="Thang liều lôgarit với các mốc: chụp X-quang ngực, phông tự nhiên, chụp CT, giới hạn nghề nghiệp và liều gây chết"><defs><marker id="f2-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f2-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f2-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f2-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="20" fill="currentColor" font-size="13" font-weight="600" text-anchor="start">liều (mSv), thang lôgarit</text><rect x="206" y="98" width="220" height="24" rx="4" fill="rgba(248,113,113,.13)" stroke="#f87171" stroke-width="1" stroke-dasharray="4 3"/><line x1="30" y1="110" x2="426" y2="110" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="40" y1="104" x2="40" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="40" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">0,1</text><line x1="112" y1="104" x2="112" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="112" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">1</text><line x1="184" y1="104" x2="184" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="184" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">10</text><line x1="256" y1="104" x2="256" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="256" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">100</text><line x1="328" y1="104" x2="328" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="328" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">1000</text><line x1="400" y1="104" x2="400" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="400" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">10000</text><circle cx="40" cy="110" r="4" fill="#38bdf8"/><line x1="40" y1="102" x2="40" y2="58" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/><text x="32" y="50" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">X-quang ngực 0,1</text><circle cx="139" cy="110" r="4" fill="#34d399"/><line x1="139" y1="118" x2="139" y2="154" stroke="#34d399" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/><text x="143" y="170" fill="#34d399" font-size="14" font-weight="700" text-anchor="end">phông 2,4/năm</text><circle cx="173" cy="110" r="4" fill="#fb923c"/><line x1="173" y1="102" x2="173" y2="58" stroke="#fb923c" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/><text x="165" y="50" fill="#fb923c" font-size="14" font-weight="700" text-anchor="start">chụp CT 7</text><circle cx="206" cy="110" r="4" fill="#f87171"/><line x1="206" y1="118" x2="206" y2="154" stroke="#f87171" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/><text x="200" y="170" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">giới hạn nghề 20/năm</text><circle cx="371" cy="110" r="4" fill="#f87171"/><line x1="371" y1="102" x2="371" y2="58" stroke="#f87171" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/><text x="432" y="50" fill="#f87171" font-size="14" font-weight="700" text-anchor="end">gây chết 4000</text><text x="432" y="196" fill="#f87171" font-size="13" font-weight="700" text-anchor="end">vùng đỏ: vượt giới hạn nghề</text><text x="14" y="220" fill="currentColor" font-size="13" font-weight="500" text-anchor="start">mỗi vạch gấp 10 lần vạch trước</text></svg></div>
+  <div class="fig f2"><svg viewBox="0 0 440 230" role="img" aria-label="Thang liều lôgarit với các mốc: chụp X-quang ngực, phông tự nhiên, chụp CT, giới hạn nghề nghiệp và liều gây chết"><defs><marker id="f2-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f2-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f2-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f2-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="20" fill="currentColor" font-size="13" font-weight="600" text-anchor="start">liều (mSv), thang lôgarit</text><rect x="206" y="98" width="220" height="24" rx="4" fill="rgba(248,113,113,.13)" stroke="#f87171" stroke-width="1" stroke-dasharray="4 3"/><line x1="30" y1="110" x2="426" y2="110" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="40" y1="104" x2="40" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="40" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">0,1</text><line x1="112" y1="104" x2="112" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="112" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">1</text><line x1="184" y1="104" x2="184" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="184" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">10</text><line x1="256" y1="104" x2="256" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="256" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">100</text><line x1="328" y1="104" x2="328" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="328" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">1000</text><line x1="400" y1="104" x2="400" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="400" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">10000</text><circle cx="40" cy="110" r="4" fill="#38bdf8"/><line x1="40" y1="102" x2="40" y2="58" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/><text x="32" y="50" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">X-quang ngực 0,1</text><circle cx="139" cy="110" r="4" fill="#34d399"/><line x1="139" y1="118" x2="139" y2="154" stroke="#34d399" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/><text x="143" y="170" fill="#34d399" font-size="14" font-weight="700" text-anchor="end">phông 2,4/năm</text><circle cx="173" cy="110" r="4" fill="#fb923c"/><line x1="173" y1="102" x2="173" y2="58" stroke="#fb923c" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/><text x="165" y="50" fill="#fb923c" font-size="14" font-weight="700" text-anchor="start">chụp CT 7</text><circle cx="206" cy="110" r="4" fill="#f87171"/><line x1="206" y1="118" x2="206" y2="154" stroke="#f87171" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/><text x="200" y="170" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">giới hạn nghề 20/năm</text><circle cx="371" cy="110" r="4" fill="#f87171"/><line x1="371" y1="102" x2="371" y2="58" stroke="#f87171" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/><text x="432" y="50" fill="#f87171" font-size="14" font-weight="700" text-anchor="end">gây chết 4000</text><text x="432" y="196" fill="#f87171" font-size="13" font-weight="700" text-anchor="end">vùng đỏ: vượt giới hạn nghề</text><text x="14" y="220" fill="currentColor" font-size="13" font-weight="500" text-anchor="start">mỗi vạch gấp 10 lần vạch trước</text></svg><span class="nho hso">Hình 2</span></div>
 </section>
 
 <!-- ===== 3. Khoảng cách ===== -->
 <section class="man" id="m3a">
   <div class="top"><span class="so">3/6 · Ba nguyên tắc: thời gian, khoảng cách</span><span>phút 10–17</span><span class="tap">tr.50 · ô 50·2</span></div>
   <div class="giua">
+    <p class="kw">🔑 Nhanh · Xa · Chắn đủ</p>
     <p>Thời gian: liều tỉ lệ <b class="o">thuận</b> với $t$ · $H=$ <b class="o">$\dot H$</b> $\cdot$ <b class="o">$t$</b></p>
     <p>Khoảng cách: $\dot H\sim$ <b class="o">$\dfrac{1}{r^2}$</b></p>
-    <div class="fx">$\dfrac{\dot H_2}{\dot H_1}=$ <b class="o">$\left(\dfrac{r_1}{r_2}\right)^2$</b></div>
+    <div class="fx"><p class="ten">Suất liều theo khoảng cách (nguồn điểm)</p>$\dfrac{\dot H_2}{\dot H_1}=$ <b class="o">$\left(\dfrac{r_1}{r_2}\right)^2$</b></div>
     <p class="nho">Nguồn phát mọi hướng: cùng lượng tia trải trên mặt cầu $4\pi r^2$. Quy luật dùng cho nguồn điểm: nguồn rất nhỏ so với khoảng cách tới nó. Xem clip để tự kiểm.</p>
   </div>
 </section>
@@ -257,7 +290,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m4a">
   <div class="top"><span class="so">4/6 · Che chắn</span><span>phút 17–23</span><span class="tap">tr.50 · ô 50·2</span></div>
   <div class="hai">
-    <div class="fig fxu" style="width:44%"><svg viewBox="0 0 330 160" role="img" aria-label="Ba tia phóng xạ và tấm chắn của chúng"><defs><marker id="xy" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L7,3.5 L0,7 z" fill="context-stroke"/></marker></defs><text x="4" y="32" fill="#1f5fa8" font-size="22" text-anchor="start" font-weight="700">α</text><line x1="30" y1="24" x2="94" y2="24" stroke="#1f5fa8" stroke-width="2.8" stroke-dasharray="7 4" marker-end="url(#xy)"/><rect x="96" y="6" width="6" height="36" fill="#8a94ad" stroke="#1c2540" stroke-width="2.4"/><text x="110" y="31" fill="#1c2540" font-size="18" text-anchor="start" font-weight="400">giấy</text><text x="4" y="78" fill="#b3261e" font-size="22" text-anchor="start" font-weight="700">β</text><line x1="30" y1="70" x2="176" y2="70" stroke="#b3261e" stroke-width="2.8" marker-end="url(#xy)"/><rect x="178" y="52" width="14" height="36" fill="#8a94ad" stroke="#1c2540" stroke-width="2.4"/><text x="200" y="77" fill="#1c2540" font-size="18" text-anchor="start" font-weight="400">nhôm</text><text x="4" y="124" fill="#1c2540" font-size="22" text-anchor="start" font-weight="700">γ</text><line x1="30" y1="116" x2="260" y2="116" stroke="#1c2540" stroke-width="2.8" marker-end="url(#xy)"/><rect x="262" y="98" width="34" height="36" fill="#8a94ad" stroke="#1c2540" stroke-width="2.4"/><text x="304" y="123" fill="#1c2540" font-size="18" text-anchor="start" font-weight="400">chì</text></svg></div>
+    <div class="fig fxu" style="width:44%"><img src="/assets/hinh/l12-an-toan-phong-xa/xuyen-qua-che-chan.webp" alt="Ba mũi tên alpha, beta, gamma tới tờ giấy, tấm nhôm và khối chì: alpha dừng ở giấy, beta dừng ở nhôm, gamma yếu đi sau chì" width="900" height="476"><span class="nho hso">Hình: Stannered, Ehamberg · Wikimedia Commons · CC BY 2.5</span></div>
     <div class="ben">
       <p>$\alpha$: chắn bằng <b class="o">giấy</b></p>
       <p>$\beta$: chắn bằng <b class="o">nhôm</b></p>
@@ -288,8 +321,10 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m4c">
   <div class="top"><span class="so">4/6 · Biển cảnh báo · liều kế · y tế</span><span>phút 17–23</span><span class="tap">tr.50 · ô 50·4</span></div>
   <div class="giua">
-    <p>Biển ba cánh: đặt ở nơi <b class="o">có nguồn phóng xạ</b>; liều kế đeo ở <b class="o">ngực</b>, đọc định kì.</p>
-    <p>Y tế: liều <b class="o">thấp</b> để xem (chẩn đoán), liều <b class="o">cao</b> để diệt (điều trị ung thư).</p>
+    <p class="kw">🔑 Ba cánh · Nền vàng · Đeo liều kế</p>
+    <p>Đặt nơi <b class="o">có nguồn phóng xạ</b> · đeo ở <b class="o">ngực</b></p>
+    <p class="kw">🔑 Chẩn đoán · Điều trị ung thư</p>
+    <p>Liều <b class="o">thấp</b> để xem · <b class="o">cao</b> để diệt</p>
     <p class="nho">Chụp CT liều gấp hàng chục lần X-quang ngực: chỉ định khi thật cần.</p>
   </div>
 </section>
@@ -313,7 +348,8 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m5a">
   <div class="top"><span class="so">5/6 · Chất thải phóng xạ</span><span>phút 23–28</span><span class="tap">tr.50 · ô 50·4</span></div>
   <div class="giua">
-    <p>Phân loại theo <b class="o">chu kì bán rã</b> → giảm thể tích → <b class="o">cố định</b> → <b class="o">cách li</b>.</p>
+    <p class="kw">🔑 Phân loại → giảm thể tích → <span class="o">cố định</span> → <span class="o">cách li</span></p>
+    <p>Phân loại theo <b class="o">chu kì bán rã</b>.</p>
     <p>Không <b class="o">pha</b> loãng rồi xả ra môi trường.</p>
     <p class="nho">Chu kì ngắn (I-131, 8 ngày): lưu chờ phân rã. Chu kì dài ($^{137}$Cs 30 năm): cách li lâu dài.</p>
   </div>
@@ -369,12 +405,12 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 <section class="man" id="m6a">
   <div class="top"><span class="so">6/6 · Ba cái bẫy</span><span>phút 28–30 · 20 giây</span><span class="tap">tr.51 · ô 51·1</span></div>
   <div class="giua">
-    <p class="hoi">Đánh dấu ☐ bẫy em <b>đã nghĩ như vậy</b> trước hôm nay:</p>
-    <ul>
-      <li><b>"Gy và Sv là một."</b> Gy đo năng lượng; Sv đo mức nguy hiểm: $H=w_RD$.</li>
-      <li><b>"Xa gấp đôi thì liều giảm một nửa."</b> Tỉ lệ nghịch $r^2$: còn 1/4.</li>
-      <li><b>"Alpha bị giấy chắn nên vô hại."</b> Chỉ khi nguồn ở <b class="o">ngoài</b>; <b class="o">hít, nuốt</b> vào thì nguy hiểm nhất.</li>
-    </ul>
+    <p class="nho">Đánh dấu ☐ bẫy em đã nghĩ như vậy trước hôm nay.</p>
+    <div class="bay"><p class="nhan">Bẫy 1–3</p><ul>
+      <li><b>"Gy, Sv là một."</b> $H=w_RD$.</li>
+      <li><b>"Xa gấp đôi, còn nửa."</b> Còn 1/4.</li>
+      <li><b>"Alpha bị giấy chắn, vô hại."</b> Chỉ ở <b class="o">ngoài</b>; <b class="o">hít, nuốt</b> vào thì nguy hiểm.</li>
+    </ul></div>
   </div>
 </section>
 
@@ -410,7 +446,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
   <p class="nho" style="text-align:center">thachlab → Quét mã, hoặc gõ số đề 1195 (web: Bài 18) · làm một mình, nộp xong mới cất máy</p>
 </section>
 
-<section class="man" id="m6e">
+<section class="man ve-nha" id="m6e">
   <div class="top"><span class="so">Về nhà theo Tập bài 21 (web: Bài 18)</span><span class="tap">chụp lại màn này</span></div>
   <ul>
     <li><b>tr.49</b> ô 49·3 dòng "điều em hiểu sai" · ô 49·1 đánh dấu mục tiêu</li>
@@ -423,8 +459,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 
 <div class="dk" aria-hidden="true">← → sang màn · Enter mở ô</div>
 
-<script>
-(function(){
+<script>(function(){
   function toggle(btn){
     var id=btn.getAttribute('data-mo'), box=document.getElementById(id), open=btn.getAttribute('aria-expanded')==='true';
     if(box){ box.hidden=open; }
@@ -433,7 +468,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     btn.textContent = open ? btn.dataset.label : btn.dataset.label.replace(/^Mở:?\s*/, 'Ẩn ');
     // mở đáp án của câu biểu quyết thì tô phương án đúng trong cùng màn
     var sec=btn.closest('.man');
-    if(sec && /^(a|r|m5c)/.test(id)){ sec.querySelectorAll('ol.opt li[data-dung]').forEach(function(li){ li.classList.toggle('dung', !open); }); }
+    if(sec && (/^(a|r)/.test(id) || btn.hasAttribute('data-to'))){ sec.querySelectorAll('ol.opt li[data-dung]').forEach(function(li){ li.classList.toggle('dung', !open); }); }
   }
   document.querySelectorAll('[data-chep]').forEach(function(d){ var s=document.querySelector('#'+d.dataset.chep+' .fig svg'); if(s) d.appendChild(s.cloneNode(true)); });
   document.querySelectorAll('button.mo').forEach(function(b){
@@ -442,9 +477,16 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     b.addEventListener('click',function(){toggle(b)});
   });
   document.querySelectorAll('.an-o').forEach(function(s){ s.style.visibility='hidden'; });
-  var mans=[].slice.call(document.querySelectorAll('.man'));
-  function cur(){ var y=window.scrollY+window.innerHeight*0.35, k=0; mans.forEach(function(s,i){ if(s.offsetTop<=y) k=i; }); return k; }
-  function go(d){ var k=Math.max(0,Math.min(mans.length-1,cur()+d)); mans[k].scrollIntoView({behavior:'smooth'}); }
+  // Dòng giáo viên (bước "2/6 · …", phút, ghi chú) và màn .du-phong chỉ hiện khi bấm G — tivi chỉ để mã trang/ô Tập.
+  document.querySelectorAll('.top>span:not(.tap)').forEach(function(x){ if(!x.classList.contains('so') || /^\s*\d+\s*\/\s*\d+\s*·/.test(x.textContent)) x.classList.add('gv-chi'); });
+  try{ if(localStorage.getItem('tren-lop-gv')==='1') document.body.classList.add('gv'); }catch(e){}
+  var tatCa=[].slice.call(document.querySelectorAll('.man'));
+  function ds(){ return tatCa.filter(function(s){ return s.getClientRects().length>0; }); }
+  var mans=tatCa;
+  function cur(){ mans=ds(); var y=window.scrollY+window.innerHeight*0.35, k=0; mans.forEach(function(s,i){ if(s.offsetTop<=y) k=i; }); return k; }
+  function go(d){ var k=Math.max(0,Math.min(ds().length-1,cur()+d)); mans[k].scrollIntoView({behavior:'smooth'}); }
+  function manHien(){ var k=cur(); return mans[k]; }
+  function doiGv(){ var c=manHien(); var on=document.body.classList.toggle('gv'); try{ localStorage.setItem('tren-lop-gv',on?'1':'0'); }catch(e){} if(c && c.getClientRects().length) c.scrollIntoView(); }
   // clip có điểm dừng: bắt đầu từ data-bat, tự dừng ở mỗi .buoc[data-dung] và ở data-het; Enter/Space/bấm video = phát tiếp
   var vgs=[].slice.call(document.querySelectorAll('.vg')).map(function(g){
     var v=g.querySelector('video'), sec=g.closest('.man'), bs=[].slice.call(g.querySelectorAll('.buoc'));
@@ -469,6 +511,9 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     v.addEventListener('play',function(){ o=-1; cancelAnimationFrame(raf); raf=requestAnimationFrame(lap); ve(); });
     v.addEventListener('pause',ve);
     function tiep(){
+      // <body data-mo-truoc>: clip đang dừng mà bước hiện tại còn nút "Mở" chưa bấm → phím Tiếp mở đáp án trước (bài Lực ma sát)
+      var mo=document.body.hasAttribute('data-mo-truoc') && g.querySelector('.buoc.hien button.mo[aria-expanded="false"]');
+      if(v.paused && mo){ toggle(mo); ve(); return; }
       if(qua[qua.length-1]){ go(1); return; }
       if(!chay){ chay=true; v.currentTime=bat; }
       if(v.paused) v.play(); else v.pause();
@@ -490,11 +535,12 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     var t=e.target;
     if(t.isContentEditable){ if(e.key==='Enter'||e.key==='Escape'){ e.preventDefault(); t.blur(); } return; }
     if(t.closest && (t.closest('button')||t.closest('video')) && (e.key==='Enter'||e.key===' ')) return;
-    var vg=vgs.filter(function(x){return x.sec===mans[cur()]})[0];
+    var vg=vgs.filter(function(x){return x.sec===manHien()})[0];
     if(vg && (e.key==='Enter'||e.key===' ')){ e.preventDefault(); vg.tiep(); return; }
+    if((e.key==='g'||e.key==='G') && !e.ctrlKey && !e.metaKey){ e.preventDefault(); doiGv(); return; }
     if(e.key==='ArrowRight'||e.key==='PageDown'){ e.preventDefault(); go(1); }
     else if(e.key==='ArrowLeft'||e.key==='PageUp'){ e.preventDefault(); go(-1); }
-    else if(e.key==='Enter'){ var b=mans[cur()].querySelector('button.mo[aria-expanded="false"]'); if(b){ e.preventDefault(); toggle(b); } }
+    else if(e.key==='Enter'){ var b=manHien().querySelector('button.mo[aria-expanded="false"]'); if(b){ e.preventDefault(); toggle(b); } }
   });
   // rời màn thì dừng clip đang chạy
   if('IntersectionObserver' in window){

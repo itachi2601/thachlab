@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
+import LeHoiLogoIcon from "@/components/layout/LeHoiLogoIcon";
 import { useEffect, useRef, useState } from "react";
 import { ChevronDown, ChevronRight, ClipboardList, Dumbbell, Gamepad2, HeartPulse, ListChecks, KeyRound, LayoutDashboard, LogOut, Menu, QrCode, ShieldCheck, Target, User, Users, X } from "lucide-react";
 import { canUseSucKhoe } from "@/lib/suc-khoe/modules";
@@ -124,6 +125,7 @@ export default function Navbar() {
           <span className="font-display text-lg font-semibold tracking-tight text-ink">
             Thach<span className="text-[#3B82F6]">Lab</span>
           </span>
+          <LeHoiLogoIcon />
         </Link>
 
         <ul className="hidden items-center gap-5 lg:flex xl:gap-8">
