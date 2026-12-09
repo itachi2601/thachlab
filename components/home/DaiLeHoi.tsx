@@ -3,9 +3,12 @@
 import Link from "next/link";
 import { X } from "lucide-react";
 import { ICON_LE, useDaAn, useDipLe } from "@/components/home/mua-le-client";
+import RuyBangLe from "@/components/home/RuyBangLe";
+import TuyetRoi from "@/components/home/TuyetRoi";
 
 /**
- * Dải lễ hội ở trang chủ (lib/mua-le.ts): một icon tĩnh + nhãn + câu hỏi Vật lí, giải thích gập sau 1 chạm.
+ * Dải lễ hội ở trang chủ (lib/mua-le.ts): ruy băng tĩnh viền trên + một icon tĩnh + nhãn + câu hỏi Vật lí, giải thích
+ * gập sau 1 chạm; dịp Noel có nút "Bấm để xem tuyết rơi" (TuyetRoi, chỉ chạy khi bấm).
  * Quy tắc: M6 (chỉ trang chủ), M3 (màu nhấn ấm có sẵn), B4 (không chuyển động), D2 (nút ≥ 44px), N5 (giải thích gập),
  * C (dòng ≤ 70 ký tự nhờ max-w-prose). Ngoài dịp lễ hoặc học sinh đã ẩn: không chiếm chỗ (N3).
  */
@@ -19,8 +22,9 @@ export default function DaiLeHoi() {
   return (
     <section
       aria-label={dip.nhan}
-      className="relative mb-4 rounded-xl border border-line bg-panel px-4 py-3 pr-12 sm:px-5"
+      className="relative mb-4 rounded-xl border border-line bg-panel px-4 pb-3 pt-6 pr-12 sm:px-5"
     >
+      <RuyBangLe bieuTuong={dip.bieuTuong} />
       <div className="flex items-start gap-3">
         <Icon aria-hidden size={22} strokeWidth={1.75} className="mt-0.5 shrink-0 text-accent" />
         <div className="min-w-0 max-w-prose">
@@ -47,13 +51,14 @@ export default function DaiLeHoi() {
               {dip.link.nhan} →
             </Link>
           )}
+          {dip.bieuTuong === "tuyet" && <TuyetRoi />}
         </div>
       </div>
       <button
         type="button"
         onClick={an}
         aria-label="Ẩn dải này"
-        className="absolute right-1 top-1 flex h-11 w-11 items-center justify-center rounded-lg text-muted hover:bg-surface-2 hover:text-ink"
+        className="absolute right-1 top-3 flex h-11 w-11 items-center justify-center rounded-lg text-muted hover:bg-surface-2 hover:text-ink"
       >
         <X size={18} aria-hidden />
       </button>
