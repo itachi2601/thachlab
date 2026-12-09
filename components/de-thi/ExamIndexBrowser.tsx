@@ -145,7 +145,7 @@ export default function ExamIndexBrowser({ exams }: { exams: ExamIndexItem[] }) 
                 {[`Lớp ${e.grade}`, SHELF_LABEL[e.shelf], e.term, e.year].filter(Boolean).join(" · ")}
               </span>
               <span className="mt-1 text-base text-muted">
-                {e.questionCount} câu · {e.durationMinutes} phút
+                Mã đề {e.id} · {e.questionCount} câu · {e.durationMinutes} phút
               </span>
             </Link>
           </li>

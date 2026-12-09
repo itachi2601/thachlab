@@ -29,6 +29,14 @@ interface RawExam {
   durationMinutes: number;
 }
 
+/** "HK1"/"HK2" từ tên đề: "Cuối HK1", "HKII", "giữa học kì I", "học kỳ 2". Không ghi thì rỗng. */
+function termOf(title: string): "HK1" | "HK2" | "" {
+  const t = title.normalize("NFC");
+  if (/\bHK\s*(?:II|2)\b|học\s*k[ìỳ]\s*(?:II|2)\b/i.test(t)) return "HK2";
+  if (/\bHK\s*(?:I|1)\b|học\s*k[ìỳ]\s*(?:I|1)\b/i.test(t)) return "HK1";
+  return "";
+}
+
 const SHELVES = new Set<string>(["giua-ki", "cuoi-ki", "thi-thu"]);
 
 export function readExamIndex(): ExamIndexItem[] {
@@ -44,7 +52,7 @@ export function readExamIndex(): ExamIndexItem[] {
         shelf: e.shelf as ExamShelf,
         grade: e.grade,
         year: e.year,
-        term: e.title.match(/\bHK([12])\b/i)?.[0].toUpperCase() ?? "",
+        term: termOf(e.title),
         questionCount: e.questionCount,
         durationMinutes: e.durationMinutes,
       }));

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import ExamIndexBrowser from "@/components/de-thi/ExamIndexBrowser";
@@ -28,6 +29,12 @@ export default function DeThiPage() {
         <p className="mt-3 max-w-2xl text-base leading-relaxed text-ink">
           Chọn lớp và loại đề, hoặc gõ tên trường, tỉnh. Đăng nhập rồi làm bài, hệ thống chấm điểm ngay.
         </p>
+        <Link
+          href="/de-thi/on-hoc-ki"
+          className="mt-4 inline-flex min-h-11 items-center rounded-full border border-primary px-5 text-base font-semibold text-primary hover:bg-primary-soft"
+        >
+          Đề ôn tập học kì theo lớp, có mã đề →
+        </Link>
         <div className="mt-8">
           {exams.length > 0 ? (
             <ExamIndexBrowser exams={exams} />
