@@ -39,6 +39,9 @@ ANH_BO = {"apprentice", "locker room", "confined areas", "sprain", "hardware", "
           # kiem-code 3/12: ảnh có chữ lộ đáp án / sai vật / có vật thừa cũng là đáp án
           "screwdriver", "protective apron", "first-aid kit", "eyewash station", "air compressor",
           "safety harness", "fire extinguisher", "mandatory sign"}
+# 10/12: wheel-balancer có cuộn thước đỏ (= tape measure) + lốp; tire-changer cảnh xưởng rối, máy chiếm phần nhỏ;
+# phillips là hình vector khó nhận ở 240px; trolley-jack có búa nhỏ ở nền (chỉ đổi khi claw hammer là nhiễu)
+ANH_DOI_VI = {"wheel balancer", "tire changer", "Phillips screwdriver"}
 EN_SUA = {"phillips screwdriver": "Phillips screwdriver", "paint-sprayer": "paint sprayer"}
 # Chapter 1 chỉ hỏi chữ (ảnh minh hoạ khái niệm)
 VI_SUA = {"hazard sign": "biển cảnh báo nguy hiểm", "general safety sign": "biển chỉ dẫn an toàn (lối thoát, cứu thương)"}
@@ -125,7 +128,9 @@ def build_exam(n: int, pool: dict[int, list[dict]]) -> dict:
             right, opts = w["term"], [x["term"] for x in wrong]
             if kind == "def":
                 q = f"Which word matches this definition?<br><em>{w['def']}</em>"
-            elif kind == "vi":
+            elif kind == "vi" or w["term"] in ANH_DOI_VI or (
+                    w["term"] == "trolley jack" and "claw hammer" in opts):
+                # rà ảnh 10/12 (kiem-code): ảnh rối/có vật thừa → hỏi bằng nghĩa Việt (đổi sau khi bốc nên không đổi chuỗi ngẫu nhiên)
                 q = f"Which English word means <strong>“{w['vi']}”</strong>?"
             else:
                 q = f'What is this called in English?<br><img src="{w["img"]}" alt="" width="240">'
