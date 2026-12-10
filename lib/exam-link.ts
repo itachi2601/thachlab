@@ -81,3 +81,32 @@ export function guestCodeFromScan(raw: string): string | null {
 export function guestExamPath(code: string): string {
   return `/thi/?ma=${encodeURIComponent(code)}`;
 }
+
+/**
+ * Nhóm đề (`exam_groups`, thầy chốt 10/12/2026): MỘT mã QR cho cả bộ đề, mỗi học sinh được chia một đề
+ * lần lượt theo thứ tự quét (RPC `exam_group_take`). Mã nhóm: chữ cái đầu + chữ/số, 3–12 ký tự (vd `AVCN13`)
+ * — không trùng số đề (toàn số) hay mã làm bài khách (6–8 chữ số).
+ */
+export const EXAM_GROUP_CODE_RE = /^[A-Z][A-Z0-9]{2,11}$/;
+
+export function examGroupPath(code: string): string {
+  return `/kiem-tra/nhom/?ma=${encodeURIComponent(code)}`;
+}
+
+export function examGroupQrUrl(code: string): string {
+  return `${SITE_URL}${examGroupPath(code)}`;
+}
+
+/** Mã nhóm từ nội dung quét (`…/kiem-tra/nhom/?ma=AVCN13`) hoặc gõ tay (`avcn13`). Chỉ lấy mã, tự dựng đường dẫn. */
+export function examGroupCodeFromScan(raw: string): string | null {
+  const text = raw.trim();
+  const bare = text.replace(/\s+/g, "").toUpperCase();
+  if (EXAM_GROUP_CODE_RE.test(bare)) return bare;
+  const q = text.indexOf("?");
+  if (q < 0) return null;
+  const hash = text.indexOf("#");
+  const path = text.slice(0, q).replace(/\/+$/, "");
+  if (!/(^|\/)kiem-tra\/nhom$/.test(path)) return null;
+  const ma = new URLSearchParams(text.slice(q + 1, hash > q ? hash : undefined)).get("ma")?.trim().toUpperCase();
+  return ma && EXAM_GROUP_CODE_RE.test(ma) ? ma : null;
+}

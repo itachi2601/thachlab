@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Check, Copy, Download, Maximize2, Minimize2, X } from "lucide-react";
 import { makeQrCode, QR_QUIET_ZONE as QUIET } from "@/lib/qr";
-import { examQrUrl } from "@/lib/exam-link";
+import { examGroupQrUrl, examQrUrl } from "@/lib/exam-link";
 
 /**
  * components/admin/ExamQrPanel.tsx
@@ -79,13 +79,16 @@ function downloadPng(text: string, filename: string) {
 
 /** Màn chiếu toàn màn hình: nền trắng, QR lớn, mã đề lớn — để cả lớp quét từ xa. */
 function ProjectionBoard({
-  examId,
+  name,
+  kicker,
   title,
   meta,
   url,
   onClose,
 }: {
-  examId: number;
+  /** "Đề #770" hoặc "Mã AVCN13". */
+  name: string;
+  kicker: string;
   title?: string;
   meta?: string;
   url: string;
@@ -123,7 +126,7 @@ function ProjectionBoard({
       className="fixed inset-0 z-[200] flex flex-col items-center justify-center gap-[2.5vh] bg-white px-6 py-8 text-[#0b1220]"
       role="dialog"
       aria-modal="true"
-      aria-label={`Mã QR của đề ${examId}`}
+      aria-label={`Mã QR — ${name}`}
     >
       <div className="absolute right-4 top-4 flex items-center gap-2">
         <button
@@ -147,7 +150,7 @@ function ProjectionBoard({
       </div>
 
       <p className="text-[clamp(12px,1.4vw,20px)] font-semibold uppercase tracking-[0.3em] text-slate-400">
-        ThachLab · Vật lí
+        {kicker}
       </p>
 
       {/* B2: một điểm nổi bật duy nhất là mã QR. */}
@@ -155,30 +158,37 @@ function ProjectionBoard({
         className="shrink-0 rounded-3xl border-[6px] border-slate-900 bg-white p-[1.5vh]"
         style={{ width: "min(52vh, 46vw)", height: "min(52vh, 46vw)" }}
       >
-        <QrSvg text={url} label={`Mã QR mở đề ${examId} trên ThachLab`} />
+        <QrSvg text={url} label={`Mã QR ${name} trên ThachLab`} />
       </div>
 
-      <h2 className="font-display text-[clamp(34px,7vw,120px)] font-extrabold leading-none">Đề #{examId}</h2>
+      <h2 className="font-display text-[clamp(34px,7vw,120px)] font-extrabold leading-none">{name}</h2>
       {title && (
         <p className="max-w-[92vw] text-center text-[clamp(16px,2.2vw,38px)] font-semibold text-slate-700">{title}</p>
       )}
       {meta && <p className="text-[clamp(13px,1.5vw,22px)] text-slate-500">{meta}</p>}
 
       <p className="text-center text-[clamp(13px,1.4vw,20px)] text-slate-500">
-        Quét mã bằng camera điện thoại để mở đúng đề này trên thachlab
+        {kicker === GROUP_KICKER
+          ? "Quét mã bằng camera điện thoại để nhận đề của mình trên thachlab"
+          : "Quét mã bằng camera điện thoại để mở đúng đề này trên thachlab"}
       </p>
     </div>,
     document.body,
   );
 }
 
+const GROUP_KICKER = "ThachLab · Mỗi người một đề";
+
 export default function ExamQrPanel({
   examId,
+  groupCode,
   title,
   meta,
   hint,
 }: {
-  examId: number;
+  examId?: number;
+  /** Mã nhóm đề (`exam_groups.code`): QR chung cho cả bộ, mỗi học sinh được chia một đề. Ưu tiên hơn examId. */
+  groupCode?: string;
   /** Tiêu đề đề — hiện dưới mã đề trên màn chiếu. */
   title?: string;
   /** Dòng phụ trên màn chiếu, ví dụ "12 câu · 45 phút · Lớp 12A1". */
@@ -186,7 +196,11 @@ export default function ExamQrPanel({
   /** Dòng nhắc riêng của trang gọi (ví dụ nhắc đăng đề xong mới chiếu được). */
   hint?: string;
 }) {
-  const url = useMemo(() => examQrUrl(examId), [examId]);
+  const url = useMemo(
+    () => (groupCode ? examGroupQrUrl(groupCode) : examQrUrl(examId ?? 0)),
+    [examId, groupCode],
+  );
+  const name = groupCode ? `Mã ${groupCode}` : `Đề #${examId}`;
   const [copied, setCopied] = useState(false);
   const [projecting, setProjecting] = useState(false);
 
@@ -211,14 +225,16 @@ export default function ExamQrPanel({
       <div className="flex flex-wrap items-start gap-4">
         {/* M5: khung sáng có đệm đều quanh mã — không dán ô trắng trần lên nền tối. */}
         <div className="shrink-0 rounded-xl bg-white p-3" style={{ width: 148, height: 148 }}>
-          <QrSvg text={url} label={`Mã QR mở đề ${examId}`} />
+          <QrSvg text={url} label={`Mã QR — ${name}`} />
         </div>
 
         <div className="min-w-0 flex-1 basis-64 space-y-3">
           <div>
-            <h3 className="admin-h2">Mã QR của đề #{examId}</h3>
+            <h3 className="admin-h2">{groupCode ? `Mã QR nhóm đề ${groupCode}` : `Mã QR của đề #${examId}`}</h3>
             <p className="mt-1 text-xs text-slate-400">
-              Học sinh quét mã này là vào đúng đề, không phải gõ link. Mở “Chiếu lên bảng” rồi kéo sang máy
+              {groupCode
+                ? "Cả lớp quét chung mã này; mỗi người được chia một đề lần lượt, quét lại vẫn ra đề cũ."
+                : "Học sinh quét mã này là vào đúng đề, không phải gõ link."} Mở “Chiếu lên bảng” rồi kéo sang máy
               chiếu/tivi cho cả lớp quét.
             </p>
             {hint && <p className="mt-1 text-xs text-amber-300/90">{hint}</p>}
@@ -241,7 +257,7 @@ export default function ExamQrPanel({
             </button>
             <button
               type="button"
-              onClick={() => downloadPng(url, `qr-de-${examId}.png`)}
+              onClick={() => downloadPng(url, groupCode ? `qr-nhom-${groupCode}.png` : `qr-de-${examId}.png`)}
               className="admin-chip inline-flex min-h-11 items-center gap-2 px-4"
             >
               <Download size={15} /> Tải ảnh QR
@@ -252,7 +268,8 @@ export default function ExamQrPanel({
 
       {projecting && (
         <ProjectionBoard
-          examId={examId}
+          name={name}
+          kicker={groupCode ? GROUP_KICKER : "ThachLab · Vật lí"}
           title={title}
           meta={meta}
           url={url}

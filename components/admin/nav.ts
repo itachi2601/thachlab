@@ -6,6 +6,7 @@ import {
   FileEdit,
   FileUp,
   Gauge,
+  Shuffle,
   GraduationCap,
   LayoutDashboard,
   Map,
@@ -73,6 +74,7 @@ export const SHARED_ITEMS: AdminNavItem[] = [
   { href: "/quan-tri/phan-cong-giang-vien", label: "Phân công giảng viên", desc: "Gán khu vực quản trị cho giảng viên", icon: UserCog },
   { href: "/quan-tri/tin-nhan", label: "Tin nhắn", desc: "Gửi và đọc tin nhắn với học sinh", icon: MessageSquare },
   { href: "/quan-tri/bai-dang", label: "Thông báo / học liệu", desc: "Bài đăng hiển thị cho học sinh", icon: Megaphone },
+  { href: "/quan-tri/nhom-de", label: "Nhóm đề (một mã nhiều đề)", desc: "Một mã QR chia đề lần lượt cho từng học sinh", icon: Shuffle },
   { href: "/quan-tri/bao-loi", label: "Báo lỗi & góp ý", desc: "Lỗi và đề xuất tính năng gửi từ nút nổi trên web", icon: Bug },
 ];
 
