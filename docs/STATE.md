@@ -35,6 +35,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - Sau mỗi migration: `node scripts/gen-database-doc.mjs`.
 
 ## Chờ deploy / chờ thử thật
+- **Nhóm đề một mã QR (10/12)**: `/quan-tri/nhom-de`, mã `AVCN13` = đề 1449–1488 (chia lần lượt, quét lại ra đề cũ); migration đã chạy, chưa thử với SV thật.
 - **Báo lỗi 9/12**: "Xem lời giải" #215 đã deploy 10/12; còn đề luyện tập 71 câu idx 68, 87 thiếu hình (#212/#213, còn mở). DB đã sửa xong (STATE-archive 9/12).
 - Sức khỏe HS + trang chủ (23/11): đã deploy; 3 chỗ Sức khỏe chưa xem bằng tài khoản HS.
 - Dashboard GV CNC tab "Buổi học" (`TeacherFlipBoard`): đã deploy 10/11; chưa thử trong buổi dạy thật.
