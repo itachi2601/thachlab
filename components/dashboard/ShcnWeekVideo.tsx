@@ -75,6 +75,8 @@ export default function ShcnWeekVideo({ sessionId, weekNo, api }: { sessionId: n
   if (!video) return null; // chưa tải / tuần này không có video: không chiếm chỗ
 
   const total = video.duration_s ?? 0;
+  // GVCN/admin: server trả kèm đáp án — hiện câu hỏi ngay để duyệt, không phải xem hết video, không nộp.
+  const laGv = Boolean(video.la_gv);
 
   // Mở câu hỏi: không chỉ dựa vào sự kiện "ended" (iOS/toàn màn hình, dừng sát cuối có khi không phát ra).
   const unlock = () => {
@@ -112,7 +114,7 @@ export default function ShcnWeekVideo({ sessionId, weekNo, api }: { sessionId: n
   };
   const onSeeking = () => {
     const el = videoRef.current;
-    if (el && !watched && el.currentTime > maxSeen.current + 1) {
+    if (el && !watched && !laGv && el.currentTime > maxSeen.current + 1) {
       el.currentTime = maxSeen.current;
       setBlockedSeek(true);
     }
@@ -179,7 +181,13 @@ export default function ShcnWeekVideo({ sessionId, weekNo, api }: { sessionId: n
         className="mx-auto aspect-[9/16] max-h-[70vh] w-auto max-w-full rounded-lg bg-black"
       />
 
-      {!watched && !passed && (
+      {laGv && (
+        <p className="mt-3 rounded-lg border border-white/10 px-3 py-2 text-sm text-slate-300">
+          Chế độ giáo viên: câu hỏi hiện kèm đáp án để duyệt. Sinh viên phải xem hết video mới thấy câu hỏi; chọn sai chỉ có nút xem lại đoạn.
+        </p>
+      )}
+
+      {!watched && !passed && !laGv && (
         <p className="mt-3 text-sm text-slate-400">
           {blockedSeek
             ? "Lần đầu chưa tua qua đoạn chưa xem được. Xem tiếp tới cuối, 3 câu kiểm tra sẽ hiện ngay bên dưới."
@@ -187,7 +195,7 @@ export default function ShcnWeekVideo({ sessionId, weekNo, api }: { sessionId: n
         </p>
       )}
 
-      {(watched || passed) && (
+      {(watched || passed || laGv) && (
         <div ref={questionsRef} className="mt-4 scroll-mt-24 space-y-4">
           {video.questions.map((q, i) => {
             const kq = result?.ket_qua[i];
@@ -199,21 +207,32 @@ export default function ShcnWeekVideo({ sessionId, weekNo, api }: { sessionId: n
                 <div className="mt-1 grid gap-2">
                   {q.lua_chon.map((lc, j) => {
                     const chon = answers[i] === j;
-                    const mau = kq && chon ? (kq.dung ? "border-emerald-400/60 bg-emerald-500/10" : "border-red-400/60 bg-red-500/10") : chon ? "border-blue-400/60 bg-blue-500/10" : "border-white/10";
+                    const mau = laGv && q.dap_an === j ? "border-emerald-400/60 bg-emerald-500/10" : kq && chon ? (kq.dung ? "border-emerald-400/60 bg-emerald-500/10" : "border-red-400/60 bg-red-500/10") : chon ? "border-blue-400/60 bg-blue-500/10" : "border-white/10";
                     return (
                       <button
                         key={j}
                         type="button"
-                        disabled={Boolean(result) || busy}
+                        disabled={laGv || Boolean(result) || busy}
                         onClick={() => setAnswers((prev) => prev.map((a, k) => (k === i ? j : a)))}
                         className={`flex min-h-11 items-center gap-2 rounded-lg border px-3 py-2 text-left text-sm text-slate-200 ${mau}`}
                       >
-                        <span className="font-bold text-slate-400">{NHAN[j]}</span>
+                        <span className="shrink-0 font-bold text-slate-400">{NHAN[j]}</span>
                         {lc}
                       </button>
                     );
                   })}
                 </div>
+                {laGv && q.dap_an !== undefined && (
+                  <div className="mt-2 text-sm text-emerald-300">
+                    <p>
+                      Đáp án {NHAN[q.dap_an]} {q.giai_thich ?? ""}
+                    </p>
+                    <button type="button" onClick={() => seek(q.giay)} className="mt-1 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-orange-300">
+                      <RotateCcw size={14} />
+                      Đoạn sinh viên được xem lại ({mmss(q.giay)})
+                    </button>
+                  </div>
+                )}
                 {kq && kq.dung && kq.giai_thich && <p className="mt-2 text-sm text-emerald-300">{kq.giai_thich}</p>}
                 {kq && !kq.dung && (
                   <button
@@ -230,7 +249,7 @@ export default function ShcnWeekVideo({ sessionId, weekNo, api }: { sessionId: n
           })}
 
           {error && <p className="text-sm text-red-300">{error}</p>}
-          {!result && (
+          {!result && !laGv && (
             <button
               type="button"
               onClick={submit}

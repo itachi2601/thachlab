@@ -167,6 +167,7 @@ FILES=(
   "supabase/migrations/20261207200000_rank_thi_thang_hang_khoi_9.sql|Thi thăng hạng thích ứng mở cho khối 9 (lớp KHTN 9, HSG 9 — mùa 29): rank_gate_grade nhận lớp tên kết thúc bằng 9; rollback cuối file|lúc nào cũng được (chỉ thay 1 hàm)"
   "supabase/migrations/20261209200000_dong_bo_lop_hoc_phan_vao_lop_noi_dung.sql|Ghi danh lớp học phần → tự có lớp nội dung (trigger trg_sync_course_to_class + backfill ~139 SV CNCTM/GCPT/AVCN; sự cố đề 1445 4/12)|lúc nào cũng được"
   "supabase/migrations/20261210120000_exam_groups_mot_ma_nhieu_de.sql|Nhóm đề: một mã QR chia đề lần lượt cho từng HS (bảng exam_groups + exam_group_assignments, 4 RPC exam_group_*; nhóm AVCN13 = đề 1449–1488); rollback cuối file|lúc nào cũng được (chỉ tạo bảng/hàm mới)"
+  "supabase/migrations/20261210150000_shcn_bai_doc_tu_kiem_tra.sql|Bài đọc SHCN: câu tự kiểm tra chấm ở server (bảng homeroom_reading_questions + homeroom_reading_answers, RPC shcn_bai_doc_*), shcn_video_tuan trả đáp án cho GVCN; rollback cuối file|lúc nào cũng được (chỉ tạo bảng/hàm mới)"
 )
 # ĐÃ CHẠY 10/12/2026 (chạy tay `supabase db query --linked -f` từ worktree, sau dry-run rollback): 20261210120000_exam_groups_mot_ma_nhieu_de
 # ĐÃ CHẠY 09/12/2026 (chạy tay `supabase db query --linked -f` từ thư mục chính, sau dry-run rollback): 20261209200000_dong_bo_lop_hoc_phan_vao_lop_noi_dung

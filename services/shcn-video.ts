@@ -8,6 +8,9 @@ export interface ShcnVideoQuestion {
   lua_chon: string[];
   /** Mốc giây đầu cảnh có thông báo này — nút "Xem lại đoạn này". */
   giay: number;
+  /** Chỉ có khi người xem là GVCN/admin (la_gv) — để duyệt câu hỏi, không phải xem hết video. */
+  dap_an?: number;
+  giai_thich?: string | null;
 }
 
 export interface ShcnVideoMine {
@@ -25,6 +28,8 @@ export interface ShcnVideo {
   duration_s: number | null;
   questions: ShcnVideoQuestion[];
   cua_em: ShcnVideoMine | null;
+  /** GVCN/admin của lớp: nhận kèm đáp án (migration 20261210150000). */
+  la_gv?: boolean;
 }
 
 export interface ShcnVideoResult {
