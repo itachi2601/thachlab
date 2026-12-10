@@ -107,7 +107,7 @@ export default function Footer({ variant = "default" }: { variant?: "default" | 
           <div>
             <div className="flex items-center gap-2">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/brand/logo-mark.svg" alt="" width={32} height={32} className="h-8 w-8" />
+              <img src="/brand/logo-mark-nho.svg" alt="" width={32} height={32} className="h-8 w-8" />
               <span className="font-display text-lg font-semibold text-ink">
                 ThachLab
               </span>
