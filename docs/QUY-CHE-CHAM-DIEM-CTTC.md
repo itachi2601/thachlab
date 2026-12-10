@@ -35,5 +35,5 @@ thuyết trình nhóm, thảo luận, bài tập lớn; chuyên cần; điểm t
 8. Quy chế không quy định (VD hệ số từng bài, số tiết/buổi, trọng số Tiện/Phay 45/45): ghi rõ "theo đề cương" và hỏi thầy, không tự đặt.
 
 ## Nhật ký áp dụng
-- 2026-12-10 · Rubric thi CNC đổi KT 7 + TP 3 (ngưỡng 3,5) → KT 6 + TP 4 (ngưỡng 3); lỗi loại trực tiếp → 0 điểm; xếp loại theo Điều 8.4; làm tròn 1 chữ số. Rubric ca thực hành tách hai nhóm, Thành phần cố định. Tổng kết CNC: chuyên cần theo bảng, bỏ cộng/trừ, cờ không đủ điều kiện dự thi. Bảng tính lại 60 dòng `cnc_grades` + 45 `rubric_exam_attempts` (dry-run) chờ thầy duyệt.
+- 2026-12-10 · Rubric thi CNC đổi KT 7 + TP 3 (ngưỡng 3,5) → KT 6 + TP 4 (ngưỡng 3); lỗi loại trực tiếp → 0 điểm; xếp loại theo Điều 8.4; làm tròn 1 chữ số. Rubric ca thực hành tách hai nhóm, Thành phần cố định. Tổng kết CNC: chuyên cần theo bảng, bỏ cộng/trừ, cờ không đủ điều kiện dự thi. Bảng tính lại 60 dòng `cnc_grades` + 45 `rubric_exam_attempts` — thầy duyệt, đã `--apply` 10/12 (101 dòng; sao lưu `scripts/logs/tinh-lai-diem-quy-che-2026-12-10T00-38-55.sao-luu.json` ở checkout chính).
 - 2026-12-10 · Bài chấm GV trước 28/11 lưu `zero_tolerance_confirmed` theo nghĩa ngược (false = không vi phạm) → đọc vi phạm từ `xep_loai` đã lưu; `--apply` ghi lại cờ theo nghĩa mới.
