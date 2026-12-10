@@ -185,7 +185,7 @@ if (dangNhap) {
 }
 
 // ---------- HTTP với cookie phiên ----------
-if (!existsSync(FILE_PHIEN)) thoat(4, "Chưa có phiên portal. Chạy: node scripts/portal-caothang/ghi-so-len-lop.mjs --dang-nhap");
+if (!existsSync(FILE_PHIEN)) thoat(4, "Chưa có phiên portal. Chạy: node ~/.config/thachlab/so-len-lop/ghi-so-len-lop.mjs --dang-nhap");
 const cookies = JSON.parse(readFileSync(FILE_PHIEN, "utf8"));
 const http = await request.newContext({ storageState: { cookies, origins: [] }, timeout: 30_000 });
 const ketThuc = async (ma, thongBao) => {
@@ -203,7 +203,7 @@ async function layTrang(duong) {
   return res.text();
 }
 async function hetPhien() {
-  const lenh = "node scripts/portal-caothang/ghi-so-len-lop.mjs --dang-nhap";
+  const lenh = "node ~/.config/thachlab/so-len-lop/ghi-so-len-lop.mjs --dang-nhap";
   if (theoLich) {
     // Báo tối đa 3 giờ một lần để khỏi dồn thông báo.
     let lanTruoc = 0;
@@ -211,7 +211,7 @@ async function hetPhien() {
       lanTruoc = Number(readFileSync(MOC_BAO_PHIEN, "utf8")) || 0;
     } catch {}
     if (Date.now() - lanTruoc > 3 * 3600_000) {
-      baoMac("Sổ lên lớp: phiên Portal đã hết", "Mở Terminal ở thư mục thachlab, chạy: " + lenh);
+      baoMac("Sổ lên lớp: phiên Portal đã hết", "Mở Terminal, chạy: " + lenh);
       try {
         writeFileSync(MOC_BAO_PHIEN, String(Date.now()));
       } catch {}
