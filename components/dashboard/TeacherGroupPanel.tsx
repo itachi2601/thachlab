@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { Crown, Download, Plus, Printer, Shuffle, Trash2, Users2 } from "lucide-react";
 import { RUBRIC_DESCRIPTORS, RUBRIC_LEVELS, levelOf, levelRange } from "@/services/nhom-thuyet-trinh-rubric";
 import { buildScoreSheetsHtml } from "@/components/dashboard/group-score-sheet";
+import { lamTron1 } from "@/services/quy-che-diem";
 import {
   boardToCsv, createGroups, deleteGroup, deletePresentation, fetchGroupBoard, formatScore, gradePresentation, groupAverage,
   memberScore, placeRemaining, placeStudent, renameGroup, rubricTotal, saveGroupSettings, savePresentation, setIndividualScore,
@@ -254,7 +255,7 @@ function IndividualScore({ value, fallback, disabled, onSave, name }: { value: n
   const [text, setText] = useState(value == null ? "" : String(value));
   const commit = () => {
     const t = text.trim().replace(",", ".");
-    const v = t === "" ? null : Number(t);
+    const v = t === "" ? null : lamTron1(Number(t));
     if (v !== null && (Number.isNaN(v) || v < 0 || v > 10)) { setText(value == null ? "" : String(value)); return; }
     if (v !== value) onSave(v);
   };

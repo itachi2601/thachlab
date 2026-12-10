@@ -168,7 +168,9 @@ FILES=(
   "supabase/migrations/20261209200000_dong_bo_lop_hoc_phan_vao_lop_noi_dung.sql|Ghi danh lớp học phần → tự có lớp nội dung (trigger trg_sync_course_to_class + backfill ~139 SV CNCTM/GCPT/AVCN; sự cố đề 1445 4/12)|lúc nào cũng được"
   "supabase/migrations/20261210120000_exam_groups_mot_ma_nhieu_de.sql|Nhóm đề: một mã QR chia đề lần lượt cho từng HS (bảng exam_groups + exam_group_assignments, 4 RPC exam_group_*; nhóm AVCN13 = đề 1449–1488); rollback cuối file|lúc nào cũng được (chỉ tạo bảng/hàm mới)"
   "supabase/migrations/20261210150000_shcn_bai_doc_tu_kiem_tra.sql|Bài đọc SHCN: câu tự kiểm tra chấm ở server (bảng homeroom_reading_questions + homeroom_reading_answers, RPC shcn_bai_doc_*), shcn_video_tuan trả đáp án cho GVCN; rollback cuối file|lúc nào cũng được (chỉ tạo bảng/hàm mới)"
+  "supabase/migrations/20261211090000_nhom_thuyet_trinh_lam_tron_1.sql|Điểm thuyết trình nhóm làm tròn 1 chữ số theo quy chế: thay 2 hàm nhom_tt_gv_cham, nhom_tt_gv_diem_ca_nhan; rollback ghi cuối file|lúc nào cũng được (chỉ thay 2 hàm)"
 )
+# ĐÃ CHẠY 11/12/2026 (chạy tay `supabase db query --linked -f` từ worktree, sau dry-run rollback): 20261211090000_nhom_thuyet_trinh_lam_tron_1
 # ĐÃ CHẠY 10/12/2026 (chạy tay `supabase db query --linked -f` từ worktree, sau dry-run rollback): 20261210120000_exam_groups_mot_ma_nhieu_de
 # ĐÃ CHẠY 09/12/2026 (chạy tay `supabase db query --linked -f` từ thư mục chính, sau dry-run rollback): 20261209200000_dong_bo_lop_hoc_phan_vao_lop_noi_dung
 # ĐÃ CHẠY 02/12/2026: 20261202150000_ta_ban_giao_buoi

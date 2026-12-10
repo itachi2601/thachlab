@@ -1,4 +1,5 @@
 import { getSupabase } from "@/services/supabase";
+import { lamTron1 } from "@/services/quy-che-diem";
 
 /**
  * Nhóm thuyết trình theo lớp học phần (migration 20261204150000_nhom_thuyet_trinh).
@@ -78,14 +79,14 @@ export function rubricTotal(rubric: RubricCriterion[], scores: Record<string, nu
     if (typeof v !== "number" || Number.isNaN(v)) return null;
     sum += (v * c.weight) / 100;
   }
-  return Math.round(sum * 100) / 100;
+  return lamTron1(sum);
 }
 
 /** Điểm nhóm = trung bình các buổi đã chấm đủ; null khi chưa có buổi nào. */
 export function groupAverage(group: Pick<CourseGroup, "presentations">): number | null {
   const done = group.presentations.map((p) => p.total).filter((t): t is number => typeof t === "number");
   if (!done.length) return null;
-  return Math.round((done.reduce((a, b) => a + Number(b), 0) / done.length) * 100) / 100;
+  return lamTron1(done.reduce((a, b) => a + Number(b), 0) / done.length);
 }
 
 /** Điểm cá nhân = điểm ghi đè nếu có, không thì điểm nhóm. */
@@ -94,7 +95,7 @@ export function memberScore(group: Pick<CourseGroup, "presentations">, member: P
 }
 
 export function formatScore(v: number | null | undefined) {
-  return typeof v === "number" ? Number(v).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 2 }) : "—";
+  return typeof v === "number" ? Number(v).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) : "—";
 }
 
 /** CSV (UTF-8 có BOM để Excel đọc đúng dấu) — mỗi SV một dòng. */
