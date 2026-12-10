@@ -40,6 +40,7 @@ hàm/tham số). Log migration đã chạy ở `docs/STATE-archive.md`. Các fil
 | **Thí nghiệm trong bài lý thuyết** viết theo cách đề TN THPT hỏi (khung 6 ô, T1–T12, checklist soát hộp `.tl-box--exp`) | `docs/QUY-TAC-THI-NGHIEM-TRONG-BAI.md` |
 | **Màu chất lỏng trong hình** (trong suốt: thuỷ ngân/chất nặng đỏ, nước/chất nhẹ xanh; kế hoạch áp cho mọi bài) | `docs/KE-HOACH-MAU-CHAT-LONG.md` |
 | Rút hộp có video, clip hiện tượng có phụ đề, SVG chuyển động (V8–V11; kế hoạch chặng 0–3, prompt, agent) | `docs/KE-HOACH-CLIP-ANH-DONG.md` |
+| **Chấm điểm SV CTTC** (thực hành CNC/tiện/phay, ca thực hành, thuyết trình nhóm, chuyên cần, tổng kết, file xuất) — đối chiếu Quy chế đào tạo Cao Thắng trước khi làm, hàm chung `services/quy-che-diem.ts` | `docs/QUY-CHE-CHAM-DIEM-CTTC.md` |
 | AI Tutor Socratic (GĐ 4, Q2–Q3/2027): quyết định kiến trúc không phụ thuộc model + eval offline `scripts/eval-ai-tutor.mts` | `docs/AI-TUTOR.md` |
 
 Còn lại (`BRAND.md`, `UI.md`, `THONG-BAO.md`, `BAN-GIAO-*.md`, `prompt-toc-do-*.md`,
@@ -195,3 +196,6 @@ ngôi thứ ba ("Học sinh…", "Giáo viên…", "Phụ huynh…") hoặc lư�
 - "Phần sinh hoạt lớp đang được đưa lên web khoa; giáo viên chủ nhiệm sẽ báo khi mở." → "Mục Sinh hoạt lớp tạm thời chưa sẵn sàng. Thời gian mở sẽ được thông báo."
 - "Mã lớp thầy cô đưa cho em" → "Mã lớp (do giáo viên cung cấp)"; "Chưa em nào nộp" → "Chưa có học sinh nộp bài".
 Áp cho chuỗi trong `app/`, `components/`, `lib/`, `features/`, `services/` và `raise exception` trong hàm CSDL (chỉ qua migration mới). **Không áp** (thầy quyết riêng): nội dung bài học/bài tập/lý thuyết, mô phỏng trong bài, prompt/giọng AI Tutor, lời nhắc trợ giảng giọng "thầy – con", blog/tin tức, nội dung lưu DB.
+
+# Chấm điểm CTTC phải theo Quy chế đào tạo trường (thầy chốt 10/12/2026)
+Mọi phiếu chấm/rubric/công thức/bảng điểm SV CTTC: đối chiếu `docs/QUY-CHE-CHAM-DIEM-CTTC.md` (bài TH = Kỹ thuật 6 + Thành phần 4, ngưỡng 3; chuyên cần theo bảng, nghỉ >20% không dự thi; không điểm cộng; làm tròn 1 chữ số; xếp loại Điều 8.4), dùng `services/quy-che-diem.ts`, ghi số Điều vào commit. Đổi cách tính điểm đã gửi SV: bảng cũ ↔ mới, thầy duyệt rồi mới ghi.

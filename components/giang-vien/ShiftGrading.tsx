@@ -2,17 +2,19 @@
 
 // Bước "Chấm": chọn bài chấm (rubric của lớp) → danh sách SV → chạm một SV → mỗi tiêu chí 1 hàng nút E/G/P/F
 // → lỗi loại trực tiếp (chạm nếu VI PHẠM) → nhận xét → Lưu nháp / Gửi cho SV.
-// Rubric do GV tự tạo, mẫu mặc định 6 tiêu chí tổng 10 điểm (services/practicum.ts DEFAULT_CRITERIA).
+// Rubric do GV tự tạo theo quy chế đào tạo (Điều 4.2b): Kỹ thuật 6 điểm (GV sửa tiêu chí) + Thành phần 4 điểm cố định
+// (Thao tác · An toàn · 5S · Thời gian); Kỹ thuật < 3 thì Thành phần không tính (services/practicum.ts, services/quy-che-diem.ts).
 import { useEffect, useMemo, useState } from "react";
 import { ArrowLeft, Loader2, Pencil, Plus, Send, Trash2 } from "lucide-react";
 import { getSupabase } from "@/services/supabase";
 import {
-  DEFAULT_CRITERIA, DEFAULT_ZERO_TOLERANCE, RUBRIC_LEVEL_LABEL, RUBRIC_LEVELS, classify, computeTotal, deletePracticumRubric,
-  fetchPracticumRubrics, fetchPracticumScores, rubricMax, savePracticumRubric, savePracticumScore, slugCriterion,
+  DEFAULT_KY_THUAT, DEFAULT_ZERO_TOLERANCE, FIXED_THANH_PHAN, RUBRIC_LEVEL_LABEL, RUBRIC_LEVELS, classify, computeParts, computeTotal,
+  deletePracticumRubric, fetchPracticumRubrics, fetchPracticumScores, isQuyCheRubric, rubricMax, savePracticumRubric, savePracticumScore, slugCriterion,
   type PracticumCriterion, type PracticumRubric, type PracticumScore, type RubricLevel,
 } from "@/services/practicum";
 import type { AttendanceRecord, AttendanceSession } from "@/services/course-attendance";
 import type { ShiftStudent } from "@/components/giang-vien/PracticumShift";
+import { BAI_THUC_HANH } from "@/services/quy-che-diem";
 
 const LEVEL_ON: Record<RubricLevel, string> = {
   E: "bg-ok text-white border-ok",
@@ -63,7 +65,7 @@ export default function ShiftGrading({ courseId, session, students, records, onE
     onError={onError} />;
 
   if (!rubric) return <div className="rounded-2xl border border-dashed border-line-strong p-6 text-center">
-    <p className="text-muted">Lớp này chưa có bài chấm. Tạo một bài (VD “Bài 1 – Tiện trụ bậc”), sửa tiêu chí từ mẫu 10 điểm có sẵn.</p>
+    <p className="text-muted">Lớp này chưa có bài chấm. Tạo một bài (VD “Bài 1 – Tiện trụ bậc”), sửa tiêu chí kỹ thuật từ mẫu theo quy chế (Kỹ thuật 6 + Thành phần 4).</p>
     <button type="button" onClick={() => setEditing("new")} className="mt-3 inline-flex min-h-12 items-center gap-1.5 rounded-xl bg-primary px-5 text-sm font-bold text-white"><Plus size={18} />Tạo bài chấm</button>
   </div>;
 
@@ -112,6 +114,11 @@ export default function ShiftGrading({ courseId, session, students, records, onE
   </section>;
 }
 
+const GROUPS: { id: "ky-thuat" | "thanh-phan"; title: string }[] = [
+  { id: "ky-thuat", title: "I. Kỹ thuật" },
+  { id: "thanh-phan", title: "II. Thành phần" },
+];
+
 function GradeSheet({ rubric, student, sessionId, score, onBack, onSaved, onError }: {
   rubric: PracticumRubric; student: ShiftStudent; sessionId: number; score?: PracticumScore;
   onBack: () => void; onSaved: (row: PracticumScore, next: boolean) => void; onError: (m: string) => void;
@@ -121,7 +128,9 @@ function GradeSheet({ rubric, student, sessionId, score, onBack, onSaved, onErro
   const [comment, setComment] = useState(score?.comment ?? "");
   const [busy, setBusy] = useState(false);
   const total = computeTotal(rubric, levels, violations);
+  const parts = computeParts(rubric, levels);
   const max = rubricMax(rubric);
+  const quyChe = isQuyCheRubric(rubric);
 
   async function save(publish: boolean, next: boolean) {
     setBusy(true);
@@ -151,15 +160,25 @@ function GradeSheet({ rubric, student, sessionId, score, onBack, onSaved, onErro
     </div>
 
     <p className="text-xs text-muted">{RUBRIC_LEVELS.map((l) => `${l} = ${RUBRIC_LEVEL_LABEL[l]}`).join(" · ")} (E 100% · G 75% · P 50% · F 0% điểm tiêu chí)</p>
-    <ol className="space-y-2">
-      {rubric.criteria.map((c, i) => <li key={c.id} className="rounded-2xl border border-line bg-panel p-3">
-        <p className="text-sm font-semibold text-ink">{i + 1}. {c.label} <span className="font-normal text-muted">({fmt(c.max)}đ)</span></p>
-        <div className="mt-2 grid grid-cols-4 gap-1.5">
-          {RUBRIC_LEVELS.map((l) => <button key={l} type="button" onClick={() => setLevels((cur) => ({ ...cur, [c.id]: l }))} aria-pressed={levels[c.id] === l} aria-label={`${l} – ${RUBRIC_LEVEL_LABEL[l]}`} className={`min-h-12 rounded-xl border text-base font-bold ${levels[c.id] === l ? LEVEL_ON[l] : "border-line-strong text-ink"}`}>{l}</button>)}
-        </div>
-      </li>)}
-    </ol>
-    {max !== 10 && <p className="text-xs text-muted">Tổng điểm tiêu chí là {fmt(max)} → quy về thang 10.</p>}
+    {(quyChe ? GROUPS : [{ id: null, title: "" }]).map((g) => {
+      const list = rubric.criteria.filter((c) => g.id === null || c.group === g.id);
+      const part = g.id === "ky-thuat" ? parts?.kyThuat : g.id === "thanh-phan" ? (parts && !parts.tinhThanhPhan ? 0 : parts?.thanhPhan) : undefined;
+      return <div key={g.id ?? "all"} className="space-y-2">
+        {g.id && <p className="flex justify-between text-sm font-bold text-ink"><span>{g.title}</span><span className="tabular-nums text-muted">{part === undefined ? "—" : fmt(Math.round(part * 100) / 100)} / {g.id === "ky-thuat" ? BAI_THUC_HANH.kyThuat : BAI_THUC_HANH.thanhPhanTong}</span></p>}
+        {g.id === "thanh-phan" && parts && !parts.tinhThanhPhan && <p className="rounded-xl border border-warn/40 p-2 text-sm text-warn">Kỹ thuật dưới {BAI_THUC_HANH.nguongKyThuat} điểm nên phần Thành phần không được tính (quy chế Điều 4.2b).</p>}
+        <ol className="space-y-2">
+          {list.map((c) => <li key={c.id} className="rounded-2xl border border-line bg-panel p-3">
+            <p className="text-sm font-semibold text-ink">{c.label} <span className="font-normal text-muted">({fmt(c.max)}đ)</span></p>
+            <div className="mt-2 grid grid-cols-4 gap-1.5">
+              {RUBRIC_LEVELS.map((l) => <button key={l} type="button" onClick={() => setLevels((cur) => ({ ...cur, [c.id]: l }))} aria-pressed={levels[c.id] === l} aria-label={`${l} – ${RUBRIC_LEVEL_LABEL[l]}`} className={`min-h-12 rounded-xl border text-base font-bold ${levels[c.id] === l ? LEVEL_ON[l] : "border-line-strong text-ink"}`}>{l}</button>)}
+            </div>
+          </li>)}
+        </ol>
+      </div>;
+    })}
+    {quyChe
+      ? <p className="text-xs text-muted">Kỹ thuật quy về {BAI_THUC_HANH.kyThuat} điểm, Thành phần quy về {BAI_THUC_HANH.thanhPhanTong} điểm; tổng làm tròn 1 chữ số.</p>
+      : <p className="text-xs text-warn">Bài chấm này tạo trước khi áp quy chế (chưa tách Kỹ thuật 6 + Thành phần 4). Vào Sửa bài chấm → “Chuyển sang mẫu quy chế”.{max !== 10 ? ` Tổng điểm tiêu chí ${fmt(max)} → quy về thang 10.` : ""}</p>}
 
     {rubric.zero_tolerance.length > 0 && <div className="rounded-2xl border border-danger/30 bg-panel p-3">
       <p className="text-sm font-bold text-danger">Lỗi loại trực tiếp — chạm nếu SV VI PHẠM (điểm = 0)</p>
@@ -186,26 +205,39 @@ function RubricEditor({ courseId, rubric, nextOrder, onCancel, onSaved, onDelete
   onCancel: () => void; onSaved: (r: PracticumRubric) => void; onDeleted: (id: number) => void; onError: (m: string) => void;
 }) {
   const [title, setTitle] = useState(rubric?.title ?? `Bài ${nextOrder + 1} – `);
-  const [criteria, setCriteria] = useState<PracticumCriterion[]>(rubric?.criteria ?? DEFAULT_CRITERIA);
+  const legacy = !!rubric && !isQuyCheRubric(rubric);
+  const tpIds = new Set(FIXED_THANH_PHAN.map((c) => c.id));
+  // Chỉ sửa tiêu chí Kỹ thuật; Thành phần cố định theo quy chế. Bài cũ (chưa tách nhóm) vẫn sửa được nguyên dạng
+  // cho tới khi GV bấm "Chuyển sang mẫu quy chế".
+  const [convert, setConvert] = useState(!rubric);
+  const [criteria, setCriteria] = useState<PracticumCriterion[]>(
+    !rubric ? DEFAULT_KY_THUAT : legacy ? rubric.criteria : rubric.criteria.filter((c) => c.group === "ky-thuat"));
   const [zero, setZero] = useState((rubric?.zero_tolerance ?? DEFAULT_ZERO_TOLERANCE).join("\n"));
   const [busy, setBusy] = useState(false);
+  const quyChe = !legacy || convert;
   const total = criteria.reduce((s, c) => s + (Number(c.max) || 0), 0);
   const valid = title.trim().length > 0 && criteria.length > 0 && criteria.every((c) => c.label.trim() && Number(c.max) > 0);
 
   function update(i: number, patch: Partial<PracticumCriterion>) { setCriteria((cur) => cur.map((c, j) => j === i ? { ...c, ...patch } : c)); }
   function add() { setCriteria((cur) => [...cur, { id: slugCriterion(`tieu-chi-${cur.length + 1}`, cur.map((c) => c.id)), label: "", max: 1 }]); }
+  function toQuyChe() {
+    // Tiêu chí cũ trùng mục Thành phần (an toàn, 5S…) bỏ khỏi Kỹ thuật; id giữ nguyên để mức đã chấm khớp lại.
+    setCriteria((cur) => cur.filter((c) => !tpIds.has(c.id)));
+    setConvert(true);
+  }
 
   async function save() {
     setBusy(true);
     try {
       // Tiêu chí mới đặt id theo tên; tiêu chí cũ giữ id để điểm đã chấm không lệch.
       const keep = new Set(rubric?.criteria.map((c) => c.id) ?? []);
-      const ids: string[] = [];
-      const fixed = criteria.map((c) => {
-        const id = keep.has(c.id) ? c.id : slugCriterion(c.label, [...ids, ...keep]);
+      const ids: string[] = [...tpIds];
+      const edited = criteria.map((c) => {
+        const id = keep.has(c.id) && !(quyChe && tpIds.has(c.id)) ? c.id : slugCriterion(c.label, [...ids, ...keep]);
         ids.push(id);
-        return { ...c, id };
+        return quyChe ? { ...c, id, group: "ky-thuat" as const } : { ...c, id };
       });
+      const fixed = quyChe ? [...edited, ...FIXED_THANH_PHAN] : edited;
       onSaved(await savePracticumRubric({ id: rubric?.id, courseId, title, criteria: fixed, zeroTolerance: zero.split("\n"), sortOrder: rubric ? undefined : nextOrder }));
     } catch (cause) { onError(message(cause, "Không lưu được bài chấm.")); } finally { setBusy(false); }
   }
@@ -221,7 +253,11 @@ function RubricEditor({ courseId, rubric, nextOrder, onCancel, onSaved, onDelete
       <input value={title} onChange={(e) => setTitle(e.target.value)} className="mt-1 min-h-12 w-full rounded-xl border border-line-strong bg-panel px-3 text-base text-ink" />
     </label>
     <div>
-      <p className="text-sm font-semibold text-muted">Tiêu chí · điểm tối đa <span className={`tabular-nums ${total === 10 ? "text-ok" : "text-warn"}`}>(tổng {fmt(total)})</span></p>
+      {legacy && !convert && <div className="mb-2 rounded-xl border border-warn/40 p-3 text-sm text-warn">
+        Bài chấm này chưa tách Kỹ thuật 6 + Thành phần 4 theo quy chế (Điều 4.2b).
+        <button type="button" onClick={toQuyChe} className="mt-2 block min-h-11 rounded-lg bg-primary px-3 text-sm font-bold text-white">Chuyển sang mẫu quy chế</button>
+      </div>}
+      <p className="text-sm font-semibold text-muted">{quyChe ? "I. Kỹ thuật" : "Tiêu chí"} · điểm tối đa <span className={`tabular-nums ${total === (quyChe ? BAI_THUC_HANH.kyThuat : 10) ? "text-ok" : "text-warn"}`}>(tổng {fmt(total)}{quyChe && total !== BAI_THUC_HANH.kyThuat ? ` → quy về ${BAI_THUC_HANH.kyThuat}` : ""})</span></p>
       <ul className="mt-1 space-y-1.5">
         {criteria.map((c, i) => <li key={`${c.id}-${i}`} className="flex gap-1.5">
           <input value={c.label} onChange={(e) => update(i, { label: e.target.value })} placeholder="Tên tiêu chí" className="min-h-11 min-w-0 flex-1 rounded-lg border border-line-strong bg-panel px-2.5 text-sm text-ink" />
@@ -231,6 +267,11 @@ function RubricEditor({ courseId, rubric, nextOrder, onCancel, onSaved, onDelete
       </ul>
       <button type="button" onClick={add} className="mt-2 inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-primary"><Plus size={16} />Thêm tiêu chí</button>
     </div>
+    {quyChe && <div>
+      <p className="text-sm font-semibold text-muted">II. Thành phần · {BAI_THUC_HANH.thanhPhanTong} điểm (cố định theo quy chế)</p>
+      <ul className="mt-1 space-y-1 text-sm text-ink">{FIXED_THANH_PHAN.map((c) => <li key={c.id} className="flex justify-between rounded-lg border border-line px-2.5 py-2"><span>{c.label}</span><span className="tabular-nums text-muted">{fmt(c.max)}</span></li>)}</ul>
+      <p className="mt-1 text-xs text-muted">Kỹ thuật dưới {BAI_THUC_HANH.nguongKyThuat} điểm thì Thành phần không được tính.</p>
+    </div>}
     <label className="block text-sm font-semibold text-muted">Lỗi loại trực tiếp (mỗi dòng một lỗi, để trống nếu không dùng)
       <textarea value={zero} onChange={(e) => setZero(e.target.value)} rows={4} className="mt-1 w-full rounded-xl border border-line-strong bg-panel p-2.5 text-sm text-ink" />
     </label>

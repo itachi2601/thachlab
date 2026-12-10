@@ -1,8 +1,15 @@
 // Rubric chấm thi thực hành tổng hợp CNC (Lập trình → Mô phỏng → Cài đặt dao/phôi → Gia công),
 // mô phỏng theo mẫu "RUBRIC ĐÁNH GIÁ KẾT QUẢ THỰC HÀNH" dùng trên giấy: 4 mức E/G/P/F theo %
 // điểm tối đa, chia 2 nhóm I. KỸ THUẬT / II. THÀNH PHẦN với luật chặn giữa 2 nhóm, cộng lỗi loại
-// trực tiếp và bảng xếp loại. Khác với checklist nhị phân (đúng/sai từng bước) đã có ở Bài 5/6/7 —
+// trực tiếp và bảng xếp loại.
+// CHUẨN QUY CHẾ (10/12/2026, Điều 4.2b quy chế đào tạo Cao Thắng — services/quy-che-diem.ts):
+// Kỹ thuật 6 điểm (Lập trình 1,5 · Mô phỏng 1 · Cài đặt 2 · Gia công 1,5) + Thành phần 4 điểm
+// (Thao tác 1 · An toàn 1 · 5S 1 · Thời gian 1); Kỹ thuật < 3 thì Thành phần không tính; tổng làm tròn 1 chữ số.
+// Lỗi loại trực tiếp → 0 điểm (Điều 14.2c với gian dối kết quả; các lỗi an toàn là quy định bộ môn, phải
+// công bố trong đề cương/đề thi trước khi thi). Trước đó: Kỹ thuật 7 + Thành phần 3, ngưỡng 3,5. Khác với checklist nhị phân (đúng/sai từng bước) đã có ở Bài 5/6/7 —
 // rubric này do giáo viên (và sinh viên tự đánh giá trước) chấm ở mức tổng hợp cho cả kỳ thi.
+
+import { BAI_THUC_HANH, XEP_LOAI, diemBaiThucHanh } from "@/services/quy-che-diem";
 
 export type RubricLevel = "E" | "G" | "P" | "F";
 
@@ -48,12 +55,8 @@ export interface RubricDefinition {
   classification: RubricClassificationBand[];
 }
 
-const CLASSIFICATION: RubricClassificationBand[] = [
-  { label: "Xuất sắc (Excellent)", min: 8.5 },
-  { label: "Khá (Good)", min: 7.0 },
-  { label: "Đạt (Pass)", min: 5.0 },
-  { label: "Không đạt (Failed)", min: 0 },
-];
+// Xếp loại theo thang Điều 8.4 quy chế (services/quy-che-diem.ts) — trước 10/12/2026 dùng ≥8,5 Xuất sắc · ≥7 Khá · ≥5 Đạt.
+const CLASSIFICATION: RubricClassificationBand[] = XEP_LOAI.map((b) => ({ label: b.nhan, min: b.min }));
 
 const ZERO_TOLERANCE_SHORT = [
   "Đâm dao/va chạm do bấm nhầm",
@@ -67,7 +70,7 @@ export const RUBRIC_TURN: RubricDefinition = {
   title: "Rubric đánh giá thi thực hành tổng hợp — Tiện CNC",
   gateGroupId: "ky-thuat",
   gatedGroupId: "thanh-phan",
-  gateThreshold: 3.5,
+  gateThreshold: BAI_THUC_HANH.nguongKyThuat,
   classification: CLASSIFICATION,
   zeroToleranceShort: ZERO_TOLERANCE_SHORT,
   zeroTolerance: [
@@ -109,7 +112,7 @@ export const RUBRIC_TURN: RubricDefinition = {
           id: "cai-dat",
           short: "Cài đặt dao, phôi",
           label: "3. Cài đặt dao và phôi (đối chiếu checklist thao tác chi tiết cùng bài)",
-          maxScore: 2.5,
+          maxScore: 2.0,
           descriptors: {
             E: "Gá phôi chắc chắn, xác định đúng gốc phôi và bù dao (X, Z, R), kiểm chứng đầy đủ trước khi cắt thật — đúng toàn bộ quy trình.",
             G: "Đúng quy trình và kết quả; có 1 sai sót nhỏ, tự phát hiện và sửa trước khi chạy.",
@@ -121,7 +124,7 @@ export const RUBRIC_TURN: RubricDefinition = {
           id: "gia-cong",
           short: "Gia công, đo kiểm",
           label: "4. Gia công và đo kiểm sản phẩm",
-          maxScore: 2.0,
+          maxScore: 1.5,
           descriptors: {
             E: "Gia công đúng trình tự (thô → tinh → ren/rãnh nếu có), sản phẩm đạt kích thước trong dung sai, bề mặt đạt độ bóng yêu cầu.",
             G: "Sản phẩm đạt yêu cầu; có 1 lỗi nhỏ trong quá trình gia công không ảnh hưởng kết quả cuối.",
@@ -163,7 +166,7 @@ export const RUBRIC_TURN: RubricDefinition = {
           id: "5s",
           short: "5S",
           label: "7. Sắp xếp nơi làm việc (5S)",
-          maxScore: 0.5,
+          maxScore: 1.0,
           descriptors: {
             E: "Dụng cụ đúng vị trí, khu vực máy sạch, thu gom phoi và hoàn trả đầy đủ sau bài thi.",
             G: "Nhìn chung gọn sạch, còn sót ít phoi/dụng cụ và tự khắc phục.",
@@ -175,7 +178,7 @@ export const RUBRIC_TURN: RubricDefinition = {
           id: "thoi-gian",
           short: "Thời gian",
           label: "8. Thời gian hoàn thành",
-          maxScore: 0.5,
+          maxScore: 1.0,
           descriptors: {
             E: "Hoàn thành trong thời gian chuẩn (≤ T).",
             G: "Hoàn thành quá thời gian chuẩn không quá 10% (> T đến 1,10T).",
@@ -193,7 +196,7 @@ export const RUBRIC_MILL: RubricDefinition = {
   title: "Rubric đánh giá thi thực hành tổng hợp — Phay CNC",
   gateGroupId: "ky-thuat",
   gatedGroupId: "thanh-phan",
-  gateThreshold: 3.5,
+  gateThreshold: BAI_THUC_HANH.nguongKyThuat,
   classification: CLASSIFICATION,
   zeroToleranceShort: ZERO_TOLERANCE_SHORT,
   zeroTolerance: [
@@ -235,7 +238,7 @@ export const RUBRIC_MILL: RubricDefinition = {
           id: "cai-dat",
           short: "Cài đặt dao, phôi",
           label: "3. Cài đặt dao và phôi (đối chiếu checklist thao tác chi tiết cùng bài)",
-          maxScore: 2.5,
+          maxScore: 2.0,
           descriptors: {
             E: "Gá phôi chắc chắn trên ê-tô, xác định đúng gốc phôi G54 và bù dao (chiều dài/bán kính), kiểm chứng đầy đủ trước khi cắt thật.",
             G: "Đúng quy trình và kết quả; có 1 sai sót nhỏ, tự phát hiện và sửa trước khi chạy.",
@@ -247,7 +250,7 @@ export const RUBRIC_MILL: RubricDefinition = {
           id: "gia-cong",
           short: "Gia công, đo kiểm",
           label: "4. Gia công và đo kiểm sản phẩm",
-          maxScore: 2.0,
+          maxScore: 1.5,
           descriptors: {
             E: "Gia công đúng trình tự (thô → tinh → khoan/tarô nếu có), sản phẩm đạt kích thước trong dung sai, bề mặt đạt độ bóng yêu cầu.",
             G: "Sản phẩm đạt yêu cầu; có 1 lỗi nhỏ trong quá trình gia công không ảnh hưởng kết quả cuối.",
@@ -289,7 +292,7 @@ export const RUBRIC_MILL: RubricDefinition = {
           id: "5s",
           short: "5S",
           label: "7. Sắp xếp nơi làm việc (5S)",
-          maxScore: 0.5,
+          maxScore: 1.0,
           descriptors: {
             E: "Dụng cụ đúng vị trí, khu vực máy sạch, thu gom phoi và hoàn trả đầy đủ sau bài thi.",
             G: "Nhìn chung gọn sạch, còn sót ít phoi/dụng cụ và tự khắc phục.",
@@ -301,7 +304,7 @@ export const RUBRIC_MILL: RubricDefinition = {
           id: "thoi-gian",
           short: "Thời gian",
           label: "8. Thời gian hoàn thành",
-          maxScore: 0.5,
+          maxScore: 1.0,
           descriptors: {
             E: "Hoàn thành trong thời gian chuẩn (≤ T).",
             G: "Hoàn thành quá thời gian chuẩn không quá 10% (> T đến 1,10T).",
@@ -350,13 +353,13 @@ export function gradeRubricExam(
   }
 
   const gateScore = groupScores[rubric.gateGroupId] ?? 0;
-  const gatePassed = gateScore >= rubric.gateThreshold;
-  const gatedScore = gatePassed ? (groupScores[rubric.gatedGroupId] ?? 0) : 0;
-  const totalScore = Math.round((gateScore + gatedScore) * 100) / 100;
+  const { tong, tinhThanhPhan: gatePassed } = diemBaiThucHanh(gateScore, groupScores[rubric.gatedGroupId] ?? 0);
 
   const zeroToleranceFailed = rubric.zeroTolerance.some((_, index) => !zeroToleranceConfirmed[index]);
-  const band = rubric.classification.find((item) => totalScore >= item.min);
-  const xepLoai = zeroToleranceFailed ? "Không đạt (lỗi loại trực tiếp)" : (band?.label ?? "Không đạt (Failed)");
+  // Lỗi loại trực tiếp: bài nhận 0 điểm (trước đây chỉ đổi chữ xếp loại, điểm số vẫn giữ → lệch bảng tổng kết).
+  const totalScore = zeroToleranceFailed ? 0 : tong;
+  const band = rubric.classification.find((item) => totalScore >= item.min - 1e-9);
+  const xepLoai = zeroToleranceFailed ? "Không đạt (lỗi loại trực tiếp)" : (band?.label ?? "Không đạt");
 
   return { groupScores, gatePassed, totalScore, xepLoai, zeroToleranceFailed };
 }
@@ -446,7 +449,9 @@ export function cncGradeNotificationBody(rubric: RubricDefinition, row: CncGrade
     `• ${c.name}: ${c.level ? `${RUBRIC_LEVEL_LABEL[c.level]} (${vn(c.points ?? 0)}/${vn(c.max)})` : "chưa chấm"}`);
   const v = row.detail.violations;
   return `Điểm bài thi ${mod} CNC của tôi:\n${lines.join("\n")}` +
-    `\nI. Kỹ thuật: ${vn(row.ky_thuat)}/7` + (row.ky_thuat < rubric.gateThreshold ? " (dưới 3,5 nên nhóm II tính 0)" : "") +
-    `\nLỗi loại trực tiếp: ${v.length ? `${v.join("; ")} → bài tính Không đạt` : "không vi phạm"}` +
+    `\nI. Kỹ thuật: ${vn(row.ky_thuat)}/${vn(rubricMaxScore(rubric, rubric.gateGroupId))}` +
+    (row.ky_thuat < rubric.gateThreshold ? ` (dưới ${vn(rubric.gateThreshold)} nên nhóm II không tính)` : "") +
+    `\nII. Thành phần: ${vn(row.thanh_phan)}/${vn(rubricMaxScore(rubric, rubric.gatedGroupId))}` +
+    `\nLỗi loại trực tiếp: ${v.length ? `${v.join("; ")} → bài 0 điểm, Không đạt` : "không vi phạm"}` +
     `\nTổng: ${vn(row.total)}/10 · ${row.grade}`;
 }

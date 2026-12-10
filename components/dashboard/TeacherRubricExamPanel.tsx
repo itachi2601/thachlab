@@ -10,6 +10,7 @@
 //   4. "Gửi điểm cho SV": ghi cnc_grades (trang /lop-hoc/cnc/bang-diem/) + chuông thông báo từng SV riêng.
 
 import { useEffect, useMemo, useState } from "react";
+import { XEP_LOAI_MO_TA } from "@/services/quy-che-diem";
 import { AlertTriangle, ChevronLeft, ChevronRight, Search, Send } from "lucide-react";
 import {
   RUBRIC_BY_MACHINE,
@@ -120,7 +121,8 @@ export default function TeacherRubricExamPanel({ courseId, students }: { courseI
     const unsent = Boolean(e.teacher && (!e.grade || new Date(e.grade.updated_at) < new Date(e.teacher.updated_at)));
     const total = e.teacher?.total_score ?? e.grade?.total;
     const grade = e.teacher
-      ? rubricGradeShort(gradeRubricExam(rubric, e.teacher.item_levels, e.teacher.zero_tolerance_confirmed), true)
+      // Dùng xep_loai đã lưu: zero_tolerance_confirmed của bài chấm trước 28/11 lưu theo nghĩa ngược.
+      ? (/loại trực tiếp/i.test(e.teacher.xep_loai ?? "") ? "Không đạt (loại trực tiếp)" : (e.teacher.xep_loai ?? "").split(" (")[0])
       : e.grade?.grade ?? null;
     return { scored: Boolean(e.teacher || e.grade), unsent, total, grade };
   }
@@ -354,7 +356,7 @@ export default function TeacherRubricExamPanel({ courseId, students }: { courseI
   // ----------------------------------------------------------------- DANH SÁCH SV
   return <section className="rounded-2xl border border-white/10 bg-panel p-4 sm:p-6">
     <p className="text-xs font-bold uppercase tracking-[.16em] text-violet-300">Chấm thi thực hành tổng hợp</p>
-    <p className="mt-1 text-sm text-slate-500">Rubric E/G/P/F (100/75/50/0%). Kỹ thuật &lt; 3,5 thì Thành phần tính 0; vi phạm lỗi loại trực tiếp là Không đạt. Xếp loại: ≥8,5 Xuất sắc · ≥7 Khá · ≥5 Đạt.</p>
+    <p className="mt-1 text-sm text-slate-500">Theo quy chế đào tạo (Điều 4.2b): Kỹ thuật 6 + Thành phần 4 (thao tác, an toàn, 5S, thời gian mỗi mục 1). Mức E/G/P/F = 100/75/50/0%. Kỹ thuật dưới 3 thì Thành phần không tính; vi phạm lỗi loại trực tiếp: 0 điểm. Xếp loại: {XEP_LOAI_MO_TA}.</p>
 
     <div className="mt-4 grid grid-cols-2 gap-2">{MACHINES.map((m) => <button key={m.id} type="button" onClick={() => chooseMachine(m.id)}
       className={`min-h-11 rounded-xl border text-sm font-bold ${machine === m.id ? "border-blue-400/40 bg-blue-500/10 text-blue-200" : "border-white/10 text-slate-400"}`}>{m.label}</button>)}</div>

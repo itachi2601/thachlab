@@ -3,10 +3,13 @@
 // Mức E/G/P/F và thang xếp loại lấy y như rubric thi CNC (services/cnc-rubric.ts) để GV quen tay.
 import { getSupabase } from "@/services/supabase";
 import { RUBRIC_LEVEL_LABEL, RUBRIC_LEVEL_PCT, RUBRIC_LEVELS, type RubricLevel } from "@/services/cnc-rubric";
+import { BAI_THUC_HANH, TIEU_CHI_THANH_PHAN, diemBaiThucHanh, lamTron1, xepLoai } from "@/services/quy-che-diem";
 
 export { RUBRIC_LEVEL_LABEL, RUBRIC_LEVELS, type RubricLevel };
 
-export interface PracticumCriterion { id: string; label: string; max: number }
+/** group: "ky-thuat" | "thanh-phan" theo Điều 4.2b quy chế. Bài chấm tạo trước 10/12/2026 không có group → cách tính cũ. */
+export type PracticumGroup = "ky-thuat" | "thanh-phan";
+export interface PracticumCriterion { id: string; label: string; max: number; group?: PracticumGroup }
 
 export interface PracticumRubric {
   id: number; course_id: number; title: string;
@@ -20,15 +23,16 @@ export interface PracticumScore {
   graded_at: string | null; updated_at: string;
 }
 
-/** Mẫu mặc định khi GV tạo bài chấm mới — tổng 10 điểm, sửa được tên/điểm từng dòng. */
-export const DEFAULT_CRITERIA: PracticumCriterion[] = [
-  { id: "an-toan", label: "An toàn, bảo hộ lao động", max: 1.5 },
-  { id: "chuan-bi", label: "Chuẩn bị máy, dao, phôi, dụng cụ đo", max: 1 },
-  { id: "thao-tac", label: "Thao tác, đúng quy trình công nghệ", max: 2.5 },
-  { id: "kich-thuoc", label: "Kích thước, dung sai đạt bản vẽ", max: 3 },
-  { id: "be-mat", label: "Chất lượng bề mặt, hình dáng", max: 1 },
-  { id: "5s", label: "5S cuối ca, tình trạng máy khi bàn giao", max: 1 },
+/** Mẫu mặc định theo quy chế (Điều 4.2b): Kỹ thuật 6 điểm (GV sửa tên/điểm, tổng tự quy về 6)
+ *  + Thành phần 4 điểm cố định (Thao tác · An toàn · 5S · Thời gian, mỗi mục 1). */
+export const DEFAULT_KY_THUAT: PracticumCriterion[] = [
+  { id: "chuan-bi", label: "Chuẩn bị máy, dao, phôi, dụng cụ đo", max: 1, group: "ky-thuat" },
+  { id: "quy-trinh", label: "Đúng quy trình công nghệ", max: 1.5, group: "ky-thuat" },
+  { id: "kich-thuoc", label: "Kích thước, dung sai đạt bản vẽ", max: 2.5, group: "ky-thuat" },
+  { id: "be-mat", label: "Chất lượng bề mặt, hình dáng", max: 1, group: "ky-thuat" },
 ];
+export const FIXED_THANH_PHAN: PracticumCriterion[] = TIEU_CHI_THANH_PHAN.map((c) => ({ ...c, group: "thanh-phan" as const }));
+export const DEFAULT_CRITERIA: PracticumCriterion[] = [...DEFAULT_KY_THUAT, ...FIXED_THANH_PHAN];
 
 export const DEFAULT_ZERO_TOLERANCE = [
   "Vi phạm an toàn nghiêm trọng (đưa tay vào vùng cắt khi máy chạy, không bảo hộ…)",
@@ -36,30 +40,50 @@ export const DEFAULT_ZERO_TOLERANCE = [
   "Gian lận kết quả đo, sản phẩm không phải tự làm",
 ];
 
-const CLASSIFICATION = [
-  { label: "Xuất sắc", min: 8.5 },
-  { label: "Khá", min: 7 },
-  { label: "Đạt", min: 5 },
-  { label: "Không đạt", min: 0 },
-];
-
+/** Xếp loại theo Điều 8.4 quy chế (≥9 Xuất sắc · ≥8 Giỏi · ≥7 Khá · ≥5 Trung bình · <5 Không đạt). */
 export function classify(total: number) {
-  return CLASSIFICATION.find((band) => total >= band.min - 1e-9)?.label ?? "Không đạt";
+  return xepLoai(total);
 }
 
 export function rubricMax(rubric: Pick<PracticumRubric, "criteria">) {
   return rubric.criteria.reduce((sum, c) => sum + (Number(c.max) || 0), 0);
 }
 
-/** Tổng quy về thang 10. Chưa chấm đủ tiêu chí → null. Vi phạm lỗi loại trực tiếp → 0. */
+/** Bài chấm theo quy chế: có cả nhóm Kỹ thuật và Thành phần. */
+export function isQuyCheRubric(rubric: Pick<PracticumRubric, "criteria">) {
+  return rubric.criteria.some((c) => c.group === "ky-thuat") && rubric.criteria.some((c) => c.group === "thanh-phan");
+}
+
+function groupRaw(rubric: Pick<PracticumRubric, "criteria">, levels: Record<string, RubricLevel>, group: PracticumGroup) {
+  const list = rubric.criteria.filter((c) => c.group === group);
+  const max = list.reduce((s, c) => s + (Number(c.max) || 0), 0);
+  const raw = list.reduce((s, c) => s + (Number(c.max) || 0) * RUBRIC_LEVEL_PCT[levels[c.id]], 0);
+  return { max, raw };
+}
+
+/** Điểm Kỹ thuật (quy về 6) và Thành phần (quy về 4) — chỉ bài chấm theo quy chế, chấm đủ tiêu chí. */
+export function computeParts(rubric: Pick<PracticumRubric, "criteria">, levels: Record<string, RubricLevel>) {
+  if (!isQuyCheRubric(rubric) || rubric.criteria.some((c) => !levels[c.id])) return null;
+  const kt = groupRaw(rubric, levels, "ky-thuat");
+  const tp = groupRaw(rubric, levels, "thanh-phan");
+  if (kt.max <= 0 || tp.max <= 0) return null;
+  const kyThuat = (kt.raw / kt.max) * BAI_THUC_HANH.kyThuat;
+  const thanhPhan = (tp.raw / tp.max) * BAI_THUC_HANH.thanhPhanTong;
+  return { kyThuat, thanhPhan, ...diemBaiThucHanh(kyThuat, thanhPhan) };
+}
+
+/** Tổng thang 10, làm tròn 1 chữ số. Chưa chấm đủ tiêu chí → null. Vi phạm lỗi loại trực tiếp → 0.
+ *  Bài theo quy chế: Kỹ thuật 6 + Thành phần 4, Kỹ thuật < 3 thì bỏ Thành phần (Điều 4.2b). */
 export function computeTotal(rubric: Pick<PracticumRubric, "criteria">, levels: Record<string, RubricLevel>, violations: number[]) {
   if (!rubric.criteria.length) return null;
   if (rubric.criteria.some((c) => !levels[c.id])) return null;
   if (violations.length) return 0;
+  const parts = computeParts(rubric, levels);
+  if (parts) return parts.tong;
   const max = rubricMax(rubric);
   if (max <= 0) return null;
   const raw = rubric.criteria.reduce((sum, c) => sum + (Number(c.max) || 0) * RUBRIC_LEVEL_PCT[levels[c.id]], 0);
-  return Math.round((raw / max) * 10 * 4) / 4; // làm tròn 0,25 như thang điểm trường
+  return lamTron1((raw / max) * 10);
 }
 
 export function slugCriterion(label: string, taken: string[]) {
@@ -101,7 +125,7 @@ export async function savePracticumRubric(input: { id?: number; courseId: number
   const supabase = getSupabase();
   const payload = {
     course_id: input.courseId, title: input.title.trim(),
-    criteria: input.criteria.map((c) => ({ id: c.id, label: c.label.trim(), max: Number(c.max) || 0 })),
+    criteria: input.criteria.map((c) => ({ id: c.id, label: c.label.trim(), max: Number(c.max) || 0, ...(c.group ? { group: c.group } : {}) })),
     zero_tolerance: input.zeroTolerance.map((z) => z.trim()).filter(Boolean),
     updated_at: new Date().toISOString(),
     ...(input.sortOrder !== undefined ? { sort_order: input.sortOrder } : {}),

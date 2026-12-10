@@ -3,6 +3,7 @@
 // Bảng điểm học phần CNC của chính em: 2 điểm — Tiện, Phay (bảng cnc_grades, RLS chỉ cho đọc dòng của mình).
 // Mở từ thông báo "Điểm thi tiện CNC". Một cột ≤680px, số to, lỗi loại trực tiếp ghi bằng chữ (không chỉ màu).
 import { useEffect, useState } from "react";
+import { BAI_THUC_HANH } from "@/services/quy-che-diem";
 import Link from "next/link";
 import { useAuth } from "@/components/auth/AuthProvider";
 import { fetchMyCncGrades, type CncGrade, type CncGradeModule } from "@/services/cnc-grades";
@@ -39,15 +40,15 @@ function GradeCard({ label, g }: { label: string; g: CncGrade | undefined }) {
         <span className="text-lg font-semibold" style={{ color: `var(--cnc-${t})` }}>{g.grade ?? ""}</span>
       </p>
       <p className="mt-1 text-base" style={{ color: "var(--cnc-muted)" }}>
-        I. Kỹ thuật {fmt(g.ky_thuat)}/7 · II. Thành phần {fmt(g.thanh_phan)}/3
-        {g.ky_thuat !== null && g.ky_thuat < 3.5 ? " (kỹ thuật dưới 3,5 nên thành phần tính 0)" : ""}
+        I. Kỹ thuật {fmt(g.ky_thuat)}/{BAI_THUC_HANH.kyThuat} · II. Thành phần {fmt(g.thanh_phan)}/{BAI_THUC_HANH.thanhPhanTong}
+        {g.ky_thuat !== null && g.ky_thuat < BAI_THUC_HANH.nguongKyThuat ? " (kỹ thuật dưới 3 nên thành phần không tính)" : ""}
       </p>
       <div className="mt-3 rounded-lg p-3 text-base" style={{ background: viol.length ? "var(--cnc-bad-soft)" : "var(--cnc-ok-soft)", color: viol.length ? "var(--cnc-bad)" : "var(--cnc-ok)" }}>
         <strong>Lỗi loại trực tiếp: </strong>
         {viol.length ? (
           <>
             <ul className="mt-1 list-disc pl-5">{viol.map((v) => <li key={v}>{v}</li>)}</ul>
-            <span>Bài bị tính Không đạt.</span>
+            <span>Bài nhận 0 điểm, Không đạt.</span>
           </>
         ) : (
           "không vi phạm"

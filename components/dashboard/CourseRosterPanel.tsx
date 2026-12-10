@@ -198,7 +198,7 @@ export default function CourseRosterPanel({
             studentCode: rosterInfo.get(row.student_id)?.studentCode ?? "",
             fullName: row.profiles?.full_name ?? "",
             birthDate: rosterInfo.get(row.student_id)?.birthDate ?? "",
-            scores: { tong_ket: Math.round(grade.total * 100) / 100 },
+            scores: { tong_ket: grade.total },
           };
         });
         const blob = await exportCourseRoster({ className: courseName, teacherName: "", sessionType: "TH", template: "th", students: rows });
