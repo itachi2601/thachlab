@@ -111,7 +111,7 @@
 - [SHCN 3 năm](project_shcn_3_nam.md) — chờ thầy kiểm mục [GV kiểm tra]
 - [Clip nền Dấu chân phía trước](project_thachlab_video_dau_chan_phia_truoc.md) — bản 4 chờ duyệt
 - [CNC lớp CĐT 24A + mở lớp](project_thachlab_cnc_mo_lop_cdt24a.md) — treo Hộp thư lọc tin
-- [Chấm điểm CTTC theo quy chế](project_thachlab_cham_diem_quy_che.md) — điểm đã tính lại 10/12, chờ deploy; ca TH: [giang_vien](project_thachlab_giang_vien_ca_thuc_hanh.md)
+- [Chấm điểm CTTC theo quy chế](project_thachlab_cham_diem_quy_che.md) — điểm tính lại + deploy 10/12; ca TH: [giang_vien](project_thachlab_giang_vien_ca_thuc_hanh.md)
 - [Ngân hàng tự soạn theo dạng web](project_thachlab_ngan_hang_tu_soan_web.md) — VL12 Ch.4 35 câu đang Hiện
 - [WorldSkills 2026 dịch](project_worldskills_2026_dich.md) — chờ soát bậc 1
 - [Sức khỏe + ứng dụng tập A/B/C](project_thachlab_tap_luyen.md) — /suc-khoe, bản thử

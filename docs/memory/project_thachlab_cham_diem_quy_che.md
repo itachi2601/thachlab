@@ -1,6 +1,6 @@
 ---
 name: project-thachlab-cham-diem-quy-che
-description: "Chuẩn hoá chấm điểm CTTC theo Quy chế đào tạo Cao Thắng (10/12/2026) — code xong, đã ghi lại 101 dòng điểm 10/12; chờ deploy"
+description: "Chuẩn hoá chấm điểm CTTC theo Quy chế đào tạo Cao Thắng (10/12/2026) — code xong, đã ghi lại 101 dòng điểm và deploy 10/12"
 metadata:
   type: project
 ---
@@ -13,7 +13,7 @@ metadata:
 
 **Còn chờ:**
 - ĐÃ `--apply` 10/12/2026 07:38: ghi 101/101 dòng (56 cnc_grades + 45 rubric_exam_attempts), chạy lại dry-run đổi 0. Sao lưu: `~/Projects/thachlab/scripts/logs/tinh-lai-diem-quy-che-2026-12-10T00-38-55.sao-luu.json` (+ .html/.csv). Có báo SV điểm đổi không: chưa quyết.
-- Code chưa deploy: tới khi deploy, trang cũ vẫn hiện điểm theo cách cũ ở phần tính trên trình duyệt (tổng kết, chuyên cần).
+- Đã deploy 10/12/2026 08:14 (deploy 11b0652). Chưa thử /giang-vien bằng tài khoản thật.
 - Giả định chuyên cần 5 tiết/buổi, 3 ĐVHT (`tranDiemChuyenCan`) — chờ thầy xác nhận theo TKB/đề cương CNC; với giả định này nghỉ 1 buổi → trần 5.
 - Thuyết trình nhóm: chưa đổi (đã thang 10; hệ số trong ĐTBKT theo đề cương, chưa có công thức gộp).
 - Chưa deploy.
