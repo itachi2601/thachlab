@@ -19,3 +19,4 @@ metadata:
 - Chưa deploy.
 
 Liên quan: [[project_thachlab_cnc_thi_tien_diem]], [[project_thachlab_giang_vien_ca_thuc_hanh]].
+- 11/12/2026: thuyết trình nhóm làm tròn 1 chữ số (migration 20261211090000 đã chạy, deploy 3da8d78); chưa có buổi nào chấm nên không tính lại.
