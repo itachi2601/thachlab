@@ -86,6 +86,7 @@
 - [KHTN 9 cơ học 129–131](project_thachlab_l9_co_hoc_129_131.md) — chờ duyệt
 - [TA giao BTVN riêng](project_thachlab_ta_giao_btvn_rieng.md) — chưa thử thật
 - [Đồng bộ portal GVCN](project_thachlab_dong_bo_portal_gvcn.md) — /dong-bo-portal-gvcn
+- [Sổ lên lớp tự ghi](project_thachlab_so_len_lop_portal.md) — launchd 15 phút; chưa ghi thật, thiếu hiện diện + nội dung
 - [Tab CTTC + hộp thư](project_thachlab_cttc_tab_hop_thu.md) — chưa kiểm đăng nhập
 - [Quy chế + bảng việc TA](project_thachlab_ta_policy.md) — chưa tự tính
 ## Việc đang làm
