@@ -8,7 +8,14 @@ import { Gamepad2, Keyboard } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { LazyErrorBoundary } from "@/components/ui/LazyErrorBoundary";
-import { examIdFromScan, examTakePath, guestCodeFromScan, guestExamPath } from "@/lib/exam-link";
+import {
+  examGroupCodeFromScan,
+  examGroupPath,
+  examIdFromScan,
+  examTakePath,
+  guestCodeFromScan,
+  guestExamPath,
+} from "@/lib/exam-link";
 import { quizJoinPath, quizPinFromScan } from "@/lib/quiz-link";
 
 /**
@@ -56,6 +63,12 @@ export default function ScanExamPage() {
         router.push(guestExamPath(guest));
         return;
       }
+      const group = examGroupCodeFromScan(raw);
+      if (group) {
+        setError("");
+        router.push(examGroupPath(group));
+        return;
+      }
       const id = examIdFromScan(raw);
       if (!id) {
         setError("Mã này không phải mã của ThachLab. Vui lòng thử lại, hoặc nhập số đề ghi trên bảng.");
@@ -97,13 +110,14 @@ export default function ScanExamPage() {
           <label htmlFor="ma-de" className="flex items-center gap-2 text-sm font-semibold text-slate-300">
             <Keyboard size={16} /> Gõ số đề hoặc mã bài
           </label>
-          <p className="mt-1 text-xs text-slate-500">Số ghi trên bảng: số đề (ví dụ 770) hoặc mã bài 6 chữ số (ví dụ 482915).</p>
+          <p className="mt-1 text-xs text-slate-500">Số ghi trên bảng: số đề (ví dụ 770), mã bài 6 chữ số (ví dụ 482915) hoặc mã nhóm đề (ví dụ AVCN13).</p>
           <div className="mt-3 flex flex-wrap gap-2">
             <input
               id="ma-de"
               value={manual}
               onChange={(e) => setManual(e.target.value)}
-              inputMode="numeric"
+              inputMode="text"
+              autoCapitalize="characters"
               autoComplete="off"
               placeholder="Ví dụ: 770"
               className="min-h-12 min-w-0 flex-1 basis-40 rounded-xl border border-white/10 bg-white/5 px-3 text-base text-white placeholder:text-slate-500 focus:border-primary focus:outline-none"
