@@ -4440,6 +4440,56 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .shcn-prose summary { cursor: pointer; font-weight: 600; color: var(--color-primary); min-height: 44px; display: flex; align-items: center; }
 .shcn-prose ol li { margin: 0.5rem 0; }
 .shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+/* Bài đọc dạng thẻ (components/shcn/BaiDocTheDoc.tsx, 10/12/2026): mỗi phần một thẻ (N5, C4), bảng phiếu xếp dọc ở màn hẹp (H2). */
+.shcn-the {
+  border: 1px solid var(--color-line);
+  background: var(--color-panel);
+  border-radius: 1rem;
+  padding: 1.1rem 1rem 1.2rem;
+  scroll-margin-top: 5.5rem;
+}
+.shcn-the:focus { outline: none; }
+.shcn-the:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+.shcn-the--phu { background: transparent; }
+.shcn-the .shcn-prose ol { list-style: decimal; padding-left: 1.4rem; }
+.shcn-the .shcn-prose ul { list-style: disc; padding-left: 1.4rem; }
+.shcn-the .shcn-prose li::marker { font-weight: 700; color: var(--color-primary); }
+.shcn-the .shcn-prose > :first-child { margin-top: 0; }
+.shcn-the .shcn-prose > :last-child { margin-bottom: 0; }
+@media (min-width: 640px) {
+  .shcn-the { padding: 1.4rem 1.5rem 1.5rem; }
+}
+@media (max-width: 639px) {
+  .shcn-prose .shcn-table-wrap { overflow-x: visible; }
+  .shcn-prose table.shcn-table-stack,
+  .shcn-prose .shcn-table-stack tbody,
+  .shcn-prose .shcn-table-stack tr,
+  .shcn-prose .shcn-table-stack td { display: block; width: 100%; }
+  .shcn-prose .shcn-table-stack thead {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+  .shcn-prose .shcn-table-stack tr {
+    border: 1px solid var(--color-line-strong);
+    border-radius: 0.75rem;
+    padding: 0.6rem 0.8rem 0.8rem;
+    margin: 0.75rem 0;
+  }
+  .shcn-prose .shcn-table-stack td { border: 0; padding: 0.2rem 0; font-size: 1rem; }
+  .shcn-prose .shcn-table-stack td:first-child { font-weight: 600; }
+  .shcn-prose .shcn-table-stack td + td::before {
+    content: attr(data-label);
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.85rem;
+    color: var(--color-muted);
+  }
+  .shcn-prose .shcn-table-stack td:empty::after {
+    content: "";
+    display: block;
+    height: 1.75rem;
+    border-bottom: 1px dashed var(--color-line-strong);
+  }
+}
 
 /* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
    (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
