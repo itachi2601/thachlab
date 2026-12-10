@@ -13,20 +13,21 @@ Nguồn sự thật trong mã: `app/globals.css` (token màu, bo góc, font), `a
 
 ## 1. Logo
 
-**Biểu tượng (mark):** ô vuông bo góc lớn (rx = 116/512 ≈ 23%) phủ chuyển sắc xanh `brand-blue` → tím `brand-violet`. Bên trong là chữ **T** trắng (thanh ngang dày 34, thân 22) treo một **con lắc**: cung nét chấm là quỹ đạo dao động, quả nặng tròn `brand-cyan`. Đọc là "T" của Thạch và là một thí nghiệm Vật lí — đúng tinh thần "Lab".
+**Biểu tượng (mark):** ô vuông bo góc lớn (rx = 116/512 ≈ 23%) phủ chuyển sắc xanh `brand-blue` → tím `brand-violet`. Bên trong là chữ **T** trắng (thanh ngang dày 34, thân 22) treo một **con lắc**: cung nét chấm là quỹ đạo dao động — tâm cung đúng ở điểm treo (256, 112), bán kính bằng chiều dài dây 266, biên độ ±35° — quả nặng tròn `brand-cyan` nằm trên cung. Hình phải đúng vật lí: không vẽ cung lệch tâm. Đọc là "T" của Thạch và là một thí nghiệm Vật lí — đúng tinh thần "Lab".
 
 **Chữ (wordmark):** `Thach` + `Lab`, Be Vietnam Pro 800, viết liền, hoa T và L. "Lab" luôn khác màu với "Thach".
 
 | Phiên bản | Dùng khi | File |
 |---|---|---|
-| Biểu tượng | favicon, icon app, ảnh đại diện mạng xã hội, góc slide | `thachlab-mark.svg` |
-| Logo nền sáng | **mặc định** — web, tài liệu, slide nền trắng | `thachlab-logo-nen-sang.svg` (chữ `ink`, "Lab" `cyan` `#0e7490`) |
-| Logo nền tối | chế độ tối, slide/clip nền tối | `thachlab-logo-nen-toi.svg` (chữ `#f1f5f9`, "Lab" `#22d3ee`) |
-| Đơn sắc | sách in đen–trắng, ruột tập, khắc, đóng dấu | `thachlab-logo-don-sac.svg` (`currentColor`) |
+| Biểu tượng | ảnh đại diện mạng xã hội, góc slide, mọi chỗ ≥ 64px | `public/brand/logo-mark.svg` |
+| Biểu tượng cỡ nhỏ | favicon, chân trang, mọi chỗ ≤ 48px (bỏ cung chấm, nét dày hơn) | `public/brand/logo-mark-nho.svg` → `app/favicon.ico` qua `node scripts/gen-favicon.mjs` |
+| Logo nền sáng | **mặc định** — web, tài liệu, slide nền trắng | `public/brand/logo-nen-sang.svg` (chữ `ink`, "Lab" `cyan` `#0e7490`) |
+| Logo nền tối | chế độ tối, slide/clip nền tối | `public/brand/logo.svg` (chữ `#f1f5f9`, "Lab" `#22d3ee`) |
+| Đơn sắc | sách in đen–trắng, ruột tập, khắc, đóng dấu | `public/brand/logo-don-sac.svg` (`currentColor`) |
 
 Quy tắc dùng logo:
 - **Khoảng trống quanh logo** ≥ ¼ chiều cao biểu tượng ở mọi phía.
-- **Cỡ tối thiểu:** biểu tượng 24px trên màn hình, 8 mm khi in; logo đầy đủ 120px / 30 mm. Nhỏ hơn thì chỉ dùng biểu tượng.
+- **Cỡ tối thiểu:** bản đầy đủ 64px; dưới đó dùng bản cỡ nhỏ (tới 16px); in ≥ 8 mm; logo đầy đủ 120px / 30 mm. Nhỏ hơn thì chỉ dùng biểu tượng.
 - **Không:** đổi màu chuyển sắc, kéo méo, xoay, thêm bóng/viền, đặt logo màu lên ảnh rối, viết "Thachlab"/"THACHLAB"/"Thach Lab" trong văn bản (luôn là **ThachLab**).
 - Chữ trong SVG đang là `<text>` (cần font Be Vietnam Pro). Khi đưa đi in hoặc gửi bên ngoài, xuất sang đường nét (outline) trước.
 
