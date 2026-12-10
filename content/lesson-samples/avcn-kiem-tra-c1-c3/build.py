@@ -107,6 +107,10 @@ def build_exam(n: int, pool: dict[int, list[dict]]) -> dict:
             h = x["vi"].split()[0].lower()
             if kind == "nghia" and h in heads:
                 continue
+            # rà 10/12: hai nhiễu cùng gốc ("screwdriver" + "Phillips screwdriver") → SV loại cả cặp, còn 2 phương án
+            # (lọc sau shuffle nên không đổi chuỗi ngẫu nhiên — chỉ 17 câu dính lỗi đổi một nhiễu)
+            if kind != "nghia" and any(x["term"].lower() in y["term"].lower() or y["term"].lower() in x["term"].lower() for y in wrong):
+                continue
             heads.add(h)
             wrong.append(x)
             if len(wrong) == 3:
