@@ -34,7 +34,7 @@ if (rb >= 0) {
 type Sua = { exam: number; cau: number; loai: string; text?: string; moc?: string; anh?: string; alt?: string; width?: number; tu?: string; cu?: unknown; moi?: unknown; y?: number; ly_do: string };
 const di = process.argv.indexOf("--data");
 const dataFile = di >= 0 ? process.argv[di + 1] : "sua.json";
-const cfg = JSON.parse(fs.readFileSync(path.join(dataDir, dataFile), "utf8")) as { phan_tram_exam_tu: number; phan_tram_exam_den: number; cho_phep_hien?: boolean; sua: Sua[] };
+const cfg = JSON.parse(fs.readFileSync(path.join(dataDir, dataFile), "utf8")) as { phan_tram_exam_tu: number; phan_tram_exam_den: number; cho_phep_hien?: boolean; doi_tieu_de?: { exam: number; cu: string; moi: string }[]; sua: Sua[] };
 const stamp = Date.now();
 const anhKey = (f: string) => `132/${stamp}-mapstudy-${f}`;
 const anhUrl = new Map<string, string>();
@@ -102,6 +102,10 @@ function apSua(q0: Q, list: Sua[], exam: number): Q {
         tx((t) => t.replace(cu, moi));
         break;
       }
+      case "thay_phuong_an":
+        if (JSON.stringify(q.options) !== JSON.stringify(s.cu)) throw new Loi(`${tag}: phương án đang là ${JSON.stringify(q.options)}`);
+        q.options = s.moi as string[];
+        break;
       default:
         throw new Loi(`${tag}: loại sửa lạ`);
     }
@@ -147,6 +151,11 @@ console.log(`\n${plan.length} câu sẽ đổi ở ${new Set(plan.map((p) => p.e
     console.log(`  đề ${id}: ${error ? error.message : n} lượt làm (exam_attempts), ${kq ?? "?"} kết quả (exam_results)`);
   }
 }
+for (const t of cfg.doi_tieu_de ?? []) {
+  const ex = exams!.find((e) => e.id === t.exam);
+  if (!ex || !ex.title.includes(t.cu)) { console.error(`tiêu đề ${t.exam}: không thấy "${t.cu}"`); loi++; }
+  else console.log(`tiêu đề ${t.exam}: ${ex.title} → ${ex.title.replace(t.cu, t.moi)}`);
+}
 if (loi) { console.error("Có lỗi kế hoạch → không ghi."); process.exit(1); }
 if (!APPLY) { console.log("DRY-RUN: chưa tải ảnh, chưa ghi DB."); process.exit(0); }
 
@@ -169,6 +178,11 @@ const backup = { pairs: [] as { old: Q; new: Q; bank_id?: number }[], direct: []
 const save = () => fs.writeFileSync(bkFile, JSON.stringify(backup));
 save();
 const runStart = new Date(Date.now() - 5000).toISOString();
+for (const t of cfg.doi_tieu_de ?? []) {
+  const ex = exams!.find((e) => e.id === t.exam)!;
+  const { error } = await sb.from("exams").update({ title: ex.title.replace(t.cu, t.moi) }).eq("id", t.exam);
+  console.log(`tiêu đề ${t.exam}:`, error?.message ?? "ok");
+}
 const notInBank: typeof plan = [];
 for (const p of plan) {
   const { data, error } = await sb.rpc("bank_apply_question_fix", { p_old: p.old, p_new: p.nw });
