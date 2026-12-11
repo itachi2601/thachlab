@@ -61,6 +61,7 @@
 - [Ngân hàng câu hỏi](project_thachlab_question_bank.md) — Dễ/TB/Khó
 - [Đề VL10 24-25](project_thachlab_de_lop10_24_25.md) — 167 bộ chưa đăng
 - [Đề lớp 11 GHK/HK](project_thachlab_de_lop11_ghk_hk.md) — 40 bộ cần vá tay
+- [Đề ôn cuối HK1 L11](project_thachlab_de_on_cuoi_hk1_l11.md) — 6 đề 1572–1577 đã Hiện 11/12; 7 câu bank lỗi đã sửa
 - [Mã QR cho đề](project_thachlab_ma_qr_de_thi.md) — treo thử
 - [Khoá HSG KHTN 9 Vật lí](project_thachlab_khoa_hsg9_vat_ly.md) — còn Âm, Nhiệt, Quang
 - [Phong cách đề HSG 9 thật](project_hsg9_phong_cach_de_that.md) — bối cảnh thực, đọc hình
@@ -86,7 +87,7 @@
 - [KHTN 9 cơ học 129–131](project_thachlab_l9_co_hoc_129_131.md) — chờ duyệt
 - [TA giao BTVN riêng](project_thachlab_ta_giao_btvn_rieng.md) — chưa thử thật
 - [Đồng bộ portal GVCN](project_thachlab_dong_bo_portal_gvcn.md) — /dong-bo-portal-gvcn
-- [Sổ lên lớp tự ghi](project_thachlab_so_len_lop_portal.md) — launchd 15 phút; chưa ghi thật, thiếu hiện diện + nội dung
+- [Sổ lên lớp tự ghi](project_thachlab_so_len_lop_portal.md) — đã gỡ lịch 11/12, chuyển sang ck.thachlab
 - [Tab CTTC + hộp thư](project_thachlab_cttc_tab_hop_thu.md) — chưa kiểm đăng nhập
 - [Quy chế + bảng việc TA](project_thachlab_ta_policy.md) — chưa tự tính
 ## Việc đang làm
