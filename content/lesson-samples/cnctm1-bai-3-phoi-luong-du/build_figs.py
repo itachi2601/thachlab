@@ -296,7 +296,7 @@ def fig7():
         o.append(f'<path d="{part}" fill="none" stroke="currentColor" stroke-width="{SW}"/>')
         o.append(ln(X(hx - hw), yA, X(hx - hw), yV, SW) + ln(X(hx + hw), yA, X(hx + hw), yV, SW))
     # đường tâm
-    o.append(ln(cx, yP - 40, cx, yQ + 14, .8, ' stroke-dasharray="14 3 2 3"'))
+    o.append(ln(cx, yP - 30, cx, yQ + 14, .8, ' stroke-dasharray="14 3 2 3"'))
     o.append(ln(cx + 88, yA - 6, cx + 88, yV + 6, .8, ' stroke-dasharray="8 2 2 2"')
              + ln(cx - 88, yA - 6, cx - 88, yV + 6, .8, ' stroke-dasharray="8 2 2 2"'))
     # Ø146 ± 0,8 phía trên
@@ -312,10 +312,10 @@ def fig7():
     xr = cx + Rp + 40
     o.append(ln(cx + Rp + 2, yP, xr, yP, .8) + ln(cx + R140 + 2, yA, xr, yA, .8))
     o.append(dim("f7", xr - 8, yP - 12, xr - 8, yP) + dim("f7", xr - 8, yA + 12, xr - 8, yA))
-    o.append(t(xr - 2, yA - 2, "4", ' font-size="14"'))
+    o.append(t(xr + 4, yA - 2, "4", ' font-size="14"'))
     o.append(ln(cx + R80 + 2, yB, xr, yB, .8) + ln(cx + R80 + 2, yQ, xr, yQ, .8))
     o.append(dim("f7", xr - 8, yB - 12, xr - 8, yB) + dim("f7", xr - 8, yQ + 12, xr - 8, yQ))
-    o.append(t(xr - 2, yQ + 2, "3", ' font-size="14"'))
+    o.append(t(xr + 4, yQ + 2, "3", ' font-size="14"'))
     # lượng dư mặt trụ Ø140: 3, gióng xuống dưới vai
     xa, xb = cx + R140, cx + Rp
     o.append(ln(xa, yV + 2, xa, yV + 24, .8) + ln(xb, yV + 2, xb, yV + 24, .8))
@@ -325,13 +325,15 @@ def fig7():
     xL = cx - Rp
     o.append(ln(xL - 2, yP, xL - 72, yP, .8) + ln(xL - 2, yV, xL - 30, yV, .8) + ln(cx - R80 - 2, yQ, xL - 72, yQ, .8))
     o.append(dim("f7", xL - 22, yP, xL - 22, yV) + dim("f7", xL - 64, yP, xL - 64, yQ))
-    for x, a, b, s in ((xL - 28, yP + 2, yV, "24 ± 0,5"), (xL - 69, yP, yQ, "57 ± 0,5")):
-        m = (a + b) / 2
-        o.append(t(x, m, s, f' text-anchor="middle" font-size="14" transform="rotate(-90 {x} {m})"'))
+    m = (yP + yQ) / 2
+    o.append(t(xL - 69, m, "57 ± 0,5", f' text-anchor="middle" font-size="14" transform="rotate(-90 {xL - 69} {m})"'))
+    # 24 ± 0,5: đoạn kích thước ngắn hơn chữ → chữ ngang bên dưới, có đường dẫn
+    o.append(ln(xL - 22, yV, xL - 22, yV + 14, .8) + t(xL - 57, yV + 26, "24 ± 0,5", ' font-size="14"'))
     # Ø42 ± 0,5 và Ø80 phía dưới
     o.append(ln(cx - rp, yQ + 2, cx - rp, yQ + 22, .8) + ln(cx + rp, yQ + 2, cx + rp, yQ + 22, .8)
              + dim("f7", cx - rp, yQ + 16, cx + rp, yQ + 16))
-    o.append(t(cx - R80 - 6, yQ + 21, "Ø42 ± 0,5", ' text-anchor="end" font-size="14"'))
+    o.append(t(cx - R80 - 6, yQ + 21, "Ø42 ± 0,5", ' text-anchor="end" font-size="14"')
+             + ln(cx - R80 - 3, yQ + 16, cx - rp, yQ + 16, .8))
     o.append(ln(cx - R80, yQ + 2, cx - R80, yQ + 46, .8) + ln(cx + R80, yQ + 2, cx + R80, yQ + 46, .8)
              + dim("f7", cx - R80, yQ + 40, cx + R80, yQ + 40))
     o.append(t(cx, yQ + 36, "Ø80", ' text-anchor="middle" font-size="14"'))
@@ -345,7 +347,8 @@ def fig7():
              '<path d="M0,6 L5,14 L15,-4 H58" stroke-linejoin="round"/><circle cx="5" cy="8" r="2.6"/></g>')
     o.append(t(gx + 20, gy + 10, "Rz 80", ' font-size="14"'))
     o.append('</svg>')
-    return fig("".join(o), "Hình 7. Lồng phôi bích có cổ, mặt cắt qua trục và hai lỗ Ø11, vẽ theo tư thế rót (đế ở trên). "
+    svg = "".join(o).replace("<svg ", '<svg style="min-width:440px" ', 1)
+    return fig('<div class="table-scroll">' + svg + '</div>', "Hình 7. Lồng phôi bích có cổ, mặt cắt qua trục và hai lỗ Ø11, vẽ theo tư thế rót (đế ở trên). "
                "Chi tiết gạch 45°; lượng dư và hai lỗ Ø11 khoan từ đặc gạch lưới; lỗ Ø50 đúc bằng lõi. "
                "Lượng dư vẽ phóng to để dễ đọc.")
 
