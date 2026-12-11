@@ -92,6 +92,7 @@
 ## Việc đang làm
 - [CNC lớp đảo ngược](project_thachlab_cnc_flipped.md) — treo G41/H11, cổng G5, N4
 - [Giải lại + gọn ngân hàng](project_thachlab_giai_lai_ngan_hang.md) — chờ duyệt ~850 câu
+- [Thống kê câu hỏi từ bài làm](project_thachlab_thong_ke_cau_hoi.md) — 18 nghi sai khoá, chờ thầy xem báo cáo
 - [Nạp ngân hàng VL10 (Word)](project_thachlab_nap_ngan_hang_vl10.md) — còn Ch.I, VII + Cơ năng
 - [Bảng điều hành + 4 Project claude.ai](project_dieu_hanh_4_project_claude_ai.md) — Sheets
 - [Phong cách đề Bộ GD](project_thachlab_phong_cach_de_bo_gd.md) — L12: 512 câu chờ trang duyệt
