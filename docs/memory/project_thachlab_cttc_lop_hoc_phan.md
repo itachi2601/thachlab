@@ -22,4 +22,4 @@ của dashboard GV và có nút "Học tiếp"; thiếu mã → lớp tạo tay 
 - Còn treo: 25B/25C chưa nhập danh sách chính thức (mã SV/ngày sinh) từ Excel; CNCTM 2 chưa có lớp học
   phần và chưa có mã môn trong `services/subjects.ts`.
 - 2026-12-01 · Đề 1445 CNCTM1 Bài 1 "tình huống xưởng" 20 câu (script `scripts/tao-de-cnctm-bai-1-tinh-huong.mts`, đáp án `docs/de-cnctm1-bai1-1445.md`): chỉ gán lớp 23, KHÔNG gắn mục bài 203 (SV vào bằng mã/QR). Rút kinh nghiệm: câu chuỗi "ở câu trước" hỏng khi đề trộn và lộ đáp án câu kia → mỗi câu phải tự đủ dữ kiện; vật liệu/khối lượng phải thật (C45 không thấm cacbon).
-- 2026-12-11 · Đề #1546 CNCTM1 Bài 1–3 (phôi chưa có lượng dư) 25 câu/15 phút kiểu THPT 16+4+5, mã khách **595594** (bảng điểm CĐCK 25C); đáp án `docs/de-cnctm1-bai1-3-1546.md`, script `scripts/tao-de-cnctm1-bai-1-3-15-phut.mts`.
+- 2026-12-11 · Đề #1546 CNCTM1 Bài 1–3 (phôi chưa có lượng dư) 25 câu/15 phút kiểu THPT 16+4+5, chuyển sang làm bằng tài khoản (Hiện + lớp 23, `/kiem-tra/lam/?id=1546`), mã khách 595594 đã đóng; đáp án `docs/de-cnctm1-bai1-3-1546.md`, script `scripts/tao-de-cnctm1-bai-1-3-15-phut.mts`.
