@@ -1,21 +1,22 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { AlertTriangle, Check, Copy, Pencil, QrCode } from "lucide-react";
+import { AlertTriangle, Check, Copy, Pencil, Plus, QrCode } from "lucide-react";
 import { useToast } from "@/components/ui/Toast";
 import { makeQrCode, QR_QUIET_ZONE } from "@/lib/qr";
 import { formatVnd } from "@/lib/tro-giang/format";
-import { getPayouts, getBanks, markPaid, payoutDrift, saveBank, unmarkPaid, type TaBank, type TaPayout } from "@/lib/tro-giang/payouts";
+import { getExtras, getPayouts, getBanks, markPaid, payoutDrift, saveBank, saveExtra, unmarkPaid, type TaBank, type TaExtra, type TaPayout } from "@/lib/tro-giang/payouts";
 import { getPolicyMonth, type MonthPolicy } from "@/lib/tro-giang/policy";
 import { fetchAssistants, type TaAssistant } from "@/lib/tro-giang/queries";
 import { BANKS, findBank, payNote, vietQrPayload } from "@/lib/tro-giang/vietqr";
 
-interface Row {
+export interface PayoutRow {
   assistant: TaAssistant;
   policy?: MonthPolicy;
   error?: string;
   bank?: TaBank;
   payout?: TaPayout;
+  extra?: TaExtra;
 }
 
 /** Tháng trước (lương trả sau khi hết tháng), không sớm hơn 10/2026. */
@@ -127,14 +128,72 @@ function BankForm({ initial, onSaved, onCancel }: { initial: TaBank; onSaved: (b
   );
 }
 
-function PayoutCard({ row, month, onChange }: { row: Row; month: string; onChange: (r: Row) => void }) {
+function ExtraForm({ row, month, onSaved, onCancel }: { row: PayoutRow; month: string; onSaved: (e: TaExtra | undefined) => void; onCancel: () => void }) {
+  const toast = useToast();
+  const [amount, setAmount] = useState(row.extra ? String(row.extra.amount) : "");
+  const [note, setNote] = useState(row.extra?.note ?? "");
+  const [busy, setBusy] = useState(false);
+  const value = Number(amount.replace(/\D/g, "")) || 0;
+  const input = "w-full rounded-xl border border-line-strong bg-panel px-3 py-2 text-sm text-ink";
+
+  async function submit(v: number) {
+    setBusy(true);
+    try {
+      await saveExtra(row.assistant.id, month, v, note.trim());
+      onSaved(v > 0 ? { assistant_id: row.assistant.id, amount: v, note: note.trim() } : undefined);
+      toast("success", v > 0 ? "Đã lưu khoản cộng thêm." : "Đã xoá khoản cộng thêm.");
+    } catch (e) {
+      toast("error", e instanceof Error ? e.message : "Không lưu được.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className="space-y-2 rounded-xl border border-line bg-surface-2 p-3">
+      <label className="block text-xs font-semibold text-muted">
+        Số tiền cộng thêm (đồng)
+        <input
+          inputMode="numeric"
+          value={value ? value.toLocaleString("vi-VN") : amount === "" ? "" : "0"}
+          onChange={(e) => setAmount(e.target.value.replace(/\D/g, ""))}
+          placeholder="565.000"
+          className={`mt-1 text-right font-mono ${input}`}
+        />
+      </label>
+      <label className="block text-xs font-semibold text-muted">
+        Lý do
+        <input value={note} onChange={(e) => setNote(e.target.value)} placeholder="Hoàn chi phí mua đồ dùng lớp" className={`mt-1 ${input}`} />
+      </label>
+      <div className="flex flex-wrap gap-2 pt-1">
+        <button type="button" disabled={busy || value <= 0} onClick={() => submit(value)} className="min-h-11 rounded-xl bg-primary px-4 text-sm font-bold text-white disabled:opacity-50">
+          Lưu
+        </button>
+        {row.extra ? (
+          <button type="button" disabled={busy} onClick={() => submit(0)} className="min-h-11 rounded-xl border border-line px-4 text-sm font-semibold text-danger">
+            Xoá khoản
+          </button>
+        ) : null}
+        <button type="button" onClick={onCancel} className="min-h-11 rounded-xl border border-line px-4 text-sm font-semibold text-ink">
+          Huỷ
+        </button>
+      </div>
+    </div>
+  );
+}
+
+function PayoutCard({ row, month, onChange }: { row: PayoutRow; month: string; onChange: (r: PayoutRow) => void }) {
   const toast = useToast();
   const { assistant, policy: m, bank, payout } = row;
   const [editing, setEditing] = useState(false);
+  const [editingExtra, setEditingExtra] = useState(false);
   const [showQr, setShowQr] = useState(!payout);
   const [busy, setBusy] = useState(false);
 
-  const pay = m?.total_pay ?? null;
+  const salary = m?.total_pay ?? null;
+  const extra = row.extra?.amount ?? 0;
+  /** Số chuyển = lương theo quy chế + khoản cộng thêm. */
+  const pay = salary === null ? null : salary + extra;
   const bankInfo = findBank(bank?.bank_name);
   const account = bank?.qr_account || bank?.bank_account || "";
   const note = payNote(month, assistant.short_name);
@@ -168,7 +227,7 @@ function PayoutCard({ row, month, onChange }: { row: Row; month: string; onChang
   }
 
   return (
-    <li className={`flex flex-col gap-3 rounded-2xl border bg-panel p-4 ${payout ? (drift ? "border-warn" : "border-ok/50") : "border-line"}`}>
+    <li className={`flex min-w-0 flex-col gap-3 rounded-2xl border bg-panel p-4 ${payout ? (drift ? "border-warn" : "border-ok/50") : "border-line"}`}>
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
           <p className="font-semibold text-ink">{assistant.short_name}</p>
@@ -188,8 +247,43 @@ function PayoutCard({ row, month, onChange }: { row: Row; month: string; onChang
       </div>
 
       <p className="font-mono text-2xl font-bold tabular-nums text-ink">
-        {row.error ? <span className="text-sm text-danger">{row.error}</span> : pay === null ? <span className="text-base text-muted">Chưa có số tiền</span> : formatVnd(pay)}
+        {row.error ? <span className="text-sm text-danger">{row.error}</span> : pay === null ? <span className="font-sans text-base text-muted">Chưa có số tiền</span> : formatVnd(pay)}
       </p>
+      {salary !== null && (
+        <div className="space-y-1 text-sm">
+          {extra > 0 && (
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-muted">Lương theo quy chế</span>
+              <span className="font-mono tabular-nums text-ink">{formatVnd(salary)}</span>
+            </div>
+          )}
+          {editingExtra ? (
+            <ExtraForm
+              row={row}
+              month={month}
+              onCancel={() => setEditingExtra(false)}
+              onSaved={(e) => {
+                onChange({ ...row, extra: e });
+                setEditingExtra(false);
+              }}
+            />
+          ) : extra > 0 ? (
+            <div className="flex items-start justify-between gap-2">
+              <span className="min-w-0 text-muted">
+                Cộng thêm{row.extra?.note ? `: ${row.extra.note}` : ""}{" "}
+                <button type="button" onClick={() => setEditingExtra(true)} className="font-semibold text-primary">
+                  Sửa
+                </button>
+              </span>
+              <span className="shrink-0 font-mono tabular-nums text-ink">+{formatVnd(extra)}</span>
+            </div>
+          ) : (
+            <button type="button" onClick={() => setEditingExtra(true)} className="inline-flex items-center gap-1 text-xs font-semibold text-primary">
+              <Plus size={12} /> Thêm khoản cộng thêm
+            </button>
+          )}
+        </div>
+      )}
       {m && pay === null && m.missing.length > 0 && <p className="text-xs text-muted">Còn thiếu: {m.missing.join(", ")}</p>}
 
       {payout && (
@@ -270,21 +364,26 @@ function PayoutCard({ row, month, onChange }: { row: Row; month: string; onChang
   );
 }
 
-export default function PayoutBoard() {
+/** Số chuyển của một người: lương theo quy chế + khoản cộng thêm (null khi chưa có lương). */
+const payOf = (x: PayoutRow) => (x.policy?.total_pay == null ? null : x.policy.total_pay + (x.extra?.amount ?? 0));
+
+/** demo: dữ liệu giả cho trang /dev/chuyen-luong (bỏ qua tải dữ liệu thật). */
+export default function PayoutBoard({ demo }: { demo?: PayoutRow[] } = {}) {
   const [month, setMonth] = useState(defaultMonth());
-  const [rows, setRows] = useState<Row[] | null>(null);
+  const [rows, setRows] = useState<PayoutRow[] | null>(demo ?? null);
   const [error, setError] = useState("");
   const monthDate = `${month}-01`;
 
   useEffect(() => {
+    if (demo) return;
     let active = true;
     (async () => {
-      const [assistants, banks, payouts] = await Promise.all([fetchAssistants(), getBanks(), getPayouts(monthDate)]);
+      const [assistants, banks, payouts, extras] = await Promise.all([fetchAssistants(), getBanks(), getPayouts(monthDate), getExtras(monthDate)]);
       const paidIds = new Set(payouts.map((p) => p.assistant_id));
       const list = assistants.filter((a) => a.active || paidIds.has(a.id));
       const loaded = await Promise.all(
-        list.map(async (assistant): Promise<Row> => {
-          const base = { assistant, bank: banks.get(assistant.id), payout: payouts.find((p) => p.assistant_id === assistant.id) };
+        list.map(async (assistant): Promise<PayoutRow> => {
+          const base = { assistant, bank: banks.get(assistant.id), payout: payouts.find((p) => p.assistant_id === assistant.id), extra: extras.get(assistant.id) };
           try {
             return { ...base, policy: await getPolicyMonth(assistant.id, monthDate) };
           } catch (e) {
@@ -299,20 +398,20 @@ export default function PayoutBoard() {
     return () => {
       active = false;
     };
-  }, [monthDate]);
+  }, [monthDate, demo]);
 
-  const update = useCallback((r: Row) => setRows((prev) => prev?.map((x) => (x.assistant.id === r.assistant.id ? r : x)) ?? prev), []);
+  const update = useCallback((r: PayoutRow) => setRows((prev) => prev?.map((x) => (x.assistant.id === r.assistant.id ? r : x)) ?? prev), []);
 
   const sorted = useMemo(
-    () => [...(rows ?? [])].sort((a, b) => Number(Boolean(a.payout)) - Number(Boolean(b.payout)) || (b.policy?.total_pay ?? -1) - (a.policy?.total_pay ?? -1)),
+    () => [...(rows ?? [])].sort((a, b) => Number(Boolean(a.payout)) - Number(Boolean(b.payout)) || (payOf(b) ?? -1) - (payOf(a) ?? -1)),
     [rows],
   );
   const sum = useMemo(() => {
     const r = rows ?? [];
-    const total = r.reduce((s, x) => s + (x.policy?.total_pay ?? 0), 0);
+    const total = r.reduce((s, x) => s + (payOf(x) ?? 0), 0);
     const paid = r.reduce((s, x) => s + (x.payout?.amount ?? 0), 0);
-    const remaining = r.filter((x) => !x.payout).reduce((s, x) => s + (x.policy?.total_pay ?? 0), 0);
-    return { total, paid, remaining, paidCount: r.filter((x) => x.payout).length, waitCount: r.filter((x) => !x.payout && (x.policy?.total_pay ?? 0) > 0).length };
+    const remaining = r.filter((x) => !x.payout).reduce((s, x) => s + (payOf(x) ?? 0), 0);
+    return { total, paid, remaining, paidCount: r.filter((x) => x.payout).length, waitCount: r.filter((x) => !x.payout && (payOf(x) ?? 0) > 0).length };
   }, [rows]);
 
   return (
@@ -334,7 +433,7 @@ export default function PayoutBoard() {
             className="rounded-xl border border-line-strong bg-panel px-3 py-2 text-ink"
           />
         </label>
-        <span className="text-sm text-muted">Số tiền lấy từ bảng Chấm điểm &amp; lương. Mã QR tạo ngay trên máy, không gửi số tài khoản ra ngoài.</span>
+        <span className="text-sm text-muted">Số tiền = lương ở bảng Chấm điểm &amp; lương + khoản cộng thêm (nếu có). Mã QR tạo ngay trên máy, không gửi số tài khoản ra ngoài.</span>
       </div>
 
       {error ? (
@@ -343,7 +442,7 @@ export default function PayoutBoard() {
         <p className="text-muted">Đang tải…</p>
       ) : (
         <>
-          <div className="grid gap-3 sm:grid-cols-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
             <div className="rounded-2xl border border-line bg-panel p-4">
               <p className="text-xs font-semibold uppercase tracking-wide text-muted">Còn phải chuyển</p>
               <p className="mt-1 font-mono text-2xl font-bold tabular-nums text-ink">{formatVnd(sum.remaining)}</p>
@@ -360,7 +459,7 @@ export default function PayoutBoard() {
               <p className="mt-1 text-xs text-muted">{rows.length} trợ giảng</p>
             </div>
           </div>
-          <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
             {sorted.map((r) => (
               <PayoutCard key={`${monthDate}-${r.assistant.id}`} row={r} month={monthDate} onChange={update} />
             ))}
