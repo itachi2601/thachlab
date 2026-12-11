@@ -175,6 +175,7 @@ FILES=(
 )
 # ĐÃ CHẠY 11/12/2026 (chạy tay `supabase db query --linked -f` từ thư mục chính, sau dry-run rollback): 20261211100000_nhom_thuyet_trinh_dong_gop
 # ĐÃ CHẠY 11/12/2026 11:48 (chạy tay, sau thử trong giao dịch rollback): 20261211150000_ta_chuyen_luong_thang
+# ĐÃ CHẠY 11/12/2026 22h50 (chạy tay từ worktree, sau dry-run rollback): 20261211223000_rank_tach_mua_hsg9 — mùa 31 lớp 19, 11 em, 2065 RP giữ nguyên
 # ĐÃ CHẠY 11/12/2026 (chạy tay, sau thử trong giao dịch rollback): 20261211170000_ta_khoan_cong_them
 # ĐÃ CHẠY 11/12/2026 (chạy tay `supabase db query --linked -f` từ worktree, sau dry-run rollback): 20261211090000_nhom_thuyet_trinh_lam_tron_1
 # ĐÃ CHẠY 10/12/2026 (chạy tay `supabase db query --linked -f` từ worktree, sau dry-run rollback): 20261210120000_exam_groups_mot_ma_nhieu_de
