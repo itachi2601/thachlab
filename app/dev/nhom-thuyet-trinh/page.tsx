@@ -25,6 +25,7 @@ const STUDENT: MyGroupView = {
         scores: { nguyen_ly: 8, ung_dung: 7, so_sanh: 6, trinh_bay: 9 }, comment: "Sơ đồ nguyên lý rõ; phần so sánh với cắt plasma còn sơ sài." }] },
     { id: 3, name: "Nhóm 3", members: [{ name: SV[7], isLeader: false, isMe: false }], presentations: [] },
   ],
+  myContrib: { count: 3, byKind: { hoi: 2, phan_bien: 1 }, good: 1, score: 4 },
 };
 
 const TEACHER: TeacherGroupBoard = {
@@ -36,6 +37,12 @@ const TEACHER: TeacherGroupBoard = {
       presentations: [{ id: 11, lessonId: 217, topic: "", presentsOn: "2026-12-10", scores: { nguyen_ly: 8, ung_dung: 7, so_sanh: 6, trinh_bay: 9 }, total: 7.5, comment: "Tốt", gradedAt: "2026-12-10" }] },
     { id: 2, name: "Nhóm 2", sortOrder: 2, members: SV.slice(4, 7).map((n, i) => ({ id: `s${i + 4}`, name: n, isLeader: false, scoreOverride: null, joinedAt: "", selfJoined: true, enrolled: i !== 2 })), presentations: [] },
   ],
+  contributions: [
+    { id: 1, presentationId: 11, studentId: "s4", kind: "hoi", quality: "tot", note: "Hỏi về độ nhám bề mặt sau EDM", createdAt: "" },
+    { id: 2, presentationId: 11, studentId: "s5", kind: "bo_sung", quality: "dat", note: "", createdAt: "" },
+    { id: 3, presentationId: 11, studentId: "s4", kind: "phan_bien", quality: "tot", note: "", createdAt: "" },
+  ],
+  contribScores: { s5: 1 },
 };
 
 export default function Page() {

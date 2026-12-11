@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { CalendarDays, Crown } from "lucide-react";
-import { fetchMyGroup, formatScore, joinGroup, leaveGroup, type MyGroupView } from "@/services/nhom-thuyet-trinh";
+import { CONTRIBUTION_KINDS, fetchMyGroup, formatScore, joinGroup, leaveGroup, type MyGroupView } from "@/services/nhom-thuyet-trinh";
 import { MIN_REQUIREMENTS, RUBRIC_DESCRIPTORS, RUBRIC_LEVELS, levelOf, levelRange } from "@/services/nhom-thuyet-trinh-rubric";
 
 const btn = "inline-flex min-h-11 w-full items-center justify-center rounded-xl px-4 text-[15px] font-bold disabled:opacity-50 sm:w-auto";
@@ -83,6 +83,8 @@ export default function StudentGroupPicker({ subjectCode, preview }: { subjectCo
       ) : !view.selectionOpen ? (
         <p className="rounded-xl bg-amber-50 px-3 py-2 text-[15px] text-amber-900">Tài khoản chưa có nhóm. Vui lòng liên hệ giảng viên để được xếp nhóm.</p>
       ) : null}
+
+      {view.myContrib && <MyContribution c={view.myContrib} showScores={view.showScores} />}
 
       <RubricGuide rubric={view.rubric} />
 
@@ -182,5 +184,26 @@ function RubricGuide({ rubric }: { rubric: MyGroupView["rubric"] }) {
         <p className="text-[15px] text-muted">Điểm nhóm (thang 10) = tổng điểm từng tiêu chí × tỉ lệ.</p>
       </div>
     </details>
+  );
+}
+
+/** Đóng góp xây dựng bài khi nhóm khác trình bày — điểm kiểm tra thường xuyên, không phải điểm cộng (Quy chế Điều 4.1a). */
+function MyContribution({ c, showScores }: { c: NonNullable<MyGroupView["myContrib"]>; showScores: boolean }) {
+  const parts = CONTRIBUTION_KINDS.filter((k) => c.byKind[k.id]).map((k) => `${k.label} ${c.byKind[k.id]}`);
+  return (
+    <section className="rounded-2xl border border-line bg-panel p-4">
+      <h2 className="text-base font-bold text-ink">Xây dựng bài</h2>
+      <p className="mt-1 text-[15px] text-muted">
+        Khi nhóm khác trình bày, mỗi lượt đặt câu hỏi, bổ sung, phản biện hoặc trả lời câu hỏi được giảng viên ghi nhận vào điểm xây dựng bài.
+      </p>
+      <p className="mt-2 text-[15px] text-ink">
+        {c.count ? <>Đã ghi nhận <b>{c.count} lượt</b>{parts.length ? ` (${parts.join(", ")})` : ""}.</> : "Chưa có lượt nào được ghi nhận."}
+      </p>
+      {showScores && (
+        <p className="mt-1 text-[15px] text-ink">
+          {c.good ? `${c.good} lượt mức Tốt. ` : ""}Điểm xây dựng bài: <b>{c.score == null ? "chưa chốt" : `${formatScore(c.score)}/10`}</b>
+        </p>
+      )}
+    </section>
   );
 }

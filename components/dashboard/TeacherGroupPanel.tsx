@@ -1,14 +1,16 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Crown, Download, Plus, Printer, Shuffle, Trash2, Users2 } from "lucide-react";
+import { Crown, Download, MessageSquarePlus, Plus, Printer, Shuffle, Trash2, Users2, X } from "lucide-react";
 import { RUBRIC_DESCRIPTORS, RUBRIC_LEVELS, levelOf, levelRange } from "@/services/nhom-thuyet-trinh-rubric";
 import { buildScoreSheetsHtml } from "@/components/dashboard/group-score-sheet";
 import { lamTron1 } from "@/services/quy-che-diem";
 import {
-  boardToCsv, createGroups, deleteGroup, deletePresentation, fetchGroupBoard, formatScore, gradePresentation, groupAverage,
-  memberScore, placeRemaining, placeStudent, renameGroup, rubricTotal, saveGroupSettings, savePresentation, setIndividualScore,
-  toggleLeader, type CourseGroup, type GroupSettings, type Presentation, type RubricCriterion, type TeacherGroupBoard,
+  addContribution, boardToCsv, CONTRIBUTION_KINDS, CONTRIBUTION_QUALITY, createGroups, deleteContribution, deleteGroup,
+  deletePresentation, fetchGroupBoard, formatScore, gradePresentation, groupAverage, memberScore, placeRemaining, placeStudent,
+  renameGroup, rubricTotal, saveGroupSettings, savePresentation, setContributionScore, setIndividualScore, suggestContributionScore,
+  toggleLeader, type ContributionKind, type ContributionQuality, type CourseGroup, type GroupSettings, type Presentation,
+  type RubricCriterion, type TeacherGroupBoard,
 } from "@/services/nhom-thuyet-trinh";
 
 /**
@@ -142,9 +144,17 @@ export default function TeacherGroupPanel({ courseId, courseLabel, preview }: { 
               onSavePresentation={(p) => run(() => savePresentation(p), "Đã lưu buổi trình bày.")}
               onDeletePresentation={(id) => { if (confirm("Xoá buổi trình bày này cùng điểm đã chấm?")) void run(() => deletePresentation(id)); }}
               onGrade={(id, scores, comment) => run(() => gradePresentation(id, scores, comment), "Đã lưu điểm.")}
+              onAddContribution={(c) => run(() => addContribution(c), "Đã ghi nhận đóng góp.")}
+              onDeleteContribution={(id) => run(() => deleteContribution(id))}
             />
           ))}
         </div>
+      )}
+
+      {board.groups.length > 0 && (
+        <ContributionScores board={board} busy={busy}
+          onSave={(sid, v) => run(() => setContributionScore(courseId, sid, v), "Đã lưu điểm xây dựng bài.")}
+          onSaveMany={(list) => run(async () => { for (const [sid, v] of list) await setContributionScore(courseId, sid, v); }, `Đã chốt điểm xây dựng bài cho ${list.length} SV.`)} />
       )}
     </div>
   );
@@ -197,9 +207,11 @@ type GroupCardProps = {
   onSavePresentation: (p: { id: number | null; groupId: number; lessonId: number | null; topic: string; presentsOn: string | null }) => void;
   onDeletePresentation: (id: number) => void;
   onGrade: (id: number, scores: Record<string, number>, comment: string) => void;
+  onAddContribution: (c: { presentationId: number; studentId: string; kind: ContributionKind; quality: ContributionQuality; note: string }) => void;
+  onDeleteContribution: (id: number) => void;
 };
 
-function GroupCard({ group, board, busy, groupOptions, onRename, onDelete, onMove, onLeader, onIndividual, onSavePresentation, onDeletePresentation, onGrade }: GroupCardProps) {
+function GroupCard({ group, board, busy, groupOptions, onRename, onDelete, onMove, onLeader, onIndividual, onSavePresentation, onDeletePresentation, onGrade, onAddContribution, onDeleteContribution }: GroupCardProps) {
   const [name, setName] = useState(group.name);
   const avg = groupAverage(group);
   const over = group.members.length > board.settings.maxMembers;
@@ -240,7 +252,8 @@ function GroupCard({ group, board, busy, groupOptions, onRename, onDelete, onMov
       <div className="mt-4 space-y-3">
         {group.presentations.map((p) => (
           <PresentationEditor key={p.id} p={p} groupId={group.id} board={board} busy={busy}
-            onSave={onSavePresentation} onDelete={() => onDeletePresentation(p.id)} onGrade={(s, c) => onGrade(p.id, s, c)} />
+            onSave={onSavePresentation} onDelete={() => onDeletePresentation(p.id)} onGrade={(s, c) => onGrade(p.id, s, c)}
+            onAddContribution={onAddContribution} onDeleteContribution={onDeleteContribution} />
         ))}
         <button type="button" className={btnGhost} disabled={busy}
           onClick={() => onSavePresentation({ id: null, groupId: group.id, lessonId: null, topic: "", presentsOn: null })}>
@@ -266,9 +279,10 @@ function IndividualScore({ value, fallback, disabled, onSave, name }: { value: n
   );
 }
 
-function PresentationEditor({ p, groupId, board, busy, onSave, onDelete, onGrade }: {
+function PresentationEditor({ p, groupId, board, busy, onSave, onDelete, onGrade, onAddContribution, onDeleteContribution }: {
   p: Presentation; groupId: number; board: TeacherGroupBoard; busy: boolean;
   onSave: GroupCardProps["onSavePresentation"]; onDelete: () => void; onGrade: (scores: Record<string, number>, comment: string) => void;
+  onAddContribution: GroupCardProps["onAddContribution"]; onDeleteContribution: (id: number) => void;
 }) {
   const rubric: RubricCriterion[] = board.settings.rubric;
   const [lessonId, setLessonId] = useState<number | null>(p.lessonId);
@@ -336,7 +350,126 @@ function PresentationEditor({ p, groupId, board, busy, onSave, onDelete, onGrade
           {p.gradedAt ? "Lưu lại điểm" : "Lưu điểm"}
         </button>
       </div>
+      <ContributionLogger p={p} groupId={groupId} board={board} busy={busy} onAdd={onAddContribution} onDelete={onDeleteContribution} />
     </div>
+  );
+}
+
+const kindLabel = (k: ContributionKind) => CONTRIBUTION_KINDS.find((x) => x.id === k)?.label ?? k;
+const qualityLabel = (q: ContributionQuality) => CONTRIBUTION_QUALITY.find((x) => x.id === q)?.label ?? q;
+
+/** Ghi tại lớp: chọn SV nhóm khác → loại đóng góp → bấm mức Tốt/Đạt là lưu. */
+function ContributionLogger({ p, groupId, board, busy, onAdd, onDelete }: {
+  p: Presentation; groupId: number; board: TeacherGroupBoard; busy: boolean;
+  onAdd: GroupCardProps["onAddContribution"]; onDelete: (id: number) => void;
+}) {
+  const [studentId, setStudentId] = useState("");
+  const [kind, setKind] = useState<ContributionKind>("hoi");
+  const [note, setNote] = useState("");
+  const own = new Set(board.groups.find((g) => g.id === groupId)?.members.map((m) => m.id) ?? []);
+  const groupOf = new Map(board.groups.flatMap((g) => g.members.map((m) => [m.id, g.name] as const)));
+  const eligible = board.roster.filter((s) => !own.has(s.id));
+  const nameOf = new Map(board.roster.map((s) => [s.id, s.name]));
+  const items = (board.contributions ?? []).filter((c) => c.presentationId === p.id);
+  return (
+    <details className="mt-3 rounded-xl border border-line bg-panel" open={items.length > 0}>
+      <summary className="flex min-h-11 cursor-pointer items-center gap-2 px-3 text-[15px] font-bold text-primary">
+        <MessageSquarePlus size={16} aria-hidden /> Đóng góp từ nhóm khác{items.length ? ` · ${items.length} lượt` : ""}
+      </summary>
+      <div className="space-y-2 px-3 pb-3">
+        <select aria-label="Sinh viên đóng góp" className={`${input} w-full`} value={studentId} onChange={(e) => setStudentId(e.target.value)}>
+          <option value="">— Chọn sinh viên nhóm khác —</option>
+          {eligible.map((s) => <option key={s.id} value={s.id}>{s.name}{groupOf.get(s.id) ? ` (${groupOf.get(s.id)})` : ""}</option>)}
+        </select>
+        <div className="flex flex-wrap gap-1.5" role="group" aria-label="Loại đóng góp">
+          {CONTRIBUTION_KINDS.map((k) => (
+            <button key={k.id} type="button" aria-pressed={kind === k.id} onClick={() => setKind(k.id)}
+              className={`min-h-11 rounded-lg border px-3 text-[15px] font-semibold ${kind === k.id ? "border-primary bg-primary-soft text-primary" : "border-line-strong text-ink hover:bg-surface-2"}`}>
+              {k.label}
+            </button>
+          ))}
+        </div>
+        <input aria-label="Ghi chú (không bắt buộc)" placeholder="Ghi chú (không bắt buộc)" maxLength={300} className={`${input} w-full`}
+          value={note} onChange={(e) => setNote(e.target.value)} />
+        <div className="flex flex-wrap gap-2">
+          {CONTRIBUTION_QUALITY.map((q) => (
+            <button key={q.id} type="button" title={q.hint} disabled={busy || !studentId}
+              className={q.id === "tot" ? btnPrimary : btnGhost}
+              onClick={() => { onAdd({ presentationId: p.id, studentId, kind, quality: q.id, note }); setStudentId(""); setNote(""); }}>
+              Ghi mức {q.label}
+            </button>
+          ))}
+        </div>
+        {items.length > 0 && (
+          <ul className="divide-y divide-line">
+            {items.map((c) => (
+              <li key={c.id} className="flex items-center gap-2 py-1.5 text-[15px] text-ink">
+                <span className="min-w-0 flex-1">
+                  <b>{nameOf.get(c.studentId) ?? "Sinh viên"}</b> · {kindLabel(c.kind)} · {qualityLabel(c.quality)}
+                  {c.note && <span className="text-muted"> — {c.note}</span>}
+                </span>
+                <button type="button" aria-label="Xoá lượt đóng góp" className={`${btn} px-2.5 text-muted hover:text-red-700`} disabled={busy}
+                  onClick={() => { if (confirm("Xoá lượt đóng góp này?")) onDelete(c.id); }}><X size={16} /></button>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </details>
+  );
+}
+
+/** Điểm xây dựng bài: một điểm kiểm tra thường xuyên trong ĐTBKT (Quy chế Điều 4.1a), không phải điểm cộng. */
+function ContributionScores({ board, busy, onSave, onSaveMany }: {
+  board: TeacherGroupBoard; busy: boolean; onSave: (studentId: string, v: number | null) => void; onSaveMany: (list: [string, number][]) => void;
+}) {
+  const items = board.contributions ?? [];
+  const scores = board.contribScores ?? {};
+  const rows = board.roster.map((s) => {
+    const mine = items.filter((c) => c.studentId === s.id);
+    return { ...s, count: mine.length, good: mine.filter((c) => c.quality === "tot").length, suggest: suggestContributionScore(mine), score: scores[s.id] ?? null };
+  });
+  const pending = rows.filter((r) => r.score == null && r.suggest != null).map((r) => [r.id, r.suggest as number] as [string, number]);
+  return (
+    <section className="rounded-2xl border border-line bg-panel p-4 sm:p-5">
+      <h3 className="text-base font-bold text-ink">Điểm xây dựng bài</h3>
+      <p className="mt-1 text-[15px] text-muted">
+        Ghi nhận sinh viên nhóm khác đặt câu hỏi, bổ sung, phản biện, trả lời câu hỏi trong buổi trình bày. Gợi ý: mức Tốt 2 điểm, Đạt 1 điểm,
+        tối đa 10. Điểm này là một bài kiểm tra thường xuyên (hệ số 1) trong điểm trung bình kiểm tra, không phải điểm cộng (Quy chế Điều 4.1a);
+        chỉ điểm giảng viên đã chốt mới vào bảng điểm.
+      </p>
+      {pending.length > 0 && (
+        <button type="button" className={`${btnGhost} mt-3`} disabled={busy} onClick={() => onSaveMany(pending)}>
+          Chốt theo gợi ý cho {pending.length} SV chưa có điểm
+        </button>
+      )}
+      <ul className="mt-3 divide-y divide-line">
+        {rows.map((r) => (
+          <li key={r.id} className="flex items-center gap-2 py-2">
+            <span className="min-w-0 flex-1 text-[15px] text-ink">
+              {r.name}
+              <span className="block text-muted">{r.count ? `${r.count} lượt · ${r.good} Tốt` : "Chưa có lượt"}</span>
+            </span>
+            <ScoreInput key={`${r.id}:${r.score}`} value={r.score} placeholder={r.suggest == null ? "—" : formatScore(r.suggest)} disabled={busy}
+              label={`Điểm xây dựng bài ${r.name} (để trống = chưa chốt)`} onSave={(v) => onSave(r.id, v)} />
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+function ScoreInput({ value, placeholder, disabled, label, onSave }: { value: number | null; placeholder: string; disabled: boolean; label: string; onSave: (v: number | null) => void }) {
+  const [text, setText] = useState(value == null ? "" : formatScore(value));
+  const commit = () => {
+    const t = text.trim().replace(",", ".");
+    const v = t === "" ? null : lamTron1(Number(t));
+    if (v !== null && (Number.isNaN(v) || v < 0 || v > 10)) { setText(value == null ? "" : formatScore(value)); return; }
+    if (v !== value) onSave(v);
+  };
+  return (
+    <input aria-label={label} title={label} inputMode="decimal" className={`${input} w-20 text-center`} placeholder={placeholder}
+      value={text} disabled={disabled} onChange={(e) => setText(e.target.value)} onBlur={commit} />
   );
 }
 

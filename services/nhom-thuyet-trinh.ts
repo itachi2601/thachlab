@@ -26,7 +26,27 @@ export interface TeacherGroupBoard {
   groups: CourseGroup[];
   roster: { id: string; name: string; studentCode: string | null }[];
   lessons: { id: number; title: string }[];
+  /** Lượt đóng góp xây dựng bài của SV ngoài nhóm đang trình bày (migration 20261211100000). */
+  contributions?: Contribution[];
+  /** Điểm xây dựng bài GV đã chốt, theo id SV. */
+  contribScores?: Record<string, number>;
 }
+
+export type ContributionKind = "hoi" | "bo_sung" | "phan_bien" | "tra_loi";
+export type ContributionQuality = "tot" | "dat";
+export interface Contribution {
+  id: number; presentationId: number; studentId: string; kind: ContributionKind; quality: ContributionQuality; note: string; createdAt: string;
+}
+export const CONTRIBUTION_KINDS: { id: ContributionKind; label: string }[] = [
+  { id: "hoi", label: "Đặt câu hỏi" },
+  { id: "bo_sung", label: "Bổ sung" },
+  { id: "phan_bien", label: "Phản biện" },
+  { id: "tra_loi", label: "Trả lời câu hỏi" },
+];
+export const CONTRIBUTION_QUALITY: { id: ContributionQuality; label: string; points: number; hint: string }[] = [
+  { id: "tot", label: "Tốt", points: 2, hint: "Đúng trọng tâm, có lý do hoặc ví dụ, giúp lớp hiểu sâu hơn" },
+  { id: "dat", label: "Đạt", points: 1, hint: "Có tham gia, nội dung đúng nhưng chưa sâu" },
+];
 
 export interface MyGroupView {
   courseId: number; courseName: string; selectionOpen: boolean; maxMembers: number; showScores: boolean;
@@ -36,6 +56,8 @@ export interface MyGroupView {
     members: { name: string; isLeader: boolean; isMe: boolean }[];
     presentations: { topic: string; presentsOn: string | null; total: number | null; scores: Record<string, number> | null; comment: string | null }[];
   }[];
+  /** Đóng góp xây dựng bài của chính SV; good/score chỉ có khi GV cho xem điểm. */
+  myContrib?: { count: number; byKind: Partial<Record<ContributionKind, number>>; good: number | null; score: number | null };
 }
 
 async function rpc<T>(fn: string, args: Record<string, unknown>): Promise<T> {
@@ -63,6 +85,12 @@ export const gradePresentation = (id: number, scores: Record<string, number>, co
   rpc<number | null>("nhom_tt_gv_cham", { p_id: id, p_scores: scores, p_comment: comment });
 export const setIndividualScore = (courseId: number, studentId: string, score: number | null) =>
   rpc<void>("nhom_tt_gv_diem_ca_nhan", { p_course: courseId, p_student: studentId, p_score: score });
+
+export const addContribution = (c: { presentationId: number; studentId: string; kind: ContributionKind; quality: ContributionQuality; note: string }) =>
+  rpc<number>("nhom_tt_gv_ghi_dong_gop", { p_presentation: c.presentationId, p_student: c.studentId, p_kind: c.kind, p_quality: c.quality, p_note: c.note });
+export const deleteContribution = (id: number) => rpc<void>("nhom_tt_gv_xoa_dong_gop", { p_id: id });
+export const setContributionScore = (courseId: number, studentId: string, score: number | null) =>
+  rpc<void>("nhom_tt_gv_diem_dong_gop", { p_course: courseId, p_student: studentId, p_score: score });
 
 // ---- Sinh viên ----
 export const fetchMyGroup = (subjectCode: string) => rpc<MyGroupView | null>("nhom_tt_cua_toi", { p_subject_code: subjectCode });
@@ -94,6 +122,16 @@ export function memberScore(group: Pick<CourseGroup, "presentations">, member: P
   return member.scoreOverride ?? groupAverage(group);
 }
 
+/**
+ * Điểm xây dựng bài GỢI Ý = Σ điểm lượt (Tốt 2, Đạt 1), tối đa 10; không lượt nào → null (GV tự quyết).
+ * Đây là một điểm kiểm tra thường xuyên trong ĐTBKT (Quy chế Điều 4.1a), không phải điểm cộng; GV chốt mới thành điểm.
+ */
+export function suggestContributionScore(items: Pick<Contribution, "quality">[]): number | null {
+  if (!items.length) return null;
+  const pts = items.reduce((a, c) => a + (CONTRIBUTION_QUALITY.find((q) => q.id === c.quality)?.points ?? 0), 0);
+  return lamTron1(Math.min(10, pts));
+}
+
 export function formatScore(v: number | null | undefined) {
   return typeof v === "number" ? Number(v).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) : "—";
 }
@@ -104,12 +142,14 @@ export function boardToCsv(board: TeacherGroupBoard): string {
   for (const g of board.groups) for (const m of g.members) byStudent.set(m.id, { group: g, member: m });
   const esc = (s: string) => (/[",\n;]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s);
   const num = (v: number | null) => (typeof v === "number" ? String(v).replace(".", ",") : "");
-  const rows = [["STT", "MSSV", "Họ tên", "Nhóm", "Trưởng nhóm", "Điểm nhóm", "Điểm cá nhân"]];
+  const contrib = board.contributions ?? [];
+  const rows = [["STT", "MSSV", "Họ tên", "Nhóm", "Trưởng nhóm", "Điểm nhóm", "Điểm cá nhân", "Lượt xây dựng bài", "Điểm xây dựng bài"]];
   board.roster.forEach((s, i) => {
     const hit = byStudent.get(s.id);
     rows.push([
       String(i + 1), s.studentCode ?? "", s.name, hit?.group.name ?? "", hit?.member.isLeader ? "x" : "",
       num(hit ? groupAverage(hit.group) : null), num(hit ? memberScore(hit.group, hit.member) : null),
+      String(contrib.filter((c) => c.studentId === s.id).length), num(board.contribScores?.[s.id] ?? null),
     ]);
   });
   return "﻿" + rows.map((r) => r.map(esc).join(";")).join("\n");
