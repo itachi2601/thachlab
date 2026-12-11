@@ -17,4 +17,4 @@ Lượt đầu mỗi HS mỗi đề, bỏ is_test/không phải student, chấm 
 
 **Bài học:** (1) câu bị sửa SAU khi HS làm (đợt phong cách Bộ 6/12 đổi thứ tự phương án) làm responses cũ lệch → script so với `exam_question_results.is_correct`, khớp <90% thì bỏ (45 lần xuất hiện, 18 đề) — lần đầu chưa có bước này báo nhầm 27 câu "sai khoá". (2) p dưới mức đoán mò nhưng D ≥ 0,2 = hiểu lầm, khoá đúng (đối chiếu tay #1551344, #1551447).
 
-**Còn chờ thầy:** xem báo cáo; quyết có ghi `difficulty` theo p cho câu ≥30 lượt (difficulty_source ≠ 'gv') không. 18 câu nghi sai khoá → đưa agent kiem-code/Opus giải lại.
+**Còn chờ thầy:** xem báo cáo; quyết có ghi `difficulty` theo p cho câu ≥30 lượt (difficulty_source ≠ 'gv') không. 18 câu nghi sai khoá → Opus giải mù 11/12: 16 câu khoá đúng (cờ do hiểu lầm phổ biến hoặc nhiễu D với n≈50 → đã nâng ngưỡng D âm lên −0,2). 2 câu chờ thầy: #1244351 (đề 909: thiếu hình, chỉ còn "Biên độ của sóng là" — audit 10/2026 đã ghi de_hong) → ẩn/bỏ khỏi đề; #1558421 (đàn guitar điện: khoá A vì "nam châm điện", Opus cho C cũng sai → hai phương án sai, sửa chữ A thành "nam châm" và đổi khoá C).
