@@ -21,6 +21,9 @@ metadata:
 1511 Nghệ An L3. Đã sửa khoá đề 1507 câu 5 (MapStudy ghi B "Khí, lỏng, rắn" → A). Thầy duyệt, đã bật Hiện 9/12 (bat-hien-de.mts).
 Đề 0a (chính thức TN 2025 mã 0201) CHƯA đăng: file lời giải MapStudy kèm theo là của đề tham khảo, cần khoá mã 0201.
 Làm lại: `work/<n>/de.txt` (agent chep-de) → `bash work/dang.sh [--dry] [--only n]`.
-**How to apply:** còn 33 đề mới chưa đăng; thầy chọn lô rồi đi đường PDF của skill `up-de-kiem-tra` / `dang-de-hang-loat`.
+11/12/2026: đăng + Hiện thêm 5 đề → 1547 Đề chính thức TN 2025 mã 0201 (khoá báo Nghệ An + Tuyensinh247 + agent tự giải; lược câu II.1, II.3 lệch khoá),
+1548 Chuyên Tuyên Quang L1 (lược 3), 1549 Chuyên Hà Giang (lược 1), 1550 Vĩnh Long 0201, 1551 Sơn La L3 (lược 1). Lời giải viết tay đọc bằng agent chep-de.
+11 đề còn lại có lời giải đã được phiên khác đăng nháp ở lô kho MapStudy (1513, 1514, 1531–1535, 1537, 1538, 1540, 1544) [[project_thachlab_de_mapstudy]].
+**How to apply:** lô dethi2026 hết đề có đáp án; còn 16 đề KHÔNG đáp án (33,38,56,60,64,70,71,74,76,77,78,80,83,84,87,90) + 43 link hỏng — chỉ đăng nếu thầy cho tự giải; thầy chọn lô rồi đi đường PDF của skill `up-de-kiem-tra` / `dang-de-hang-loat`.
 Dò trùng bằng `ilike` trên `question_bank_plain_text(question)` nhanh (~9 s cho 1.600 đoạn); ĐỪNG quét `exams.questions::text`
 bằng regexp (treo >2 phút).
