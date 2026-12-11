@@ -270,8 +270,87 @@ def fig6():
                "Lượng dư vẽ phóng to để dễ đọc.")
 
 
+# Hình 7: lồng phôi bích có cổ (mặt cắt qua trục và hai lỗ Ø11), vẽ theo tư thế rót: đế ở trên, cổ hướng xuống.
+# Quy ước đề thi: mặt trên khi rót 4, lỗ lõi 4 mỗi phía, mặt gia công khác 3; lỗ Ø11 khoan từ đặc → gạch lưới.
+def fig7():
+    o = [svg_open(480, 262, "Bản vẽ lồng phôi bích có cổ", "f7"), hatch_defs("f7")]
+    cx, k = 250, 1.6
+    A3, A4 = 9, 12                               # lượng dư 3 và 4 mm, vẽ phóng to
+    R140, R80, R50 = 70 * k, 40 * k, 25 * k      # bán kính chi tiết (px)
+    yA = 92                                      # mặt đáy đế của chi tiết (mặt trên khi rót)
+    yV = yA + 20 * k                             # mặt vai (không gia công)
+    yB = yV + 30 * k                             # mặt đầu cổ
+    Rp, rp = R140 + A3, R50 - A4                 # phôi: Ø146, lỗ Ø42
+    yP, yQ = yA - A4, yB + A3                    # phôi: mặt trên, mặt đầu cổ
+    hx, hw = 55 * k, 5.5 * k                     # lỗ Ø11 trên vòng Ø110
+    for s in (1, -1):
+        X = lambda d: cx + s * d
+        blank = f"M{X(rp)},{yP} L{X(Rp)},{yP} L{X(Rp)},{yV} L{X(R80)},{yV} L{X(R80)},{yQ} L{X(rp)},{yQ} Z"
+        part = f"M{X(R50)},{yA} L{X(R140)},{yA} L{X(R140)},{yV} L{X(R80)},{yV} L{X(R80)},{yB} L{X(R50)},{yB} Z"
+        hole = (f"M{X(hx - hw)},{yA} L{X(hx + hw)},{yA} L{X(hx + hw)},{yV} L{X(hx - hw)},{yV} Z")
+        # evenodd: phôi trừ chi tiết, cộng lại lỗ Ø11 → gạch lưới; chi tiết trừ lỗ → gạch 45° (không cần nền trắng)
+        o.append(f'<path d="{blank} {part} {hole}" fill="url(#b3f7-hx)" fill-rule="evenodd" stroke="none"/>')
+        o.append(f'<path d="{blank}" fill="none" stroke="currentColor" stroke-width="{SW}"/>')
+        o.append(f'<path d="{part} {hole}" fill="url(#b3f7-h45)" fill-rule="evenodd" stroke="none"/>')
+        o.append(f'<path d="{part}" fill="none" stroke="currentColor" stroke-width="{SW}"/>')
+        o.append(ln(X(hx - hw), yA, X(hx - hw), yV, SW) + ln(X(hx + hw), yA, X(hx + hw), yV, SW))
+    # đường tâm
+    o.append(ln(cx, yP - 40, cx, yQ + 14, .8, ' stroke-dasharray="14 3 2 3"'))
+    o.append(ln(cx + 88, yA - 6, cx + 88, yV + 6, .8, ' stroke-dasharray="8 2 2 2"')
+             + ln(cx - 88, yA - 6, cx - 88, yV + 6, .8, ' stroke-dasharray="8 2 2 2"'))
+    # Ø146 ± 0,8 phía trên
+    o.append(ln(cx - Rp, yP - 2, cx - Rp, yP - 40, .8) + ln(cx + Rp, yP - 2, cx + Rp, yP - 40, .8)
+             + dim("f7", cx - Rp, yP - 34, cx + Rp, yP - 34))
+    o.append(t(cx + 40, yP - 39, "Ø146 ± 0,8", ' text-anchor="middle"'))
+    # lượng dư lỗ 4 (mỗi phía), gióng lên ở nửa trái
+    xl1, xl2 = cx - rp, cx - R50
+    o.append(ln(xl1, yP - 2, xl1, yP - 22, .8) + ln(xl2, yA - 2, xl2, yP - 22, .8))
+    o.append(dim("f7", xl1 + 12, yP - 16, xl1, yP - 16) + dim("f7", xl2 - 12, yP - 16, xl2, yP - 16))
+    o.append(t((xl1 + xl2) / 2, yP - 20, "4", ' text-anchor="middle" font-size="11"'))
+    # lượng dư mặt trên 4 và mặt đầu cổ 3: gióng sang phải
+    xr = cx + Rp + 40
+    o.append(ln(cx + Rp + 2, yP, xr, yP, .8) + ln(cx + R140 + 2, yA, xr, yA, .8))
+    o.append(dim("f7", xr - 8, yP - 12, xr - 8, yP) + dim("f7", xr - 8, yA + 12, xr - 8, yA))
+    o.append(t(xr - 2, yA - 2, "4", ' font-size="11"'))
+    o.append(ln(cx + R80 + 2, yB, xr, yB, .8) + ln(cx + R80 + 2, yQ, xr, yQ, .8))
+    o.append(dim("f7", xr - 8, yB - 12, xr - 8, yB) + dim("f7", xr - 8, yQ + 12, xr - 8, yQ))
+    o.append(t(xr - 2, yQ + 2, "3", ' font-size="11"'))
+    # lượng dư mặt trụ Ø140: 3, gióng xuống dưới vai
+    xa, xb = cx + R140, cx + Rp
+    o.append(ln(xa, yV + 2, xa, yV + 24, .8) + ln(xb, yV + 2, xb, yV + 24, .8))
+    o.append(dim("f7", xa - 12, yV + 18, xa, yV + 18) + dim("f7", xb + 12, yV + 18, xb, yV + 18))
+    o.append(t((xa + xb) / 2, yV + 34, "3", ' text-anchor="middle" font-size="11"'))
+    # chiều cao 57 ± 0,5 và đế 24 ± 0,5: bên trái
+    xL = cx - Rp
+    o.append(ln(xL - 2, yP, xL - 54, yP, .8) + ln(xL - 2, yV, xL - 30, yV, .8) + ln(cx - R80 - 2, yQ, xL - 54, yQ, .8))
+    o.append(dim("f7", xL - 22, yP, xL - 22, yV) + dim("f7", xL - 46, yP, xL - 46, yQ))
+    for x, a, b, s in ((xL - 27, yP, yV, "24 ± 0,5"), (xL - 51, yP, yQ, "57 ± 0,5")):
+        m = (a + b) / 2
+        o.append(t(x, m, s, f' text-anchor="middle" transform="rotate(-90 {x} {m})"'))
+    # Ø42 ± 0,5 và Ø80 phía dưới
+    o.append(ln(cx - rp, yQ + 2, cx - rp, yQ + 22, .8) + ln(cx + rp, yQ + 2, cx + rp, yQ + 22, .8)
+             + dim("f7", cx - rp, yQ + 16, cx + rp, yQ + 16))
+    o.append(t(cx + rp + 6, yQ + 20, "Ø42 ± 0,5"))
+    o.append(ln(cx - R80, yQ + 2, cx - R80, yQ + 46, .8) + ln(cx + R80, yQ + 2, cx + R80, yQ + 46, .8)
+             + dim("f7", cx - R80, yQ + 40, cx + R80, yQ + 40))
+    o.append(t(cx, yQ + 36, "Ø80", ' text-anchor="middle"'))
+    # mặt phân khuôn tại mặt đáy đế: T trên, D dưới
+    px = cx + Rp + 72
+    o.append(ln(px - 9, yP, px + 9, yP, 3) + dim("f7", px, yP - 20, px, yP + 20))
+    o.append(t(px + 6, yP - 8, "T", ' font-size="11"') + t(px + 6, yP + 17, "D", ' font-size="11"'))
+    # nhám chung của phôi
+    gx, gy = 372, 196
+    o.append(f'<g transform="translate({gx} {gy})" stroke="currentColor" stroke-width="1.2" fill="none">'
+             '<path d="M0,6 L5,14 L15,-4 H58" stroke-linejoin="round"/><circle cx="5" cy="8" r="2.6"/></g>')
+    o.append(t(gx + 20, gy + 10, "Rz 80"))
+    o.append('</svg>')
+    return fig("".join(o), "Hình 7. Lồng phôi bích có cổ, mặt cắt qua trục và hai lỗ Ø11, vẽ theo tư thế rót (đế ở trên). "
+               "Chi tiết gạch 45°; lượng dư và hai lỗ Ø11 khoan từ đặc gạch lưới; lỗ Ø50 đúc bằng lõi. "
+               "Lượng dư vẽ phóng to để dễ đọc.")
+
+
 src = (HERE / "theory.src.html").read_text(encoding="utf8")
-for i, f in enumerate((fig1, fig2, fig3, fig4, fig5, fig6), 1):
+for i, f in enumerate((fig1, fig2, fig3, fig4, fig5, fig6, fig7), 1):
     tag = f"<!--FIG{i}-->"
     assert src.count(tag) == 1, tag
     src = src.replace(tag, f())

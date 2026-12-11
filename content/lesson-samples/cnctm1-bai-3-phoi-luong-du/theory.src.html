@@ -4,6 +4,7 @@
 <li>Phân biệt phôi <strong>cán, rèn, đúc</strong> và khi nào dùng.</li>
 <li><strong>Chọn phôi</strong> và đánh giá bằng hệ số $K$.</li>
 <li>Tính <strong>lượng dư trung gian, tổng cộng</strong> cho mặt phẳng, trục, lỗ.</li>
+<li>Tra <strong>Phụ lục C3</strong> để có lượng dư, kích thước phôi.</li>
 <li>Kể năm bước <strong>chuẩn bị phôi</strong>.</li>
 </ul>
 <p>Cuối bài, em tự trả lời được <strong>5 câu Trả bài</strong> không cần mở giáo trình.</p>
@@ -388,7 +389,139 @@ $$K = \dfrac{M_{ct}}{M_{ph}}$$
 </div>
 </div>
 
-<h3>VIII. Mang về và thử thách</h3>
+<h3>VIII. Luyện tập: tra lượng dư, chọn phôi (dễ → khó)</h3>
+
+<p>Mở <strong>Phụ lục C3</strong> (tệp PDF đính kèm mục này). Làm lần lượt ba mức; tự giải xong mới bấm xem lời giải.</p>
+
+<div class="tl-box tl-note">
+<p class="tl-label">📘 Cách đọc Bảng 15 – 17 (gang xám, khuôn cát)</p>
+<ol class="tl-steps">
+<li><strong>Chọn bảng</strong> theo cấp chính xác vật đúc: cấp I → Bảng 15, cấp II → Bảng 16, cấp III → Bảng 17. Thép đúc: Bảng 18 – 20.</li>
+<li><strong>Hàng</strong>: kích thước lớn nhất của chi tiết.</li>
+<li><strong>Cột</strong>: kích thước danh nghĩa = khoảng cách giữa hai mặt gia công đối diện (hoặc từ mặt chuẩn, đường tâm tới mặt gia công).</li>
+<li><strong>Dòng con</strong>: mặt <em>Trên</em> khi rót hay mặt <em>Dưới, bên</em>. Số trong ngoặc là dung sai ±.</li>
+</ol>
+</div>
+
+<h4>Mức 1 — Dễ: tra một kích thước, chọn phôi theo vật liệu</h4>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Bài 1.1 · Phôi cán (Bảng 1)</p>
+<p>Trục bậc thép C45, đường kính lớn nhất Ø30, dài 150 mm, làm đơn chiếc từ thép cán. Tra đường kính phôi.</p>
+<details class="tl-details"><summary>Xem lời giải</summary>
+<ol class="tl-steps">
+<li>Tỷ số $L/d = 150/30 = 5$ → cột "&gt; 4 – 8".</li>
+<li>Bảng 1, dòng đường kính chi tiết 30 → <strong>phôi Ø33</strong>. Ghi chú dưới bảng: chọn theo đường kính <em>lớn nhất</em> của chi tiết.</li>
+<li>Lượng dư mỗi phía: $(33 - 30)/2 = 1{,}5$ mm.</li>
+</ol></details>
+</div>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Bài 1.2 · Một mặt đúc (Bảng 16)</p>
+<p>Nắp hộp gang xám, vật đúc cấp II, kích thước lớn nhất 200 mm. Mặt trên khi rót và mặt đáy đều gia công, cách nhau 80 mm. Lượng dư hai mặt này là bao nhiêu?</p>
+<div class="tl-quiz">
+<input type="radio" name="tlc3-q6" id="tlc3-q6a"><label for="tlc3-q6a" class="tl-opt tl-no">A. Mặt trên 3,5; mặt đáy 4,5 (±0,8)</label>
+<input type="radio" name="tlc3-q6" id="tlc3-q6b"><label for="tlc3-q6b" class="tl-opt tl-ok">B. Mặt trên 4,5; mặt đáy 3,5 (±0,8)</label>
+<input type="radio" name="tlc3-q6" id="tlc3-q6c"><label for="tlc3-q6c" class="tl-opt tl-no">C. Mặt trên 5,0; mặt đáy 4,0 (±1)</label>
+<input type="radio" name="tlc3-q6" id="tlc3-q6d"><label for="tlc3-q6d" class="tl-opt tl-no">D. Mặt trên 4,0; mặt đáy 3,0 (±0,5)</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Hàng "&gt; 120 ÷ 260" (vì 200), cột "&gt; 50 – 120" (vì 80) → Trên 4,5; Dưới 3,5; dung sai ±0,8.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Hàng tra theo kích thước <em>lớn nhất</em> (200), cột tra theo khoảng cách hai mặt (80). Mặt trên luôn có lượng dư lớn hơn.</p></div>
+</div>
+</div>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Bài 1.3 · Chọn loại phôi theo vật liệu</p>
+<p>Chọn loại phôi cho từng chi tiết:</p>
+<ul>
+<li>(a) Thân bơm bằng gang xám.</li>
+<li>(b) Trục khuỷu thép, chịu va đập, 10.000 chiếc/năm.</li>
+<li>(c) Chốt thép Ø20 dài 60, làm 5 chiếc để sửa máy.</li>
+<li>(d) Ống lót đồng thanh rỗng, 3.000 chiếc.</li>
+</ul>
+<details class="tl-details"><summary>Xem lời giải</summary>
+<ul>
+<li>(a) Đúc khuôn cát: gang giòn, không rèn, cán được.</li>
+<li>(b) Rèn khuôn: thớ kim loại theo hình chi tiết, chịu va đập; loạt lớn nên đáng làm khuôn.</li>
+<li>(c) Phôi cán (thép thanh tròn) có sẵn: vài chiếc, không đáng làm khuôn.</li>
+<li>(d) Đúc ly tâm: vật tròn xoay rỗng, không cần lõi.</li>
+</ul></details>
+</div>
+
+<h4>Mức 2 — Trung bình: đủ các mặt, chọn phôi theo dạng sản xuất</h4>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Bài 2.1 · Kích thước phôi tấm đế (Bảng 16)</p>
+<p>Tấm đế gang xám GX 15-32, dài 240, rộng 160, cao 60 mm, mọi mặt gia công. Hàng loạt vừa. Mặt 240 × 160 ở phía trên khi rót. Tính kích thước phôi và dung sai.</p>
+<details class="tl-details"><summary>Xem lời giải</summary>
+<ol class="tl-steps">
+<li>Hàng loạt vừa → làm khuôn bằng máy → vật đúc cấp II → <strong>Bảng 16</strong>. Kích thước lớn nhất 240 → hàng "&gt; 120 ÷ 260".</li>
+<li><strong>Cao 60</strong> → cột "&gt; 50 – 120": mặt trên 4,5; mặt dưới 3,5 → $60 + 4{,}5 + 3{,}5 = 68 \pm 0{,}8$.</li>
+<li><strong>Rộng 160</strong> → cột "&gt; 120 – 260", mặt bên 4,0 → $160 + 4 + 4 = 168 \pm 1$.</li>
+<li><strong>Dài 240</strong> → cùng cột → $240 + 4 + 4 = 248 \pm 1$.</li>
+<li>Phôi 248 × 168 × 68. Kiểm: mặt trên lượng dư lớn nhất; kích thước càng lớn, lượng dư và dung sai càng lớn.</li>
+</ol></details>
+</div>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Bài 2.2 · Chọn phôi theo dạng sản xuất và hệ số $K$</p>
+<p>Trục bậc thép C45 nặng 2,6 kg. Phôi cán nặng 4,3 kg; phôi rèn khuôn nặng 3,4 kg. Chọn phôi khi làm (a) 20 chiếc để sửa máy; (b) 5.000 chiếc/năm.</p>
+<details class="tl-details"><summary>Xem lời giải</summary>
+<ol class="tl-steps">
+<li>Phôi cán: $K = 2{,}6/4{,}3 \approx 0{,}60 \lt 0{,}7$. Phôi rèn khuôn: $K = 2{,}6/3{,}4 \approx 0{,}76 \ge 0{,}7$.</li>
+<li>(a) 20 chiếc: tiền làm khuôn rèn chia cho 20 chiếc quá đắt → <strong>phôi cán</strong>, chấp nhận $K$ thấp.</li>
+<li>(b) 5.000 chiếc/năm: khuôn rèn chia cho nhiều chiếc, tiết kiệm 0,9 kg thép mỗi chiếc, cơ tính tốt → <strong>rèn khuôn</strong>.</li>
+</ol></details>
+</div>
+
+<h4>Mức 3 — Khó: chi tiết có lỗ, có bậc</h4>
+
+<div class="tl-box tl-note">
+<p class="tl-label">📄 Bài 3 · Bích có cổ</p>
+<p>Bích bằng <strong>gang xám GX 15-32</strong>, khoảng 2,5 kg, sản xuất 800 chiếc/năm (hàng loạt vừa).</p>
+<ul>
+<li>Đế Ø140 dày 20; cổ Ø80 cao 30 (tổng cao 50).</li>
+<li>Lỗ suốt Ø50 (lỗ lắp ghép); 4 lỗ Ø11 trên đế để bắt bu lông.</li>
+<li>Gia công: mặt đáy đế, mặt đầu cổ, mặt trụ Ø140, lỗ Ø50, 4 lỗ Ø11. Mặt trụ Ø80 và mặt vai đế không gia công.</li>
+</ul>
+<ol>
+<li>Chọn phương pháp chế tạo phôi, nêu lý do và vì sao loại các phương án khác.</li>
+<li>Lỗ Ø50 và 4 lỗ Ø11: đúc sẵn hay khoan từ đặc?</li>
+<li>Theo quy ước đề thi của môn (mặt trên khi rót 4 mm, lỗ đúc bằng lõi 4 mm mỗi phía, mặt gia công khác 3 mm): tính kích thước phôi, rồi đọc Hình 7.</li>
+</ol>
+</div>
+
+<!--FIG7-->
+
+<details class="tl-details tl-more">
+<summary>🧮 Bấm xem lời giải</summary>
+<ol class="tl-steps">
+<li><strong>Loại:</strong> rèn, cán (gang giòn, không biến dạng dẻo được); đúc ly tâm (bích có mặt đế rộng, không phải dạng ống); đúc áp lực (chủ yếu cho hợp kim nhôm, đồng); khuôn cát làm bằng tay (cấp III, chỉ hợp đơn chiếc).</li>
+<li><strong>Chọn:</strong> đúc trong khuôn cát, làm khuôn bằng máy, mẫu gỗ → vật đúc cấp II, hợp hàng loạt vừa.</li>
+<li><strong>Mặt phân khuôn</strong> ở mặt đáy đế (mặt phẳng lớn nhất), cả vật nằm ở khuôn dưới, cổ hướng xuống → mặt đáy đế là mặt trên khi rót.</li>
+<li><strong>Lỗ Ø50:</strong> lớn hơn 30 mm, giới hạn khoan từ đặc trong sản xuất hàng loạt (ghi chú dưới Bảng 22) → <strong>đúc bằng lõi</strong>.</li>
+<li><strong>Lỗ Ø11:</strong> đế dày 20 → Bảng 23 (gang, thành 20 – 30) cho lỗ đúc nhỏ nhất 10 – 15 mm; Ø11 sát giới hạn, lõi nhỏ dễ gãy, lệch → <strong>khoan từ đặc</strong>, trên lồng phôi gạch lưới.</li>
+<li><strong>Kích thước phôi:</strong> Ø$140 + 3 + 3 = 146$; lỗ $50 - 4 - 4 = 42$; đế $20 + 4 = 24$; tổng cao $50 + 4 + 3 = 57$. Ø80 không gia công, giữ nguyên.</li>
+<li><strong>Dung sai:</strong> đường kính lớn Ø146 ± 0,8; các kích thước khác ± 0,5; Ø80 không ghi dung sai. Nhám chung √○ $R_z\,80$.</li>
+</ol>
+<p><strong>So với Bảng 16</strong> (hàng "&gt; 120 ÷ 260" vì 140): chiều cao 50 → cột "Đến 50": trên 4,0, dưới 3,0, trùng quy ước. Ø140 → cột "&gt; 120 – 260", mặt bên 4,0 (±1) → Ø148 ± 1, lớn hơn quy ước. Đề thi của môn dùng quy ước; đồ án dùng số tra bảng.</p>
+</details>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Đọc Hình 7</p>
+<p>Trên Hình 7, vùng gạch lưới ở hai bên đường tâm, ngay dưới mặt đáy đế, là gì?</p>
+<div class="tl-quiz">
+<input type="radio" name="tlc3-q7" id="tlc3-q7a"><label for="tlc3-q7a" class="tl-opt tl-no">A. Rỗ khí, phải loại bỏ phôi</label>
+<input type="radio" name="tlc3-q7" id="tlc3-q7b"><label for="tlc3-q7b" class="tl-opt tl-no">B. Lỗ Ø11 đúc sẵn bằng lõi</label>
+<input type="radio" name="tlc3-q7" id="tlc3-q7c"><label for="tlc3-q7c" class="tl-opt tl-ok">C. Lỗ Ø11 không đúc, sẽ khoan từ đặc</label>
+<input type="radio" name="tlc3-q7" id="tlc3-q7d"><label for="tlc3-q7d" class="tl-opt tl-no">D. Lượng dư mặt vai đế</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Gạch lưới là phần kim loại sẽ cắt bỏ: lượng dư và lỗ không đúc.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Trên lồng phôi, gạch lưới là kim loại có trong phôi nhưng sẽ bị cắt bỏ. Lỗ đúc sẵn thì để trống. Mặt vai không gia công nên không có lượng dư.</p></div>
+</div>
+</div>
+
+<p>Làm tiếp các câu tự chấm ở mục <strong>Luyện tập</strong> của bài này.</p>
+
+<h3>IX. Mang về và thử thách</h3>
 
 <div class="tl-box tl-box--rule tl-keep">
 <p class="tl-label">Mang về sau bài học</p>
