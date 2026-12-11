@@ -170,6 +170,7 @@ FILES=(
   "supabase/migrations/20261210150000_shcn_bai_doc_tu_kiem_tra.sql|Bài đọc SHCN: câu tự kiểm tra chấm ở server (bảng homeroom_reading_questions + homeroom_reading_answers, RPC shcn_bai_doc_*), shcn_video_tuan trả đáp án cho GVCN; rollback cuối file|lúc nào cũng được (chỉ tạo bảng/hàm mới)"
   "supabase/migrations/20261211090000_nhom_thuyet_trinh_lam_tron_1.sql|Điểm thuyết trình nhóm làm tròn 1 chữ số theo quy chế: thay 2 hàm nhom_tt_gv_cham, nhom_tt_gv_diem_ca_nhan; rollback ghi cuối file|lúc nào cũng được (chỉ thay 2 hàm)"
   "supabase/migrations/20261211100000_nhom_thuyet_trinh_dong_gop.sql|Điểm xây dựng bài (SV nhóm khác hỏi/bổ sung/phản biện/trả lời): bảng course_contributions + course_contribution_scores (RLS, revoke), 3 RPC nhom_tt_gv_*_dong_gop, nhom_tt_gv_xem/nhom_tt_cua_toi thêm khoá; rollback cuối file|lúc nào cũng được (chỉ tạo bảng mới, thay 2 hàm đọc)"
+  "supabase/migrations/20261211150000_ta_chuyen_luong_thang.sql|Chuyển lương trợ giảng: bảng ta_month_payouts (RLS, revoke), cột ta_assistants.qr_account/qr_extra (bí danh Thiên Phúc), 5 RPC admin ta_payouts_for_month/ta_mark_paid/ta_unmark_paid/ta_set_bank/ta_bank_list; rollback cuối file|lúc nào cũng được (chỉ thêm cột + bảng mới)"
 )
 # ĐÃ CHẠY 11/12/2026 (chạy tay `supabase db query --linked -f` từ thư mục chính, sau dry-run rollback): 20261211100000_nhom_thuyet_trinh_dong_gop
 # ĐÃ CHẠY 11/12/2026 (chạy tay `supabase db query --linked -f` từ worktree, sau dry-run rollback): 20261211090000_nhom_thuyet_trinh_lam_tron_1

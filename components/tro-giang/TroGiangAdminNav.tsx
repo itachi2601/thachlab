@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { CheckSquare, Clock, Drama, NotebookPen, Video, Wallet, type LucideIcon } from "lucide-react";
+import { Banknote, CheckSquare, Clock, Drama, NotebookPen, Video, Wallet, type LucideIcon } from "lucide-react";
 import { setTaDemoMode } from "@/lib/tro-giang/demo";
 import { getSupabase } from "@/services/supabase";
 
@@ -14,6 +14,7 @@ const SECTIONS: { href: string; label: string; hint: string; icon: LucideIcon; b
   { href: "/quan-tri/tro-giang", label: "Duyệt buổi", hint: "Việc cần xử lý hằng ngày", icon: CheckSquare, badge: true },
   { href: "/quan-tri/tro-giang/ban-giao", label: "Bàn giao buổi", hint: "Báo cáo sau buổi dạy theo tuần — tiền đề buổi kế tiếp", icon: NotebookPen },
   { href: "/quan-tri/tro-giang/luong-thang", label: "Chấm điểm & lương", hint: "Chốt tháng cho từng trợ giảng", icon: Wallet },
+  { href: "/quan-tri/tro-giang/chuyen-luong", label: "Chuyển lương", hint: "Mã QR từng người, đánh dấu đã chuyển", icon: Banknote },
   { href: "/quan-tri/tro-giang/video", label: "Video TikTok", hint: "Chi phí, thưởng, học sinh đăng ký", icon: Video },
   { href: "/quan-tri/tro-giang/gio-doi", label: "Giờ cả đội", hint: "Tổng giờ và ngưỡng của khoá", icon: Clock },
 ];
