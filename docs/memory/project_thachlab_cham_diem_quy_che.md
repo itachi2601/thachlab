@@ -19,3 +19,5 @@ metadata:
 - Chưa deploy.
 
 Liên quan: [[project_thachlab_cnc_thi_tien_diem]], [[project_thachlab_giang_vien_ca_thuc_hanh]].
+- 11/12/2026: thuyết trình nhóm làm tròn 1 chữ số (migration 20261211090000 đã chạy, deploy 3da8d78); chưa có buổi nào chấm nên không tính lại.
+- 11/12/2026: chuyên cần 3 tiết/buổi (thầy chốt; ĐVHT vẫn giả định 3). Thêm điểm xây dựng bài (SV nhóm khác hỏi/bổ sung/phản biện/trả lời; GV ghi tại lớp trong thẻ buổi trình bày, gợi ý Tốt 2/Đạt 1 tối đa 10, GV chốt; kiểm tra thường xuyên hệ số 1 trong ĐTBKT) — migration 20261211100000 đã chạy, deploy d8424cc. Chưa thử bằng tài khoản thật.

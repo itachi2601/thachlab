@@ -81,7 +81,7 @@ export interface ThongTinChuyenCan {
   vangKhongPhep: number;
   vangCoPhep: number;
   diMuon: number;
-  /** Số tiết mỗi buổi (tiết 45 phút). Mặc định 5 tiết/buổi thực hành — sửa theo thời khoá biểu thật. */
+  /** Số tiết mỗi buổi (tiết 45 phút). Mặc định 3 tiết/buổi (thầy chốt 11/12/2026 theo TKB CNC). */
   tietMoiBuoi?: number;
   /** Số ĐVHT của học phần (≤ 3 hay ≥ 4 đổi ngưỡng nghỉ). Mặc định 3. */
   dvht?: number;
@@ -94,7 +94,7 @@ export interface KetQuaChuyenCan {
 }
 
 export function tranDiemChuyenCan(t: ThongTinChuyenCan): KetQuaChuyenCan {
-  const tietMoiBuoi = t.tietMoiBuoi ?? 5;
+  const tietMoiBuoi = t.tietMoiBuoi ?? 3;
   const dvht = t.dvht ?? 3;
   if (!t.soBuoi) return { tran: 10, duDieuKienThi: true, lyDo: "Chưa có buổi điểm danh" };
   const tongTiet = t.soBuoi * tietMoiBuoi;

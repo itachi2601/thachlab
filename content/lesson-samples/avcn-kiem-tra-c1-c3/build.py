@@ -41,7 +41,11 @@ ANH_BO = {"apprentice", "locker room", "confined areas", "sprain", "hardware", "
           "safety harness", "fire extinguisher", "mandatory sign"}
 # 10/12: wheel-balancer có cuộn thước đỏ (= tape measure) + lốp; tire-changer cảnh xưởng rối, máy chiếm phần nhỏ;
 # phillips là hình vector khó nhận ở 240px; trolley-jack có búa nhỏ ở nền (chỉ đổi khi claw hammer là nhiễu)
-ANH_DOI_VI = {"wheel balancer", "tire changer", "Phillips screwdriver"}
+# → cùng ngày đã thay ảnh mới (IMG_MOI, tên file mới vì ảnh cache 30 ngày; nguồn trong credits.json) nên hỏi lại bằng ảnh
+ANH_DOI_VI: set[str] = set()
+IMG_MOI = {"phillips screwdriver": "phillips-2", "tape measure": "tape-measure-2", "trolley jack": "trolley-jack-2",
+           "wheel balancer": "wheel-balancer-2", "tire changer": "tire-changer-2", "protective mask": "mask-2",
+           "hazard sign": "sign-hazard-2", "prohibition sign": "sign-prohibition-2"}
 EN_SUA = {"phillips screwdriver": "Phillips screwdriver", "paint-sprayer": "paint sprayer"}
 # Chapter 1 chỉ hỏi chữ (ảnh minh hoạ khái niệm)
 VI_SUA = {"hazard sign": "biển cảnh báo nguy hiểm", "general safety sign": "biển chỉ dẫn an toàn (lối thoát, cứu thương)"}
@@ -67,9 +71,9 @@ def items() -> dict[int, list[dict]]:
             vi = VI_SUA.get(t["term"], clean_vi(t["vi"]))
             img = None
             if ch > 1 and t.get("img") and t["term"] not in ANH_BO:
-                p = ROOT / f"public/assets/avcn/chapter-{ch}/{t['img']}.webp"
+                p = ROOT / f"public/assets/avcn/chapter-{ch}/{IMG_MOI.get(t['term'], t['img'])}.webp"
                 if p.exists():
-                    img = f"/assets/avcn/chapter-{ch}/{t['img']}.webp"
+                    img = f"/assets/avcn/chapter-{ch}/{p.stem}.webp"
             d = t.get("def")
             # định nghĩa chứa chữ của đáp án (bỏ qua "safety sign": nhiễu nhóm biển cũng là biển) (A hammer… ↔ claw hammer) → không hỏi kiểu định nghĩa
             if d and any(len(w) > 3 and re.search(rf"\b{re.escape(w[:5])}", d, re.I)
@@ -78,6 +82,16 @@ def items() -> dict[int, list[dict]]:
             lst.append({"term": EN_SUA.get(t["term"], t["term"]), "def": d, "vi": vi, "img": img, "ch": ch})
         out[ch] = lst
     return out
+
+
+def credit(img: str) -> str:
+    """Dòng ghi tác giả dưới ảnh (CC BY/BY-SA bắt buộc; ảnh public domain/CC0 không ghi)."""
+    ch, key = re.search(r"chapter-(\d+)/([^/]+)\.webp", img).groups()
+    c = next((x for x in json.load(open(ROOT / f"public/assets/avcn/chapter-{ch}/credits.json")) if x["key"] == key), None)
+    if not c or not c["license"].startswith("CC BY"):
+        return ""
+    au = re.split(r"\s*[(@]", c["author"])[0].strip()
+    return f"<br><small>Ảnh: {html.escape(au)}, {c['license']}, Wikimedia Commons</small>"
 
 
 def clash(a: str, b: str) -> bool:
@@ -128,12 +142,12 @@ def build_exam(n: int, pool: dict[int, list[dict]]) -> dict:
             right, opts = w["term"], [x["term"] for x in wrong]
             if kind == "def":
                 q = f"Which word matches this definition?<br><em>{w['def']}</em>"
-            elif kind == "vi" or w["term"] in ANH_DOI_VI or (
-                    w["term"] == "trolley jack" and "claw hammer" in opts):
-                # rà ảnh 10/12 (kiem-code): ảnh rối/có vật thừa → hỏi bằng nghĩa Việt (đổi sau khi bốc nên không đổi chuỗi ngẫu nhiên)
+            elif kind == "vi" or w["term"] in ANH_DOI_VI:
+                # ảnh rối/có vật thừa → hỏi bằng nghĩa Việt (đổi sau khi bốc nên không đổi chuỗi ngẫu nhiên)
                 q = f"Which English word means <strong>“{w['vi']}”</strong>?"
             else:
-                q = f'What is this called in English?<br><img src="{w["img"]}" alt="" width="240">'
+                q = (f'What is this called in English?<br><img src="{w["img"]}" alt="" width="240">'
+                     + credit(w["img"]))
             why = f"<strong>{w['term']}</strong> = {w['vi']}."
         opts.insert(k, right)
         qs.append({"type": "multiple_choice", "question": q, "options": opts, "answer": k, "explanation": why,

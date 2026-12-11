@@ -16,7 +16,7 @@ export default function HomeroomShcnPanel({ courseId, students }: { courseId: nu
   return (
     <div className="space-y-5">
       <div className="flex flex-wrap gap-2">
-        {([["daily", "Điểm danh hàng ngày", CalendarCheck], ["weekly", "Nội dung sinh hoạt tuần", NotebookPen], ["video", "Ai đã xem video", PlayCircle], ["portal", "Số liệu portal trường", Landmark]] as const).map(([id, label, Icon]) => (
+        {([["daily", "Điểm danh hàng ngày", CalendarCheck], ["weekly", "Nội dung sinh hoạt tuần", NotebookPen], ["video", "Ai đã xem, đã nắm", PlayCircle], ["portal", "Số liệu portal trường", Landmark]] as const).map(([id, label, Icon]) => (
           <button
             key={id}
             onClick={() => setView(id)}
