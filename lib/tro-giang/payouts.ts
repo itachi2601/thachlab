@@ -66,3 +66,22 @@ export function payoutDrift(p: TaPayout, currentPay: number | null, currentClose
   if (p.review_closed_at && !currentClosedAt) return "Tháng đã được mở lại sau khi chuyển. Vui lòng kiểm tra lại số tiền.";
   return null;
 }
+
+/** Khoản cộng thêm vào tiền chuyển tháng (hoàn chi phí…), ngoài lương theo quy chế. */
+export interface TaExtra {
+  assistant_id: string;
+  amount: number;
+  note: string;
+}
+
+export async function getExtras(month: string): Promise<Map<string, TaExtra>> {
+  const { data, error } = await getSupabase().rpc("ta_extras_for_month", { p_month: month });
+  if (error) throw policyError(error);
+  return new Map(((data ?? []) as TaExtra[]).map((e) => [e.assistant_id, { ...e, amount: Number(e.amount) }]));
+}
+
+/** amount = 0 → xoá khoản cộng thêm. */
+export async function saveExtra(id: string, month: string, amount: number, note: string): Promise<void> {
+  const { error } = await getSupabase().rpc("ta_set_extra", { p_assistant_id: id, p_month: month, p_amount: Math.round(amount), p_note: note });
+  if (error) throw policyError(error);
+}

@@ -17,7 +17,7 @@ const paid = (assistant_id: string, amount: number) =>
 
 const ROWS: PayoutRow[] = [
   { assistant: ta("a", "An", "Trần Văn An"), policy: pol(2320125, 75), bank: bank("a", "BIDV", "1234567890") },
-  { assistant: ta("b", "Bình", "Lê Thị Bình"), policy: pol(1836125, 75), bank: bank("b", "MBBANK", "0123456789") },
+  { assistant: ta("b", "Bình", "Lê Thị Bình"), policy: pol(1836125, 75), bank: bank("b", "MBBANK", "0123456789"), extra: { assistant_id: "b", amount: 565000, note: "Hoàn chi phí mua đồ dùng lớp" } },
   { assistant: ta("c", "Chi", "Phạm Minh Chi"), policy: pol(782500, 80), bank: bank("c", "MBBANK", "0900000000", "VQRDEMO0001", "0107DEMO123") },
   { assistant: ta("d", "Dũng", "Võ Quốc Dũng"), policy: pol(592500, 72), bank: undefined },
   { assistant: ta("e", "Hà", "Nguyễn Thu Hà"), policy: pol(2976500, 88), bank: bank("e", "OCB", "0911111111"), payout: paid("e", 2976500) },
