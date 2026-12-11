@@ -112,7 +112,7 @@ Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong 
 
 **Lượng dư:**
 - Mỗi mặt gia công 3 mm.
-- **Lỗ đúc bằng lõi lấy 4 mm mỗi phía** (như đề 2 mẫu của thầy: Ø40 → phôi Ø32); đáy lỗ bậc hướng về phía mặt trên khi rót cũng lấy 4. Biến `AH` trong `gen.py`. Bảng 3-95 Sổ tay CNCTM tập 1 không tra được trên mạng; có sách thì đối chiếu lại.
+- **Lỗ đúc bằng lõi lấy 4 mm mỗi phía** (như đề 2 mẫu của thầy: Ø40 → phôi Ø32); đáy lỗ bậc hướng về phía mặt trên khi rót cũng lấy 4. Biến `AH` trong `gen.py`. Bảng 3-95 Sổ tay CNCTM = **Bảng 16 Phụ lục C3** (gang xám cấp II, PDF đính kèm Lý thuyết Bài 3 CNCTM1): số tra lớn hơn quy ước (vd Ø140 mặt bên 4,0 ±1) → quy ước 3/4 là số làm tròn của đề thi; bài tập web tách rõ câu "tra bảng" và câu "theo quy ước" (thầy chốt 11/12).
 - **Mặt trên khi rót** (mặt A, nằm ở mặt phân khuôn) lấy 4 mm.
 - Ghi kích thước lượng dư bằng các số nhỏ "3", "4", đặt ngoài đường gióng.
 - Thầy để ý từng mặt có lượng dư, kể cả đáy lỗ bậc. Thiếu kích thước nào là bị khoanh.
@@ -187,3 +187,6 @@ Theo `dap-an-mau.md`. Gồm:
 - 2026-12-01 · Đề 4 để Ra 0,8 cho lỗ Ø32H7, thầy sửa thành Ra 1,6 → lỗ H7 mặc định Ra 1,6 (doa tinh), sửa luôn đáp án (phân tích, bước doa, thang điểm).
 - 2026-12-01 · Đề 3, 4 ghi "Dung sai độ đồng tâm/vuông góc … không quá 0,02" → "Dung sai độ …" đi với "là"; "Độ không song song/vuông góc …" đi với "không quá".
 - 2026-12-11 · Bài 3 CNCTM1 (web) vẽ lồng phôi kiểu riêng (phôi nét mảnh tô cam, lượng dư 6/4/5 theo giáo trình) → thầy chốt: phần phôi – lượng dư trong BÀI HỌC và BÀI KIỂM TRA CNCTM cũng theo mục 3 (gạch 45°/gạch lưới, một nét đậm, T/D, √○ Rz 80, lượng dư 3, mặt trên khi rót và lỗ lõi 4, dung sai ±0,8/±0,5). Trên web dùng `currentColor` + `<pattern>` để hợp chế độ tối (mẫu: `content/lesson-samples/cnctm1-bai-3-phoi-luong-du/build_figs.py`).
+- 2026-12-11 · Bài tập tra lượng dư CNCTM1 Bài 3: số Phụ lục C3 khác quy ước lồng phôi → mỗi câu ghi rõ "tra Bảng N" hay "theo quy ước", lời giải bài khó có 1 dòng đối chiếu; hỏi thầy trước khi chọn đáp án. C3 có lớp chữ: `pdftotext -layout` tìm trang, chỉ ô dùng làm đáp án mới cho subagent đối chiếu ảnh trang.
+- 2026-12-11 · kiem-code bắt: đề tra bảng thiếu "mặt nào phía trên khi rót" → tra ra số khác; Đúng/Sai dựa "sát giới hạn" Bảng 23 đọc theo chữ thành đúng → viết ý dứt khoát; trả lời ngắn số nguyên ghi "(Ghi số nguyên.)".
+- 2026-12-11 · Lồng phôi SVG trên web: viewBox 480 co ở 375px còn chữ ~8px → `min-width:440px` trong `.table-scroll` (cuộn ngang); kiểm chạm chữ bằng JS so getBBox với toạ độ line, Chrome headless không chụp được 375 (cửa sổ tối thiểu ~500).
