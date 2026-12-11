@@ -179,7 +179,7 @@ Xương sống CTTC: `course_offerings` → `course_enrollments`, điểm danh `
 - **machines** (~92): code:text*, label:text, machine_type:text, is_active:bool, created_at:ts, workshop:text, status:text, note:text
 - **student_learning_presence** (~1): student_id:uuid*>profiles, lesson_id:int8>lessons, activity_type:text, lesson_opened_at:ts, last_seen_at:ts
 
-## Trợ giảng — 18 bảng
+## Trợ giảng — 19 bảng
 
 - **ta_assistant_classes** (~7): assistant_id:uuid*>ta_assistants, class_id:int8*>classes, assigned_by:uuid>profiles, assigned_at:ts
 - **ta_assistants** (~6): id:uuid*, user_id:uuid>users, full_name:text, short_name:text, tier:text, retained_rate:int, bank_name:text, bank_account:text, active:bool, started_at:date, created_at:ts, qr_account:text, qr_extra:text
@@ -189,6 +189,7 @@ Xương sống CTTC: `course_offerings` → `course_enrollments`, điểm danh `
 - **ta_leads** (~-1): id:uuid*, student_name:text, source:text, attributed_session_id:uuid>ta_sessions, registered_at:date, created_by:uuid>users, created_at:ts
 - **ta_month_appeals** (~-1): id:int8*, assistant_id:uuid>ta_assistants, month:date, body:text, created_at:ts, reply:text, resolved_at:ts, resolved_by:uuid>users
 - **ta_month_cycle_log** (~-1): month:date*, step:text*, done_at:ts
+- **ta_month_extras** (~-1): assistant_id:uuid*>ta_assistants, month:date*, amount:int8, note:text, updated_by:uuid>users, updated_at:ts
 - **ta_month_payouts** (~-1): assistant_id:uuid*>ta_assistants, month:date*, amount:int8, review_closed_at:ts, note:text, paid_at:ts, paid_by:uuid>users
 - **ta_month_reviews** (~-1): assistant_id:uuid*>ta_assistants, month:date*, scores:jsonb, hourly_rate:int, note:text, closed_at:ts, snapshot:jsonb, updated_by:uuid>users, updated_at:ts
 - **ta_policy_audit** (~437): id:int8*, assistant_id:uuid, month:date, actor_id:uuid, action:text, before_value:jsonb, after_value:jsonb, created_at:ts
