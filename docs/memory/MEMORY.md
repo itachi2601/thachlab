@@ -61,7 +61,7 @@
 - [Ngân hàng câu hỏi](project_thachlab_question_bank.md) — Dễ/TB/Khó
 - [Đề VL10 24-25](project_thachlab_de_lop10_24_25.md) — 167 bộ chưa đăng
 - [Đề lớp 11 GHK/HK](project_thachlab_de_lop11_ghk_hk.md) — 40 bộ cần vá tay
-- [Đề ôn cuối HK1 L11](project_thachlab_de_on_cuoi_hk1_l11.md) — 6 đề nháp 1572–1577, chờ Hiện; 9 câu bank lỗi chưa sửa
+- [Đề ôn cuối HK1 L11](project_thachlab_de_on_cuoi_hk1_l11.md) — 6 đề nháp 1572–1577, chờ Hiện; 7 câu bank lỗi đã sửa 11/12
 - [Mã QR cho đề](project_thachlab_ma_qr_de_thi.md) — treo thử
 - [Khoá HSG KHTN 9 Vật lí](project_thachlab_khoa_hsg9_vat_ly.md) — còn Âm, Nhiệt, Quang
 - [Phong cách đề HSG 9 thật](project_hsg9_phong_cach_de_that.md) — bối cảnh thực, đọc hình
