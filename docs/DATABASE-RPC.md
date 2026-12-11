@@ -1,4 +1,4 @@
-# Hàm SQL / RPC (schema public) — 496 hàm, sinh tự động 2026-12-11
+# Hàm SQL / RPC (schema public) — 501 hàm, sinh tự động 2026-12-11
 
 Sinh bằng `node scripts/gen-database-doc.mjs`. Gọi từ client bằng `supabase.rpc("ten_ham", {...})`.
 Định nghĩa đầy đủ: grep tên hàm trong `supabase/migrations/` (hàm cũ hơn 9/2026 không có trong
@@ -364,6 +364,7 @@ repo — xem trên Supabase Dashboard).
 - `sync_course_to_class_membership()` → trigger
 - `sync_exam_to_bank(p_exam_id bigint)` → integer
 - `ta_accrued_hours(p_assistant_id uuid)` → numeric
+- `ta_bank_list()` → TABLE(assistant_id uuid, bank_name text, bank_account text, qr_account text, qr_extra text)
 - `ta_converted_hours(p_session_type text, p_hours numeric, p_student_count integer)` → numeric
 - `ta_course_total_hours()` → numeric
 - `ta_current_assistant_id()` → uuid
@@ -377,11 +378,13 @@ repo — xem trên Supabase Dashboard).
 - `ta_interview_list()` → jsonb
 - `ta_interview_save(p_code text, p_grp text, p_answers jsonb, p_barrier text, p_wish text)` → uuid
 - `ta_list_appeals(p_assistant_id uuid, p_month date)` → SETOF ta_month_appeals
+- `ta_mark_paid(p_assistant_id uuid, p_month date, p_amount bigint, p_note text)` → void
 - `ta_month_cycle()` → text
 - `ta_month_lock_guard()` → trigger
 - `ta_monthly_policy(p_assistant_id uuid, p_month date)` → jsonb
 - `ta_monthly_score(p_assistant_id uuid, p_month date)` → TABLE(assistant_id uuid, month date, lop_sessions integer, phudao_sessions integer, avg_touches numeric, touches_score numeric, ontime_error_notes integer, error_note_rate numeric, error_note_score numeric, complete_phudao integer, phudao_complete_rate numeric, phudao_score numeric, flag_count integer, focus_score numeric, total_score numeric, bonus_per_hour integer, converted_hours numeric, papers_graded integer, base_pay numeric, bonus_pay numeric, grading_pay numeric, total_pay numeric)
 - `ta_monthly_scores(p_assistant_ids uuid[], p_month date)` → TABLE(assistant_id uuid, month date, lop_sessions integer, phudao_sessions integer, avg_touches numeric, touches_score numeric, ontime_error_notes integer, error_note_rate numeric, error_note_score numeric, complete_phudao integer, phudao_complete_rate numeric, phudao_score numeric, flag_count integer, focus_score numeric, total_score numeric, bonus_per_hour integer, converted_hours numeric, papers_graded integer, base_pay numeric, bonus_pay numeric, grading_pay numeric, total_pay numeric)
+- `ta_payouts_for_month(p_month date)` → TABLE(assistant_id uuid, month date, amount bigint, review_closed_at timestamp with time zone, note text, paid_at timestamp with time zone, paid_by uuid, paid_by_name text)
 - `ta_policy_session_guard()` → trigger
 - `ta_policy_today()` → date
 - `ta_reopen_active(p_work_date date)` → boolean
@@ -393,10 +396,12 @@ repo — xem trên Supabase Dashboard).
 - `ta_session_student_count(p_students text[])` → integer
 - `ta_session_student_link_guard()` → trigger
 - `ta_sessions_handover_notify()` → trigger
+- `ta_set_bank(p_assistant_id uuid, p_bank_name text, p_bank_account text, p_qr_account text, p_qr_extra text)` → void
 - `ta_submit_appeal(p_month date, p_body text)` → bigint
 - `ta_team_monthly_hours(p_months integer)` → TABLE(month date, converted_hours numeric, session_count integer)
 - `ta_topic_exploitation_rate(p_days integer)` → TABLE(eligible_count integer, used_count integer, rate numeric)
 - `ta_tutoring_pass_ratio(p_session uuid)` → numeric
+- `ta_unmark_paid(p_assistant_id uuid, p_month date)` → void
 - `ta_video_admin_summary(p_month date)` → TABLE(month date, videos_published integer, total_views numeric, total_saves numeric, total_comments numeric, leads_count integer, production_spend numeric, view_bonus_spend numeric, lead_bonus_spend numeric, total_spend numeric, budget_cap integer, over_budget boolean, cost_per_lead numeric)
 - `ta_video_ledger(p_assistant_id uuid)` → TABLE(session_id uuid, assistant_id uuid, work_date date, video_tier text, video_url text, published_at timestamp with time zone, status text, reject_reason text, topic_source_id uuid, latest_checked_at date, latest_views integer, latest_saves integer, latest_comments integer, view_bonus numeric, production_pay numeric, lead_count integer, lead_bonus numeric, total_pay numeric)
 - `ta_video_topic_suggestions(p_days integer)` → TABLE(session_id uuid, work_date date, class_label text, error_note text)

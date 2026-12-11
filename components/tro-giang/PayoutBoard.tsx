@@ -10,7 +10,7 @@ import { getPolicyMonth, type MonthPolicy } from "@/lib/tro-giang/policy";
 import { fetchAssistants, type TaAssistant } from "@/lib/tro-giang/queries";
 import { BANKS, findBank, payNote, vietQrPayload } from "@/lib/tro-giang/vietqr";
 
-interface Row {
+export interface PayoutRow {
   assistant: TaAssistant;
   policy?: MonthPolicy;
   error?: string;
@@ -127,7 +127,7 @@ function BankForm({ initial, onSaved, onCancel }: { initial: TaBank; onSaved: (b
   );
 }
 
-function PayoutCard({ row, month, onChange }: { row: Row; month: string; onChange: (r: Row) => void }) {
+function PayoutCard({ row, month, onChange }: { row: PayoutRow; month: string; onChange: (r: PayoutRow) => void }) {
   const toast = useToast();
   const { assistant, policy: m, bank, payout } = row;
   const [editing, setEditing] = useState(false);
@@ -168,7 +168,7 @@ function PayoutCard({ row, month, onChange }: { row: Row; month: string; onChang
   }
 
   return (
-    <li className={`flex flex-col gap-3 rounded-2xl border bg-panel p-4 ${payout ? (drift ? "border-warn" : "border-ok/50") : "border-line"}`}>
+    <li className={`flex min-w-0 flex-col gap-3 rounded-2xl border bg-panel p-4 ${payout ? (drift ? "border-warn" : "border-ok/50") : "border-line"}`}>
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
           <p className="font-semibold text-ink">{assistant.short_name}</p>
@@ -270,20 +270,22 @@ function PayoutCard({ row, month, onChange }: { row: Row; month: string; onChang
   );
 }
 
-export default function PayoutBoard() {
+/** demo: dữ liệu giả cho trang /dev/chuyen-luong (bỏ qua tải dữ liệu thật). */
+export default function PayoutBoard({ demo }: { demo?: PayoutRow[] } = {}) {
   const [month, setMonth] = useState(defaultMonth());
-  const [rows, setRows] = useState<Row[] | null>(null);
+  const [rows, setRows] = useState<PayoutRow[] | null>(demo ?? null);
   const [error, setError] = useState("");
   const monthDate = `${month}-01`;
 
   useEffect(() => {
+    if (demo) return;
     let active = true;
     (async () => {
       const [assistants, banks, payouts] = await Promise.all([fetchAssistants(), getBanks(), getPayouts(monthDate)]);
       const paidIds = new Set(payouts.map((p) => p.assistant_id));
       const list = assistants.filter((a) => a.active || paidIds.has(a.id));
       const loaded = await Promise.all(
-        list.map(async (assistant): Promise<Row> => {
+        list.map(async (assistant): Promise<PayoutRow> => {
           const base = { assistant, bank: banks.get(assistant.id), payout: payouts.find((p) => p.assistant_id === assistant.id) };
           try {
             return { ...base, policy: await getPolicyMonth(assistant.id, monthDate) };
@@ -299,9 +301,9 @@ export default function PayoutBoard() {
     return () => {
       active = false;
     };
-  }, [monthDate]);
+  }, [monthDate, demo]);
 
-  const update = useCallback((r: Row) => setRows((prev) => prev?.map((x) => (x.assistant.id === r.assistant.id ? r : x)) ?? prev), []);
+  const update = useCallback((r: PayoutRow) => setRows((prev) => prev?.map((x) => (x.assistant.id === r.assistant.id ? r : x)) ?? prev), []);
 
   const sorted = useMemo(
     () => [...(rows ?? [])].sort((a, b) => Number(Boolean(a.payout)) - Number(Boolean(b.payout)) || (b.policy?.total_pay ?? -1) - (a.policy?.total_pay ?? -1)),
@@ -343,7 +345,7 @@ export default function PayoutBoard() {
         <p className="text-muted">Đang tải…</p>
       ) : (
         <>
-          <div className="grid gap-3 sm:grid-cols-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
             <div className="rounded-2xl border border-line bg-panel p-4">
               <p className="text-xs font-semibold uppercase tracking-wide text-muted">Còn phải chuyển</p>
               <p className="mt-1 font-mono text-2xl font-bold tabular-nums text-ink">{formatVnd(sum.remaining)}</p>
@@ -360,7 +362,7 @@ export default function PayoutBoard() {
               <p className="mt-1 text-xs text-muted">{rows.length} trợ giảng</p>
             </div>
           </div>
-          <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
             {sorted.map((r) => (
               <PayoutCard key={`${monthDate}-${r.assistant.id}`} row={r} month={monthDate} onChange={update} />
             ))}
