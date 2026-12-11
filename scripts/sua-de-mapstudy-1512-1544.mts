@@ -2,6 +2,7 @@
 //   npx tsx scripts/sua-de-mapstudy-1512-1544.mts            # DRY-RUN: in từng câu sẽ đổi, không tải ảnh, không ghi DB
 //   npx tsx scripts/sua-de-mapstudy-1512-1544.mts --apply    # tải ảnh lên lesson-media/132/ + ghi DB
 //   npx tsx scripts/sua-de-mapstudy-1512-1544.mts --rollback <file sao lưu>
+//   --data <file.json trong thư mục dữ liệu>  (mặc định sua.json; cho-biet-1505-1511.json = đề đang Hiện, có "cho_phep_hien")
 // Danh sách sửa: scripts/data/sua-de-mapstudy-1512-1544/sua.json (đáp án, đúng/sai, đoạn dẫn, hình, "(Cho biết …)")
 // + tự động: `%` trong $…$ → `\%` (KaTeX coi % là chú thích) cho mọi câu đề 1512–1544.
 // Ghi qua RPC bank_apply_question_fix (sửa question_bank + content_hash + mọi đề dùng câu đó). Câu không có trong
@@ -31,7 +32,9 @@ if (rb >= 0) {
 }
 
 type Sua = { exam: number; cau: number; loai: string; text?: string; moc?: string; anh?: string; alt?: string; width?: number; tu?: string; cu?: unknown; moi?: unknown; y?: number; ly_do: string };
-const cfg = JSON.parse(fs.readFileSync(path.join(dataDir, "sua.json"), "utf8")) as { phan_tram_exam_tu: number; phan_tram_exam_den: number; sua: Sua[] };
+const di = process.argv.indexOf("--data");
+const dataFile = di >= 0 ? process.argv[di + 1] : "sua.json";
+const cfg = JSON.parse(fs.readFileSync(path.join(dataDir, dataFile), "utf8")) as { phan_tram_exam_tu: number; phan_tram_exam_den: number; cho_phep_hien?: boolean; sua: Sua[] };
 const stamp = Date.now();
 const anhKey = (f: string) => `132/${stamp}-mapstudy-${f}`;
 const anhUrl = new Map<string, string>();
@@ -99,13 +102,13 @@ function apSua(q0: Q, list: Sua[], exam: number): Q {
 }
 
 // ---- đọc đề + lập kế hoạch ----
-const examIds = [...new Set([...Array.from({ length: cfg.phan_tram_exam_den - cfg.phan_tram_exam_tu + 1 }, (_, i) => cfg.phan_tram_exam_tu + i), ...cfg.sua.map((s) => s.exam)])];
+const examIds = [...new Set([...Array.from({ length: Math.max(0, cfg.phan_tram_exam_den - cfg.phan_tram_exam_tu + 1) }, (_, i) => cfg.phan_tram_exam_tu + i), ...cfg.sua.map((s) => s.exam)])];
 const { data: exams, error: e0 } = await sb.from("exams").select("id, title, published, questions").in("id", examIds);
 if (e0) throw e0;
 const plan: { exam: number; idx: number; old: Q; nw: Q; ly_do: string[] }[] = [];
 let loi = 0;
 for (const ex of exams!.sort((a, b) => a.id - b.id)) {
-  if (ex.published) { console.error(`DỪNG: đề ${ex.id} đang Hiện`); process.exit(1); }
+  if (ex.published && !cfg.cho_phep_hien) { console.error(`DỪNG: đề ${ex.id} đang Hiện`); process.exit(1); }
   const qs = ex.questions as Q[];
   for (let i = 0; i < qs.length; i++) {
     const list = cfg.sua.filter((s) => s.exam === ex.id && s.cau === i + 1);
@@ -130,6 +133,11 @@ console.log(`\n${plan.length} câu sẽ đổi ở ${new Set(plan.map((p) => p.e
   const ids = [...new Set(plan.map((p) => p.exam))];
   const { count } = await sb.from("question_bank").select("id", { count: "exact", head: true }).in("source_exam_id", ids).eq("archived", false);
   console.log(`Ngân hàng (chưa lưu trữ) của ${ids.length} đề TRƯỚC khi ghi: ${count} dòng.`);
+  for (const id of ids) {
+    const { count: n, error } = await sb.from("exam_attempts").select("id", { count: "exact", head: true }).eq("exam_id", id);
+    const { count: kq } = await sb.from("exam_results").select("id", { count: "exact", head: true }).eq("exam_id", id);
+    console.log(`  đề ${id}: ${error ? error.message : n} lượt làm (exam_attempts), ${kq ?? "?"} kết quả (exam_results)`);
+  }
 }
 if (loi) { console.error("Có lỗi kế hoạch → không ghi."); process.exit(1); }
 if (!APPLY) { console.log("DRY-RUN: chưa tải ảnh, chưa ghi DB."); process.exit(0); }
@@ -147,7 +155,7 @@ for (const [f, u] of anhUrl) {
 
 // ---- sao lưu + ghi ----
 const logDir = path.join(scriptDir, "logs"); fs.mkdirSync(logDir, { recursive: true });
-const bkFile = path.join(logDir, `sua-de-mapstudy-1512-1544-${new Date().toISOString().replace(/[:.]/g, "-")}.backup.json`);
+const bkFile = path.join(logDir, `sua-de-mapstudy-${dataFile.replace(/\.json$/, "")}-${new Date().toISOString().replace(/[:.]/g, "-")}.backup.json`);
 const touched = [...new Set(plan.map((p) => p.exam))];
 const backup = { pairs: [] as { old: Q; new: Q; bank_id?: number }[], direct: [] as { id: number; questions: unknown }[], examsBefore: exams!.filter((e) => touched.includes(e.id)), archived: [] as number[] };
 const save = () => fs.writeFileSync(bkFile, JSON.stringify(backup));
