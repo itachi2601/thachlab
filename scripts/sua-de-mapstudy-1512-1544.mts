@@ -94,6 +94,14 @@ function apSua(q0: Q, list: Sua[], exam: number): Q {
         q.question = m ? `${q.question.slice(0, m.index)} ${s.text}${m[1]}` : `${q.question.replace(/\s+$/, "")} ${s.text}`;
         break;
       }
+      case "thay_chu": {
+        const cu = String(s.cu), moi = String(s.moi);
+        const dem = (t: string) => t.split(cu).length - 1;
+        const n = dem(q.question) + (q.options ?? []).reduce((a: number, o: string) => a + dem(o), 0) + (q.statements ?? []).reduce((a: number, o: { text: string }) => a + dem(o.text), 0);
+        if (n !== 1) throw new Loi(`${tag}: "${cu}" xuất hiện ${n} lần`);
+        tx((t) => t.replace(cu, moi));
+        break;
+      }
       default:
         throw new Loi(`${tag}: loại sửa lạ`);
     }
