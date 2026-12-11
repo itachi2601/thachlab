@@ -1,4 +1,4 @@
-# Hàm SQL / RPC (schema public) — 493 hàm, sinh tự động 2026-12-10
+# Hàm SQL / RPC (schema public) — 496 hàm, sinh tự động 2026-12-11
 
 Sinh bằng `node scripts/gen-database-doc.mjs`. Gọi từ client bằng `supabase.rpc("ten_ham", {...})`.
 Định nghĩa đầy đủ: grep tên hàm trong `supabase/migrations/` (hàm cũ hơn 9/2026 không có trong
@@ -144,7 +144,9 @@ repo — xem trên Supabase Dashboard).
 - `nhom_tt_gv_cai_dat(p_course bigint, p_open boolean, p_max integer, p_show boolean, p_rubric jsonb)` → void
 - `nhom_tt_gv_cham(p_id bigint, p_scores jsonb, p_comment text)` → numeric
 - `nhom_tt_gv_diem_ca_nhan(p_course bigint, p_student uuid, p_score numeric)` → void
+- `nhom_tt_gv_diem_dong_gop(p_course bigint, p_student uuid, p_score numeric)` → void
 - `nhom_tt_gv_doi_ten(p_group bigint, p_name text)` → void
+- `nhom_tt_gv_ghi_dong_gop(p_presentation bigint, p_student uuid, p_kind text, p_quality text, p_note text)` → bigint
 - `nhom_tt_gv_luu_buoi(p_id bigint, p_group bigint, p_lesson bigint, p_topic text, p_date date)` → bigint
 - `nhom_tt_gv_tao_nhom(p_course bigint, p_count integer)` → void
 - `nhom_tt_gv_truong_nhom(p_course bigint, p_student uuid)` → void
@@ -152,6 +154,7 @@ repo — xem trên Supabase Dashboard).
 - `nhom_tt_gv_xep(p_course bigint, p_student uuid, p_group bigint)` → void
 - `nhom_tt_gv_xep_con_lai(p_course bigint)` → integer
 - `nhom_tt_gv_xoa_buoi(p_id bigint)` → void
+- `nhom_tt_gv_xoa_dong_gop(p_id bigint)` → void
 - `nhom_tt_gv_xoa_nhom(p_group bigint)` → void
 - `nhom_tt_la_sv(p_course bigint)` → boolean
 - `nhom_tt_roi(p_course bigint)` → void
