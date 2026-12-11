@@ -137,36 +137,67 @@ def fig3():
     return fig("".join(o), "Hình 3. Mặt cắt khuôn cát đúc một ống lót: kim loại rót qua đậu rót, điền đầy lòng khuôn quanh lõi cát; đậu ngót bù co ngót khi nguội.")
 
 
+# Quy ước lồng phôi (skill de-thi-cnctm mục 3): chi tiết gạch 45°, lượng dư gạch lưới, đường bao phôi và
+# chi tiết cùng một kiểu nét đậm; số lượng dư nhỏ, đặt ngoài đường gióng; mặt phân khuôn T/D; nhám chung √○ Rz 80.
+SW = 2  # một bề rộng nét cho cả phôi và chi tiết
+
+
+def hatch_defs(p):
+    return (f'<defs><pattern id="b3{p}-h45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+            '<line x1="0" y1="0" x2="0" y2="7" stroke="currentColor" stroke-width="1"/></pattern>'
+            f'<pattern id="b3{p}-hx" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+            '<line x1="0" y1="0" x2="0" y2="6" stroke="currentColor" stroke-width=".8"/>'
+            '<line x1="0" y1="0" x2="6" y2="0" stroke="currentColor" stroke-width=".8"/></pattern></defs>')
+
+
+def ln(x1, y1, x2, y2, w=1, extra=""):
+    return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="currentColor" stroke-width="{w}"{extra}/>'
+
+
+def dim(p, x1, y1, x2, y2):
+    return ln(x1, y1, x2, y2, 1, f' marker-start="url(#b3{p}-ar)" marker-end="url(#b3{p}-ar)"')
+
+
+def label_bg(x, y, s, w):
+    """chữ nằm trên vùng gạch: nền ô che nét gạch (skill: gạch ngắt dưới chữ kích thước)"""
+    return (f'<rect x="{x - w / 2}" y="{y - 12}" width="{w}" height="16" fill="var(--surface, #fff)"/>'
+            + t(x, y, s, ' text-anchor="middle"'))
+
+
 # Hình 4: lượng dư trung gian — mặt phẳng (một phía) và trục (đối xứng)
 def fig4():
-    o = [svg_open(420, 225, "Lượng dư trung gian mặt phẳng và trục", "f4")]
+    o = [svg_open(440, 230, "Lượng dư trung gian mặt phẳng và trục", "f4"), hatch_defs("f4")]
     o.append('<text x="20" y="20" fill="currentColor" font-weight="700">Mặt phẳng: Z = a − b</text>')
-    o.append('<text x="232" y="20" fill="currentColor" font-weight="700">Trục: 2Z = d₁ − d₂</text>')
-    # trái
-    o.append(f'<rect x="40" y="60" width="110" height="25" fill="{ORANGE}" fill-opacity=".35" stroke="{ORANGE}" stroke-width="1.4" stroke-dasharray="5 3"/>')
-    o.append(f'<rect x="40" y="85" width="110" height="95" fill="{GREY}" fill-opacity=".3" stroke="currentColor" stroke-width="2"/>')
-    o.append('<line x1="25" y1="180" x2="205" y2="180" stroke="currentColor" stroke-width="1.6"/>')
-    o.append(t(88, 78, "Z", ' font-weight="700"'))
-    for x, y, s in ((170, 60, "a"), (192, 85, "b")):
-        o.append(f'<line x1="{x}" y1="178" x2="{x}" y2="{y + 2}" stroke="currentColor" stroke-width="1.2" marker-start="url(#b3f4-ar)" marker-end="url(#b3f4-ar)"/>')
-        o.append(f'<line x1="150" y1="{y}" x2="{x + 6}" y2="{y}" stroke="currentColor" stroke-width=".8"/>')
+    o.append('<text x="250" y="20" fill="currentColor" font-weight="700">Trục: 2Z = d₁ − d₂</text>')
+    # trái: lớp lượng dư (gạch lưới) trên khối (gạch 45°)
+    o.append(f'<rect x="60" y="60" width="110" height="25" fill="url(#b3f4-hx)" stroke="currentColor" stroke-width="{SW}"/>')
+    o.append(f'<rect x="60" y="85" width="110" height="95" fill="url(#b3f4-h45)" stroke="currentColor" stroke-width="{SW}"/>')
+    o.append(ln(45, 180, 225, 180, 1.6))
+    o.append(ln(30, 60, 58, 60) + ln(30, 85, 58, 85) + dim("f4", 36, 60, 36, 85))
+    o.append(t(22, 77, "Z", ' font-weight="700"'))
+    for x, y, lab in ((190, 60, "a"), (212, 85, "b")):
+        o.append(dim("f4", x, 178, x, y + 1))
+        o.append(ln(172, y, x + 6, y))
         ym = (y + 180) / 2
-        o.append(t(x - 3, ym, s, f' text-anchor="middle" transform="rotate(-90 {x - 3} {ym})"'))
-    o.append(t(20, 205, "a: trước · b: sau bước"))
-    # phải: hai vòng tròn
-    cx, cy = 310, 115
-    o.append(f'<circle cx="{cx}" cy="{cy}" r="70" fill="{ORANGE}" fill-opacity=".35" stroke="{ORANGE}" stroke-width="1.4" stroke-dasharray="5 3"/>')
-    o.append(f'<circle cx="{cx}" cy="{cy}" r="52" fill="{GREY}" fill-opacity=".45" stroke="currentColor" stroke-width="2"/>')
-    o.append(f'<line x1="{cx - 52}" y1="{cy}" x2="{cx + 52}" y2="{cy}" stroke="currentColor" stroke-width="1.2" marker-start="url(#b3f4-ar)" marker-end="url(#b3f4-ar)"/>')
-    o.append(t(cx - 6, cy - 8, "d₂"))
-    o.append(t(cx - 66, cy + 5, "Z", ' font-weight="700"'))
-    o.append(t(cx + 56, cy + 5, "Z", ' font-weight="700"'))
-    o.append(f'<line x1="{cx - 70}" y1="206" x2="{cx + 70}" y2="206" stroke="currentColor" stroke-width="1.2" marker-start="url(#b3f4-ar)" marker-end="url(#b3f4-ar)"/>')
-    for x in (cx - 70, cx + 70):
-        o.append(f'<line x1="{x}" y1="{cy}" x2="{x}" y2="212" stroke="currentColor" stroke-width=".8"/>')
+        o.append(t(x - 4, ym, lab, f' text-anchor="middle" transform="rotate(-90 {x - 4} {ym})"'))
+    o.append(t(30, 210, "a: trước bước · b: sau bước"))
+    # phải: vành lượng dư (gạch lưới) quanh trục (gạch 45°)
+    cx, cy, R, r = 340, 112, 70, 52
+    ring = (f'M{cx - R},{cy} a{R},{R} 0 1,0 {2 * R},0 a{R},{R} 0 1,0 {-2 * R},0 Z '
+            f'M{cx - r},{cy} a{r},{r} 0 1,0 {2 * r},0 a{r},{r} 0 1,0 {-2 * r},0 Z')
+    o.append(f'<path d="{ring}" fill="url(#b3f4-hx)" fill-rule="evenodd" stroke="currentColor" stroke-width="{SW}"/>')
+    o.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="url(#b3f4-h45)" stroke="currentColor" stroke-width="{SW}"/>')
+    o.append(dim("f4", cx - r + 2, cy, cx + r - 2, cy))
+    o.append(label_bg(cx, cy - 6, "d₂", 22))
+    o.append(t(cx - R - 16, cy + 5, "Z", ' font-weight="700"'))
+    o.append(t(cx + R + 6, cy + 5, "Z", ' font-weight="700"'))
+    o.append(dim("f4", cx - R, 206, cx + R, 206))
+    for x in (cx - R, cx + R):
+        o.append(ln(x, cy, x, 212, .8))
     o.append(t(cx, 201, "d₁", ' text-anchor="middle"'))
     o.append('</svg>')
-    return fig("".join(o), "Hình 4. Vùng tô cam là lượng dư Z của một bước. Mặt phẳng hớt một phía; trục hớt cả hai phía nên hiệu đường kính bằng 2Z.")
+    return fig("".join(o), "Hình 4. Lượng dư Z của một bước (gạch lưới) phủ lên phần còn lại sau bước (gạch 45°). "
+               "Mặt phẳng hớt một phía; trục hớt cả hai phía nên hiệu đường kính bằng 2Z.")
 
 
 # Hình 5: lỗ tâm 60° ở đầu trục, mũi tâm máy tiện tì vào (mặt cắt)
@@ -196,26 +227,47 @@ def fig5():
     return fig("".join(o), "Hình 5. Mũi tâm tì vào mặt côn 60° của lỗ tâm. Hai lỗ tâm ở hai đầu trục phải nằm trên cùng một đường tâm.")
 
 
-# Hình 6: mặt cắt khối D — chi tiết (nét đậm) lồng trong phôi (nét mảnh), lượng dư phóng to
+# Hình 6: bản vẽ lồng phôi khối D (mặt cắt ngang) theo quy ước đề thi CNCTM — lượng dư vẽ phóng to
 def fig6():
-    o = [svg_open(420, 240, "Bản vẽ lồng phôi khối D", "f6")]
-    o.append(f'<rect x="100" y="30" width="180" height="190" fill="{ORANGE}" fill-opacity=".3" stroke="{ORANGE}" stroke-width="1.4"/>')
-    o.append(f'<rect x="120" y="60" width="140" height="140" fill="#cbd5e1" stroke="currentColor" stroke-width="3"/>')
-    o.append(t(185, 50, "6", ' font-weight="700"'))
-    o.append(t(185, 214, "4", ' font-weight="700"'))
-    o.append(t(106, 135, "4", ' font-weight="700"'))
-    o.append(t(266, 135, "4", ' font-weight="700"'))
-    o.append(t(158, 125, "chi tiết"))
-    o.append(t(150, 143, "100 × 100"))
-    o.append(t(100, 20, "↑ mặt trên khi rót"))
-    o.append('<line x1="292" y1="86" x2="316" y2="86" stroke="currentColor" stroke-width="3"/>')
-    o.append(t(322, 90, "chi tiết"))
-    o.append(f'<line x1="292" y1="110" x2="316" y2="110" stroke="{ORANGE}" stroke-width="1.4"/>')
-    o.append(t(322, 114, "phôi đúc"))
-    o.append(f'<rect x="292" y="128" width="24" height="12" fill="{ORANGE}" fill-opacity=".3"/>')
-    o.append(t(322, 138, "lượng dư (mm)"))
+    o = [svg_open(440, 290, "Bản vẽ lồng phôi khối D", "f6"), hatch_defs("f6")]
+    X0, Y0, W, H = 130, 60, 180, 184          # đường bao phôi
+    xa, ya, wa = X0 + 16, Y0 + 22, 148        # chi tiết: trên 4 (22 px), dưới/bên 3 (16 px)
+    blank = f'M{X0},{Y0} h{W} v{H} h{-W} Z M{xa},{ya} h{wa} v{wa} h{-wa} Z'
+    o.append(f'<path d="{blank}" fill="url(#b3f6-hx)" fill-rule="evenodd" stroke="currentColor" stroke-width="{SW}"/>')
+    o.append(f'<rect x="{xa}" y="{ya}" width="{wa}" height="{wa}" fill="url(#b3f6-h45)" stroke="currentColor" stroke-width="{SW}"/>')
+    xr, yb = X0 + W, Y0 + H
+    # lượng dư mặt trên 4, mặt dưới 3: gióng sang phải
+    o.append(ln(xr + 2, Y0, xr + 34, Y0, .8) + ln(xa + wa + 2, ya, xr + 34, ya, .8))
+    o.append(dim("f6", xr + 26, Y0 - 12, xr + 26, Y0) + dim("f6", xr + 26, ya + 12, xr + 26, ya))
+    o.append(t(xr + 34, Y0 + 16, "4", ' font-size="11"'))
+    o.append(ln(xa + wa + 2, ya + wa, xr + 34, ya + wa, .8) + ln(xr + 2, yb, xr + 34, yb, .8))
+    o.append(dim("f6", xr + 26, ya + wa - 12, xr + 26, ya + wa) + dim("f6", xr + 26, yb + 12, xr + 26, yb))
+    o.append(t(xr + 34, ya + wa + 12, "3", ' font-size="11"'))
+    # lượng dư hai mặt bên 3: gióng xuống dưới
+    for x1, x2 in ((X0, xa), (xa + wa, xr)):
+        o.append(ln(x1, yb + 2, x1, yb + 26, .8) + ln(x2, ya + wa + 2, x2, yb + 26, .8))
+        o.append(dim("f6", x1 - 12, yb + 20, x1, yb + 20) + dim("f6", x2 + 12, yb + 20, x2, yb + 20))
+        o.append(t((x1 + x2) / 2, yb + 38, "3", ' text-anchor="middle" font-size="11"'))
+    # kích thước bao phôi có dung sai
+    o.append(ln(X0 - 2, Y0, X0 - 44, Y0, .8) + ln(X0 - 2, yb, X0 - 44, yb, .8) + dim("f6", X0 - 36, Y0, X0 - 36, yb))
+    ym = (Y0 + yb) / 2
+    o.append(t(X0 - 41, ym, "107 ± 0,8", f' text-anchor="middle" transform="rotate(-90 {X0 - 41} {ym})"'))
+    o.append(ln(X0, Y0 - 2, X0, Y0 - 34, .8) + ln(xr, Y0 - 2, xr, Y0 - 34, .8) + dim("f6", X0, Y0 - 28, xr, Y0 - 28))
+    o.append(t((X0 + xr) / 2, Y0 - 33, "106 ± 0,8", ' text-anchor="middle"'))
+    # mặt phân khuôn ở mặt trên khi rót: nét đậm ngắn theo mặt, đường mảnh hai đầu mũi tên, T trên – D dưới
+    px = X0 - 70
+    o.append(ln(px - 9, Y0, px + 9, Y0, 3))
+    o.append(dim("f6", px, Y0 - 20, px, Y0 + 20))
+    o.append(t(px + 6, Y0 - 8, "T", ' font-size="11"') + t(px + 6, Y0 + 17, "D", ' font-size="11"'))
+    # nhám chung của phôi: √○ Rz 80, không có phần trong ngoặc
+    gx, gy = 330, 18
+    o.append(f'<g transform="translate({gx} {gy})" stroke="currentColor" stroke-width="1.2" fill="none">'
+             '<path d="M0,6 L5,14 L15,-4 H58" stroke-linejoin="round"/><circle cx="5" cy="8" r="2.6"/></g>')
+    o.append(t(gx + 20, gy + 10, "Rz 80"))
     o.append('</svg>')
-    return fig("".join(o), "Hình 6. Mặt cắt khối D: chi tiết lồng trong phôi đúc. Lượng dư vẽ phóng to để dễ đọc.")
+    return fig("".join(o), "Hình 6. Lồng phôi khối D (mặt cắt ngang): chi tiết gạch 45°, lượng dư gạch lưới, cùng một nét đậm. "
+               "Mặt trên khi rót (ký hiệu T/D) lượng dư 4, các mặt khác 3. Chiều dài phôi 286 ± 0,8 không thấy trên mặt cắt này. "
+               "Lượng dư vẽ phóng to để dễ đọc.")
 
 
 src = (HERE / "theory.src.html").read_text(encoding="utf8")
