@@ -1,7 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import dynamic from "next/dynamic";
-import { Eye, HeartHandshake, LineChart, ListChecks, MessageCircle, Phone } from "lucide-react";
+import { useState } from "react";
+import { Check, Copy, Eye, HeartHandshake, LineChart, ListChecks, MessageCircle, Phone, Send } from "lucide-react";
+import { OPEN_BUG_REPORT_EVENT, type OpenBugReportDetail } from "@/components/BugReportWidget";
 import { LazyErrorBoundary } from "@/components/ui/LazyErrorBoundary";
 import { CONTACT } from "@/lib/contact";
 import { displayPhone } from "@/components/parent/TeacherContact";
@@ -101,6 +103,52 @@ function ResultsTable() {
   );
 }
 
+// Mẫu tin nhắn nối tài khoản phụ huynh ↔ học sinh: đủ các thông tin giáo viên cần để tìm đúng học sinh,
+// phụ huynh chỉ điền sau dấu hai chấm (P10 bớt việc phải nghĩ, P18 dùng được cho cả Zalo lẫn form web).
+const MAU_NOI_VOI_CON = [
+  "Yêu cầu nối tài khoản phụ huynh với học sinh",
+  "- Họ tên phụ huynh: ",
+  "- Quan hệ với học sinh (cha/mẹ/người giám hộ): ",
+  "- Số điện thoại phụ huynh: ",
+  "- Email tài khoản phụ huynh đã tạo: ",
+  "- Họ tên học sinh: ",
+  "- Ngày sinh học sinh: ",
+  "- Lớp, trường của học sinh: ",
+].join("\n");
+
+const nutPhu =
+  "inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-line px-4 py-2.5 text-base font-semibold text-ink hover:border-line-strong";
+
+/** Bước 3: mở form Báo lỗi & góp ý có sẵn mẫu, hoặc chép mẫu để dán vào Zalo. */
+function MauNoiVoiCon() {
+  const [daChep, setDaChep] = useState(false);
+  function moForm() {
+    const detail: OpenBugReportDetail = { category: "dang_nhap", description: MAU_NOI_VOI_CON };
+    window.dispatchEvent(new CustomEvent(OPEN_BUG_REPORT_EVENT, { detail }));
+  }
+  async function chep() {
+    try {
+      await navigator.clipboard.writeText(MAU_NOI_VOI_CON);
+      setDaChep(true);
+      setTimeout(() => setDaChep(false), 2500);
+    } catch {
+      // WebView Zalo cũ chặn clipboard → mở form để phụ huynh điền trực tiếp.
+      moForm();
+    }
+  }
+  return (
+    <span className="mt-3 flex flex-wrap gap-3">
+      <button type="button" onClick={moForm} className={nutPhu}>
+        <Send size={18} aria-hidden /> Gửi yêu cầu
+      </button>
+      <button type="button" onClick={chep} className={nutPhu} aria-live="polite">
+        {daChep ? <Check size={18} aria-hidden /> : <Copy size={18} aria-hidden />}
+        {daChep ? "Đã chép" : "Chép mẫu"}
+      </button>
+    </span>
+  );
+}
+
 export default function ParentGuestLanding() {
   const phone = CONTACT.phone ? displayPhone(CONTACT.phone) : "";
   return (
@@ -148,8 +196,10 @@ export default function ParentGuestLanding() {
               ngay; giáo viên và con đều nhận thông báo.
             </>,
             <>
-              Chưa khớp? Bấm gửi yêu cầu để giáo viên xác nhận, hoặc nhắn Zalo/gọi <b>{phone}</b> để giáo viên gửi link mời dạng{" "}
+              Chưa khớp? Bấm <b>Gửi yêu cầu</b> — mẫu tin nhắn đã soạn sẵn, chỉ cần điền thông tin rồi gửi để giáo viên
+              xác nhận. Hoặc bấm <b>Chép mẫu</b>, dán vào Zalo gửi <b>{phone}</b>; giáo viên sẽ gửi lại link mời dạng{" "}
               <code className="rounded bg-surface-2 px-1.5 py-0.5 text-[.95em] text-ink">thachlab.id.vn/loi-moi?ma=PH…</code>
+              <MauNoiVoiCon />
             </>,
           ].map((step, i) => (
             <li key={i} className="flex gap-4">

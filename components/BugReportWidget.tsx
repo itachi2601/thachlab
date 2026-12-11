@@ -18,6 +18,14 @@ const inputCls =
 // Nút nổi kéo lên/xuống để khỏi che nút bấm của trang. Vị trí lưu trên máy em (localStorage), không gửi đi đâu.
 const POSITION_KEY = "bug-fab-bottom";
 const DRAG_THRESHOLD = 6;
+
+/**
+ * Trang khác mở form này kèm nội dung soạn sẵn (vd. /phu-huynh: mẫu "yêu cầu nối với con"):
+ *   window.dispatchEvent(new CustomEvent(OPEN_BUG_REPORT_EVENT, { detail: { category, description } }))
+ * Dùng sự kiện thay vì context để không phải bọc thêm Provider quanh mọi shell.
+ */
+export const OPEN_BUG_REPORT_EVENT = "bao-loi:mo";
+export type OpenBugReportDetail = { category?: BugCategory; description?: string };
 const STEP = 24;
 
 /** Trang đang học / đang làm bài: một thanh đáy là đủ (B2). Nút báo lỗi thu thành icon, không kéo được xuống che "Bài sau". */
@@ -149,6 +157,17 @@ export default function BugReportWidget() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
+  useEffect(() => {
+    const onOpen = (e: Event) => {
+      const d = (e as CustomEvent<OpenBugReportDetail>).detail ?? {};
+      if (d.category) setCategory(d.category);
+      if (d.description) setDescription(d.description);
+      setOpen(true);
+    };
+    window.addEventListener(OPEN_BUG_REPORT_EVENT, onOpen);
+    return () => window.removeEventListener(OPEN_BUG_REPORT_EVENT, onOpen);
+  }, []);
+
   function close() {
     if (busy) return;
     setOpen(false);
@@ -254,7 +273,7 @@ export default function BugReportWidget() {
                 value={description}
                 onChange={(e) => setDescription(e.target.value)}
                 placeholder="Mô tả lỗi gặp phải hoặc tính năng đề xuất…"
-                rows={4}
+                rows={description.includes("\n") ? 9 : 4}
                 className={inputCls}
               />
               {!session && (
