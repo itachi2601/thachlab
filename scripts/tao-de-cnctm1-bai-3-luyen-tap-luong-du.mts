@@ -120,7 +120,7 @@ const phan1: MultipleChoiceQuestion[] = [
       "Rèn khuôn, vì cơ tính luôn quan trọng hơn giá thành",
     ],
     1,
-    "Đơn chiếc, loạt nhỏ: chi phí làm khuôn rèn chia cho 20 chiếc không bù được 0,9 kg thép tiết kiệm mỗi chiếc → dùng phôi cán có sẵn, chấp nhận $K$ thấp. $K \\lt 0{,}7$ là dấu hiệu nên xem lại, không phải điều cấm. Trục thép chịu lực không đúc khuôn cát.",
+    "Đơn chiếc, loạt nhỏ: chi phí làm khuôn rèn chia cho 20 chiếc không bù được 0,9 kg thép tiết kiệm mỗi chiếc → dùng phôi cán có sẵn, chấp nhận $K$ thấp. $K \\lt 0{,}7$ là dấu hiệu nên xem lại, không phải điều cấm. Phôi đúc hạt thô, cơ tính kém hơn rèn, không hợp trục chịu lực.",
     "trung-binh",
   ),
   MC(
@@ -180,10 +180,10 @@ const phan2: TrueFalseQuestion[] = [
     [
       ["Loại phương án rèn khuôn vì gang không biến dạng dẻo được.", true],
       ["Đúc khuôn cát, làm khuôn bằng máy, mẫu gỗ (vật đúc cấp II) hợp với sản lượng này.", true],
-      ["4 lỗ Ø11 nên đúc bằng lõi vì Bảng 23 cho phép đúc lỗ từ 10 mm.", false],
-      ["Trên bản vẽ lồng phôi, vùng 4 lỗ Ø11 được gạch lưới.", true],
+      ["4 lỗ Ø11 chắc chắn đúc được bằng lõi vì lớn hơn 10 mm.", false],
+      ["Theo quy ước lồng phôi của môn, nếu 4 lỗ Ø11 khoan từ đặc thì vùng lỗ được gạch lưới.", true],
     ],
-    "a) Đúng. b) Đúng: hàng loạt vừa → làm khuôn bằng máy, cấp II. c) Sai: đế dày 20 → Bảng 23 (gang, thành 20 – 30) cho lỗ đúc nhỏ nhất 10 – 15 mm; Ø11 sát giới hạn, lõi nhỏ dễ gãy, lệch → khoan từ đặc. d) Đúng: lỗ không đúc là kim loại sẽ khoan bỏ → gạch lưới như lượng dư.",
+    "a) Đúng. b) Đúng: hàng loạt vừa → làm khuôn bằng máy, cấp II. c) Sai: đế dày 20 → Bảng 23 (gang, thành 20 – 30) cho lỗ đúc nhỏ nhất 10 – 15 mm, tức Ø11 chưa chắc đúc được; lõi nhỏ dễ gãy, lệch → khoan từ đặc. d) Đúng: lỗ không đúc là kim loại sẽ khoan bỏ → gạch lưới như lượng dư.",
     "kho",
   ),
 ];
@@ -199,14 +199,14 @@ const phan3: ShortAnswerQuestion[] = [
   ),
   SA(
     B3,
-    "Tấm đế gang xám dài 240, rộng 160, cao 60 mm, mọi mặt gia công, vật đúc cấp II. Tra Bảng 16 Phụ lục C3: chiều dài phôi là bao nhiêu mm?",
+    "Tấm đế gang xám dài 240, rộng 160, cao 60 mm, mọi mặt gia công, vật đúc cấp II; mặt 240 × 160 ở phía trên khi rót. Tra Bảng 16 Phụ lục C3: chiều dài phôi là bao nhiêu mm?",
     "248",
     'Hàng "> 120 ÷ 260" (vì 240), cột "> 120 – 260" (vì 240), mặt bên 4,0 → 240 + 4 + 4 = 248 (±1).',
     "trung-binh",
   ),
   SA(
     B3,
-    "Chi tiết nặng 3,2 kg. Để hệ số sử dụng vật liệu $K$ không nhỏ hơn 0,8 thì phôi nặng nhiều nhất bao nhiêu kg?",
+    "Chi tiết nặng 3,2 kg. Để hệ số sử dụng vật liệu $K$ không nhỏ hơn 0,8 thì phôi nặng nhiều nhất bao nhiêu kg? (Ghi số nguyên.)",
     "4",
     "$K = \\dfrac{M_{ct}}{M_{ph}} \\ge 0{,}8 \\Rightarrow M_{ph} \\le \\dfrac{3{,}2}{0{,}8} = 4$ kg.",
     "trung-binh",
