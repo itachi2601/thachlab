@@ -173,6 +173,7 @@ FILES=(
   "supabase/migrations/20261211150000_ta_chuyen_luong_thang.sql|Chuyển lương trợ giảng: bảng ta_month_payouts (RLS, revoke), cột ta_assistants.qr_account/qr_extra (bí danh Thiên Phúc), 5 RPC admin ta_payouts_for_month/ta_mark_paid/ta_unmark_paid/ta_set_bank/ta_bank_list; rollback cuối file|lúc nào cũng được (chỉ thêm cột + bảng mới)"
 )
 # ĐÃ CHẠY 11/12/2026 (chạy tay `supabase db query --linked -f` từ thư mục chính, sau dry-run rollback): 20261211100000_nhom_thuyet_trinh_dong_gop
+# ĐÃ CHẠY 11/12/2026 11:48 (chạy tay, sau thử trong giao dịch rollback): 20261211150000_ta_chuyen_luong_thang
 # ĐÃ CHẠY 11/12/2026 (chạy tay `supabase db query --linked -f` từ worktree, sau dry-run rollback): 20261211090000_nhom_thuyet_trinh_lam_tron_1
 # ĐÃ CHẠY 10/12/2026 (chạy tay `supabase db query --linked -f` từ worktree, sau dry-run rollback): 20261210120000_exam_groups_mot_ma_nhieu_de
 # ĐÃ CHẠY 09/12/2026 (chạy tay `supabase db query --linked -f` từ thư mục chính, sau dry-run rollback): 20261209200000_dong_bo_lop_hoc_phan_vao_lop_noi_dung
