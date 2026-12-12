@@ -16,8 +16,9 @@ function formatClock(totalSeconds: number) {
 }
 
 /**
- * Màn sau khi nộp khi server CHƯA mở đáp án (mọi đề: chưa có lượt nào đạt từ 7,0/10 — thầy chốt 12/12/2026,
- * hàm exam_review_unlocked; submit_exam_attempt trả answers_revealed = false). Hiện điểm + đúng/sai từng câu (per_question) và chính
+ * Màn sau khi nộp khi server CHƯA mở đáp án (submit_exam_attempt trả answers_revealed = false). Hai quy tắc:
+ * đề ngân hàng các trường / thi thử trường–sở ở mục Kiểm tra (reveal_at_70) chỉ mở khi đạt từ 7,0 (thầy chốt 12/12/2026);
+ * đề đánh giá khác mở sau 2 lượt nộp hoặc khi đạt điểm đạt. Hiện điểm + đúng/sai từng câu (per_question) và chính
  * câu hỏi cùng đáp án em đã chọn; ẩn đáp án đúng và lời giải. Không tự chấm lại ở máy (không có đáp án).
  */
 export default function ExamDoneLocked({
@@ -29,6 +30,8 @@ export default function ExamDoneLocked({
   correctCount,
   usedSeconds,
   resultId,
+  passScore,
+  revealAt70 = false,
   examId,
 }: {
   title: string;
@@ -39,7 +42,10 @@ export default function ExamDoneLocked({
   correctCount: number;
   usedSeconds: number;
   resultId?: number;
-  /** Có thì hiện nút "Làm lại bài" (dưới 70% phải làm lại mới xem được đáp án). */
+  passScore?: number | null;
+  /** Đề chỉ mở đáp án khi đạt từ 7,0 (exam_reveal_at_70). */
+  revealAt70?: boolean;
+  /** Có (cùng revealAt70) thì hiện nút "Làm lại bài". */
   examId?: number;
 }) {
   const { profile } = useAuth();
@@ -65,11 +71,18 @@ export default function ExamDoneLocked({
         <p className="mt-1 text-base text-ink">
           Đúng {correctCount}/{questions.length} câu
         </p>
-        <p className="mt-3 text-sm text-muted">
-          Đáp án và lời giải chỉ mở khi đạt từ 7,0 điểm (đúng từ 70%). Vui lòng xem lại các câu sai rồi làm lại bài.
-          Câu chọn sai có ghi chú vì sao phương án đó sai.
-        </p>
-        {examId != null && (
+        {revealAt70 ? (
+          <p className="mt-3 text-sm text-muted">
+            Đáp án và lời giải chỉ mở khi đạt từ 7,0 điểm (đúng từ 70%). Vui lòng xem lại các câu sai rồi làm lại bài.
+            Câu chọn sai có ghi chú vì sao phương án đó sai.
+          </p>
+        ) : (
+          <p className="mt-3 text-sm text-muted">
+            Lời giải và đáp án đúng sẽ mở khi {passScore != null ? `đạt ${passScore} điểm hoặc ` : ""}nộp xong lượt thứ 2.
+            Trong lúc chờ, câu chọn sai có ghi chú vì sao phương án đó sai.
+          </p>
+        )}
+        {revealAt70 && examId != null && (
           // <a>: cùng đường dẫn /kiem-tra/lam nên cần tải lại trang (như ExamNextSteps).
           <a
             href={`/kiem-tra/lam?id=${examId}`}

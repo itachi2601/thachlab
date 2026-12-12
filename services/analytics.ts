@@ -247,7 +247,7 @@ export type MyExamAttemptDetail = {
 } & (
   | { answersRevealed: true; questions: ExamQuestion[] }
   // Đề đánh giá chưa đủ 2 lượt/chưa đạt: câu hỏi đã lược đáp án, chỉ có đúng/sai từng câu (perQuestion).
-  | { answersRevealed: false; questions: ExamQuestionPublic[]; perQuestion: { earned: number; max: number; is_correct: boolean }[] }
+  | { answersRevealed: false; revealAt70: boolean; questions: ExamQuestionPublic[]; perQuestion: { earned: number; max: number; is_correct: boolean }[] }
 );
 
 /** Toàn bộ 1 lượt làm bài của chính học sinh — để xem lại nguyên bài (không chỉ câu sai). */
@@ -282,6 +282,7 @@ export async function fetchMyExamResultDetail(
     return {
       ...base,
       answersRevealed: false,
+      revealAt70: review.reveal_at_70 === true,
       questions: review.questions,
       perQuestion: ((per ?? []) as { earned: number; max: number; is_correct: boolean }[]).map((r) => ({
         earned: Number(r.earned),

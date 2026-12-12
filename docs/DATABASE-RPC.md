@@ -69,7 +69,7 @@ repo — xem trên Supabase Dashboard).
 - `exam_js_trim(t text)` → text
 - `exam_open_to_student(p_exam_id bigint, p_user_id uuid)` → boolean
 - `exam_q_public(q jsonb)` → jsonb
-- `exam_review_unlocked(p_exam_id bigint, p_uid uuid)` → boolean
+- `exam_reveal_at_70(p_exam_id bigint)` → boolean
 - `exam_staff_can_read(p_exam_id bigint)` → boolean
 - `exam_submit_payload(p_result_id bigint)` → jsonb
 - `exam_translation_tokens(t text)` → text[]

@@ -215,6 +215,8 @@ interface ExamSubmitBase {
   earned: number;
   max: number;
   per_question: { question_index?: number; earned: number; max: number; is_correct: boolean }[];
+  /** Đề chỉ mở đáp án khi đạt từ 7,0 (đề ngân hàng các trường / thi thử trường–sở ở mục Kiểm tra). */
+  reveal_at_70?: boolean;
 }
 
 /** Gói trả về của check_practice_answer: chấm đúng 1 câu + câu đầy đủ (đáp án, lời giải, distractorNotes). */

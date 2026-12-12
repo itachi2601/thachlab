@@ -59,6 +59,8 @@ export interface ExamReviewRow {
   pass_score: number | null;
   /** false: đề đánh giá chưa đủ 3 lượt nộp/chưa đạt — questions đã lược đáp án, đừng chấm lại ở máy. */
   answers_revealed: boolean;
+  /** Đề chỉ mở đáp án khi đạt từ 7,0 (exam_reveal_at_70). */
+  reveal_at_70?: boolean;
   questions: ExamQuestion[];
 }
 
