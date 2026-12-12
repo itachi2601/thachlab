@@ -19,7 +19,7 @@
 <input type="radio" name="tl13-q0" id="tl13-q0a"><label for="tl13-q0a" class="tl-opt tl-no">A. Đúng 220 V</label>
 <input type="radio" name="tl13-q0" id="tl13-q0b"><label for="tl13-q0b" class="tl-opt tl-ok">B. Khoảng 311 V</label>
 <input type="radio" name="tl13-q0" id="tl13-q0c"><label for="tl13-q0c" class="tl-opt tl-no">C. Khoảng 156 V</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng rồi.</strong> Con số 220 V là giá trị <em>hiệu dụng</em>, không phải đỉnh. Đỉnh là $220\sqrt{2}\approx 311\ \text{V}$. Vì sao lại nhân $\sqrt{2}$, mục II.3 sẽ trả lời.</p></div>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng rồi.</strong> Con số 220 V là giá trị <em>hiệu dụng</em>, không phải đỉnh. Đỉnh là $220\sqrt{2}\approx 311\ \text{V}$. Vì sao lại nhân $\sqrt{2}$, mục II.4 sẽ trả lời.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Sóng điện áp có lúc bằng 0, lúc cao nhất, rồi đảo dấu.</p><ul class="tl-fb-list"><li>Chọn A là lấy luôn con số in trên ổ điện làm đỉnh.</li><li>Chọn C là chia cho $\sqrt{2}$ trong khi phải nhân mới ra đỉnh.</li></ul><p>Đọc tiếp, rồi quay lại chọn lại.</p></div>
 </div>
 </div>
@@ -50,8 +50,25 @@
 <li><span class="tl-sym">$\varphi$</span><span>góc giữa $\vec n$ và $\vec B$ lúc $t=0$ (rad)</span></li>
 </ul>
 </div>
+<p><strong>Ví dụ:</strong> khung $N=100$ vòng, $S=50\ \text{cm}^2=5.10^{-3}\ \text{m}^2$, $B=0{,}2\ \text{T}$, quay $n=50$ vòng/s ($\omega=100\pi$ rad/s): $E_0=100\cdot0{,}2\cdot5.10^{-3}\cdot100\pi\approx31\ \text{V}$.</p>
+
 <!--FIG:1-->
 <!--FIG:4-->
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Vì sao khung quay trong từ trường sinh ra điện xoay chiều?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·4 · đối chiếu 3 dòng</summary>
+<ul>
+<li>$\omega=2\pi n$; $\Phi=\Phi_0\cos(\omega t+\varphi)$ với $\Phi_0=NBS$.</li>
+<li>$e=-\Phi'=E_0\cos\left(\omega t+\varphi-\dfrac{\pi}{2}\right)$ với $E_0=NBS\omega$.</li>
+<li>$e$ chậm pha $\dfrac{\pi}{2}$ so với $\Phi$.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="1.4-5">II.2 Đo thử: biên độ theo tốc độ quay</h4>
+
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l12-xoaychieu-01">
 <p class="tl-label">🔬 Thí nghiệm đo: máy phát mini quay tay</p>
 <ol class="tl-steps">
@@ -105,24 +122,7 @@
 </div>
 </div>
 
-<div class="tl-box tl-keep tl-chot">
-<p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Vì sao khung quay trong từ trường sinh ra điện xoay chiều?</summary>
-<p><strong>Quay – Đổi – Sinh.</strong> Quay khung · $\Phi$ đổi tuần hoàn · sinh $e=-\Phi'$ · $e=E_0\cos\left(\omega t+\varphi-\dfrac{\pi}{2}\right)$ · $E_0=NBS\omega$.</p>
-</details>
-<details class="tl-details tl-more tl-chot-ghi">
-<summary>✍️ Tập ô 1·4 · đối chiếu 3 dòng</summary>
-<ul>
-<li>$\omega=2\pi n$; $\Phi=\Phi_0\cos(\omega t+\varphi)$ với $\Phi_0=NBS$.</li>
-<li>$e=-\Phi'=E_0\cos\left(\omega t+\varphi-\dfrac{\pi}{2}\right)$ với $E_0=NBS\omega$.</li>
-<li>$e$ chậm pha $\dfrac{\pi}{2}$ so với $\Phi$.</li>
-</ul>
-</details>
-</div>
-
-<h4 data-tap="2.2-4">II.2 Biểu thức dòng điện và điện áp xoay chiều</h4>
+<h4 data-tap="2.2-4">II.3 Biểu thức dòng điện và điện áp xoay chiều</h4>
 <p>🔑 <strong>Hàm cos · $I_0$, $\omega$, $\varphi$ · Cùng tần số</strong></p>
 <p>Nối khung với mạch ngoài, $u$ và $i$ biến thiên cùng tần số với $e$:</p>
 <div class="tl-fx">
@@ -213,11 +213,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Viết biểu thức $i$ và nêu tên từng đại lượng.</summary>
-<p>$i=I_0\cos(\omega t+\varphi)$ · $i$ tức thời · $I_0$ cực đại · $\omega t+\varphi$ pha · $\varphi$ pha ban đầu · $\omega$ tần số góc.</p>
-</details>
+<p class="tl-chot-h">🎯 Viết biểu thức $i$ và nêu tên từng đại lượng.</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 2·2–2·3 · đối chiếu 3 dòng</summary>
 <ul>
@@ -228,7 +224,7 @@
 </details>
 </div>
 
-<h4 data-tap="3.2-3">II.3 Giá trị hiệu dụng</h4>
+<h4 data-tap="3.2-3">II.4 Giá trị hiệu dụng</h4>
 <p>🔑 <strong>Cùng nhiệt · $I=\dfrac{I_0}{\sqrt{2}}$ · Ghi trên thiết bị</strong></p>
 <ul>
 <li>Giá trị trung bình trong một chu kì bằng 0, nhưng dây vẫn nóng lên: nhiệt tỉ lệ với $i^2$ chứ không phải $i$.</li>
@@ -245,6 +241,8 @@
 <li><span class="tl-sym">$I_0,\ U_0,\ E_0$</span><span>giá trị cực đại: A, V, V</span></li>
 </ul>
 </div>
+<p><strong>Ví dụ:</strong> $i=2\sqrt{2}\cos(100\pi t)\ \text{A}$ có $I_0=2\sqrt{2}\approx2{,}83\ \text{A}$, nên $I=\dfrac{2\sqrt{2}}{\sqrt{2}}=2\ \text{A}$: ampe kế chỉ 2 A.</p>
+
 <!--FIG:3-->
 <!--video:tn-l12-xoaychieu-03-->
 <div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-xoaychieu-03&quot;,&quot;ten&quot;:&quot;Một đèn, hai nguồn 12 V: sáng thế nào?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-xoaychieu-03-20261126.mp4&quot;,&quot;tong_giay&quot;:49.3,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Giá trị hiệu dụng được định nghĩa theo tác dụng nhiệt: xoay chiều U hiệu dụng toả nhiệt bằng một chiều U.&quot;,&quot;kiem&quot;:&quot;Đèn sáng thế nào khi đổi loại nguồn?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.4,&quot;chu&quot;:&quot;Cùng 12 V: đèn ở nguồn xoay chiều so với đèn ở nguồn một chiều sẽ thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.1,&quot;chu&quot;:&quot;Bóng 12 Ω; nguồn một chiều 12 V, xoay chiều 12 V.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:13.7,&quot;chu&quot;:&quot;Đèn sáng như nhau với nguồn một chiều và xoay chiều.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:21.9,&quot;chu&quot;:&quot;p = u²/R không âm, dao động từ 0 đến ≈ 24 W, trung bình 12 W: bằng một chiều 12 V. 12 V hiệu dụng (đỉnh U₀ = 12√2 ≈ 17 V) toả nhiệt như một chiều 12 V.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:37.2,&quot;chu&quot;:&quot;Mắt chỉ so độ sáng thô, không đo được công suất. Chưa cho thấy hệ số √2 đến từ đâu.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9,&quot;cau_hoi&quot;:&quot;Đèn nối nguồn xoay chiều 12 V hiệu dụng so với nguồn một chiều 12 V sẽ:&quot;,&quot;chon&quot;:[&quot;A. Không sáng&quot;,&quot;B. Tối hơn&quot;,&quot;C. Sáng như nhau&quot;,&quot;D. Sáng hơn&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;12 V hiệu dụng được định nghĩa theo tác dụng nhiệt: công suất trung bình bằng nguồn một chiều 12 V.&quot;,&quot;giai_thich_sai&quot;:&quot;Hiệu dụng được định nghĩa theo tác dụng nhiệt; thử so công suất trung bình của hai nguồn.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:43.6,&quot;cau_hoi&quot;:&quot;Vôn kế xoay chiều chỉ 24 V, nối vào bóng 12 Ω. Công suất toả nhiệt trung bình của bóng là bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. 12 W&quot;,&quot;B. 24 W&quot;,&quot;C. 48 W&quot;,&quot;D. 96 W&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;12 W là kết quả với 12 V; ở đây vôn kế chỉ 24 V.&quot;,&quot;24 W là lấy U²/R = 48 W rồi chia đôi thêm; vôn kế đã chỉ giá trị hiệu dụng nên không chia 2 nữa.&quot;,&quot;Vôn kế xoay chiều chỉ giá trị hiệu dụng U = 24 V, nên P = U²/R = 24²/12 = 48 W.&quot;,&quot;96 W là dùng đỉnh U₀ = 24√2 V: P = U₀²/R chỉ là công suất lúc cực đại, không phải trung bình.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-xoaychieu-03-20261126.webp&quot;}">
@@ -286,11 +284,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Cường độ hiệu dụng là gì? Vì sao không dùng giá trị trung bình?</summary>
-<p>Cùng nhiệt với dòng không đổi · $I=\dfrac{I_0}{\sqrt{2}}$ · trung bình trong chu kì bằng 0 · nhiệt tỉ lệ $i^2$.</p>
-</details>
+<p class="tl-chot-h">🎯 Cường độ hiệu dụng là gì? Vì sao không dùng giá trị trung bình?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 3·2 · đối chiếu 3 dòng</summary>
 <ul>
@@ -357,11 +351,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>$\Phi$ và $e$ lệch pha bao nhiêu? Khi $e$ cực đại, khung nằm ở đâu?</summary>
-<p>Vuông pha $\dfrac{\pi}{2}$ · $e$ chậm pha hơn $\Phi$ · $e$ cực đại lúc $\Phi=0$, mặt khung song song $\vec{B}$.</p>
-</details>
+<p class="tl-chot-h">🎯 $\Phi$ và $e$ lệch pha bao nhiêu? Khi $e$ cực đại, khung nằm ở đâu?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 4·1–4·2 · đối chiếu 2 dòng</summary>
 <ul>
@@ -423,11 +413,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Đề cho $i$ lúc $t=0$ "đang tăng" hay "đang giảm" thì dùng để làm gì?</summary>
-<p>Chọn dấu của $\varphi$: đang giảm thì $i'(0)\lt0$, $\sin\varphi\gt0$; đang tăng thì $\sin\varphi\lt0$.</p>
-</details>
+<p class="tl-chot-h">🎯 Đề cho $i$ lúc $t=0$ "đang tăng" hay "đang giảm" thì dùng để làm gì?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 5·1 · đối chiếu 3 dòng</summary>
 <ul>
