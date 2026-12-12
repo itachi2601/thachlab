@@ -150,16 +150,16 @@ for P_, lab in ((M, "M"), (N, "N")):
     b += text(P_[0] + 9, P_[1] - 10, it(lab), size=18)
 # độ sâu h1 (M), h2 (N) đo từ mặt thoáng
 b += line(58, N[1], N[0] - 6 - LN - 4, N[1], w=1.1, dash="3 4", op=.6, check=False)
-b += dim_v(52, SURF2, N[1], name="h2") + text(60, (SURF2 + N[1]) / 2 + 22, sub(it("h"), "2"))
+b += dim_v(52, SURF2, N[1], name="h2") + text(60, (SURF2 + N[1]) / 2 + 22, sub(it("h"), "N"))
 b += line(106, M[1], M[0] - 6 - LM - 4, M[1], w=1.1, dash="3 4", op=.6, check=False)
-b += dim_v(100, SURF2, M[1], name="h1") + text(108, (SURF2 + M[1]) / 2 + 6, sub(it("h"), "1"))
+b += dim_v(100, SURF2, M[1], name="h1") + text(108, (SURF2 + M[1]) / 2 + 6, sub(it("h"), "M"))
 # Δh bên phải bình
 b += line(N[0] + 6 + LN + 4, N[1], 334, N[1], w=1.1, dash="3 4", op=.6, check=False)
 b += line(M[0] + 6 + LM + 4, M[1], 334, M[1], w=1.1, dash="3 4", op=.6, check=False)
 b += dim_v(328, M[1], N[1], name="Δh") + text(338, (M[1] + N[1]) / 2 + 6, "Δ" + it("h"))
 b += text(306, SURF2 + 5, "mặt thoáng", weight="600")
 fig2 = wrap(f"0 0 {VB[2][0]} {VB[2][1]}",
-            "Bình nước có hai điểm M nông và N sâu; ở mỗi điểm bốn mũi tên chĩa vào từ bốn phía, mũi tên ở N dài hơn; ghi độ sâu h1, h2 và độ chênh Δh",
+            "Bình nước có hai điểm M nông và N sâu; ở mỗi điểm bốn mũi tên chĩa vào từ bốn phía, mũi tên ở N dài hơn; ghi độ sâu hM, hN và độ chênh Δh",
             b, "Hình 2. Ở mỗi điểm, nước ép đều theo mọi phương. "
                "N sâu hơn M nên bị ép mạnh hơn.")
 fig2 = fig2.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-klr-apsuat-03"', 1)
@@ -324,8 +324,7 @@ hn2 = RHO_D * hd2 / RHO_N
 assert close(hn2, 12) and close(hd2 - hn2, 3)
 S2 = (f"Ống chữ U chứa nước; rót dầu hoả $\\rho = {RHO_D}\\ \\text{{kg/m}}^3$ vào một nhánh, cột dầu cao ${hd2}\\ \\text{{cm}}$. "
       f"Mặt dầu cao hơn mặt nước nhánh bên kia bao nhiêu? <em>(cột nước cân bằng ${round(hn2)}\\ \\text{{cm}}$, chênh ${round(hd2 - hn2)}\\ \\text{{cm}}$)</em> "
-      f"<details class=\"tl-details\"><summary>Công thức tổng quát</summary>"
-      f"<p>Chênh mực: $\\Delta h = \\dfrac{{\\rho_n - \\rho_d}}{{\\rho_n}}\\,h_d$ với $h_d$ là cột dầu.</p></details>")
+      f"<br>Công thức tổng quát, chênh mực: $\\Delta h = \\dfrac{{\\rho_n - \\rho_d}}{{\\rho_n}}\\,h_d$ với $h_d$ là cột dầu.")
 H_bon, H6, P6_min = 20, 15, 0.3e5
 p1 = RHO_N * G * H_bon
 p6 = RHO_N * G * (H_bon - H6)

@@ -47,7 +47,6 @@
 </div>
 
 <ul>
-<li>Là <strong>vector</strong>, cùng hướng với vận tốc.</li>
 <li>Đặc trưng cho khả năng <strong>truyền chuyển động</strong> khi tương tác với vật khác.</li>
 <li><strong>Phụ thuộc hệ quy chiếu</strong>, vì vận tốc phụ thuộc hệ quy chiếu.</li>
 </ul>
@@ -103,9 +102,9 @@
 
 <div class="tl-fx">
 <p class="tl-fx-name">Động lượng của hệ nhiều vật</p>
-<p>$$\vec p_{\mathrm{he}} = \vec p_1 + \vec p_2 + \dots = m_1\vec v_1 + m_2\vec v_2 + \dots$$</p>
+<p>$$\vec p_{\text{hệ}} = \vec p_1 + \vec p_2 + \dots = m_1\vec v_1 + m_2\vec v_2 + \dots$$</p>
 <ul class="tl-fx-def">
-<li><span class="tl-sym">$\vec p_{\mathrm{he}}$</span><span>động lượng của cả hệ (kg·m/s)</span></li>
+<li><span class="tl-sym">$\vec p_{\text{hệ}}$</span><span>động lượng của cả hệ (kg·m/s)</span></li>
 <li><span class="tl-sym">$\vec p_1,\ \vec p_2$</span><span>động lượng của từng vật (kg·m/s)</span></li>
 <li><span class="tl-sym">$m_1,\ m_2$</span><span>khối lượng từng vật (kg)</span></li>
 <li><span class="tl-sym">$\vec v_1,\ \vec v_2$</span><span>vận tốc từng vật (m/s)</span></li>
@@ -118,9 +117,15 @@
 <li>Cùng hướng ($\alpha = 0^\circ$): $p = p_1 + p_2$</li>
 <li>Ngược hướng ($\alpha = 180^\circ$): $p = |p_1 - p_2|$</li>
 <li>Vuông góc ($\alpha = 90^\circ$): $p = \sqrt{p_1^2 + p_2^2}$</li>
-<li>Góc $\alpha$ bất kì (góc giữa hai vector chung gốc, không phải góc trong tam giác, nên mang dấu $+$): $p^2 = p_1^2 + p_2^2 + 2p_1p_2\cos\alpha$</li>
-<li>Nếu $p_1 = p_2$, công thức trên rút gọn thành: $p = 2p_1\cos\dfrac{\alpha}{2}$</li>
+<li>Góc $\alpha$ bất kì: $p^2 = p_1^2 + p_2^2 + 2p_1p_2\cos\alpha$</li>
 </ul>
+
+<p>Thay số mở bài: mỗi người $p = 120\ \text{kg}\cdot\text{m/s}$; cùng lướt về phía em thì $p_{\text{hệ}} = 240$, lướt ngược hướng nhau thì $p_{\text{hệ}} = 0$.</p>
+
+<details class="tl-details tl-more">
+<summary>Đọc thêm: dấu $+$ và trường hợp $p_1 = p_2$</summary>
+<p>$\alpha$ là góc giữa hai vector chung gốc, không phải góc trong tam giác, nên trước $2p_1p_2\cos\alpha$ là dấu $+$.<br>Nếu $p_1 = p_2$, công thức rút gọn thành $p = 2p_1\cos\dfrac{\alpha}{2}$.</p>
+</details>
 
 <figure class="fig" data-tl="1"><svg viewBox="0 0 440 190" role="img" aria-label="Hai vector động lượng p1 và p2 hợp góc alpha, động lượng của hệ là đường chéo hình bình hành"><line x1="210.0" y1="150.0" x2="265.0" y2="54.7" stroke="currentColor" stroke-width="1.4" stroke-dasharray="5 4" opacity="0.7"/><line x1="115.0" y1="54.7" x2="265.0" y2="54.7" stroke="currentColor" stroke-width="1.4" stroke-dasharray="5 4" opacity="0.7"/><line x1="60.0" y1="150.0" x2="210.0" y2="150.0" stroke="#f87171" stroke-width="2.8"/><path d="M200.0,144.2 L210.0,150.0 L200.0,155.8" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="60.0" y1="150.0" x2="115.0" y2="54.7" stroke="#38bdf8" stroke-width="2.8"/><path d="M105.0,60.5 L115.0,54.7 L115.0,66.3" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="60.0" y1="150.0" x2="265.0" y2="54.7" stroke="#34d399" stroke-width="2.8"/><path d="M253.5,53.7 L265.0,54.7 L258.4,64.2" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M90,150 A30,30 0 0 0 75.0,124.0" fill="none" stroke="currentColor" stroke-width="1.4"/><text x="93.4" y="124.9" fill="currentColor" font-size="15" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">α</text><text x="135.0" y="174.0" fill="#f87171" font-size="16" font-weight="700" text-anchor="middle">p<tspan baseline-shift="sub" font-size="14">1</tspan></text><text x="77.5" y="102.4" fill="#38bdf8" font-size="16" font-weight="700" text-anchor="end">p<tspan baseline-shift="sub" font-size="14">2</tspan></text><text x="273.0" y="50.7" fill="#34d399" font-size="16" font-weight="700" text-anchor="start">p<tspan baseline-shift="sub" font-size="14">hệ</tspan></text></svg><figcaption>Hình 2. Động lượng của hệ là đường chéo hình bình hành dựng trên $\vec p_1$, $\vec p_2$ (xanh lá). Góc $\alpha$ giữa hai vector quyết định công thức tính độ lớn.</figcaption></figure>
 
@@ -146,7 +151,7 @@
 <li><strong>Độ biến thiên động lượng</strong>: $\Delta\vec p = \vec p_2 - \vec p_1$ (sau trừ trước), cũng là vector.</li>
 </ul>
 
-<p>Độ biến thiên động lượng bằng xung lượng của lực<sup class="tl-fn"><a href="#tl-fn-2">2</a></sup>. Chia hai vế cho $\Delta t$ được dạng tổng quát của <span class="tl-term"><input type="checkbox" id="tl73-t1"><label for="tl73-t1">định luật II Newton</label><span class="tl-def">Gia tốc của vật cùng hướng với hợp lực, tỉ lệ thuận với độ lớn hợp lực, tỉ lệ nghịch với khối lượng.</span></span>.</p>
+<p>Độ biến thiên động lượng bằng xung lượng của lực<sup class="tl-fn"><a href="#tl-fn-2">2</a></sup>; chia cho $\Delta t$ được dạng tổng quát của <span class="tl-term"><input type="checkbox" id="tl73-t1"><label for="tl73-t1">định luật II Newton</label><span class="tl-def">Gia tốc của vật cùng hướng với hợp lực, tỉ lệ thuận với độ lớn hợp lực, tỉ lệ nghịch với khối lượng.</span></span>.</p>
 
 <div class="tl-fx">
 <p class="tl-fx-name">Độ biến thiên động lượng</p>
@@ -161,10 +166,12 @@
 <p class="tl-fx-note"><strong>Điều kiện áp dụng:</strong> $\vec F$ là hợp lực không đổi trong $\Delta t$; lực thay đổi thì $\vec F$ là lực trung bình.</p>
 </div>
 
+<p>Thay số mở bài: dừng bạn nhỏ ($\Delta p = 0 - 120$) trong $1\ \text{s}$ cần lực độ lớn $120\ \text{N}$; người lớn cũng vậy.</p>
+
 <p>Mẹo nhớ: <strong>"Lực nhỏ thì phải lâu"</strong> — cùng một $\Delta p$, kéo dài $\Delta t$ thì $F$ nhỏ đi.</p>
 
 <details class="tl-details tl-more">
-<summary>🧮 Bấm xem: suy ra từ $\vec F = m\vec a$</summary>
+<summary>🧮 Suy ra từ $\vec F = m\vec a$</summary>
 <p>Với $\vec a = \dfrac{\Delta\vec v}{\Delta t}$ và khối lượng không đổi:</p>
 $$\vec F = m\frac{\Delta\vec v}{\Delta t} = \frac{m\vec v_2 - m\vec v_1}{\Delta t}$$
 $$\vec F = \frac{\Delta\vec p}{\Delta t}$$
@@ -205,7 +212,8 @@ $$\vec F = \frac{\Delta\vec p}{\Delta t}$$
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l10-dongluong-01">
 <p class="tl-label">🔬 Thí nghiệm: xe bật vào đệm lò xo</p>
 <ol class="tl-steps">
-<li><strong>Làm:</strong> xe $m = 0{,}250\ \text{kg}$ chạy trên ray đệm khí tới đệm lò xo gắn cảm biến lực. Cổng quang đo vận tốc lúc tới $v_1$ và lúc bật lại $v_2$ (chiều dương là chiều xe chạy tới). Phần mềm tính xung lượng bằng diện tích dưới đồ thị $F$–$t$ (lực không đổi thì diện tích này là $F\Delta t$). Đo 4 lần, đẩy mạnh dần.</li>
+<li><strong>Làm:</strong> đo độ biến thiên động lượng của xe $0{,}250\ \text{kg}$ khi bật vào đệm lò xo, rồi so với xung lượng cảm biến lực đo được. Chiều dương là chiều xe chạy tới. Đo 4 lần, đẩy mạnh dần.
+<details class="tl-details tl-more"><summary>Đo bằng gì?</summary><p>Xe chạy trên ray đệm khí, đệm lò xo gắn cảm biến lực.<br>Cổng quang đo vận tốc lúc tới $v_1$ và lúc bật lại $v_2$.<br>Phần mềm tính xung lượng bằng diện tích dưới đồ thị $F$–$t$ (lực không đổi thì diện tích này là $F\Delta t$).</p></details></li>
 <li><strong>Quan sát:</strong> so dấu và độ lớn của $v_2$ với $v_1$; xung lượng thay đổi thế nào khi đẩy mạnh dần (video bên dưới).</li>
 <li><strong>Rút ra:</strong> so $|m(v_2 - v_1)|$ với số cảm biến ở bảng dưới (số liệu minh hoạ).</li>
 </ol>
@@ -239,12 +247,12 @@ $$\vec F = \frac{\Delta\vec p}{\Delta t}$$
 </div>
 
 <details class="tl-details tl-more">
-<summary>📊 Bấm xem nhận xét</summary>
+<summary>📊 Nhận xét</summary>
 <p>$|\Delta p|$ tính từ cổng quang: 0,180; 0,2725; 0,3575; 0,4525 $\text{kg}\cdot\text{m/s}$. So với số cảm biến, chênh 1,5–2,2 %: khớp $\Delta p = F\Delta t$.</p><p>Sai số dụng cụ: mỗi tốc độ sai $\pm 0{,}01\ \text{m/s}$ nên $\Delta p$ sai cỡ $\pm 0{,}005$; cảm biến sai $\pm 2\,\%$. Mọi chênh lệch đều nhỏ hơn tổng hai sai số (cảm biến $\pm 2\,\%$ và cổng quang $\pm 0{,}005$). Lần 1 chênh tương đối lớn nhất (2,2 %) vì $\Delta p$ nhỏ nhất. Cả 4 lần cảm biến đều <strong>nhỏ hơn</strong> một chút: đó là sai số hệ thống (cảm biến lấy mẫu sót phần đầu, cuối của xung), không phải ngẫu nhiên.</p>
 </details>
 
 <details class="tl-details tl-more">
-<summary>🧪 Thử với mô phỏng: động lượng của hai quả bóng</summary>
+<summary>🧪 Mô phỏng: động lượng hai quả bóng</summary>
 <iframe src="https://phet.colorado.edu/sims/html/collision-lab/latest/collision-lab_all.html?locale=vi" width="100%" height="520" style="border:1px solid #ddd;border-radius:8px;box-sizing:border-box;max-width:100%;display:block" allowfullscreen loading="lazy" title="Mô phỏng PhET: Va chạm"></iframe>
 <p><strong>Thử:</strong></p>
 <ol class="tl-steps">

@@ -1,7 +1,7 @@
 <div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Vẽ <strong>đồ thị $d$–$t$</strong> từ bảng số liệu.</li>
+<li>Vẽ <strong>đồ thị độ dịch chuyển – thời gian</strong> từ bảng số liệu.</li>
 <li>Tính <strong>vận tốc từ độ dốc</strong>, giữ đúng dấu.</li>
 <li><strong>Đọc đồ thị</strong>: đi, dừng, nhanh, chậm, đổi chiều; tách $s$ với $d$.</li>
 </ul>
@@ -10,7 +10,7 @@
 
 <h3 data-tap="1.2-3">I. Mở bài: đồ thị chuyến đi xe đạp</h3>
 
-<p>Ứng dụng bản đồ trên điện thoại vẽ <strong>toạ độ $x$ của một bạn đi xe đạp theo thời gian $t$</strong>. Bạn chỉ đi qua lại trên một con đường thẳng, gốc toạ độ ở nhà bạn, cũng là chỗ xuất phát, nên ở đây $x$ chính là độ dịch chuyển $d$. Một buổi sáng, màn hình vẽ ra ba đoạn thẳng ①, ②, ③ như Hình 1.</p>
+<p>Ứng dụng bản đồ trên điện thoại vẽ <strong>toạ độ $x$ của một bạn đi xe đạp theo thời gian $t$</strong>. Bạn đi qua lại trên một con đường thẳng; gốc toạ độ ở nhà, cũng là chỗ xuất phát, nên $x$ chính là độ dịch chuyển $d$. Sáng nay, màn hình vẽ ba đoạn thẳng ①, ②, ③ (Hình 1).</p>
 
 <!--FIG1-->
 
@@ -45,12 +45,13 @@
 <p class="tl-fx-cond">Tốc độ trung bình (không âm)</p>
 <p>$$v_\mathrm{tb} = \dfrac{s}{t}$$</p>
 <p class="tl-fx-cond">Vận tốc trung bình (có dấu)</p>
-<p>$$\vec v_\mathrm{tb} = \dfrac{d}{t}$$</p>
+<p>$$\vec v_\mathrm{tb} = \dfrac{\vec d}{t}$$</p>
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$s$</span><span>quãng đường đi được (m)</span></li>
-<li><span class="tl-sym">$d$</span><span>độ dịch chuyển (m)</span></li>
+<li><span class="tl-sym">$d$</span><span>độ dịch chuyển, có dấu theo chiều dương (m)</span></li>
 <li><span class="tl-sym">$t$</span><span>thời gian chuyển động (s)</span></li>
-<li><span class="tl-sym">$v_\mathrm{tb}$</span><span>tốc độ trung bình, hoặc độ lớn vận tốc trung bình khi đi một chiều (m/s)</span></li>
+<li><span class="tl-sym">$v_\mathrm{tb}$</span><span>tốc độ trung bình (m/s)</span></li>
+<li><span class="tl-sym">$\vec v_\mathrm{tb}$</span><span>vận tốc trung bình, có dấu (m/s)</span></li>
 </ul>
 </div>
 
@@ -101,7 +102,7 @@
 <p>Ví dụ: xe đồ chơi xuất phát cách vạch mốc $2\ \text{m}$, chạy ra xa vạch mốc với $1{,}5\ \text{m/s}$ (chiều dương từ vạch mốc ra): $x = 2 + 1{,}5t$ (m).</p>
 
 <details class="tl-details tl-more">
-<summary>🧮 Tự tính trước: lúc $t = 4\ \text{s}$ xe ở đâu? Nếu xe chạy về vạch mốc với cùng tốc độ thì $v$ bằng bao nhiêu?</summary>
+<summary>🧮 Tự tính: lúc $t = 4\ \text{s}$ xe ở đâu? Chạy về vạch mốc cùng tốc độ thì $v$ bằng bao nhiêu?</summary>
 <p>$x = 2 + 1{,}5 \cdot 4 = 8\ \text{m}$. Chạy về vạch mốc là ngược chiều dương, cùng tốc độ $1{,}5\ \text{m/s}$: $v = -1{,}5\ \text{m/s}$.</p>
 </details>
 
@@ -122,15 +123,16 @@
 <p><strong>🔑 Chấm điểm · kẻ một đường thẳng · thẳng là đều</strong></p>
 
 <ul>
-<li>Trục ngang: $t$; trục đứng: $d$. Ghi đơn vị ở đầu mỗi trục.</li>
-<li>Chuyển động thẳng đều: $d = vt$ có dạng $y = ax$, nên đồ thị là <strong>đường thẳng</strong>, hệ số góc là $v$.</li>
+<li>Trục ngang: $t$; trục đứng: $d$, tính từ một gốc $O$ chung (tức vị trí vật). Vật không xuất phát ở $O$ thì lúc $t = 0$ đã có $d \ne 0$.</li>
+<li>Ghi đơn vị ở đầu mỗi trục.</li>
+<li>Chuyển động thẳng đều, xuất phát ở $O$: $d = vt$ có dạng $y = ax$, nên đồ thị là <strong>đường thẳng</strong>, hệ số góc là $v$.</li>
 <li>Điểm đo lệch nhẹ do sai số: kẻ <strong>một</strong> đường thẳng đi gần mọi điểm, không nối gấp khúc.</li>
 </ul>
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l10-dt-dctg-01">
 <p class="tl-label">🔬 Thí nghiệm: bọt khí trong ống nước</p>
 <details class="tl-details tl-more">
-<summary>Cách làm và câu hỏi rút ra</summary>
+<summary>Cách làm, câu hỏi</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> ống thuỷ tinh dài khoảng $60\ \text{cm}$ đựng đầy nước, còn một bọt khí; dán vạch $0$, $10$, $20$, $30$, $40$, $50\ \text{cm}$. Đặt ống nghiêng, bấm đồng hồ khi bọt khí qua vạch $0$, đọc thời điểm nó qua từng vạch.</li>
 <li><strong>Quan sát:</strong> bảng dưới (số liệu minh hoạ); các điểm $(t, d)$ gần như nằm trên một đường thẳng (Hình 2).</li>
@@ -165,7 +167,7 @@
 <!--FIG2-->
 
 <details class="tl-details tl-more">
-<summary>📊 Đọc bảng (số liệu minh hoạ): vì sao hàng $10\ \text{cm}$ lệch nhiều nhất?</summary>
+<summary>📊 Vì sao hàng $10\ \text{cm}$ lệch nhiều nhất?</summary>
 <p>Bấm đồng hồ bằng tay sai cỡ $0{,}1\ \text{s}$ mỗi lần. Ở $t = 2{,}1\ \text{s}$, $0{,}1\ \text{s}$ là gần $5\,\%$; ở $t = 10{,}0\ \text{s}$ chỉ còn $1\,\%$. Vì vậy $d/t$ ở hàng đầu lệch xa $5$ nhất ($4{,}76$), hàng cuối gần nhất. Cách tốt hơn là không chia từng hàng, mà <strong>kẻ một đường thẳng qua các điểm rồi lấy độ dốc</strong> giữa hai điểm xa nhau trên đường, ở đây $\dfrac{30\ \text{cm}}{6\ \text{s}} = 5\ \text{cm/s}$. Nguồn sai số khác: mắt nhìn lệch vạch, bọt khí to nhỏ khác nhau.</p>
 </details>
 
@@ -184,7 +186,7 @@
 
 <h4 data-tap="3.1">4. Độ dốc là vận tốc</h4>
 
-<p><strong>🔑 Dốc nhiều = nhanh · Dốc âm = đi ngược · Nằm ngang = đứng yên</strong></p>
+<p><strong>🔑 Dốc nhiều: nhanh · dốc âm: ngược chiều · ngang: đứng yên</strong></p>
 
 <p>Độ dốc (<span class="tl-term"><input type="checkbox" id="tl52-t1"><label for="tl52-t1">hệ số góc</label><span class="tl-def">Tỉ số giữa độ tăng theo trục đứng và độ tăng theo trục ngang.</span></span>) của đồ thị $d$–$t$ chính là vận tốc:</p>
 
@@ -193,10 +195,12 @@
 <p>$$v = \dfrac{\Delta d}{\Delta t} = \dfrac{d_2 - d_1}{t_2 - t_1}$$</p>
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$v$</span><span>vận tốc, bằng độ dốc của đường (m/s)</span></li>
-<li><span class="tl-sym">$d_1, d_2$</span><span>độ dịch chuyển tại hai điểm đã chọn (m)</span></li>
+<li><span class="tl-sym">$d_1, d_2$</span><span>giá trị $d$ đọc trên trục đứng tại hai điểm đã chọn (m)</span></li>
 <li><span class="tl-sym">$t_1, t_2$</span><span>thời điểm tương ứng (s)</span></li>
 </ul>
 </div>
+
+<p>Thay số Hình 2: $v = \dfrac{30\ \text{cm}}{6\ \text{s}} = 5\ \text{cm/s}$.</p>
 
 <ul>
 <li>Lấy hai điểm xa nhau trên đường, đọc số trên trục, giữ đơn vị.</li>
@@ -219,7 +223,7 @@
 </div>
 
 <details class="tl-details tl-more">
-<summary>➕ Xem thêm: đồ thị cong thì sao?</summary>
+<summary>➕ Đọc thêm: đồ thị cong</summary>
 <p>Vật chạy nhanh dần hay chậm dần thì đồ thị $d$–$t$ là đường cong. Vận tốc tại một thời điểm (vận tốc tức thời) bằng độ dốc của <strong>tiếp tuyến</strong> với đường cong tại điểm đó. Chỗ đường cong dốc hơn, vật chạy nhanh hơn.</p>
 </details>
 
@@ -249,7 +253,7 @@
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l10-dt-dctg-02">
 <p class="tl-label">🔬 Thí nghiệm: đi bộ "vẽ" đồ thị</p>
 <details class="tl-details tl-more">
-<summary>Cách làm và câu hỏi rút ra</summary>
+<summary>Cách làm, câu hỏi</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> trải thước dây $10\ \text{m}$ dọc hành lang. Một bạn đi chậm ra xa vạch $0$ tới vạch $5\ \text{m}$, đứng lại $3\ \text{s}$, rồi bước nhanh về vạch $0$. Một bạn bấm giờ, một bạn ghi vị trí mỗi giây; chấm các điểm lên giấy kẻ ô.</li>
 <li><strong>Quan sát:</strong> đồ thị có ba đoạn: xiên lên thoải, nằm ngang, xiên xuống dốc hơn.</li>
@@ -272,7 +276,7 @@
 <div class="tl-quiz">
 <input type="radio" name="tl52-q4" id="tl52-q4a"><label for="tl52-q4a" class="tl-opt tl-no">A. Đi lên dốc, đi trên đường bằng, rồi xuống dốc</label>
 <input type="radio" name="tl52-q4" id="tl52-q4b"><label for="tl52-q4b" class="tl-opt tl-ok">B. Đi chậm ra xa, đứng lại, rồi quay về nhanh hơn</label>
-<input type="radio" name="tl52-q4" id="tl52-q4c"><label for="tl52-q4c" class="tl-opt tl-no">C. Đi chậm, đi đều, rồi đi nhanh, cùng một chiều</label>
+<input type="radio" name="tl52-q4" id="tl52-q4c"><label for="tl52-q4c" class="tl-opt tl-no">C. Đi chậm, đều, rồi nhanh, cùng một chiều</label>
 <input type="radio" name="tl52-q4" id="tl52-q4d"><label for="tl52-q4d" class="tl-opt tl-no">D. Đi nhanh ra xa, đứng lại, rồi quay về chậm hơn</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Dốc ít, dương: ra xa chậm. Nằm ngang: đứng. Dốc nhiều, âm: quay về nhanh. Đúng như bạn trong thí nghiệm đi bộ.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A đọc đồ thị như hình dạng con đường. C quên rằng đoạn nằm ngang là đứng yên và đoạn đi xuống là đổi chiều. D đảo nhanh/chậm: dốc <strong>ít</strong> là chậm, dốc <strong>nhiều</strong> là nhanh.</p></div>
@@ -296,7 +300,7 @@
 <ol class="tl-steps">
 <li><strong>Làm:</strong> xe chạy dọc thước, dừng một lúc rồi lùi; vẽ đồ thị $d$–$t$ theo thời gian.</li>
 </ol>
-<details class="tl-details tl-more"><summary>Xem sau video: Quan sát và Rút ra</summary>
+<details class="tl-details tl-more"><summary>Sau video: quan sát, rút ra</summary>
 <ol class="tl-steps" start="2">
 <li><strong>Quan sát:</strong> chia đồ thị thành từng đoạn, đọc điểm cuối của đồ thị.</li>
 <li><strong>Rút ra:</strong> mỗi đoạn kể lại một kiểu chuyển động; xem video rồi tự giải thích vị trí điểm cuối.</li>
@@ -317,7 +321,7 @@
 <div class="tl-trap">
 <h4>Bẫy 1: coi đồ thị là con đường</h4>
 
-<p>Đồ thị xiên lên không có nghĩa là vật leo dốc. Trục đứng là <strong>độ dịch chuyển</strong> tính từ gốc, tức là vị trí của vật, không phải độ cao.</p>
+<p>Đồ thị xiên lên không có nghĩa là vật leo dốc. Trục đứng là <strong>vị trí</strong> của vật tính từ gốc (mục 3), không phải độ cao.</p>
 
 <p><strong>🔑 Trục đứng là vị trí, không phải độ cao</strong></p>
 
@@ -356,9 +360,9 @@
 <p><strong>Câu 5.</strong> Ở Hình 3, đường ① và đường ④ cắt nhau tại $t = 2\ \text{s}$. Câu nào đúng?</p>
 <div class="tl-quiz">
 <input type="radio" name="tl52-q6" id="tl52-q6a"><label for="tl52-q6a" class="tl-opt tl-no">A. Lúc $t = 2\ \text{s}$, hai xe có cùng vận tốc</label>
-<input type="radio" name="tl52-q6" id="tl52-q6b"><label for="tl52-q6b" class="tl-opt tl-no">B. Xe ④ chạy nhanh hơn xe ①, vì lúc $t = 0$ đường ④ nằm cao hơn</label>
+<input type="radio" name="tl52-q6" id="tl52-q6b"><label for="tl52-q6b" class="tl-opt tl-no">B. Xe ④ nhanh hơn xe ①, vì lúc $t = 0$ đường ④ nằm cao hơn</label>
 <input type="radio" name="tl52-q6" id="tl52-q6c"><label for="tl52-q6c" class="tl-opt tl-no">C. Lúc $t = 2\ \text{s}$, cả hai xe đều đứng yên</label>
-<input type="radio" name="tl52-q6" id="tl52-q6d"><label for="tl52-q6d" class="tl-opt tl-ok">D. Lúc $t = 2\ \text{s}$, hai xe ở cùng chỗ $d = 8\ \text{m}$ nhưng chạy ngược chiều nhau</label>
+<input type="radio" name="tl52-q6" id="tl52-q6d"><label for="tl52-q6d" class="tl-opt tl-ok">D. Lúc $t = 2\ \text{s}$, hai xe ở cùng chỗ $d = 8\ \text{m}$ nhưng chạy ngược chiều</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Giao điểm cho cùng vị trí: với ④, $d = 14 - 3 \cdot 2 = 8\ \text{m}$. Đường ① đi lên từ $(0;\ 0)$ tới $(2\ \text{s};\ 8\ \text{m})$: $v = \dfrac{8 - 0}{2 - 0} = 4\ \text{m/s}$. Đường ④ đi xuống ($v = -3\ \text{m/s}$): ngược chiều.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A nhầm giao điểm với cùng độ dốc. B dùng độ cao để so nhanh chậm: ④ chỉ <em>xuất phát ở xa hơn</em>, độ dốc của nó ($3\ \text{m/s}$ về độ lớn) nhỏ hơn của ① ($4\ \text{m/s}$). C: cả hai đường đều nghiêng, không xe nào đứng yên. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, xem lại Bẫy 2 ngay trên.</p></div>
 </div>
@@ -367,7 +371,7 @@
 <div class="tl-trap">
 <h4>Bẫy 3: đọc quãng đường ở điểm cuối của đồ thị</h4>
 
-<p>Độ dịch chuyển bằng $d$ cuối trừ $d$ đầu. Vật xuất phát ở gốc thì đọc ngay ở điểm cuối. Vật có quay đầu thì quãng đường phải <strong>cộng độ lớn từng đoạn</strong>.</p>
+<p>Độ dịch chuyển cả lượt bằng $d$ cuối trừ $d$ đầu. Vật xuất phát ở gốc thì đọc ngay ở điểm cuối. Vật có quay đầu thì quãng đường phải <strong>cộng độ lớn từng đoạn</strong>.</p>
 
 <p><strong>🔑 Cuối trừ đầu cho $d$ · cộng từng đoạn cho $s$</strong></p>
 </div>
@@ -453,7 +457,7 @@
 <label><input type="radio" name="tl52-q8-conf" value="khong"> Không chắc</label></p>
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
-<p><strong>Câu 7.</strong> Giữ nguyên chuyển động của xe ở đề gốc, nhưng chọn <strong>chiều dương từ cọc cờ về vạch mốc</strong> (gốc vẫn ở vạch mốc). Vận tốc đoạn $BC$ và độ dịch chuyển lúc $t = 4\ \text{s}$ là:</p>
+<p><strong>Câu 7.</strong> Đề gốc, nhưng chọn <strong>chiều dương từ cọc cờ về vạch mốc</strong> (gốc vẫn ở vạch mốc). Vận tốc đoạn $BC$ và độ dịch chuyển lúc $t = 4\ \text{s}$ là:</p>
 <div class="tl-quiz">
 <input type="radio" name="tl52-q8" id="tl52-q8a"><label for="tl52-q8a" class="tl-opt tl-no">A. $v_{BC} = -2\ \text{m/s}$; $d = 8\ \text{m}$</label>
 <input type="radio" name="tl52-q8" id="tl52-q8b"><label for="tl52-q8b" class="tl-opt tl-no">B. $v_{BC} = 2\ \text{m/s}$; $d = 8\ \text{m}$</label>
@@ -467,7 +471,7 @@
 <h3 data-tap="5.5-6">VI. Đời sống và tổng kết</h3>
 
 <details class="tl-details tl-more">
-<summary>🚆 Bấm xem: bốn nơi đang dùng đồ thị kiểu $d$–$t$</summary>
+<summary>🚆 Bốn nơi dùng đồ thị $d$–$t$</summary>
 <ul>
 <li><strong>Biểu đồ chạy tàu:</strong> ngành đường sắt vẽ vị trí từng đoàn tàu theo thời gian. Hai đường cắt nhau là hai tàu gặp nhau, phải bố trí tránh ở ga.</li>
 <li><strong>Thang máy chung cư:</strong> thang đi theo đường thẳng đứng, nên vị trí của thang chính là độ cao. Độ dốc của đồ thị độ cao – thời gian là vận tốc của thang (m/s, âm khi thang đi xuống); đoạn nằm ngang là lúc thang dừng mở cửa.</li>
