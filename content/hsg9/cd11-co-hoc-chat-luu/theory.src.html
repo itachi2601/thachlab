@@ -1,10 +1,10 @@
 <div class="tl-box">
 <p class="tl-label">🎯 Mục tiêu bài học</p>
 <ul>
-<li>Tính áp suất chất lỏng $p=d\,h$, áp suất tổng $p=p_0+d\,h$ và áp lực lên đáy $F=d\,h\,S$.</li>
-<li>Giải bình thông nhau nhiều chất lỏng bằng mặt phẳng chuẩn $p_A=p_B$.</li>
+<li>Giải thích vì sao càng xuống sâu nước ép càng mạnh, và vì sao có vật nổi, có vật chìm.</li>
+<li>Tính áp suất chất lỏng $p=d\,h$, áp suất tổng $p=p_0+d\,h$, áp lực lên đáy $F=d\,h\,S$; giải bình thông nhau nhiều chất lỏng bằng mặt phẳng chuẩn $p_A=p_B$.</li>
 <li>Dùng $F_A=d\,V_{ch}$ cho vật nổi, lơ lửng, chìm, kể cả khi có dây hoặc lực kế.</li>
-<li>Xét mực nước đổi thế nào khi thả vật vào hoặc khi nước đá chứa <span class="tl-term"><input type="checkbox" id="tl154-t2"><label for="tl154-t2">dị vật</label><span class="tl-def">Vật lạ lẫn trong đá, như sỏi hay gỗ.</span></span> tan hết (HSG).</li>
+<li>Tính mực nước dâng, hạ khi thả vật vào hoặc khi nước đá chứa <span class="tl-term"><input type="checkbox" id="tl154-t2"><label for="tl154-t2">dị vật</label><span class="tl-def">Vật lạ lẫn trong đá, như sỏi hay gỗ.</span></span> tan hết (HSG).</li>
 <li>Quy ước: $g=10$ m/s²; nước $D=1000$ kg/m³; $p_0=10^5$ Pa nếu đề không cho.</li>
 </ul>
 <p>Đọc ~16 phút · học kỹ (làm câu, mở ô, xem clip) ~27 phút · 8 mục · 7 câu tự kiểm tra. Cuối bài phải tự trả lời được <strong>6 câu ở mục Trả bài</strong>.</p>
@@ -33,6 +33,7 @@
 <li>$D=\dfrac mV$ (kg/m³): khối lượng của $1$ m³ chất.</li>
 <li>$d=\dfrac PV=10D$ (N/m³): trọng lượng của $1$ m³ chất.</li>
 <li>Đổi: $1\ \text{g/cm}^3=1000\ \text{kg/m}^3$.</li>
+<li>Dễ lẫn: $D$ hoa là <strong>khối lượng riêng</strong> (kg/m³), $d$ thường là <strong>trọng lượng riêng</strong> (N/m³).</li>
 </ul>
 <table class="tl-table">
 <thead><tr><th>Chất</th><th>$D$ (kg/m³)</th></tr></thead>
@@ -49,10 +50,10 @@
 </details>
 
 <h4>2. Áp suất chất lỏng</h4>
-<p><strong>🔑 Mọi phương · p = d·h · h từ mặt thoáng · cùng độ sâu cùng p</strong></p>
+<p><strong>🔑 p = d·h · h từ mặt thoáng · cùng độ sâu cùng p</strong></p>
 <ul>
 <li>Chất lỏng gây áp suất lên đáy, thành bình và vật nhúng trong nó, theo mọi phương.</li>
-<li>$p=d\,h=10D\,h$ (Pa = N/m²).</li>
+<li>$p=d\,h=10D\,h$ (Pa = N/m²), với $d$ là trọng lượng riêng chất lỏng.</li>
 <li>$h$ là độ sâu từ <strong>mặt thoáng</strong> tới điểm xét, không phải khoảng cách tới đáy.</li>
 <li>Một chất lỏng đứng yên: các điểm cùng độ sâu có cùng áp suất.</li>
 <li>Nhiều lớp không hoà tan chồng nhau: $p=d_1h_1+d_2h_2+\dots$</li>
@@ -68,7 +69,7 @@
 </div>
 
 <h4>3. Áp lực lên đáy không phải lúc nào cũng bằng trọng lượng nước</h4>
-<p><strong>🔑 F = d·h·S · chỉ phụ thuộc h và S · không phải thể tích</strong></p>
+<p><strong>🔑 F = d·h·S · không phụ thuộc thể tích nước</strong></p>
 <ul>
 <li>Áp lực lên đáy phẳng nằm ngang: $F=p\,S=d\,h\,S$.</li>
 <li>Bình trụ thẳng đứng: $F=P_{cl}$ (trọng lượng nước).</li>
@@ -92,7 +93,7 @@
 </details>
 
 <details class="tl-details">
-<summary>🧪 Thử với mô phỏng: áp suất chất lỏng theo độ sâu</summary>
+<summary>🧪 Mô phỏng: áp suất theo độ sâu</summary>
 <iframe src="https://phet.colorado.edu/sims/html/under-pressure/latest/under-pressure_all.html?locale=vi" width="100%" height="520" style="border:1px solid #ddd;border-radius:8px;box-sizing:border-box;max-width:100%;display:block" allowfullscreen loading="lazy" title="Mô phỏng PhET: Áp suất"></iframe>
 <p><strong>Thử:</strong></p>
 <ol class="tl-steps">
@@ -105,12 +106,11 @@
 
 <h3>III. Áp suất khí quyển</h3>
 <p class="tl-claim">Không khí có trọng lượng nên gây áp suất.</p>
-<p><strong>🔑 Không khí có trọng lượng · p₀ ≈ 10⁵ Pa · tác dụng mọi phía</strong></p>
+<p><strong>🔑 p₀ ≈ 10⁵ Pa · tác dụng mọi phía</strong></p>
 <ul>
 <li>Lớp không khí bao quanh Trái Đất gây áp suất lên mọi vật, theo mọi phương: <strong>áp suất khí quyển</strong> $p_0$.</li>
-<li>Ở mực nước biển: $p_0\approx1{,}013\cdot10^5$ Pa $=760$ mmHg. Bài tập lấy $p_0=10^5$ Pa nếu đề không cho.<sup class="tl-fn"><a href="#tl-fn-1">1</a></sup></li>
+<li>Ở mực nước biển: $p_0\approx1{,}013\cdot10^5$ Pa $=760$ mmHg (1 mmHg: áp suất cột thuỷ ngân cao $1$ mm).<sup class="tl-fn"><a href="#tl-fn-1">1</a></sup></li>
 <li>Dưới mặt thoáng hở: $p=p_0+d\,h$.</li>
-<li>1 mmHg là áp suất của cột thuỷ ngân cao $1$ mm.</li>
 </ul>
 <div class="tl-box tl-box--exp">
 <p class="tl-label">🔬 Thí nghiệm: cốc úp, tấm nhựa không rơi</p>
@@ -125,7 +125,6 @@
 <li>Ống thuỷ ngân đầy, úp vào chậu thuỷ ngân: cột thuỷ ngân tụt còn khoảng $76$ cm, phía trên là <span class="tl-term"><input type="checkbox" id="tl154-t1"><label for="tl154-t1">chân không</label><span class="tl-def">Khoảng trống không có không khí.</span></span>.</li>
 <li>Áp suất khí quyển cân bằng với cột thuỷ ngân: $p_0=d_{Hg}\,h=136\,000\cdot0{,}76\approx1{,}03\cdot10^5$ Pa.</li>
 <li>Nghiêng ống: cột thuỷ ngân dài ra, nhưng chiều cao thẳng đứng vẫn $76$ cm.</li>
-<li>Dùng nước thay thuỷ ngân thì cột cao $\dfrac{p_0}{d_n}\approx10$ m.</li>
 </ul>
 <!--FIG2-->
 <p>Thợ lặn ở độ sâu $5$ m dưới mặt hồ nước ngọt ($p_0=10^5$ Pa). Áp suất tổng cộng tác dụng lên thợ lặn là:</p>
@@ -140,7 +139,7 @@
 <details class="tl-details">
 <summary>🚀 Mở rộng HSG: ống hút, bơm hút, độ cao</summary>
 <p>Hút nước bằng ống: miệng hút bớt không khí trong ống, áp suất trong ống giảm, $p_0$ bên ngoài đẩy nước lên.</p>
-<p>Bơm hút chỉ nâng nước tối đa cỡ $\dfrac{p_0}{d_n}\approx10$ m (thực tế thấp hơn một chút).</p>
+<p>Dùng nước thay thuỷ ngân thì cột cao $\dfrac{p_0}{d_n}\approx10$ m; vì vậy bơm hút chỉ nâng nước tối đa cỡ $10$ m (thực tế thấp hơn một chút).</p>
 <p>Gần mặt đất, lên cao khoảng $12$ m thì áp suất khí quyển giảm cỡ $1$ mmHg (xấp xỉ, vì không khí loãng dần).</p>
 </details>
 
@@ -159,7 +158,7 @@
 <li>Chứa một chất lỏng đứng yên: mặt thoáng ở mọi nhánh cùng độ cao, nhánh to hay nhỏ, thẳng hay nghiêng đều vậy.</li>
 <li>Ví dụ: ấm trà và vòi ấm, ống nước trong suốt <span class="tl-term"><input type="checkbox" id="tl154-t3"><label for="tl154-t3">dóng mực</label><span class="tl-def">Đánh dấu các điểm cùng độ cao.</span></span> khi xây nhà.</li>
 </ul>
-<p><strong>🔑 Hai chất lỏng · mặt phẳng chuẩn · p_A = p_B · d₁h₁ = d₂h₂</strong></p>
+<p><strong>🔑 Hai chất lỏng · mặt phẳng chuẩn · p_A = p_B</strong></p>
 <ol class="tl-steps">
 <li>Chọn mặt phẳng ngang đi qua mặt phân cách <strong>thấp nhất</strong>, để ở nhánh còn lại mặt phẳng nằm trong cùng một chất lỏng liên tục.</li>
 <li>Lấy hai điểm A, B trên mặt phẳng đó, ở hai nhánh.</li>
@@ -192,7 +191,7 @@
 <h4>1. Lực đẩy Archimedes</h4>
 <p><strong>🔑 Hướng lên · F_A = d·V_ch · V_ch là phần chìm</strong></p>
 <ul>
-<li>Vật nhúng trong chất lỏng bị đẩy thẳng đứng lên: $F_A=d_{cl}\,V_{ch}=10D_{cl}\,V_{ch}$.</li>
+<li>Vật nhúng trong chất lỏng bị đẩy thẳng đứng lên: $F_A=d_{cl}\,V_{ch}=10D_{cl}\,V_{ch}$, $d_{cl}$ là trọng lượng riêng chất lỏng.</li>
 <li>$V_{ch}$ là thể tích chất lỏng bị vật chiếm chỗ, tức phần vật đang chìm. Chìm hẳn thì $V_{ch}=V$.</li>
 <li>$F_A$ chỉ phụ thuộc $D_{cl}$ và $V_{ch}$, không phụ thuộc chất làm vật, khối lượng vật hay độ sâu.</li>
 <li>Ví dụ: vật $150$ cm³ chìm hẳn trong nước: $F_A=10\,000\cdot150\cdot10^{-6}=1{,}5$ N.</li>
@@ -219,7 +218,7 @@
 </ul>
 <p><strong>🔑 Nổi yên · P = F_A · V_ch/V = D_v/D_cl</strong></p>
 <ul>
-<li>$d_vV=d_{cl}V_{ch}$ nên $\dfrac{V_{ch}}V=\dfrac{D_v}{D_{cl}}$.</li>
+<li>$d_vV=d_{cl}V_{ch}$ nên $\dfrac{V_{ch}}V=\dfrac{D_v}{D_{cl}}$ (tỉ số khối lượng riêng).</li>
 <li>Vật hình hộp hay hình trụ nổi thẳng đứng: $\dfrac{h_{ch}}{h}=\dfrac{D_v}{D_{cl}}$.</li>
 <li>Ví dụ: khối gỗ cao $10$ cm, $D=750$ kg/m³ trong nước: chìm $7{,}5$ cm, nổi $2{,}5$ cm.</li>
 </ul>
@@ -261,7 +260,7 @@
 </div>
 
 <details class="tl-details">
-<summary>🧪 Thử với mô phỏng: lực đẩy Archimedes</summary>
+<summary>🧪 Mô phỏng: lực đẩy Archimedes</summary>
 <iframe src="https://phet.colorado.edu/sims/html/buoyancy/latest/buoyancy_all.html?locale=vi" width="100%" height="520" style="border:1px solid #ddd;border-radius:8px;box-sizing:border-box;max-width:100%;display:block" allowfullscreen loading="lazy" title="Mô phỏng PhET: Sự nổi"></iframe>
 <p><strong>Thử:</strong></p>
 <ol class="tl-steps">
@@ -303,7 +302,7 @@
 </ol>
 </details>
 <details class="tl-details">
-<summary>✍️ Thử đổi số: thay viên sỏi bằng mẩu gỗ nặng 54 g thì sao? <small>(tự nghĩ trước, rồi mới bấm xem)</small></summary>
+<summary>✍️ Thử đổi số: thay sỏi bằng mẩu gỗ 54 g? <small>(tự nghĩ trước rồi mới bấm)</small></summary>
 <p>Gỗ nổi ($D\lt D_n$) nên sau khi đá tan gỗ vẫn chiếm chỗ $\dfrac{54}{1}=54$ cm³. Tổng chiếm chỗ vẫn $360+54=414$ cm³, mực nước <strong>không đổi</strong>.</p>
 </details>
 

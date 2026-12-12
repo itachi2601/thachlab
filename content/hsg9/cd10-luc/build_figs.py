@@ -90,13 +90,13 @@ sPc, tPc = vec_luc("r", cx, cy, -n[0], -n[1], Nn, K3, w=2, dash="5 4")         #
 assert abs(tPs[0] + tPc[0] - 2 * cx - (tPp[0] - cx)) < 0.2 and abs(tPs[1] + tPc[1] - 2 * cy - (tPp[1] - cy)) < 0.2
 b += sPs + sPc + sN + sF + sPp + f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="3.5" fill="currentColor"/>'
 b += text(tPp[0] + 8, tPp[1] + 2, "P", RED, 18, "start", "700")
-b += text(tN[0] - 6, tN[1] - 4, "N", BLUE, 18, "end", "700")
+b += text(tN[0] - 6, tN[1] - 4, "Q", BLUE, 18, "end", "700")
 b += sub("F", "msn", ORG, tF[0] + 6, tF[1] - 14, 17, "start")
 b += sub("P sin α", "", RED, tPs[0] - 6, tPs[1] + 18, 15, "end")
 b += sub("P cos α", "", RED, tPc[0] + 8, tPc[1] + 8, 15, "start")
 b += arc(bx0, by0, 52, 0, AL) + text(bx0 + 58, by0 - 8, "α", "currentColor", 17, "start", "700")
 fig3 = wrap("0 0 440 245", "Vật 10 kg đứng yên trên mặt dốc 30 độ: P chia thành P sin α dọc dốc và P cos α ép vào dốc",
-            b, "Hình 3. Vật 10 kg (P = 100 N) đứng yên trên dốc 30° (1 N ứng 0,9 px). F<sub>msn</sub> bằng P sin α = 50 N, N bằng P cos α ≈ 86,6 N.")
+            b, "Hình 3. Vật 10 kg (P = 100 N) đứng yên trên dốc 30° (1 N ứng 0,9 px). F<sub>msn</sub> bằng P sin α = 50 N, Q bằng P cos α ≈ 86,6 N.")
 
 # ---------- Hình 4: thanh AB đồng chất 1,2 m, tựa O (k = 1,2 px/N, 1 m ứng 280 px) ----------
 K4, M = 1.2, 280
@@ -115,7 +115,7 @@ assert 50 + 20 + 20 == 90 and abs(50 * 0.4 - (20 * 0.2 + 20 * 0.8)) < 1e-9
 b += text(xA, tA[1] + 20, "50 N", RED, 16, "middle", "700")
 b += text(xG + 6, tG[1] + 20, "20 N", RED, 16, "start", "700")
 b += text(xB, tB[1] + 20, "F = 20 N", ORG, 16, "middle", "700")
-b += text(xO + 10, tO[1] + 6, "N = 90 N", BLUE, 16, "start", "700")
+b += text(xO + 10, tO[1] + 6, "Q = 90 N", BLUE, 16, "start", "700")
 b += text(xA, yb - 14, "A", "currentColor", 16, "middle", "700") + text(xB, yb - 14, "B", "currentColor", 16, "middle", "700")
 b += text(xG, yb - 14, "G", "currentColor", 16, "middle", "700")
 b += text(xO - 20, yb + 32, "O", "currentColor", 16, "end", "700")
@@ -126,7 +126,7 @@ b += line(xO, y2, xB, y2, GRN, 2) + line(xO, y2 - 5, xO, y2 + 5, GRN, 2) + line(
 b += text((xO + xB) / 2, y2 + 17, "0,8 m", GRN, 15, "middle", "600")
 b += line(xO, y1, xG, y1, GRN, 2) + line(xG, y1 - 5, xG, y1 + 5, GRN, 2)
 b += text((xO + xG) / 2, y1 - 8, "0,2 m", GRN, 15, "middle", "600")
-fig4 = wrap("0 0 440 296", "Thanh đồng chất AB tựa tại O: lực 50 N ở A, trọng lượng 20 N ở G, lực F = 20 N ở B và phản lực N = 90 N",
+fig4 = wrap("0 0 440 296", "Thanh đồng chất AB tựa tại O: lực 50 N ở A, trọng lượng 20 N ở G, lực F = 20 N ở B và phản lực Q = 90 N",
             b, "Hình 4. Thanh nằm ngang cân bằng (1 N ứng 1,2 px). Moment quanh O: 50·0,4 = 20·0,2 + 20·0,8 = 20 N·m. Tổng lực: 50 + 20 + 20 = 90 N.")
 
 src = open(os.path.join(HERE, "theory.src.html"), encoding="utf8").read()

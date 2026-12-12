@@ -154,15 +154,19 @@
 
 <h4>1. Đo nhiều lần, ghi kết quả</h4>
 <p><strong>🔑 Trung bình · độ lệch tuyệt đối · cộng sai số dụng cụ · $A\pm\Delta A$</strong></p>
+<p>Đo nhiều lần cho nhiều số hơi khác nhau. Ba bước sau gom chúng thành một kết quả $A\pm\Delta A$:</p>
+<ol>
+<li>Lấy trung bình: $A_{tb}=\dfrac{A_1+A_2+\dots+A_n}{n}$.</li>
+<li>Cộng hai phần sai số: $\Delta A=\Delta A_{ng}+\Delta A_{dc}$.</li>
+<li>Làm tròn rồi ghi: $\Delta A$ giữ một <span class="tl-term"><input type="checkbox" id="tl160-t2"><label for="tl160-t2">chữ số có nghĩa</label><span class="tl-def">Chữ số tính từ chữ số khác 0 đầu tiên sang phải, kể cả số 0 cuối sau dấu phẩy.</span></span>, $A_{tb}$ làm tròn cùng hàng thập phân với $\Delta A$, kèm đơn vị.</li>
+</ol>
+<p>Hai phần sai số ở bước 2:</p>
 <ul>
-<li>Giá trị đại diện: $A_{tb}=\dfrac{A_1+A_2+\dots+A_n}{n}$.</li>
-<li>Sai số ngẫu nhiên: $\Delta A_{ng}$ là trung bình của các $|A_i-A_{tb}|$ (lấy giá trị tuyệt đối).</li>
-<li>Sai số dụng cụ: $\Delta A_{dc}$ lấy bằng nửa độ chia nhỏ nhất (ĐCNN), một quy ước thường dùng ở trường phổ thông.</li>
-<li>Sai số tuyệt đối $\Delta A=\Delta A_{ng}+\Delta A_{dc}$. Sai số tương đối $\delta A=\dfrac{\Delta A}{A_{tb}}$.</li>
-<li>Tính $\delta A$ bằng $\Delta A$ chưa làm tròn (ví dụ $0{,}13$), chỉ làm tròn ở kết quả cuối.</li>
-<li>Quy cách: $\Delta A$ giữ một <span class="tl-term"><input type="checkbox" id="tl160-t2"><label for="tl160-t2">chữ số có nghĩa</label><span class="tl-def">Chữ số tính từ chữ số khác 0 đầu tiên sang phải, kể cả số 0 cuối sau dấu phẩy.</span></span>, $A_{tb}$ làm tròn cùng hàng thập phân với $\Delta A$, kèm đơn vị.</li>
-<li>Giữ một chữ số có nghĩa là quy ước dạy học thông dụng, không phải chuẩn duy nhất: quy tắc quốc tế thường giữ hai chữ số khi chữ số đầu là $1$.</li>
+<li>Sai số ngẫu nhiên $\Delta A_{ng}$: trung bình của các $|A_i-A_{tb}|$.</li>
+<li>Sai số dụng cụ $\Delta A_{dc}$: nửa độ chia nhỏ nhất (ĐCNN) của dụng cụ.</li>
 </ul>
+<p>Sai số tương đối $\delta A=\dfrac{\Delta A}{A_{tb}}$ cho biết sai bao nhiêu phần trăm; tính bằng $\Delta A$ chưa làm tròn.</p>
+<p>Cả bài dùng một quy ước: sai số giữ <strong>một</strong> chữ số có nghĩa. Đề yêu cầu khác thì làm theo đề.</p>
 <div class="tl-box tl-box--exp">
 <p class="tl-label">🔬 Thí nghiệm: đọc hiệu điện thế 5 lần</p>
 <ol class="tl-steps">
@@ -227,7 +231,7 @@
 <li>Nhân với hằng số đúng không đổi $\delta$. Đo tiêu cự qua $d=d'=2f$, tức $f=\dfrac d2$: $\delta f=\delta d$.</li>
 <li>Ví dụ: $d_{tb}=20{,}10\ \text{cm}$, $\Delta d=0{,}21\ \text{cm}$ nên $\delta d\approx1{,}0\%$. $f=10{,}05\ \text{cm}$, $\Delta f=f\cdot\delta d\approx0{,}1\ \text{cm}$, ghi $f=10{,}1\pm0{,}1\ \text{cm}$.</li>
 <li>Dụng cụ có ghi cấp chính xác thì lấy cấp chính xác nhân giá trị lớn nhất của thang đo; không trộn hai cách cho cùng một dụng cụ.</li>
-<li>Bài này dùng một chữ số có nghĩa cho sai số; nếu đề thi yêu cầu hai chữ số thì làm theo đề.</li>
+<li>Quy tắc quốc tế thường giữ hai chữ số có nghĩa khi chữ số đầu là $1$ (ghi $0{,}13$ thay vì $0{,}1$). Đề thi yêu cầu vậy thì làm theo đề.</li>
 </ul>
 </details>
 
