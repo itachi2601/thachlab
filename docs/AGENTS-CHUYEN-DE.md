@@ -18,6 +18,7 @@ lệch là exit 1 kèm lệnh hoàn tác. Sửa script thì giữ nguyên phần
 
 - Chú thích, ghi chú, đáp án, bảng ký hiệu có nhiều ý (kể cả trong bài lý thuyết và bài tập): **mỗi ý một dòng riêng**, không ghép nhiều ý vào một dòng bằng "·", ";" hay dấu phẩy. Ngoại lệ duy nhất: dòng 🔑 từ khoá 3–6 chữ.
 - **Đường sức từ vẽ nét đứt; đầu mũi tên là hai vạch chéo lệch 30° so với đường chính, đầu nhọn** (helper `field_line`/`field_path`/`chevron` trong `.claude/skills/soan-bai-ly-thuyet-tuong-tac/scripts/svg_lib.py`; chi tiết ở `references/hinh-svg.md`). Hình cũ vẽ đường sức bằng `arrow()`/marker đặc thì sửa khi đụng tới bài.
+- **Quy ước mũi tên chung (thầy nhắc lại 12/12/2026)**: áp cho MỌI mũi tên trong hình học sinh xem (SVG Python, component React, video PIL): đầu vuốt nhọn, hai cạnh nhỏ mỗi cạnh hợp với cạnh lớn (thân) đúng 30°; nét `stroke-linejoin="miter"` + `stroke-linecap="butt"` (đầu tròn `round` làm cùn đỉnh). Helper: `svg_lib.chevron` (Python), `Chevron` trong `components/lessons/cong-cu/chung.tsx` (React). Ngoại lệ: bản vẽ kỹ thuật cơ khí theo TCVN (skill `de-thi-cnctm`, đường kích thước).
 
 # Nơi lưu nội dung bồi dưỡng HSG KHTN 9 – Vật lí (thầy chốt 10/10/2026)
 Đề, pre-test, chuyên đề, bài soạn cho lớp bồi dưỡng HSG KHTN 9 (và nội dung THCS nền cho lớp đó) **lưu gốc ở**

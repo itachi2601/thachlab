@@ -120,3 +120,4 @@
 - [Sức khỏe + ứng dụng tập A/B/C](project_thachlab_tap_luyen.md) — /suc-khoe, bản thử
 - [Trang lộ trình admin](project_thachlab_lo_trinh_admin.md) — chưa thử trình duyệt
 - [Rà soát website 18/11](project_thachlab_ra_soat_website_2026_11_18.md) — đợt 2, 3 chờ chọn
+- [Quy ước mũi tên](feedback_quy_uoc_mui_ten.md) — đầu V nhọn, cạnh nhỏ 30° với thân

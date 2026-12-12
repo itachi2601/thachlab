@@ -61,7 +61,7 @@ export function Label({
   );
 }
 
-/** Đầu mũi tên chevron 30° tại (x, y), hướng theo góc `ang` (rad, toạ độ SVG). */
+/** Đầu mũi tên chevron tại (x, y), hướng theo góc `ang` (rad, toạ độ SVG): mỗi vạch lệch 30° so với thân, đỉnh nhọn (miter). */
 export function Chevron({ x, y, ang, len = 0.5, color = "currentColor", w = 0.1 }: { x: number; y: number; ang: number; len?: number; color?: string; w?: number }) {
   const a1 = ang + Math.PI - Math.PI / 6, a2 = ang + Math.PI + Math.PI / 6;
   return (
@@ -70,8 +70,9 @@ export function Chevron({ x, y, ang, len = 0.5, color = "currentColor", w = 0.1 
       stroke={color}
       strokeWidth={w}
       fill="none"
-      strokeLinecap="round"
-      strokeLinejoin="round"
+      strokeLinecap="butt"
+      strokeLinejoin="miter"
+      strokeMiterlimit={10}
     />
   );
 }

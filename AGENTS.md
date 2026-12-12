@@ -117,7 +117,7 @@ Subagent ghim model: `kien-truc-du-lieu` (opus) schema/RLS/migration/backup · `
 - `Bash` bị sandbox chặn `*.supabase.co` → gặp 403 CONNECT thì chuyển tab terminal, đừng thử lại. Phiên cloud: in lệnh cho thầy, đừng giả vờ chạy được.
 
 # Quy tắc hình và chú thích trong bài học
-**Hình/chú thích bài học**: mỗi ý một dòng; đường sức từ nét đứt, mũi tên chevron 30°. Chi tiết: `docs/AGENTS-CHUYEN-DE.md`.
+**Hình/chú thích bài học**: mỗi ý một dòng; đường sức từ nét đứt; **mọi mũi tên** (vectơ, đường sức, tia, chiều dòng) đầu V vuốt nhọn: hai cạnh nhỏ hợp với thân 30°, đỉnh miter — không tam giác đặc, không đầu tròn. Chi tiết: `docs/AGENTS-CHUYEN-DE.md`.
 
 # Nơi lưu nội dung bồi dưỡng HSG KHTN 9 – Vật lí
 **Nội dung HSG KHTN 9 Vật lí** lưu gốc ở `/Users/MAC/Documents/THPT/Lop09/00_Dung_chung/HSG_KHTN9_Vat_li/` (đọc README ở đó). Chi tiết: `docs/AGENTS-CHUYEN-DE.md`.

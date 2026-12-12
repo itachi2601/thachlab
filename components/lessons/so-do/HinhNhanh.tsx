@@ -39,10 +39,11 @@ function Mui({ x1, y1, x2, y2, mau }: { x1: number; y1: number; x2: number; y2: 
   const a = Math.atan2(y2 - y1, x2 - x1);
   // làm tròn 2 số lẻ: máy chủ và trình duyệt tính sin/cos lệch nhau ở số lẻ thứ 14 → lỗi hydration
   const p = (d: number) => `${(x2 - 7 * Math.cos(a + d)).toFixed(2)},${(y2 - 7 * Math.sin(a + d)).toFixed(2)}`;
+  // đầu V: mỗi vạch lệch 30° so với thân, đỉnh nhọn (miter) — quy ước mũi tên thầy chốt
   return (
-    <g stroke={mau} strokeWidth={2.2} fill="none" strokeLinecap="round" strokeLinejoin="round">
+    <g stroke={mau} strokeWidth={2.2} fill="none" strokeLinecap="butt" strokeLinejoin="miter" strokeMiterlimit={10}>
       <line x1={x1} y1={y1} x2={x2} y2={y2} />
-      <polyline points={`${p(0.45)} ${x2},${y2} ${p(-0.45)}`} />
+      <polyline points={`${p(Math.PI / 6)} ${x2},${y2} ${p(-Math.PI / 6)}`} />
     </g>
   );
 }
