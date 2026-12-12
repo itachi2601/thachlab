@@ -68,7 +68,7 @@ def knum(v, d=1):
     return num(v, d).replace(",", "{,}")
 
 
-# ---------------- Hình 1: hai người trượt băng (mở bài — số liệu khớp đoạn mở bài: 30 kg 4 m/s, 60 kg 2 m/s) ----------------
+# ---------------- Hình 1: hai người đi ván trượt (mở bài — số liệu khớp đoạn mở bài: 30 kg 4 m/s, 60 kg 2 m/s) ----------------
 CUR["fig"] = 1
 VB[1] = (440, 285)
 b = defs("f1")
@@ -76,7 +76,8 @@ V_NHO, V_LON, KV = 4.0, 2.0, 38.0       # m/s, px/(m/s): mũi tên vận tốc t
 
 
 def skater(x, gr, s, w):
-    """Người trượt băng nghiêng người về trước, một chân đẩy sau, hai tay giữ thăng bằng; w = độ dày thân (gợi khối lượng)."""
+    """Người đi ván trượt nghiêng người về trước, chân trụ trên ván, một chân đẩy sau, hai tay giữ thăng bằng; w = độ dày thân (gợi khối lượng).
+    gr = mặt ván; bánh ván vẽ ở vòng lặp bên dưới."""
     P = lambda dx, dy: (x + dx * s, gr - dy * s)
     hip, sh, knee, foot = P(-4, 52), P(12, 92), P(8, 28), P(0, 8)
     out = ""
@@ -87,8 +88,8 @@ def skater(x, gr, s, w):
                 f'stroke-width="{ww:.1f}" stroke-linecap="round"/>')
     seg(hip, knee, w * .8); seg(knee, foot, w * .8)                 # chân trụ gập gối
     seg(hip, P(-24, 26), w * .8); seg(P(-24, 26), P(-40, 12), w * .8)   # chân đẩy ra sau
-    seg(P(-48, 10), P(-32, 14), 2.6, BLUE)                          # lưỡi trượt chân sau (nhấc)
-    seg(P(-20, 2), P(22, 2), 3, BLUE)                               # lưỡi trượt chân trụ
+    seg(P(-48, 10), P(-32, 14), 2.6)                                # bàn chân sau (nhấc)
+    seg(P(-20, 2), P(22, 2), 3, BLUE)                               # tấm ván dưới chân trụ
     seg(hip, sh, w)                                                 # thân nghiêng
     seg(sh, P(38, 78), w * .6); seg(sh, P(-20, 72), w * .6)         # hai tay
     hc = P(20, 106)
@@ -100,8 +101,11 @@ def skater(x, gr, s, w):
 for (x, gr, s, w, v, ten, kl, mo_ta) in ((80, 122, 0.72, 4.5, V_NHO, "bạn nhỏ", "30 kg", "lướt nhanh"),
                                          (80, 268, 1.0, 9.0, V_LON, "người lớn", "60 kg", "lướt chậm")):
     b += line(20, gr, 420, gr, "currentColor", 1.5, "", .45, check=False)
-    b += skater(x, gr, s, w)
-    ya = gr - 52 * s                                   # đuôi mũi tên đặt ở hông người
+    b += skater(x, gr - 8 * s, s, w)                   # nâng người + ván để vẽ bánh ván chạm đất
+    for dx in (-12, 14):
+        b += (f'<circle cx="{x + dx * s:.1f}" cy="{gr - 4 * s:.1f}" r="{4 * s:.1f}" fill="none" '
+              f'stroke="currentColor" stroke-width="2"/>')
+    ya = gr - 60 * s                                   # đuôi mũi tên đặt ở hông người
     x1 = x - 4 * s
     x2 = x1 + KV * v
     b += arrow("f1", "g", x1, ya, x2, ya, 3.2, name=f"v {ten}")
@@ -111,7 +115,7 @@ for (x, gr, s, w, v, ten, kl, mo_ta) in ((80, 122, 0.72, 4.5, V_NHO, "bạn nh�
     b += text(x + 44 * s, gr - 112 * s + 17, kl, "currentColor", 14, "start", "500")
 assert abs(KV * V_NHO / (KV * V_LON) - 2) < 1e-9
 fig1 = wrap(f"0 0 {VB[1][0]} {VB[1][1]}",
-            "Hai người trượt băng lướt cùng chiều: bạn nhỏ 30 kg lướt nhanh, người lớn 60 kg lướt chậm; mũi tên vận tốc dài gấp đôi nhau", b,
+            "Hai người đi ván trượt lướt cùng chiều: bạn nhỏ 30 kg lướt nhanh, người lớn 60 kg lướt chậm; mũi tên vận tốc dài gấp đôi nhau", b,
             "Hình 1. Bạn nhỏ nhẹ nhưng nhanh, người lớn nặng nhưng chậm (mũi tên xanh lá dài theo tỉ lệ tốc độ). Ai khó dừng hơn?")
 
 # ---------------- Hình 2: cộng hai vector động lượng theo quy tắc hình bình hành ----------------

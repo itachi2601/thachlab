@@ -14,7 +14,7 @@ Ba thói quen dạy của thầy, bài nào cũng phải có đủ:
 2. **Trả bài trước khi giải bài tập.** Một mục `<h3>` "Trả bài" gồm 4–6 câu hỏi nhớ lại (phát biểu, công thức + ký hiệu, đặc điểm, điểm dễ nhầm, công thức suy ra từ đâu), mỗi câu một `<details>` (không kèm dòng nhắc, tiêu đề câu hỏi tự nói rõ việc cần làm). Mục này đứng **trước** bài toán mẫu.
 3. **Bài toán mẫu: đọc đề đến đâu, nêu dữ liệu và kiến thức đến đó.** Chép đề trong hộp "Đề bài", rồi bảng ba cột **Câu trong đề | Dữ liệu | Kiến thức liên quan** (`.tl-table--data`), mỗi hàng một câu/cụm của đề. Sau bảng mới đến lời giải (ẩn trong `<details>`, các bước đánh số bằng `.tl-steps`), cuối cùng bước kiểm tra kết quả. **Ô 💡 Gợi ý bước đầu** (thầy duyệt 26/11/2026, P4): bài nào chỉ có hộp "✍️ Tự giải trước" + "Bấm xem đáp số" + link Bài mẫu · Dạng N thì đặt ngay TRƯỚC ô đáp số một `<details class="tl-details tl-more"><summary>💡 Gợi ý bước đầu</summary><p>…</p></details>`: một câu 20–45 chữ, không chữ số, không lộ đáp số/biểu thức thay số, chỉ ra đại lượng/định luật dùng đầu tiên hoặc việc làm trước (chọn trục, vẽ lực, đổi đơn vị…), viết riêng theo bảng phân tích của đề.
 
-Bài mẫu chuẩn (đọc để bắt chước nhịp): `assets/mau-bai-dl3-newton/` trong skill, bản đầy đủ ở `content/lesson-samples/l10-dinh-luat-3-newton/` của repo.
+Bài mẫu chuẩn (đọc để bắt chước nhịp): `assets/mau-bai-dl3-newton/` trong skill, bản đầy đủ ở `content/lesson-samples/l10-dinh-luat-3-newton/` của repo. Bản trong `assets/` còn bối cảnh sân băng cũ: chỉ học nhịp, KHÔNG chép bối cảnh (bài thật đã đổi sang ván trượt có bánh).
 Bài mẫu thứ hai — **mới nhất, có đủ bộ công cụ xem thử**: `content/lesson-samples/l11-mo-ta-song/` (Bài 8 Mô tả sóng, lớp 11)
 và `content/lesson-samples/l11-giao-thoa-song/` (Bài 12 Giao thoa sóng, đã đăng).
 Trạng thái: **mẫu đầu tiên chưa được thầy xem trên web** — mọi quy ước dưới đây rút từ lần làm đó, sẽ chỉnh khi thầy phản hồi (xem mục cuối).
@@ -34,7 +34,7 @@ Trạng thái: **mẫu đầu tiên chưa được thầy xem trên web** — m�
 - Phiên sau (hoặc thầy nói "tiếp bài X"): đọc `ra-soat.md` + `git log -3 -- <thư-mục-bài>` thay vì kiểm lại từ đầu hay nạp lại phiên cũ.
 
 1. **Chọn bài + nguồn.** Lớp → Chương → Bài (xem `public/data/catalog.json`). **Soạn lại bài đã đăng thì đọc trước bài đang có trên web (`lesson_items` mục `ly_thuyet`) và mô tả bài/YCCĐ của nó**, liệt kê các ý bắt buộc để bản mới không bỏ sót (bài Mô tả sóng cũ thiếu hẳn phương trình sóng và trễ pha dù mô tả bài có ghi). Nội dung lấy từ chương trình/SGK làm ý tưởng và số liệu; **không chép nguyên văn, không dùng ảnh của sách có bản quyền** (Halliday, SGK...) trên trang công khai — vẽ lại bằng SVG.
-2. **Phiếu bài** (trong đầu/scratchpad): 1 ví dụ đời thường mở bài · khái niệm/định luật + phát biểu chuẩn · công thức + ký hiệu + đơn vị · 1–2 **hiểu lầm kinh điển** của học sinh · 1 ví dụ số · 3–4 ứng dụng đời sống. Hiểu lầm kinh điển là xương sống của bài — chọn đúng chỗ học sinh hay sai.
+2. **Phiếu bài** (trong đầu/scratchpad): 1 ví dụ đời thường mở bài (cảnh học sinh đã sống qua: xe đạp, sân trường, đá bóng…; **không dùng trượt băng** — `docs/PHUONG-PHAP-NOI-DUNG-LY-THUYET.md` mục 4.6) · khái niệm/định luật + phát biểu chuẩn · công thức + ký hiệu + đơn vị · 1–2 **hiểu lầm kinh điển** của học sinh · 1 ví dụ số · 3–4 ứng dụng đời sống. Hiểu lầm kinh điển là xương sống của bài — chọn đúng chỗ học sinh hay sai.
 3. **Viết `theory.html`** theo dàn ý dưới + linh kiện trong `references/linh-kien-html.md`.
 4. **Vẽ hình** 2–4 hình SVG theo `references/hinh-svg.md`, dùng `scripts/svg_lib.py` (sinh bằng script, chèn idempotent như `build_figs.py` của bài mẫu).
 4b. **Ghi thí nghiệm vào kho dữ liệu** `content/thi-nghiem/` (một file JSON cho mỗi thí nghiệm hoặc ví dụ: dụng cụ, các bước, tham số + khoảng giá trị, phương trình, số liệu mẫu, hiểu lầm hay gặp, gợi ý mô phỏng). Đây là dữ liệu nguồn cho giai đoạn **làm mô phỏng** tiếp theo, nên không để thí nghiệm chỉ nằm trong HTML. Gắn `data-exp="<id>"` lên hộp `.tl-box--exp` / `<figure>` tương ứng. Quy ước đầy đủ: `content/thi-nghiem/README.md`.
@@ -66,7 +66,7 @@ Dùng `<h3>` làm mốc — `wrapTheorySections` cắt đoạn theo `<h3>` để
 
 | Phần | Nội dung | Linh kiện |
 |---|---|---|
-| I. Mở bài | Tình huống đời thường gần học sinh (sân băng, xưởng CNC, xe đạp, bếp...), kể bằng người dẫn chuyện trung tính (**KHÔNG** dùng vai "thầy"), kết bằng câu hỏi "tại sao?" | hộp **dự đoán** (radio) |
+| I. Mở bài | Tình huống học sinh đã sống qua (sân trường, xe đạp, đá bóng, bếp, xưởng CNC...; không dùng trượt băng), kể bằng người dẫn chuyện trung tính (**KHÔNG** dùng vai "thầy"), kết bằng câu hỏi "tại sao?" | hộp **dự đoán** (radio) |
 | II. Kiến thức | **Từ khoá để nhớ** (xem mục "Ít chữ") + phát biểu dạng gạch đầu dòng + công thức + ký hiệu; mỗi ý có **ví dụ**; ít nhất một **thí nghiệm** Làm–Quan sát–Rút ra, trong đó **ít nhất một thí nghiệm đo có bảng số liệu thật + câu hỏi về sai số** (học sinh đọc bảng, không cần tự đo) | hộp **định nghĩa** + hình + `.tl-box--exp` + `<details>` "xem thêm" |
 | III. Bẫy | 2–3 "cái bẫy" của riêng bài, vì sao sai; mỗi bẫy một **bảng đối chiếu hai khái niệm dễ lẫn** + tự kiểm tra | bảng + hình + **tự kiểm tra** |
 | IV. Trả bài | 5–6 câu nhớ lại lý thuyết/công thức, chưa giải bài; mỗi câu là một `<summary>` không kèm chữ nhắc | `<details>` trong hộp `tl-box--think` |
@@ -88,7 +88,7 @@ Quy tắc T1–T12 + checklist: `docs/QUY-TAC-THI-NGHIEM-TRONG-BAI.md` (thử ng
 - **Được phép** trích lời học sinh ("Thầy ơi, em đẩy thành chứ có đẩy mình đâu…") — đó là lời thoại của
   học sinh, khác với người dẫn chuyện đóng vai thầy. Mẹo nhớ có tên (4 chữ, 1 câu hỏi kiểm tra).
 - Sai thì **giải thích vì sao sai** và gợi cách nghĩ lại, không chỉ báo "sai". Đúng thì củng cố lý do.
-- Thầy dạy vật lí THPT + CNC/chế tạo máy + trượt băng: ưu tiên ví dụ từ ba mảng đó. Trả lời chung gọn, vào thẳng kết quả.
+- Thầy dạy vật lí THPT + CNC/chế tạo máy: ví dụ lấy từ đời sống thường ngày của học sinh và xưởng cơ khí. **Không dùng trượt băng** (môn riêng của thầy, học sinh không biết — thầy chốt 12/12/2026). Trả lời chung gọn, vào thẳng kết quả.
 
 ## Phong cách chốt cho MỌI bài sau (bảng đầy đủ: `references/phuong-phap-day-tq.md`)
 
@@ -238,3 +238,4 @@ một bước phía trên sai/thiếu thì sửa luôn bước đó trong SKILL.
 - 2026-12-12 · Builder bài thực hành ghi đè `content/thi-nghiem/*.json` (mất khối `video`) và lọt vào commit Đợt 0; `.pyc` đã track cũng lọt vào commit theo đường dẫn lấy từ `git status` → trước commit lọc `git status --short` bỏ `content/thi-nghiem/` và `__pycache__`; cuối đợt soát `git diff --name-only $(git merge-base HEAD origin/main) HEAD | grep -v lesson-samples`.
 - 2026-12-12 · Thêm/xoá quiz làm lệch số "Câu N" ở `tren-lop.src.html` (màn chiếu, ô ghi Tập, `tren-lop-ghi-chu.html`) → so tự động bằng đoạn đầu đề câu giữa trang trên lớp và theory.html (script nhỏ, ~20 dòng) rồi đổi số cả ba chỗ, chạy `build_tren_lop.py`.
 - 2026-12-12 · Áp mẫu sửa M1–M6 cho 116 bài bằng 3–4 bài/agent với một brief chung (`brief` có mẫu duyệt + ràng buộc build/lint) → phiên chính chỉ soát số liệu lint, không đọc lại bài; ký hiệu đổi (M6) phải soát cả nhãn hình trong build_figs.py và `luyen-tap/`.
+- 2026-12-12 · 23 bài L10 lấy ví dụ trượt băng (môn thầy chơi, học sinh không biết) → ví dụ phải là cảnh học sinh đã sống qua; ma sát nhỏ dùng ván trượt có bánh/xe đẩy/băng đệm khí; đổi cảnh thì soát số liệu còn hợp lý (đường đua 111 m/9 s chỉ hợp với trượt băng → đổi sang 1 200 m/300 s quanh hồ).

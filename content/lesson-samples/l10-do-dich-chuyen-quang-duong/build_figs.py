@@ -91,26 +91,26 @@ class Canvas:
 
 ERR = []
 
-# ---------------- Hình 1: một vòng sân băng (mở bài — KHÔNG ghi số liệu, không vẽ d)
+# ---------------- Hình 1: một vòng sân trường (mở bài — KHÔNG ghi số liệu, không vẽ d)
 c = Canvas("f1", 400, 250)
-c.add('<rect x="30" y="30" width="340" height="160" rx="80" fill="rgba(56,189,248,.10)" stroke="currentColor" stroke-width="3"/>')
-# đường trượt (cam), lùi vào trong 16 px so với rào
+c.add('<rect x="30" y="30" width="340" height="160" rx="80" fill="rgba(74,222,128,.10)" stroke="currentColor" stroke-width="3"/>')
+# đường chạy (cam), lùi vào trong 16 px so với mép sân
 c.add(f'<rect x="46" y="46" width="308" height="128" rx="64" fill="none" stroke="{ORG}" stroke-width="2.6" stroke-dasharray="7 5"/>')
-GX, GY = 200, 174                     # cửa vào trên đường trượt ở cạnh dưới
+GX, GY = 200, 174                     # vạch xuất phát trên đường chạy ở cạnh dưới
 c.arr("duoi", "o", 230, GY, 290, GY, 3.2)        # cạnh dưới: sang phải
 c.arr("tren", "o", 230, 46, 170, 46, 3.2)        # cạnh trên: sang trái  -> đi ngược chiều kim đồng hồ trên màn hình
 c.add(f'<circle cx="{GX}" cy="{GY}" r="8" fill="none" stroke="currentColor" stroke-width="2.4"/>')
 c.dot(GX, GY, 4)
 c.line(GX, 190, GX, 200, "currentColor", 2, obstacle=False)
-c.text(200, 104, "Sân băng", size=15, anchor="middle")
-c.text(200, 130, "đường trượt (nét cam)", ORG, 14, "middle", "600")
-c.text(200, 218, "Cửa vào: chỗ xuất phát", size=14, anchor="middle", weight="600")
+c.text(200, 104, "Sân trường", size=15, anchor="middle")
+c.text(200, 130, "đường chạy (nét cam)", ORG, 14, "middle", "600")
+c.text(200, 218, "Vạch xuất phát: chỗ bắt đầu", size=14, anchor="middle", weight="600")
 c.text(200, 238, "và cũng là chỗ dừng", size=14, anchor="middle", weight="600")
 # kiểm chiều đi: dưới sang phải, trên sang trái (một vòng ngược chiều kim đồng hồ trên màn hình)
 x1, y1, x2, y2 = c.arrows["duoi"]; ERR += [] if x2 > x1 else ["f1: mũi dưới sai chiều"]
 x1, y1, x2, y2 = c.arrows["tren"]; ERR += [] if x2 < x1 else ["f1: mũi trên sai chiều"]
-fig1 = c.svg("Sân băng hình bầu dục, đường trượt một vòng sát rào, xuất phát và dừng ở cùng cửa vào",
-             "Hình 1. Trượt một vòng sát rào chắn: chỗ xuất phát và chỗ dừng là cùng một điểm (cửa vào).",
+fig1 = c.svg("Sân trường hình bầu dục, đường chạy một vòng sát mép sân, xuất phát và dừng ở cùng vạch xuất phát",
+             "Hình 1. Chạy một vòng quanh sân trường: chỗ xuất phát và chỗ dừng là cùng một điểm (vạch xuất phát).",
              )
 ERR += c.check()
 

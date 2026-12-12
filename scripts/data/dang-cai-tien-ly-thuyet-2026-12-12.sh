@@ -2,6 +2,7 @@
 # Đăng lý thuyết 116 bài của đợt "Kế hoạch cải tiến bài lý thuyết" (12/12/2026, nhánh claude/project-thread-kixajg).
 # Chỉ ghi mục ly_thuyet của từng bài (cap-nhat-ly-thuyet.sh tự dry-run, sao lưu ở scripts/logs/,
 # báo lỗi nếu mục khác của bài bị đổi). HSG9 cd06, cd14 đăng trước (dạy 26/12).
+# Gồm cả lượt đổi ví dụ trượt băng → tình huống gần gũi ở 23 bài L10 (chỉ lý thuyết; câu Luyện tập chưa đổi).
 # Chạy trên Mac từ checkout chính, SAU 22h:  bash scripts/data/dang-cai-tien-ly-thuyet-2026-12-12.sh --yes
 set -euo pipefail
 cd "$(dirname "$0")/../.."
@@ -49,4 +50,4 @@ bash scripts/cap-nhat-ly-thuyet-hang-loat.sh \
   l9-tac-dung-dong-dien-xoay-chieu:93 l9-thau-kinh:86 l9-thuc-hanh-tieu-cu:87 l9-vong-nang-luong-hoa-thach:94 \
   $YES
 
-echo "── Xong 116 bài lý thuyết. Trang dạy trên lớp (public/dev/tren-lop) đổi 4 bài → cần deploy code một lần. ──"
+echo "── Xong 116 bài lý thuyết. Trang dạy trên lớp (public/dev/tren-lop) đổi 7 bài → cần deploy code một lần. ──"

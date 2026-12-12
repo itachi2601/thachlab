@@ -7,7 +7,7 @@ phương pháp — **không** đưa chữ Hán vào bài cho học sinh đọc.
 
 | Phương pháp | Việc phải làm trong bài | Nằm ở phần |
 |---|---|---|
-| **情境导入** — dẫn nhập bằng tình huống | Mở bằng một cảnh học sinh đã nhìn thấy (sân vận động, sân băng, bếp, xe đạp, xưởng CNC). Cấm mở bằng định nghĩa. Phải có một câu hỏi để nghĩ. | I. Mở bài |
+| **情境导入** — dẫn nhập bằng tình huống | Mở bằng một cảnh học sinh đã nhìn thấy (sân vận động, sân trường, bếp, xe đạp, xưởng CNC; không dùng trượt băng). Cấm mở bằng định nghĩa. Phải có một câu hỏi để nghĩ. | I. Mở bài |
 | **目标导学** — mục tiêu trước khi học | Khung "🎯 Mục tiêu bài học hôm nay": 2–4 gạch đầu dòng + câu "cuối bài phải tự trả lời được N câu ở mục Trả bài". | Đầu bài, trước I. |
 | **先猜后学** — đoán trước rồi mới học | Hộp dự đoán 3–4 phương án, phản hồi giải thích **vì sao**; chọn câu đoán đánh trúng hiểu lầm gốc của bài. | Ngay sau cảnh mở bài |
 | **关键词记忆** — nhớ bằng từ khoá | Mỗi ý kiến thức một dòng **🔑 3–6 từ**; mẹo/口诀 riêng cho từng công thức khó nhớ. | II (mọi ý) |
@@ -41,7 +41,7 @@ VI.  Đời sống + Thử thách phân tầng ⭐ + "✅ Mang về sau bài h�
 2. Người học là "em"; câu ngắn; vào thẳng ý.
 3. Được trích lời học sinh ("Thầy ơi, em…") — đó là thoại của học sinh, không phải người dẫn chuyện.
 4. Đoạn văn xuôi tối đa 2–3 câu; dài hơn thì tách từ khoá + bullet hoặc đẩy vào `<details>`.
-5. Ví dụ ưu tiên ba mảng của thầy: vật lí THPT, CNC/chế tạo máy, trượt băng.
+5. Ví dụ lấy từ đời sống thường ngày của học sinh và CNC/chế tạo máy; không dùng trượt băng (học sinh không biết môn này — thầy chốt 12/12/2026).
 
 ## Ba nét bổ sung từ nghiên cứu tự học (thêm 2/10/2026, bắt buộc như 14 nét trên)
 
