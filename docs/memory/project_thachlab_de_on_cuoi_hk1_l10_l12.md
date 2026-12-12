@@ -1,6 +1,6 @@
 ---
 name: project_thachlab_de_on_cuoi_hk1_l10_l12
-description: 12 đề ôn cuối HK1 (L12 exam 1601–1606, L10 1607–1612) ghép từ câu các đề Cuối HK1 2025–2026 mới đăng — Bản nháp, chờ thầy xem rồi Hiện
+description: 12 đề ôn cuối HK1 (L12 exam 1601–1606, L10 1607–1612) ghép từ câu các đề Cuối HK1 2025–2026 mới đăng — ĐÃ HIỆN 12/12 sau rà 2 lượt
 metadata:
   type: project
 ---
@@ -10,5 +10,7 @@ metadata:
 - Nguồn ưu tiên: 18 đề Cuối HK1 2025–2026 (L10 1431–1434, 1489–1493; L12 1438–1441, 1500–1504; đã có lời giải + sửa đáp án 11/12) → đề nhanh của thầy → (L10) bù bằng đề Cuối HK1 2024–2025 cùng cấu trúc 3 phần. L12: 334/336 câu từ 2025–26; L10: 132/168 từ 2025–26, 33 từ 2024–25, 3 đề nhanh. Lưu ý HS có thể đã làm các đề gốc (lặp câu là chủ ý cho ôn).
 - Lọc máy (thiếu lời giải, phụ thuộc câu trước, nhắc hình không ảnh, sai dạng, đáp số lạ) → 6 agent `kiem-code` giải lại 524 câu + xếp bài (câu 2025–26 trong bank không có topic): 509 đạt, 14 nghi, 1 lỗi → bỏ hết nghi/lỗi; khử trùng difflib > 0,8.
 - Ghi bằng SQL giao dịch tắt `trg_exams_sync_bank` (câu lấy thẳng `question_bank.question` theo id). Kiểm sau ghi: bank vẫn 37.661 dòng, trigger bật lại, 2.260 công thức 0 lỗi KaTeX, 62 ảnh đều 200. Chưa xem giao diện bằng tài khoản HS.
-- Câu nghi đáng sửa trong bank (chưa sửa): 1567005 lẫn "THE END" + lời dặn coi thi; 1577781 mất số mũ "105 Pa"; 1573486 phương án B hỏng "a 0"; 1573755 lời giải đọc hình mâu thuẫn (60 vs 65 °C); 680917 thiếu gia tốc phanh.
+- **12/12 chiều (thầy: "rà lại rồi sửa đề xuất, hiện luôn")**: lượt 2 = 8 agent `kiem-code` giải lại đủ 336 câu, có xem ảnh. Thay 7 câu khỏi đề ôn: 456783 + 681021 (ảnh gắn nhầm bài khác — bank chưa sửa ảnh), 1567027, 1573772, 1566975, 456085, 1566800 (mơ hồ) → 1566950, 1539259, 435827, 1566994, 1566977, 1567024, 680850 (rà riêng, đạt). Sửa 11 câu cả bank lẫn đề gốc qua RPC `bank_apply_question_fix`: 1567005 bỏ "THE END"; 1577781 $10^5$ Pa; 680917 thêm gia tốc phanh 5 m/s²; 1573731 `\%`; 1566858 "m/s²"; 680725 bỏ "a)" lạc; 681633 bỏ "(0,25 điểm)"; 1511338 bỏ "Trả lời: matrix rỗng"; 1567031 thêm "lấy T = t + 273"; 287973 ý b thêm "chỉ"; 1566816 viết lại 4 phương án $F^2$. Sao lưu `scripts/logs/sua-11-cau-de-on-hk1-l10-l12-20261212.json` (chỉ Mac). 1573755: agent đọc hình, đáp án đúng, giữ.
+- Trigger `sync_exam_to_bank` chép 5 dòng mới (1775569/585/625/667/857) khi RPC ghi đề → đã archived. 5 câu bank (681325, 1538537, 683400, 681292, 681656) có `content_hash` cũ lệch nội dung — sửa đề chứa chúng sẽ lại sinh bản chép.
+- Kiểm sau khi Hiện: 1601–1612 `published=true`, 18/4/6, 2.263 công thức 0 lỗi KaTeX, 58 ảnh 200, không còn chữ rác.
 - Rút kinh nghiệm: (1) câu trong bank từ đề CK1 2025–26 có `grade=''`, `topic_id` null → lọc theo `source_exam_id`, để agent xếp bài luôn trong lượt giải lại; (2) `exams.question_count`, `type_counts` là cột tự sinh — INSERT bỏ hai cột này; (3) ghép bằng `unnest(array[id…]) with ordinality` + `jsonb_agg(question order by o)` thì file SQL chỉ vài KB, khỏi lo trần 0,8 MB; (4) L12 Ch.1 rất ít câu Đúng/Sai trong đề thật → khung phải cho bù từ Ch.2.
