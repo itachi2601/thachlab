@@ -68,7 +68,7 @@
 </div>
 
 <details class="tl-details tl-more">
-<summary>🧪 Thử với mô phỏng: sóng âm</summary>
+<summary>🧪 Mô phỏng: sóng âm</summary>
 <iframe src="https://phet.colorado.edu/sims/html/sound-waves/latest/sound-waves_all.html?locale=vi" width="100%" height="520" style="border:1px solid #ddd;border-radius:8px;box-sizing:border-box;max-width:100%;display:block" allowfullscreen loading="lazy" title="Mô phỏng PhET: Sóng âm"></iframe>
 <p><strong>Thử:</strong></p>
 <ol class="tl-steps">
@@ -97,8 +97,13 @@
 
 <ul>
 <li><strong>Nguồn âm đơn:</strong> âm thoa $440\ \text{Hz}$ có hộp <span class="tl-term"><input type="checkbox" id="tl29-t3"><label for="tl29-t3">cộng hưởng</label><span class="tl-def">không khí trong hộp dao động mạnh khi tần số trùng tần số riêng, làm âm to hơn.</span></span>, hoặc loa nối máy phát tần số.</li>
-<li><strong>Micro:</strong> đổi dao động của âm thành điện áp biến thiên, nối vào kênh CH1 của dao động kí.</li>
-<li><strong>Dao động kí:</strong> trục ngang là thời gian (núm TIME/DIV, ms/ô), trục dọc là điện áp (núm VOLT/DIV). Núm TRIGGER (đồng bộ) giữ cho hình sóng đứng yên.</li>
+<li><strong>Micro:</strong> đổi dao động của âm thành điện áp biến thiên, nối vào CH1 (lối vào kênh 1) của dao động kí.</li>
+<li><strong>Dao động kí:</strong> vẽ điện áp theo thời gian. Ba núm cần dùng:
+<ul>
+<li><strong>TIME/DIV</strong>: số ms ứng với một ô ngang (trục thời gian), dùng để tính $f$.</li>
+<li><strong>VOLT/DIV</strong>: số vôn ứng với một ô dọc, chỉ làm sóng cao hay thấp.</li>
+<li><strong>TRIGGER</strong> (đồng bộ): giữ hình sóng đứng yên để đọc.</li>
+</ul></li>
 </ul>
 
 <!--FIG2-->
@@ -115,6 +120,8 @@
 <li><span class="tl-sym">$k$</span><span>độ chia thời gian TIME/DIV (ms/ô)</span></li>
 </ul>
 </div>
+
+<p>Thay số: âm thoa $440\ \text{Hz}$, $N=4$ chu kì chiếm $L=9{,}1$ ô, $k=1$ ms/ô: $T=\dfrac{9{,}1\cdot1}{4}\approx2{,}28$ ms, nên $f\approx440$ Hz.</p>
 
 <p>Mẹo nhớ: <strong>"Nhân – Chia – Đổi – Lật"</strong>: nhân số ô với độ chia, chia cho số chu kì, đổi ms ra s, lật ngược.</p>
 
@@ -151,10 +158,10 @@
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l11-dotansoam-01">
 <p class="tl-label">🔬 Thí nghiệm đo: tần số của âm thoa bằng dao động kí</p>
-<p>Gõ âm thoa $440\ \text{Hz}$ sát micro, đo bề rộng $L$ của $N = 4$ chu kì, lặp 5 lần.</p>
+<p>Đo bề rộng $L$ của $N = 4$ chu kì âm thoa $440\ \text{Hz}$, lặp 5 lần.</p>
 <details class="tl-details tl-more"><summary>Xem cách làm</summary>
 <ol class="tl-steps">
-<li><strong>Làm:</strong> nối micro vào CH1 (hình 2). Gõ âm thoa $440\ \text{Hz}$ sát micro. Đặt TIME/DIV ở $1\ \text{ms/ô}$, chỉnh VOLT/DIV và TRIGGER cho hình rõ, đứng yên. Đo bề rộng $L$ của $N = 4$ chu kì liên tiếp, đọc tới $0{,}1$ ô. Gõ lại, đo đủ 5 lần.</li>
+<li><strong>Làm:</strong> nối micro vào CH1 (hình 2), gõ âm thoa sát micro. TIME/DIV ở $1\ \text{ms/ô}$; chỉnh VOLT/DIV, TRIGGER cho hình rõ, đứng yên. Đo $L$ của $N = 4$ chu kì, đọc tới $0{,}1$ ô. Gõ lại, đo đủ 5 lần.</li>
 <li><strong>Quan sát:</strong> $L$ quanh $9{,}1$ ô (bảng dưới); sóng nhỏ dần sau mỗi lần gõ.</li>
 <li><strong>Rút ra:</strong> mỗi lần cho một $f = \dfrac{N}{L\,k}$ hơi khác nhau.</li>
 </ol>
@@ -162,13 +169,13 @@
 </div>
 <!--video:tn-l11-dotansoam-01-->
 <div class="tl-box tl-box--video tl-note">
-<p class="tl-label">🎬 Xem thí nghiệm thật: âm thoa trên dao động kí</p>
+<p class="tl-label">🎬 Video thật: âm thoa trên dao động kí</p>
 <div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/y5Si0RBKths?rel=0" title="âm thoa trên dao động kí" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-<p><strong>Nhìn vào:</strong> Dạng sóng của âm thoa có dạng gì, một chu kì dài bao nhiêu ô?</p>
+<p><strong>Nhìn vào:</strong> sóng của âm thoa có dạng gì, một chu kì dài mấy ô?</p>
 </div>
 
 
-<p>Bảng số minh hoạ ($N = 4$, $k = 1\ \text{ms/ô}$):</p>
+<p>Số liệu minh hoạ ($N = 4$, $k = 1\ \text{ms/ô}$):</p>
 
 <div class="table-scroll">
 <table class="tl-table">
@@ -203,8 +210,10 @@
 <p class="tl-fx-note">Ghi $f = \bar f \pm \Delta f$ ($\Delta f$ là sai số tổng).</p>
 </div>
 
+<p>Thay số bảng trên: $\bar f \approx 440{,}6$ Hz, $\Delta f \approx 3{,}1 + 4{,}8 \approx 8$ Hz, nên $f = 441 \pm 8\ \text{Hz}$.</p>
+
 <details class="tl-details tl-more">
-<summary>🧮 Bấm xem: xử lý bảng trên ra $f = 441 \pm 8\ \text{Hz}$</summary>
+<summary>🧮 Tính từng bước</summary>
 <p>Lần 1: $f = \dfrac{4}{9{,}1 \cdot 10^{-3}\ \text{s}} \approx 439{,}6\ \text{Hz}$.</p>
 <ul>
 <li>Trung bình: $\bar f = \dfrac{\sum f_i}{5} \approx 440{,}6\ \text{Hz}$.</li>
@@ -218,7 +227,7 @@
 </details>
 
 <details class="tl-details tl-more">
-<summary>👀 Bấm xem: nguồn sai số cụ thể và cách giảm</summary>
+<summary>👀 Nguồn sai số và cách giảm</summary>
 <ul>
 <li><strong>Đọc ô:</strong> vạch ngắm dày, mắt nhìn xiên làm $L$ lệch cỡ $0{,}1$ ô. Giới hạn đọc $0{,}1$ ô được tính vào sai số dụng cụ, còn việc mỗi lần đọc thừa hay thiếu là ngẫu nhiên. Nhìn thẳng, dùng điểm cắt trục làm mốc.</li>
 <li><strong>Sóng nhỏ dần:</strong> âm thoa tắt dần, gõ lại cho sóng đủ cao rồi mới đo.</li>
@@ -228,8 +237,8 @@
 </details>
 
 <ul>
-<li><strong>Ngẫu nhiên:</strong> lệch lúc thừa lúc thiếu. Lấy trung bình làm nó nhỏ đi.</li>
-<li><strong>Hệ thống:</strong> mọi lần lệch cùng một chiều. Lấy trung bình không sửa được.</li>
+<li><strong>Ngẫu nhiên:</strong> lệch lúc thừa lúc thiếu. Lấy trung bình làm nhỏ đi.</li>
+<li><strong>Hệ thống:</strong> mọi lần lệch cùng chiều. Lấy trung bình không sửa được.</li>
 </ul>
 
 <p>Muốn kết quả ít lệch hơn với cùng dao động kí này, nên làm gì?</p>
@@ -240,7 +249,7 @@
 <input type="radio" name="tl29-q4" id="tl29-q4c"><label for="tl29-q4c" class="tl-opt tl-no">C. Vặn to loa để sóng có biên độ lớn hơn</label>
 <input type="radio" name="tl29-q4" id="tl29-q4d"><label for="tl29-q4d" class="tl-opt tl-no">D. Đếm đỉnh sóng thay cho đếm chu kì cho nhanh</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Điều quyết định là bề rộng $L$ (số ô), không phải $N$. Mỗi lần đọc lệch cỡ $0{,}1$ ô: một chu kì chiếm $2{,}3$ ô thì lệch $4{,}3\ \%$, bốn chu kì chiếm $9{,}1$ ô chỉ còn $1{,}1\ \%$. Màn rộng $10$ ô, nên chọn $N$ và TIME/DIV sao cho $L$ gần kín màn.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> B — VOLT/DIV chỉ phóng chiều dọc, bề rộng $L$ vẫn nhỏ nên độ lệch $0{,}1$ ô vẫn chiếm tỉ lệ lớn. C — biên độ không làm $L$ dài ra. D — đếm đỉnh dễ đếm thừa một chu kì vì $n$ đỉnh chỉ có $n - 1$ chu kì, không làm sai số nhỏ đi. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> B — VOLT/DIV chỉ phóng chiều dọc, bề rộng $L$ vẫn nhỏ nên độ lệch $0{,}1$ ô vẫn chiếm tỉ lệ lớn. C — biên độ không làm $L$ dài ra. D — đếm đỉnh dễ đếm thừa một chu kì vì số chu kì ít hơn số đỉnh một, không làm sai số nhỏ đi. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
 </div>
 
 <div class="tl-box tl-keep tl-chot">
@@ -265,7 +274,7 @@
 </ul>
 
 <details class="tl-details" data-exp="tn-l11-dotansoam-02">
-<summary>🔬 Bấm xem: đo bằng điện thoại, ghi âm rồi đếm chu kì</summary>
+<summary>🔬 Đo bằng ghi âm điện thoại</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> ghi âm âm thoa $440\ \text{Hz}$ vài giây. Phóng to dạng sóng, chọn đoạn có $N = 10$ chu kì liên tiếp và đọc thời gian $t$ của đoạn. Chọn ba đoạn khác nhau.</li>
 <li><strong>Quan sát:</strong> ghi thời gian $t$ của mỗi đoạn $10$ chu kì (xem video bên dưới).<details class="tl-details"><summary>Số đọc (xem sau video)</summary>$t = 22{,}6$; $22{,}8$; $22{,}7\ \text{ms}$ (số minh hoạ).</details></li>
@@ -362,11 +371,11 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Đếm được $n$ đỉnh liên tiếp thì có mấy chu kì? Âm cao hay trầm đọc ở trục nào?</p>
+<p class="tl-chot-h">🎯 Đếm được 6 đỉnh liên tiếp thì có mấy chu kì? Âm cao hay trầm đọc ở trục nào?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 3·2 · 3·3 · 5·2 · đối chiếu 3 dòng</summary>
 <ul>
-<li>$n$ đỉnh liên tiếp có $n - 1$ chu kì.</li>
+<li>Số chu kì = số đỉnh liên tiếp − 1 (6 đỉnh: 5 chu kì).</li>
 <li>Chu kì đọc trên trục ngang (TIME/DIV); $\text{ms/ô}$ và $\mu\text{s/ô}$ lệch nhau $1\,000$ lần.</li>
 <li>Cùng số ô, nhiều chu kì hơn thì $T$ ngắn hơn, $f$ lớn hơn, âm cao hơn; biên độ chỉ quyết định to hay nhỏ.</li>
 </ul>
@@ -408,7 +417,7 @@
 </div>
 
 <details class="tl-details tl-more">
-<summary>🧮 Bấm xem: lời giải</summary>
+<summary>🧮 Lời giải</summary>
 <ol class="tl-steps">
 <li>Câu a: $L\,k = 5{,}7 \cdot 2 = 11{,}4\ \text{ms}$ cho $5$ chu kì, nên $T = \dfrac{11{,}4}{5} = 2{,}28\ \text{ms}$. Tần số $f = 1/(2{,}28 \cdot 10^{-3}) \approx 438{,}6\ \text{Hz}$.</li>
 <li>Câu b: lệch so với $440\ \text{Hz}$ là $1{,}4\ \text{Hz}$, chỉ khoảng $0{,}3\ \%$.</li>

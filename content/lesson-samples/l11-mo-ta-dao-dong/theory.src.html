@@ -1,11 +1,12 @@
 <div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
+<li>Mô tả vật đung đưa theo thời gian bằng một phương trình.</li>
 <li>Viết $x = A\cos(\omega t+\varphi)$; tính $T$, $f$, $\omega$.</li>
 <li>Đọc $\varphi$; so sớm, trễ, đồng, ngược pha.</li>
 <li>Đọc $A$, $T$ trên đồ thị $x$–$t$.</li>
 </ul>
-<p>Đọc ~16 phút · học kỹ (làm câu, mở ô, xem clip) ~33 phút. Cuối bài, em tự trả lời được <strong>6 câu 🎯 ở các ô Chốt mục</strong>.</p>
+<p>Đọc ~16 phút · học kỹ (làm câu, mở ô, xem clip) ~34 phút. Cuối bài, em tự trả lời được <strong>6 câu 🎯 ở các ô Chốt mục</strong>.</p>
 </div>
 
 <h3 data-tap="1.2-3">I. Mở bài: con lắc đồng hồ</h3>
@@ -17,11 +18,11 @@
 <p>Cùng một con lắc, hai người bắt đầu nhìn ở hai lúc khác nhau. Cái gì đổi?</p>
 <div class="tl-quiz">
 <input type="radio" name="tl21-q1" id="tl21-q1a"><label for="tl21-q1a" class="tl-opt tl-no">A. Biên độ và chu kì đều đổi</label>
-<input type="radio" name="tl21-q1" id="tl21-q1b"><label for="tl21-q1b" class="tl-opt tl-ok">B. Chỉ pha ban đầu đổi; $A$, $T$, $f$, $\omega$ không đổi</label>
+<input type="radio" name="tl21-q1" id="tl21-q1b"><label for="tl21-q1b" class="tl-opt tl-ok">B. Chỉ pha ban đầu (vị trí, chiều đi lúc bắt đầu nhìn) đổi; biên độ, chu kì không đổi</label>
 <input type="radio" name="tl21-q1" id="tl21-q1c"><label for="tl21-q1c" class="tl-opt tl-no">C. Tần số đổi vì người sau đếm ít nhịp hơn</label>
-<input type="radio" name="tl21-q1" id="tl21-q1d"><label for="tl21-q1d" class="tl-opt tl-no">D. Mọi đại lượng trong phương trình đều đổi</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Đổi lúc bấm giờ thì chỉ <strong>pha ban đầu</strong> đổi. Biên độ, chu kì, tần số và tần số góc là của con lắc, không phụ thuộc lúc em bắt đầu nhìn.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A sai vì biên độ và chu kì là của con lắc, không phụ thuộc lúc bắt đầu nhìn. C nhầm nhịp đếm của người xem với tần số của con lắc. D tưởng cả phương trình đổi, trong khi $A$, $T$, $f$, $\omega$ giữ nguyên.</p></div>
+<input type="radio" name="tl21-q1" id="tl21-q1d"><label for="tl21-q1d" class="tl-opt tl-no">D. Mọi đại lượng mô tả dao động đều đổi</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Đổi lúc bấm giờ thì chỉ <strong>pha ban đầu</strong> (vị trí, chiều đi lúc $t = 0$) đổi. Biên độ, chu kì, tần số là của con lắc, không phụ thuộc lúc em bắt đầu nhìn.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A sai vì biên độ và chu kì là của con lắc, không phụ thuộc lúc bắt đầu nhìn. C nhầm nhịp đếm của người xem với tần số của con lắc. D tưởng mọi thứ đổi, trong khi biên độ, chu kì, tần số giữ nguyên.</p></div>
 </div>
 </div>
 
@@ -46,7 +47,10 @@
 </ul>
 </div>
 
+<p>Thay số với con lắc ở thí nghiệm dưới: $x = 4\cos(\pi t)$ cm<sup class="tl-fn"><a href="#tl-fn-1">1</a></sup> có $A = 4$ cm, $\omega = \pi$ rad/s, $\varphi = 0$; lúc $t = 0$, $x = 4\cos 0 = 4$ cm.</p>
+
 <ul>
+<li>$\omega$ cho biết dao động nhanh hay chậm (mục 2); $\varphi$ cho biết lúc $t = 0$ vật ở đâu, đi chiều nào (mục 3).</li>
 <li>$x$ lệch khỏi <span class="tl-term"><input type="checkbox" id="tl21-t1"><label for="tl21-t1">vị trí cân bằng</label><span class="tl-def">vị trí vật nằm yên nếu không dao động; hợp lực tại đó bằng 0.</span></span>, có dấu; $A$ là cực đại của li độ: vật luôn trong $[-A;A]$.</li>
 <li>$A$ phụ thuộc cách <span class="tl-term"><input type="checkbox" id="tl21-t2"><label for="tl21-t2">kích thích</label><span class="tl-def">kéo lệch hoặc đẩy vật để nó bắt đầu dao động.</span></span>: kéo xa thì lớn.</li>
 </ul>
@@ -54,7 +58,7 @@
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l11-motadddh-01">
 <p class="tl-label">🔬 Thí nghiệm: vật không ra khỏi đoạn [−A, A]</p>
 <details class="tl-details tl-more">
-<summary>Cách làm và câu hỏi rút ra</summary>
+<summary>Cách làm, câu hỏi</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> lò xo ngang, đánh dấu O. Kéo lệch 4 cm rồi thả. Ghi bốn lần, lúc $t = 0$ rồi cứ thêm $T/4$, với chu kì $T = 2$ s (thời gian một dao động toàn phần, xem mục 2).</li>
 <li><strong>Quan sát:</strong> vật qua O, tới đầu âm, rồi quay lại. Không vượt hai đầu.</li>
@@ -83,10 +87,8 @@
 </table>
 </div>
 
-<p>Bốn số<sup class="tl-fn"><a href="#tl-fn-1">1</a></sup> tính từ $x = 4\cos(\pi t)$ cm, với tần số góc $\omega = 2\pi/T = \pi$ rad/s (học ở mục 2).</p>
-
 <details class="tl-details tl-more">
-<summary>Vì sao lúc qua O, li độ bằng 0 mà vật không đứng yên?</summary>
+<summary>Vì sao $x = 0$ mà vật vẫn chạy?</summary>
 <p>Li độ bằng 0 chỉ nói vật đang ở vị trí cân bằng. Muốn biết sắp đi đâu, phải xem pha, hoặc xem li độ ở ngay sau đó tăng hay giảm. Hai lần $x = 0$ trong bảng là hai trạng thái khác nhau.</p>
 </details>
 <div class="tl-box tl-keep tl-chot">
@@ -152,7 +154,7 @@
 
 <p>Pha $\omega t+\varphi$ cho biết trạng thái lúc $t$; $\varphi$ là pha lúc $t = 0$, phụ thuộc cách kích thích và cách chọn mốc $t = 0$, lấy trong $(-\pi;\pi]$.</p>
 
-<p>Vì $\cos\pi = \cos(-\pi) = -1$, hai góc này cùng chỉ biên âm, nên quy ước lấy $\pi$. Điểm M chạy đều trên vòng tròn bán kính $A$, ngược chiều kim đồng hồ: hình chiếu của M lên Ox là li độ. <strong>$\varphi$ là góc có hướng từ trục Ox tới bán kính lúc $t = 0$</strong>: dương nếu quay ngược chiều kim đồng hồ, âm nếu quay cùng chiều kim đồng hồ.</p>
+<p>Biên âm ứng với cả $\pi$ lẫn $-\pi$; quy ước lấy $\pi$. Điểm M chạy đều trên vòng tròn bán kính $A$, ngược chiều kim đồng hồ: hình chiếu của M lên Ox là li độ. <strong>$\varphi$ là góc có hướng từ trục Ox tới bán kính lúc $t = 0$</strong>: dương nếu quay ngược chiều kim đồng hồ, âm nếu quay cùng chiều kim đồng hồ.</p>
 
 <!--FIG2-->
 
@@ -188,11 +190,11 @@ $$x_1 = A\cos(\omega t)$$
 
 $$x_2 = A\cos\left(\omega t-\dfrac{\pi}{2}\right)$$
 
-<p>Dao động 1 đạt cực đại sớm hơn dao động 2 một khoảng $T/4$. Độ lệch pha luôn bằng $\pi/2$: cùng $\omega$ nên hiệu pha không phụ thuộc $t$.</p>
+<p>Độ lệch pha luôn bằng $\pi/2$: cùng $\omega$ nên hiệu pha không phụ thuộc $t$.</p>
 
 <!--FIG3-->
 
-<p>Với $\Delta\varphi = |\varphi_1-\varphi_2| = \pi/2$ và $\omega = 2\pi/T$:</p>
+<p>Đỉnh của dao động 1 đến trước một khoảng:</p>
 
 $$\Delta t = \dfrac{\Delta\varphi}{\omega} = \dfrac{\pi/2}{2\pi/T} = \dfrac{T}{4}$$
 
@@ -215,7 +217,7 @@ $$\Delta t = \dfrac{\Delta\varphi}{\omega} = \dfrac{\pi/2}{2\pi/T} = \dfrac{T}{4
 </ul>
 
 <details class="tl-details tl-more">
-<summary>Khi nào không so thẳng $\varphi_1$ với $\varphi_2$ được?</summary>
+<summary>Hiệu pha lớn hơn $\pi$ thì sao?</summary>
 <p>Quy tắc trên dùng khi $|\varphi_1-\varphi_2| \le \pi$.<br>Nếu hiệu lớn hơn $\pi$, cộng hoặc trừ $2\pi$ để đưa hiệu về đoạn $[-\pi;\pi]$ rồi mới so.<br>Hiệu pha lấy trong đoạn kín $[-\pi;\pi]$ vì hiệu $\pm\pi$ đều là ngược pha.<br>Còn bản thân $\varphi$ thì lấy trong $(-\pi;\pi]$.<br>Ví dụ $\varphi_1 = 5\pi/6$, $\varphi_2 = -5\pi/6$: hiệu $5\pi/3$, trừ $2\pi$ còn $-\pi/3$, nên dao động 1 trễ pha $\pi/3$.<br>Dấu của hiệu $\varphi_1-\varphi_2$ cho biết ai sớm.<br>Trị tuyệt đối $|\varphi_1-\varphi_2|$ chỉ dùng để tính $\Delta t$.</p>
 </details>
 
@@ -260,7 +262,7 @@ $$\Delta t = \dfrac{\Delta\varphi}{\omega} = \dfrac{\pi/2}{2\pi/T} = \dfrac{T}{4
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l11-motadddh-02">
 <p class="tl-label">🔬 Thí nghiệm đo: năm lần đọc li độ</p>
 <details class="tl-details tl-more">
-<summary>Cách làm và câu hỏi rút ra</summary>
+<summary>Cách làm, câu hỏi</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> $A = 5{,}0$ cm, $T = 1{,}00$ s và $\varphi = 0$. Đọc thước tại $0$, rồi $0{,}10$, $0{,}20$, $0{,}30$ và $0{,}40$ s.</li>
 <li><strong>Quan sát:</strong> cột tính từ $x = 5\cos(2\pi t)$ cm, làm tròn $0{,}001$ cm. Cột đọc làm tròn $0{,}1$ cm.</li>
@@ -293,7 +295,7 @@ $$\Delta t = \dfrac{\Delta\varphi}{\omega} = \dfrac{\pi/2}{2\pi/T} = \dfrac{T}{4
 <p>Câu hỏi sai số: ở $t = 0{,}10$ s, đọc $4{,}0$ cm nhưng tính được $4{,}045$ cm. Sai số tuyệt đối bằng bao nhiêu?</p>
 
 <details class="tl-details tl-more">
-<summary>Bấm xem: sai số 0,045 cm đến từ đâu</summary>
+<summary>Sai số 0,045 cm từ đâu?</summary>
 <p>Sai số tuyệt đối = |giá trị tính − giá trị đọc| = $|4{,}045-4{,}0| = 0{,}045$ cm.<br>Làm tròn tới $0{,}1$ cm:<br>$4{,}045 \to 4{,}0$<br>$1{,}545 \to 1{,}5$<br>$-1{,}545 \to -1{,}5$<br>$-4{,}045 \to -4{,}0$<br>Số đọc trên thước chỉ ghi tới $0{,}1$ cm nên phần lẻ bị làm tròn đi, đó là nguồn của sai số.<br>Lúc $t = 0$, số tính đã là $5{,}000$ nên đọc đúng $5{,}0$.<br>Đây là tình huống lí tưởng: chỉ có sai số do độ chia của thước.<br>Đo thật còn có thêm sai số ngẫu nhiên khi đặt mắt và bấm giờ.</p>
 </details>
 
@@ -400,7 +402,7 @@ $$\Delta t = \dfrac{\Delta\varphi}{\omega} = \dfrac{\pi/2}{2\pi/T} = \dfrac{T}{4
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Trả bài</p>
-<p>Gấp bài lại, trả lời 6 câu Trả bài vào Tập ô 4·1; đối chiếu dòng ✍️ Tập trong năm ô Chốt mục ở trên.</p>
+<p>Gấp bài lại, trả lời lại 6 câu 🎯 của năm ô Chốt mục vào Tập ô 4·1; rồi mở ✍️ Tập từng ô để đối chiếu.</p>
 </div>
 
 <h3 data-tap="4.3">V. Bài toán mẫu: đọc đề đến đâu, gọi kiến thức đến đó</h3>
@@ -485,7 +487,7 @@ $$x = 6\cos\left(\pi t+\dfrac{\pi}{3}\right)\ \text{cm}$$
 
 <div class="tl-box tl-box--rule tl-keep">
 <p class="tl-label">Mang về sau bài học</p>
-<p>Ruột tập: điền đủ các ô <strong>1·4, 1·5, 2·1, 2·2, 3·1, 3·2</strong>.</p>
+<p>Ruột tập: điền đủ các ô <strong>1·4, 1·5, 2·1, 2·2, 3·1, 3·2, 4·1</strong>.</p>
 </div>
 
 <ol class="tl-fns">

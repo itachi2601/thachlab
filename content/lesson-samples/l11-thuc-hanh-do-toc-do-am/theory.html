@@ -61,7 +61,7 @@
 </div>
 
 <details class="tl-details tl-more">
-<summary>👀 Mức nhận biết: cường độ âm và hoạ âm</summary>
+<summary>👀 Cường độ âm, hoạ âm</summary>
 <ul>
 <li>Cường độ âm $I$ ($\text{W/m}^2$) và mức cường độ âm $L = 10\lg\dfrac{I}{I_0}$ (dB), $I_0 = 10^{-12}\ \text{W/m}^2$ là ngưỡng nghe. Ngưỡng đau cỡ $130\ \text{dB}$<sup class="tl-fn"><a href="#tl-fn-2">2</a></sup>.</li>
 <li>Mỗi nhạc cụ phát <strong>âm cơ bản</strong> tần số $f_0$ (quyết định nốt) kèm các <strong>hoạ âm</strong> $2f_0$, $3f_0$, ... với tỉ lệ riêng.</li>
@@ -85,8 +85,8 @@
 
 <ul>
 <li>Trong một chu kì sóng đi được một bước sóng, nên có $v = \lambda f$.</li>
-<li>Trong không khí $v$ phụ thuộc nhiệt độ. Ở $20\ ^\circ\text{C}$: $v \approx 343$ (m/s)<sup class="tl-fn"><a href="#tl-fn-3">3</a></sup>.</li>
-<li>$v$ chỉ do môi trường và nhiệt độ quyết định: đổi $f$ thì $\lambda$ đổi theo, $v$ giữ nguyên.</li>
+<li>Trong không khí $v$ tăng theo nhiệt độ<sup class="tl-fn"><a href="#tl-fn-3">3</a></sup>.</li>
+<li>Đổi $f$ thì $\lambda$ đổi theo, $v$ giữ nguyên (do môi trường quyết định).</li>
 </ul>
 
 <div class="tl-fx">
@@ -101,6 +101,8 @@
 <li><span class="tl-sym">$t$</span><span>nhiệt độ không khí (°C)</span></li>
 </ul>
 </div>
+
+<p>Thay số: ở $20\ ^\circ\text{C}$, $v \approx 331 + 0{,}6\cdot20 = 343\ \text{m/s}$; âm thoa $440\ \text{Hz}$ cho $\lambda = 343/440 \approx 0{,}78\ \text{m}$.</p>
 
 <details class="tl-details tl-more">
 <summary>💡 Vì sao không đo thẳng $\lambda$?</summary>
@@ -185,6 +187,8 @@
 </ul>
 </div>
 
+<p>Thay số lần đo 1 (mục 5): $\lambda = 2(50{,}8 - 16{,}8) = 68{,}0\ \text{cm}$, $v = 0{,}680\cdot500 = 340\ \text{m/s}$.</p>
+
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
 <p class="tl-chot-h">🎯 Mặt nước, miệng ống là nút hay bụng? Từ hai lần cộng hưởng tính $\lambda$ thế nào?</p>
@@ -203,7 +207,7 @@
 <p><strong>🔑 Hạ mực nước · nghe to nhất · đọc $l_1$, $l_2$</strong></p>
 
 <details class="tl-details tl-more">
-<summary>🧰 Bấm xem: dụng cụ (nguồn âm, ống, đầu kín)</summary>
+<summary>🧰 Dụng cụ</summary>
 <ul>
 <li><strong>Nguồn âm:</strong> máy phát tần số (tín hiệu sin) nối loa điện động đặt sát miệng ống; hoặc <span class="tl-term"><input type="checkbox" id="tl34-t1"><label for="tl34-t1">âm thoa</label><span class="tl-def">thanh kim loại hình chữ U, gõ vào thì phát âm có tần số xác định</span></span>.</li>
 <li><strong>Ống trụ trong suốt:</strong> đường kính trong $16\ \text{mm}$ (nên $e \approx 0{,}5\ \text{cm}$), dài $670\ \text{mm}$, gắn thước.</li>
@@ -251,7 +255,7 @@
 
 <p><strong>🔑 Lấy hiệu · lấy trung bình · tính sai số tỉ đối</strong></p>
 
-<p>Số liệu minh hoạ, $f = 500 \pm 1\ \text{Hz}$, phòng $20\ ^\circ\text{C}$ (chưa tính sai số đọc thước $\pm 2\ \text{mm}$).</p>
+<p>Số liệu minh hoạ, $f = 500 \pm 1\ \text{Hz}$, phòng $20\ ^\circ\text{C}$ (chưa tính sai số đọc thước $\pm 0{,}2\ \text{cm}$).</p>
 
 <div class="table-scroll">
 <table class="tl-table">
@@ -268,14 +272,14 @@
 </div>
 
 <details class="tl-details tl-more">
-<summary>🧮 Bấm xem: tính $\lambda$, $v$ cho từng hàng</summary>
-<p>Mỗi hàng: $\lambda = 2(l_2 - l_1)$, đổi ra mét rồi $v = \lambda f$. Ví dụ hàng 1: $\lambda = 2(50{,}8 - 16{,}8) = 68{,}0\ \text{cm} = 0{,}680\ \text{m}$, $v = 0{,}680 \cdot 500 = 340\ \text{m/s}$. Hàng TB: $\bar\lambda = 2(50{,}88 - 16{,}72) = 68{,}32\ \text{cm}$.</p>
+<summary>🧮 Tính $\lambda$, $v$ từng hàng</summary>
+<p>Mỗi hàng: $\lambda = 2(l_2 - l_1)$, đổi ra mét rồi $v = \lambda f$ (hàng 1 đã tính ở mục 3). Hàng TB: $\bar\lambda = 2(50{,}88 - 16{,}72) = 68{,}32\ \text{cm}$.</p>
 </details>
 
 <figure class="fig" data-tl="1"><svg viewBox="0 0 420 274" role="img" aria-label="Đồ thị độ to nghe được theo chiều dài cột khí từ 0 đến 70 cm: hai đỉnh nhọn ở l1 khoảng 16,7 cm và l2 khoảng 50,9 cm, khoảng cách giữa hai đỉnh bằng nửa bước sóng."><line x1="40.0" y1="220.0" x2="400.0" y2="220.0" stroke="currentColor" stroke-width="2"/><path d="M390.5,214.5 L400.0,220.0 L390.5,225.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="40.0" y1="220.0" x2="40.0" y2="40.0" stroke="currentColor" stroke-width="2"/><path d="M34.5,49.5 L40.0,40.0 L45.5,49.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="40.0" y1="220.0" x2="40.0" y2="226.0" stroke="currentColor" stroke-width="1.6"/><text x="40.0" y="246" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">0</text><line x1="90.0" y1="220.0" x2="90.0" y2="226.0" stroke="currentColor" stroke-width="1.6"/><text x="90.0" y="246" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">10</text><line x1="140.0" y1="220.0" x2="140.0" y2="226.0" stroke="currentColor" stroke-width="1.6"/><text x="140.0" y="246" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">20</text><line x1="190.0" y1="220.0" x2="190.0" y2="226.0" stroke="currentColor" stroke-width="1.6"/><text x="190.0" y="246" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">30</text><line x1="240.0" y1="220.0" x2="240.0" y2="226.0" stroke="currentColor" stroke-width="1.6"/><text x="240.0" y="246" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">40</text><line x1="290.0" y1="220.0" x2="290.0" y2="226.0" stroke="currentColor" stroke-width="1.6"/><text x="290.0" y="246" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">50</text><line x1="340.0" y1="220.0" x2="340.0" y2="226.0" stroke="currentColor" stroke-width="1.6"/><text x="340.0" y="246" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">60</text><line x1="390.0" y1="220.0" x2="390.0" y2="226.0" stroke="currentColor" stroke-width="1.6"/><text x="390.0" y="246" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">70</text><text x="46" y="36" fill="currentColor" font-size="17" font-weight="600" text-anchor="start">độ to</text><text x="215" y="268" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">chiều dài cột khí <tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic">l</tspan> (cm)</text><polyline fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" points="40.0,211.7 42.5,211.6 45.0,211.5 47.5,211.4 50.0,211.2 52.5,211.1 55.0,210.9 57.5,210.7 60.0,210.5 62.5,210.2 65.0,209.9 67.5,209.6 70.0,209.2 72.5,208.8 75.0,208.4 77.5,207.8 80.0,207.2 82.5,206.4 85.0,205.6 87.5,204.5 90.0,203.3 92.5,201.8 95.0,199.9 97.5,197.6 100.0,194.7 102.5,191.0 105.0,186.2 107.5,180.0 110.0,171.9 112.5,161.3 115.0,148.2 117.5,133.1 120.0,118.5 122.5,109.4 125.0,110.0 127.5,120.0 130.0,134.9 132.5,149.8 135.0,162.7 137.5,172.8 140.0,180.7 142.5,186.7 145.0,191.3 147.5,194.8 150.0,197.7 152.5,199.9 155.0,201.7 157.5,203.1 160.0,204.3 162.5,205.3 165.0,206.1 167.5,206.8 170.0,207.4 172.5,207.9 175.0,208.4 177.5,208.7 180.0,209.0 182.5,209.3 185.0,209.5 187.5,209.7 190.0,209.9 192.5,210.1 195.0,210.2 197.5,210.3 200.0,210.4 202.5,210.4 205.0,210.5 207.5,210.5 210.0,210.5 212.5,210.5 215.0,210.5 217.5,210.5 220.0,210.4 222.5,210.4 225.0,210.3 227.5,210.2 230.0,210.1 232.5,209.9 235.0,209.7 237.5,209.5 240.0,209.3 242.5,209.0 245.0,208.6 247.5,208.2 250.0,207.7 252.5,207.2 255.0,206.5 257.5,205.7 260.0,204.7 262.5,203.6 265.0,202.1 267.5,200.3 270.0,198.0 272.5,195.1 275.0,191.4 277.5,186.6 280.0,180.3 282.5,172.1 285.0,161.6 287.5,149.2 290.0,136.3 292.5,126.6 295.0,124.3 297.5,130.6 300.0,142.4 302.5,155.4 305.0,167.0 307.5,176.4 310.0,183.7 312.5,189.3 315.0,193.6 317.5,196.9 320.0,199.5 322.5,201.5 325.0,203.2 327.5,204.5 330.0,205.6 332.5,206.5 335.0,207.3 337.5,208.0 340.0,208.5 342.5,209.0 345.0,209.4 347.5,209.8 350.0,210.1 352.5,210.4 355.0,210.6 357.5,210.8 360.0,211.0 362.5,211.2 365.0,211.4 367.5,211.5 370.0,211.6 372.5,211.8 375.0,211.9 377.5,212.0 380.0,212.1 382.5,212.1 385.0,212.2 387.5,212.3 390.0,212.4"/><line x1="123.6" y1="62.0" x2="123.6" y2="220.0" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" stroke-opacity="0.7"/><line x1="294.4" y1="62.0" x2="294.4" y2="220.0" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" stroke-opacity="0.7"/><line x1="123.6" y1="62.0" x2="294.4" y2="62.0" stroke="currentColor" stroke-width="1.8"/><path d="M133.1,67.5 L123.6,62.0 L133.1,56.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M284.9,56.5 L294.4,62.0 L284.9,67.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="209.0" y="52" fill="currentColor" font-size="17" font-weight="700" text-anchor="middle">λ/2 ≈ 34,2 cm</text><text x="132.6" y="96" fill="currentColor" font-size="18" font-weight="700" text-anchor="start"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic">l</tspan><tspan baseline-shift="sub" font-size="14">1</tspan></text><text x="303.4" y="112" fill="currentColor" font-size="18" font-weight="700" text-anchor="start"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic">l</tspan><tspan baseline-shift="sub" font-size="14">2</tspan></text></svg><figcaption>Hình 4. Độ to nghe được theo chiều dài cột khí (số minh hoạ).<br>Hai đỉnh là hai lần cộng hưởng.</figcaption></figure>
 
 <details class="tl-details tl-more">
-<summary>🧮 Bấm xem: tính $\Delta l$, $\Delta\lambda$, $\Delta v$ từ bảng (hai quy tắc cộng sai số)</summary>
+<summary>🧮 Tính $\Delta\lambda$, $\Delta v$ từ bảng</summary>
 <p>Sai số ngẫu nhiên lấy bằng trung bình độ lệch khỏi giá trị trung bình. Độ lệch của $l_1$ là $0{,}08$; $0{,}02$; $0{,}08$; $0{,}12$; $0{,}02\ \text{cm}$ nên $\Delta l_1 \approx 0{,}064\ \text{cm}$, tương tự $\Delta l_2 \approx 0{,}064\ \text{cm}$.</p>
 
 <p>Quy tắc: tổng hoặc hiệu thì cộng <strong>sai số tuyệt đối</strong>. Với $l_2 - l_1$, cộng hai sai số rồi nhân 2 vì $\lambda = 2(l_2 - l_1)$:</p>
@@ -306,7 +310,7 @@
 </div>
 </details>
 
-<p>Kết quả (gồm độ lệch giữa các lần đo và sai số của máy phát, chưa tính sai số đọc thước): $v = 341{,}6 \pm 2{,}0\ \text{m/s}$. Cộng thêm sai số đọc thước thì $\Delta v \approx 6\ \text{m/s}$ (ô "Sai số đến từ đâu" bên dưới).</p>
+<p>Kết quả (chỉ tính độ lệch giữa các lần đo và máy phát): $v = 341{,}6 \pm 2{,}0\ \text{m/s}$. Báo cáo thực hành cộng thêm sai số đọc thước, ghi $v = 342 \pm 6\ \text{m/s}$ (ô "Sai số đến từ đâu").</p>
 
 <p>Giá trị tham khảo ở $20\ ^\circ\text{C}$ là $343\ \text{m/s}$. Nhận xét nào hợp lý?</p>
 <p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl34-sure4" value="chac"> Chắc</label> <label><input type="radio" name="tl34-sure4" value="khong"> Không chắc</label></p>
@@ -381,7 +385,7 @@
 <input type="radio" name="tl34-q5" id="tl34-q5c"><label for="tl34-q5c" class="tl-opt tl-no">C. Cả hai cùng đúng, hai kết quả chênh nhau chỉ vì làm tròn số khi tính toán</label>
 <input type="radio" name="tl34-q5" id="tl34-q5d"><label for="tl34-q5d" class="tl-opt tl-no">D. Cả hai đều sai, vì ống một đầu kín phải lấy $\lambda = 2l_1$ mới đúng</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Bụng nằm cao hơn miệng ống một đoạn $e \approx 0{,}55\ \text{cm}$, nên cột khí đo được ngắn hơn $\lambda/4$ đúng đoạn $e$. $4l_1$ thiếu $4e \approx 2{,}2\ \text{cm}$ bước sóng, tức $v$ thiếu cỡ $9\ \text{m/s}$. Hiệu $l_2 - l_1$ trừ mất $e$.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> B — $l_1 + e = \lambda/4$, tức $l_1$ nhỏ hơn $\lambda/4$ một đoạn $e$. C — chênh gần $9\ \text{m/s}$, lớn hơn hẳn sai số $\Delta v \approx 2\ \text{m/s}$ của phép đo ở bảng trên, không phải do làm tròn. D — $\lambda = 2l_1$ cho $v \approx 167\ \text{m/s}$, chưa bằng nửa giá trị thật. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> B — $l_1 + e = \lambda/4$, tức $l_1$ nhỏ hơn $\lambda/4$ một đoạn $e$. C — chênh gần $9\ \text{m/s}$, vượt cả sai số $\Delta v \approx 6\ \text{m/s}$ của báo cáo ở mục 5, không phải do làm tròn. D — $\lambda = 2l_1$ cho $v \approx 167\ \text{m/s}$, chưa bằng nửa giá trị thật. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
 </div>
 
 <details class="tl-details tl-more">
@@ -462,7 +466,7 @@
 </div>
 
 <details class="tl-details tl-more">
-<summary>🔎 Bấm xem: đọc đề — dữ liệu và kiến thức liên quan</summary>
+<summary>🔎 Đọc đề: dữ liệu, kiến thức</summary>
 <div class="table-scroll">
 <table class="tl-table tl-table--data">
 <thead><tr><th>Câu trong đề</th><th>Dữ liệu · Kiến thức liên quan</th></tr></thead>
@@ -477,7 +481,7 @@
 </details>
 
 <details class="tl-details tl-more">
-<summary>🧮 Bấm xem: lời giải</summary>
+<summary>🧮 Lời giải</summary>
 <ol class="tl-steps">
 <li>Bước sóng từ hiệu hai lần to: $\lambda = 2\,(50{,}8 - 16{,}6) = 68{,}4\ \text{cm} = 0{,}684\ \text{m}$.</li>
 <li>Tốc độ: $v = \lambda f = 0{,}684 \cdot 500 = 342\ \text{m/s}$, lệch $1\ \text{m/s}$ so với $343$.</li>
@@ -519,7 +523,7 @@
 <h3 data-tap="5.3">VI. Âm và tốc độ âm trong đời sống</h3>
 
 <details class="tl-details tl-more">
-<summary>🌍 Âm thanh quanh em: ba ví dụ</summary>
+<summary>🌍 Ba ví dụ quanh em</summary>
 <ul>
 <li><strong>Rót nước vào bình:</strong> tiếng rót cao dần, vì cột khí ngắn dần.</li>
 <li><strong>Sáo, kèn:</strong> bịt hay mở lỗ để đổi chiều dài cột khí, đổi nốt.</li>
@@ -536,7 +540,7 @@
 </details>
 
 <details class="tl-details tl-more">
-<summary>⭐⭐ Cảm biến lùi xe thu tiếng dội sau $12\ \text{ms}$ ở $20\ ^\circ\text{C}$: tính khoảng cách. Trời $35\ ^\circ\text{C}$ mà máy vẫn dùng $343\ \text{m/s}$ thì sai bao nhiêu?</summary>
+<summary>⭐⭐ Cảm biến lùi xe nghe tiếng dội sau $12\ \text{ms}$, máy dùng $343\ \text{m/s}$. Trời $35\ ^\circ\text{C}$ thì báo sai bao nhiêu?</summary>
 <p>Âm đi và về nên $d = v\,\Delta t/2 = 343 \cdot 0{,}012/2 \approx 2{,}06\ \text{m}$. Ở $35\ ^\circ\text{C}$, $v \approx 352\ \text{m/s}$, khoảng cách thật $\approx 2{,}11\ \text{m}$. Máy báo $2{,}06\ \text{m}$, thiếu khoảng $5\ \text{cm}$.</p>
 </details>
 
