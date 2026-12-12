@@ -16,12 +16,12 @@
 <p class="tl-label">🤔 Dự đoán trước khi học</p>
 <p>Hai xe đứng yên trên băng đệm khí, lò xo bị nén ở giữa và buộc bằng sợi dây. Xe 2 nặng gấp đôi xe 1. Cắt dây. Điều gì xảy ra?</p>
 <div class="tl-quiz">
-<input type="radio" name="tl75-q1" id="tl75-q1a"><label for="tl75-q1a" class="tl-opt tl-no">A. Hai xe chạy nhanh bằng nhau, vì lực lò xo lên hai xe bằng nhau</label>
-<input type="radio" name="tl75-q1" id="tl75-q1b"><label for="tl75-q1b" class="tl-opt tl-no">B. Xe 2 nặng hơn nên chạy nhanh hơn, vì có nhiều "đà" hơn</label>
+<input type="radio" name="tl75-q1" id="tl75-q1a"><label for="tl75-q1a" class="tl-opt tl-no">A. Hai xe chạy nhanh bằng nhau</label>
+<input type="radio" name="tl75-q1" id="tl75-q1b"><label for="tl75-q1b" class="tl-opt tl-no">B. Xe 2 nặng hơn nên chạy nhanh hơn</label>
 <input type="radio" name="tl75-q1" id="tl75-q1c"><label for="tl75-q1c" class="tl-opt tl-ok">C. Xe 1 chạy nhanh gấp đôi xe 2, hai xe đi ngược chiều</label>
-<input type="radio" name="tl75-q1" id="tl75-q1d"><label for="tl75-q1d" class="tl-opt tl-no">D. Hai xe vẫn đứng yên, vì hai lực triệt tiêu nhau</label>
+<input type="radio" name="tl75-q1" id="tl75-q1d"><label for="tl75-q1d" class="tl-opt tl-no">D. Hai xe vẫn đứng yên</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Chính xác.</strong> Trước khi cắt, tổng $p = 0$; sau khi cắt vẫn $0$ nên hai động lượng bằng nhau về độ lớn: $m_1v_1 = m_2v_2$. $m_2 = 2m_1$ thì $v_1 = 2v_2$. Muốn kiểm bằng số, phải đo $v$ của từng xe.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A: lực bằng nhau nhưng khối lượng khác nhau thì gia tốc khác nhau. B ngược: xe nặng khó tăng tốc hơn. D: hai lực đặt lên hai vật khác nhau nên không triệt tiêu lên từng xe; cái cộng lại bằng $0$ là hai động lượng.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A: lực lò xo lên hai xe bằng nhau nhưng khối lượng khác nhau thì gia tốc khác nhau. B ngược: xe nặng khó tăng tốc hơn. D: hai lực bằng nhau, đặt lên hai vật khác nhau nên không triệt tiêu lên từng xe; cái cộng lại bằng $0$ là hai động lượng.</p></div>
 </div>
 </div>
 
@@ -32,10 +32,9 @@
 <p><strong>🔑 Đo $t$ · tính $v$ · tính $p$ · so $p'$ với $p$</strong></p>
 
 <ul>
-<li>Định luật bảo toàn động lượng: tổng vectơ động lượng của <strong>hệ kín</strong> không đổi, tổng $\vec p$ trước bằng tổng $\vec p'$ sau.</li>
+<li>Định luật bảo toàn động lượng: với <strong>hệ kín</strong>, tổng $\vec p$ trước bằng tổng $\vec p'$ sau.</li>
 <li><strong>Điều kiện áp dụng:</strong> hệ kín, tức không có <strong>ngoại lực</strong> (lực từ ngoài hệ) hoặc ngoại lực cân bằng nhau.</li>
 <li>Gần đúng khi va chạm rất ngắn, <strong>nội lực</strong> (lực giữa các vật trong hệ) lớn hơn hẳn ngoại lực.</li>
-<li>Đồng hồ chỉ cho $t \gt 0$: <strong>dấu do em gán</strong> sau khi chọn chiều dương.</li>
 <li>$v = s/t$ là tốc độ trung bình lúc qua cổng; xe chạy đều và $s$ nhỏ thì coi là tốc độ của xe.</li>
 </ul>
 
@@ -103,7 +102,7 @@
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$m_1,\ m_2$</span><span>khối lượng xe 1, xe 2 (kg)</span></li>
 <li><span class="tl-sym">$v_1$</span><span>tốc độ xe 1 ngay trước va chạm (m/s)</span></li>
-<li><span class="tl-sym">$v'$</span><span>tốc độ hai xe dính nhau sau va chạm (m/s)</span></li>
+<li><span class="tl-sym">$v'$</span><span>tốc độ hai xe dính nhau sau va chạm, $v' = s/t'$ (m/s)</span></li>
 </ul>
 </div>
 
@@ -112,8 +111,8 @@
 <details class="tl-details tl-more">
 <summary>Cách làm và câu hỏi rút ra</summary>
 <ol class="tl-steps">
-<li><strong>Làm:</strong> chỉnh băng nằm ngang. Xe 2 đứng yên giữa hai cổng, xe 1 ở ngoài cổng 1. Đẩy xe 1 tới va chạm; hai xe dính nhau qua cổng 2. Đọc $t_1$ (xe 1 qua cổng 1) và $t_1'$ (cặp xe qua cổng 2): lấy số đo lần xe chắn cổng đầu tiên, vì xe có thể bật lại qua cổng. Làm 3 lần, mỗi lần gắn thêm gia trọng (quả nặng) lên xe 1 hoặc xe 2.</li>
-<li><strong>Quan sát:</strong> bảng dưới (số liệu minh hoạ): so $t_1'$ với $t_1$ mỗi lần.</li>
+<li><strong>Làm:</strong> chỉnh băng nằm ngang. Xe 2 đứng yên giữa hai cổng, xe 1 ở ngoài cổng 1. Đẩy xe 1 tới va chạm; hai xe dính nhau qua cổng 2. Đọc $t_1$ (xe 1 qua cổng 1) và $t'$ (cặp xe qua cổng 2): lấy số đo lần xe chắn cổng đầu tiên, vì xe có thể bật lại qua cổng. Làm 3 lần, mỗi lần gắn thêm gia trọng (quả nặng) lên xe 1 hoặc xe 2.</li>
+<li><strong>Quan sát:</strong> bảng dưới (số liệu minh hoạ): so $t'$ với $t_1$ mỗi lần.</li>
 <li><strong>Rút ra:</strong> tính $p$ và $p'$ từng lần rồi so sánh.</li>
 </ol>
 </details>
@@ -129,13 +128,11 @@
 
 __BANG_A1__
 
-<details class="tl-details tl-more">
-<summary>🧮 Bấm xem: tính $p$, $p'$ lần 1 ($s = 0{,}0500\ \text{m}$)</summary>
+<p>Lần 1 ($s = 0{,}0500\ \text{m}$):</p>
 <ol class="tl-steps">
-<li>$v_1 = \dfrac{0{,}0500}{0{,}099} \approx 0{,}505\ \text{m/s}$, nên $p = m_1v_1 = 0{,}205 \cdot 0{,}505 \approx 0{,}1035\ \text{kg}\cdot\text{m/s}$ (xe 2 đứng yên, $p_2 = 0$).</li>
-<li>$v' = \dfrac{0{,}0500}{0{,}199} \approx 0{,}251\ \text{m/s}$, nên $p' = (m_1 + m_2)v' = 0{,}403 \cdot 0{,}251 \approx 0{,}1012\ \text{kg}\cdot\text{m/s}$.</li>
+<li>Trước: $v_1 = \dfrac{0{,}0500}{0{,}099} \approx 0{,}505\ \text{m/s}$, nên $p = m_1v_1 = 0{,}205 \cdot 0{,}505 \approx 0{,}1035\ \text{kg}\cdot\text{m/s}$ (xe 2 đứng yên).</li>
+<li>Sau: $v' = \dfrac{0{,}0500}{0{,}199} \approx 0{,}251\ \text{m/s}$, nên $p' = (m_1 + m_2)v' = 0{,}403 \cdot 0{,}251 \approx 0{,}1012\ \text{kg}\cdot\text{m/s}$.</li>
 </ol>
-</details>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
@@ -165,14 +162,10 @@ __BANG_A1__
 
 <h4 data-tap="3.1-4">3. Xử lí số liệu: so $p'$ với $p$</h4>
 
-<p>Kết quả cả ba lần ($v$ làm tròn 3 chữ số thập phân rồi mới nhân với $m$):</p>
-
-__BANG_A2__
-
 <p><strong>🔑 Độ lệch $\delta$ · sai số $\varepsilon$ · $\delta \le \varepsilon$ thì bảo toàn trong sai số</strong></p>
 
 <div class="tl-fx">
-<p class="tl-fx-name">Độ lệch và sai số khi so sánh động lượng</p>
+<p class="tl-fx-name">Độ lệch và sai số</p>
 <p>$$\delta = \dfrac{|p' - p|}{p}$$</p>
 <p>$$\dfrac{\Delta p}{p} = \dfrac{\Delta m}{m} + \dfrac{\Delta t}{t}$$</p>
 <p>$$\varepsilon = \dfrac{\Delta p}{p} + \dfrac{\Delta p'}{p'}$$</p>
@@ -181,22 +174,45 @@ __BANG_A2__
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$\delta$</span><span>độ lệch tương đối giữa $p'$ và $p$, không có đơn vị</span></li>
 <li><span class="tl-sym">$\varepsilon$</span><span>sai số tương đối gộp, không có đơn vị</span></li>
-<li><span class="tl-sym">$p,\ p'$</span><span>tổng động lượng trước, sau va chạm (kg·m/s)</span></li>
-<li><span class="tl-sym">$\Delta p,\ \Delta p'$</span><span>sai số tuyệt đối của $p$, $p'$ (kg·m/s)</span></li>
 <li><span class="tl-sym">$\Delta m,\ \Delta t$</span><span>$\Delta m = 0{,}001$ kg ($p'$ cân hai xe: $0{,}002$ kg); $\Delta t = 0{,}001$ s; coi $s$ chính xác</span></li>
 </ul>
 </div>
 
+<p>Lần 1, làm theo 3 bước:</p>
+<ol class="tl-steps">
+<li><strong>Độ lệch:</strong> $\delta = \dfrac{0{,}1035 - 0{,}1012}{0{,}1035} \approx 0{,}022 = 2{,}2\,\%$.</li>
+<li><strong>Sai số:</strong> $\dfrac{\Delta p}{p} = \dfrac{0{,}001}{0{,}205} + \dfrac{0{,}001}{0{,}099} \approx 0{,}0150$; $\dfrac{\Delta p'}{p'} = \dfrac{0{,}002}{0{,}403} + \dfrac{0{,}001}{0{,}199} \approx 0{,}0100$; cộng lại $\varepsilon \approx 2{,}5\,\%$.</li>
+<li><strong>So sánh:</strong> $\delta = 2{,}2\,\% \lt \varepsilon = 2{,}5\,\%$: động lượng <strong>bảo toàn trong phạm vi sai số</strong>.</li>
+</ol>
+
 <details class="tl-details tl-more">
-<summary>🧮 Bấm xem: tính $\varepsilon$ và $\delta$ lần 1</summary>
-<p>Lần 1: $\dfrac{\Delta p}{p} = \dfrac{0{,}001}{0{,}205} + \dfrac{0{,}001}{0{,}099} \approx 0{,}0150$<br>
-$\dfrac{\Delta p'}{p'} = \dfrac{0{,}002}{0{,}403} + \dfrac{0{,}001}{0{,}199} \approx 0{,}0100$<br>
-Vậy $\varepsilon \approx 2{,}5\,\%$<br>
-Còn $\delta = \dfrac{0{,}1035 - 0{,}1012}{0{,}1035} \approx 2{,}2\,\% \lt \varepsilon$: bảo toàn trong sai số<br>
-Không cộng sai số của $s$: cùng tấm cản quang cho $p$ và $p'$ nên triệt tiêu khi so sánh.</p>
+<summary>Vì sao không cộng sai số của $s$?</summary>
+<p>Cùng một tấm cản quang cho cả $p$ và $p'$, nên sai số của $s$ triệt tiêu khi so sánh.</p>
 </details>
 
-<p>Lần 3 có $\delta = 2{,}5\,\% \gt \varepsilon = 1{,}9\,\%$ (giữ nguyên $v$ không làm tròn thì $p' \approx 0{,}1876$, $\delta \approx 2{,}7\,\%$, kết luận không đổi): chưa kết luận định luật sai, mà kiểm lại băng, cổng quang rồi đo lại.</p>
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>Câu 2.</strong> Lần 2: $p = 0{,}2005$ và $p' = 0{,}1972\ \text{kg}\cdot\text{m/s}$, sai số $\varepsilon = 2{,}2\,\%$. Độ lệch $\delta$ và kết luận là:</p>
+<div class="tl-quiz">
+<input type="radio" name="tl75-q8" id="tl75-q8a"><label for="tl75-q8a" class="tl-opt tl-ok">A. $\delta \approx 1{,}6\,\%$: bảo toàn trong sai số</label>
+<input type="radio" name="tl75-q8" id="tl75-q8b"><label for="tl75-q8b" class="tl-opt tl-no">B. $\delta \approx 0{,}33\,\%$: bảo toàn trong sai số</label>
+<input type="radio" name="tl75-q8" id="tl75-q8c"><label for="tl75-q8c" class="tl-opt tl-no">C. $\delta \approx 1{,}6\,\%$: không bảo toàn, vì $p' \ne p$</label>
+<input type="radio" name="tl75-q8" id="tl75-q8d"><label for="tl75-q8d" class="tl-opt tl-no">D. $\delta \approx 3{,}8\,\%$: vượt sai số</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $\delta = \dfrac{0{,}2005 - 0{,}1972}{0{,}2005} = \dfrac{0{,}0033}{0{,}2005} \approx 1{,}6\,\% \lt 2{,}2\,\%$.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> B lấy hiệu $0{,}0033$ mà quên chia cho $p$. C đòi $p' = p$ tuyệt đối, trong khi phép đo nào cũng có sai số: chỉ cần $\delta \le \varepsilon$. D cộng $\delta$ với $\varepsilon$; hai số này phải đem so với nhau.</p></div>
+</div>
+</div>
+
+<p>Kết quả cả ba lần ($v$ làm tròn 3 chữ số thập phân rồi mới nhân với $m$):</p>
+
+__BANG_A2__
+
+<p>Lần 3 có $\delta = 2{,}5\,\% \gt \varepsilon = 1{,}9\,\%$: chưa kết luận định luật sai, mà kiểm lại băng, cổng quang rồi đo lại.</p>
+
+<details class="tl-details tl-more">
+<summary>Lần 3: không làm tròn $v$ thì sao?</summary>
+<p>Giữ nguyên $v$ không làm tròn thì $p' \approx 0{,}1876$, $\delta \approx 2{,}7\,\%$: kết luận không đổi.</p>
+</details>
 
 <!--FIG2-->
 
@@ -225,16 +241,16 @@ Không cộng sai số của $s$: cùng tấm cản quang cho $p$ và $p'$ nên 
 
 <div class="tl-fx">
 <p class="tl-fx-name">Hai xe đẩy nhau (ban đầu đứng yên)</p>
-<p>$$m_1v_1' + m_2v_2' \approx 0$$</p>
+<p>$$-m_1v_1' + m_2v_2' \approx 0$$</p>
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$m_1,\ m_2$</span><span>khối lượng xe 1, xe 2 (kg)</span></li>
-<li><span class="tl-sym">$v_1',\ v_2'$</span><span>vận tốc hai xe sau khi đẩy nhau, gán dấu theo chiều dương đã chọn (m/s)</span></li>
+<li><span class="tl-sym">$v_1',\ v_2'$</span><span>tốc độ hai xe sau khi đẩy nhau, số dương tính từ đồng hồ (m/s)</span></li>
 </ul>
 </div>
 
 <ul>
-<li>Hệ đứng yên bị đẩy tách ra, giống vụ nổ, không phải va chạm đàn hồi.</li>
-<li>Chiều dương sang phải, $v_1'$, $v_2'$ là tốc độ (luôn dương): $p_1' = -m_1v_1'$, $p_2' = +m_2v_2'$.</li>
+<li>Hệ đứng yên bị đẩy tách ra, giống súng giật.</li>
+<li>Chiều dương sang phải: xe 1 đi sang trái nên $p_1' = -m_1v_1'$; xe 2 đi sang phải nên $p_2' = +m_2v_2'$.</li>
 <li>$p = 0$ không chia được: so $|p'|$ với sai số $\Delta p'$.</li>
 </ul>
 
@@ -245,7 +261,7 @@ Không cộng sai số của $s$: cùng tấm cản quang cho $p$ và $p'$ nên 
 <details class="tl-details tl-more">
 <summary>Cách làm và câu hỏi rút ra</summary>
 <ol class="tl-steps">
-<li><strong>Làm:</strong> gắn lò xo vào một xe, nén lại bằng dây buộc hai xe. Cắt dây. Đọc $t_1'$ (xe 1 qua cổng 1, khác nghĩa với thí nghiệm 1) và $t_2'$ (cổng 2). Đổi gia trọng, làm 3 lần.</li>
+<li><strong>Làm:</strong> gắn lò xo vào một xe, nén lại bằng dây buộc hai xe. Cắt dây. Đọc $t_1'$ (xe 1 qua cổng 1) và $t_2'$ (xe 2 qua cổng 2). Đổi gia trọng, làm 3 lần.</li>
 <li><strong>Quan sát:</strong> bảng dưới (số liệu minh hoạ).</li>
 <li><strong>Rút ra:</strong> tính $p_1'$, $p_2'$ rồi cộng.</li>
 </ol>
@@ -274,7 +290,7 @@ Lần nào có $|p'| \le \Delta p'$ thì tổng động lượng sau bằng $0$ 
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
-<p><strong>Câu 2.</strong> Cùng thí nghiệm, $m_1 = 0{,}300\ \text{kg}$, $m_2 = 0{,}150\ \text{kg}$. Xe 2 qua cổng 2 hết $t_2' = 0{,}150\ \text{s}$. Thời gian $t_1'$ của xe 1 qua cổng 1 gần nhất với (bỏ qua mất mát):</p>
+<p><strong>Câu 3.</strong> Cùng thí nghiệm, $m_1 = 0{,}300\ \text{kg}$, $m_2 = 0{,}150\ \text{kg}$. Xe 2 qua cổng 2 hết $t_2' = 0{,}150\ \text{s}$. Thời gian $t_1'$ của xe 1 qua cổng 1 gần nhất với (bỏ qua mất mát):</p>
 <div class="tl-quiz">
 <input type="radio" name="tl75-q3" id="tl75-q3a"><label for="tl75-q3a" class="tl-opt tl-ok">A. $0{,}300\ \text{s}$</label>
 <input type="radio" name="tl75-q3" id="tl75-q3b"><label for="tl75-q3b" class="tl-opt tl-no">B. $0{,}075\ \text{s}$</label>
@@ -308,7 +324,7 @@ Lần nào có $|p'| \le \Delta p'$ thì tổng động lượng sau bằng $0$ 
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
-<p><strong>Câu 3.</strong> Hai xe đẩy nhau: xe 1 ($0{,}250\ \text{kg}$) đi sang trái với $0{,}400\ \text{m/s}$, xe 2 ($0{,}500\ \text{kg}$) đi sang phải với $0{,}200\ \text{m/s}$. Chọn chiều dương hướng sang <strong>trái</strong>. Tổng động lượng sau $p'$ là:</p>
+<p><strong>Câu 4.</strong> Hai xe đẩy nhau: xe 1 ($0{,}250\ \text{kg}$) đi sang trái với $0{,}400\ \text{m/s}$, xe 2 ($0{,}500\ \text{kg}$) đi sang phải với $0{,}200\ \text{m/s}$. Chọn chiều dương hướng sang <strong>trái</strong>. Tổng động lượng sau $p'$ là:</p>
 <div class="tl-quiz">
 <input type="radio" name="tl75-q4" id="tl75-q4a"><label for="tl75-q4a" class="tl-opt tl-no">A. $+0{,}200\ \text{kg}\cdot\text{m/s}$</label>
 <input type="radio" name="tl75-q4" id="tl75-q4b"><label for="tl75-q4b" class="tl-opt tl-ok">B. $0\ \text{kg}\cdot\text{m/s}$</label>
@@ -332,7 +348,7 @@ Lần nào có $|p'| \le \Delta p'$ thì tổng động lượng sau bằng $0$ 
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
-<p><strong>Câu 4.</strong> Va chạm mềm: $m_1 = 0{,}205\ \text{kg}$, $m_2 = 0{,}398\ \text{kg}$. Sau va chạm hai xe dính nhau qua cổng 2 với $v' = 0{,}170\ \text{m/s}$. Động lượng $p'$ là:</p>
+<p><strong>Câu 5.</strong> Va chạm mềm: $m_1 = 0{,}205\ \text{kg}$, $m_2 = 0{,}398\ \text{kg}$. Sau va chạm hai xe dính nhau qua cổng 2 với $v' = 0{,}170\ \text{m/s}$. Động lượng $p'$ là:</p>
 <div class="tl-quiz">
 <input type="radio" name="tl75-q5" id="tl75-q5a"><label for="tl75-q5a" class="tl-opt tl-no">A. $0{,}0349\ \text{kg}\cdot\text{m/s}$</label>
 <input type="radio" name="tl75-q5" id="tl75-q5b"><label for="tl75-q5b" class="tl-opt tl-no">B. $0{,}170\ \text{kg}\cdot\text{m/s}$</label>
@@ -352,18 +368,17 @@ Lần nào có $|p'| \le \Delta p'$ thì tổng động lượng sau bằng $0$ 
 <ul>
 <li>Ma sát lớp khí, sức cản không khí làm xe chậm dần giữa hai cổng, nên $p'$ <strong>nhỏ hơn</strong> $p$.</li>
 <li>Băng nghiêng xuống phía cổng 2 làm $p'$ <strong>lớn hơn</strong>, nghiêng ngược lại làm $p'$ nhỏ hơn.</li>
-<li>Va chạm rất ngắn, nội lực lớn hơn hẳn ngoại lực: động lượng vẫn gần như bảo toàn.</li>
 <li>Giảm lệch: chỉnh băng nằm ngang, đặt cổng sát chỗ va chạm, tăng áp bơm.</li>
 </ul>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
-<p><strong>Câu 5.</strong> Một nhóm khác làm 3 lần va chạm mềm. Cả ba lần đều có $p' \lt p$, với $\delta$ lần lượt $2{,}1\,\%;\ 2{,}3\,\%;\ 2{,}0\,\%$ và $\varepsilon \approx 2{,}5\,\%$ mỗi lần. Kết luận phù hợp nhất:</p>
+<p><strong>Câu 6.</strong> Một nhóm khác làm 3 lần va chạm mềm. Cả ba lần đều có $p' \lt p$, với $\delta$ lần lượt $2{,}1\,\%;\ 2{,}3\,\%;\ 2{,}0\,\%$ và $\varepsilon \approx 2{,}5\,\%$ mỗi lần. Kết luận phù hợp nhất:</p>
 <div class="tl-quiz">
-<input type="radio" name="tl75-q6" id="tl75-q6a"><label for="tl75-q6a" class="tl-opt tl-no">A. Định luật sai, vì cả ba lần đều cho $p'$ không bằng $p$ chính xác</label>
-<input type="radio" name="tl75-q6" id="tl75-q6b"><label for="tl75-q6b" class="tl-opt tl-no">B. Thí nghiệm hỏng, phải làm lại cho tới khi $p' = p$ đúng từng chữ số</label>
-<input type="radio" name="tl75-q6" id="tl75-q6c"><label for="tl75-q6c" class="tl-opt tl-no">C. Sai số ngẫu nhiên, nên lấy trung bình ba lần thì $p'$ sẽ bằng $p$</label>
+<input type="radio" name="tl75-q6" id="tl75-q6a"><label for="tl75-q6a" class="tl-opt tl-no">A. Định luật sai</label>
+<input type="radio" name="tl75-q6" id="tl75-q6b"><label for="tl75-q6b" class="tl-opt tl-no">B. Thí nghiệm hỏng, phải đo lại tới khi $p' = p$</label>
+<input type="radio" name="tl75-q6" id="tl75-q6c"><label for="tl75-q6c" class="tl-opt tl-no">C. Sai số ngẫu nhiên, lấy trung bình thì hết lệch</label>
 <input type="radio" name="tl75-q6" id="tl75-q6d"><label for="tl75-q6d" class="tl-opt tl-ok">D. Phù hợp trong sai số; lệch cùng phía gợi ý sai số hệ thống</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Nhóm này có $\delta \lt \varepsilon$ ở cả ba lần nên không bác bỏ được bảo toàn. Ba lần cùng một phía là dấu hiệu sai số hệ thống (như ngoại lực nhỏ), không phải ngẫu nhiên.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A và B đòi hai số bằng nhau tuyệt đối, trong khi mọi phép đo đều có sai số. C: lệch cùng phía thì lấy trung bình không làm mất lệch. Gợi ý: so $\delta$ với $\varepsilon$, rồi nhìn dấu của ba độ lệch.</p></div>
@@ -415,7 +430,7 @@ $v_{\text{thật}} = \sqrt{0{,}505^2 + 2 \cdot 0{,}016 \cdot 0{,}300} \approx 0{
 
 <div class="tl-box tl-note">
 <p class="tl-label">📝 Đề bài</p>
-<p>Va chạm mềm trên băng đệm khí. Tấm cản quang rộng $s = 0{,}0500\ \text{m}$. $m_1 = 0{,}305\ \text{kg}$, $m_2 = 0{,}200\ \text{kg}$ (xe 2 đứng yên). Xe 1 qua cổng 1 hết $t_1 = 0{,}083\ \text{s}$; hai xe dính nhau qua cổng 2 hết $t_1' = 0{,}140\ \text{s}$. Cân và đồng hồ có $\Delta m = 0{,}001\ \text{kg}$, $\Delta t = 0{,}001\ \text{s}$. Tính $p$, $p'$, $\delta$, $\varepsilon$ và cho biết động lượng có bảo toàn trong sai số không.</p>
+<p>Va chạm mềm trên băng đệm khí. Tấm cản quang rộng $s = 0{,}0500\ \text{m}$. $m_1 = 0{,}305\ \text{kg}$, $m_2 = 0{,}200\ \text{kg}$ (xe 2 đứng yên). Xe 1 qua cổng 1 hết $t_1 = 0{,}083\ \text{s}$; hai xe dính nhau qua cổng 2 hết $t' = 0{,}140\ \text{s}$. Cân và đồng hồ có $\Delta m = 0{,}001\ \text{kg}$, $\Delta t = 0{,}001\ \text{s}$. Tính $p$, $p'$, $\delta$, $\varepsilon$ và cho biết động lượng có bảo toàn trong sai số không.</p>
 </div>
 
 <div class="table-scroll">
@@ -426,7 +441,7 @@ $v_{\text{thật}} = \sqrt{0{,}505^2 + 2 \cdot 0{,}016 \cdot 0{,}300} \approx 0{
 <tbody>
 <tr><td>"qua cổng 1 hết $0{,}083\ \text{s}$"</td><td>$v_1 = s/t_1$</td></tr>
 <tr><td>"xe 2 đứng yên" (ngầm)</td><td>$p_2 = 0$ nên $p = m_1v_1$</td></tr>
-<tr><td>"dính nhau qua cổng 2"</td><td>$v' = s/t_1'$ · $p' = (m_1 + m_2)v'$</td></tr>
+<tr><td>"dính nhau qua cổng 2"</td><td>$v' = s/t'$ · $p' = (m_1 + m_2)v'$</td></tr>
 <tr><td>"$\Delta m$, $\Delta t$"</td><td>$\varepsilon = \dfrac{\Delta p}{p} + \dfrac{\Delta p'}{p'}$</td></tr>
 <tr><td>"bảo toàn trong sai số"</td><td>So $\delta$ với $\varepsilon$</td></tr>
 </tbody>
@@ -445,23 +460,21 @@ $v_{\text{thật}} = \sqrt{0{,}505^2 + 2 \cdot 0{,}016 \cdot 0{,}300} \approx 0{
 </ol>
 </details>
 
-<div class="tl-box tl-box--think tl-check">
-<p class="tl-label">Điền bước còn thiếu</p>
-<p>Cùng cách làm: $m_1 = 0{,}405\ \text{kg}$, $m_2 = 0{,}398\ \text{kg}$, $t_1 = 0{,}110\ \text{s}$, $t_1' = 0{,}221\ \text{s}$; $\varepsilon = 1{,}9\,\%$.</p>
+<details class="tl-details tl-more">
+<summary>✍️ Tự làm thêm: điền bước còn thiếu</summary>
+<p>Cùng cách làm: $m_1 = 0{,}405\ \text{kg}$, $m_2 = 0{,}398\ \text{kg}$, $t_1 = 0{,}110\ \text{s}$, $t' = 0{,}221\ \text{s}$; $\varepsilon = 1{,}9\,\%$.</p>
 <ol class="tl-steps">
 <li>$v_1 = \dfrac{0{,}0500}{0{,}110} \approx 0{,}455$, nên $p = 0{,}405 \cdot 0{,}455 \approx 0{,}1843$.</li>
 <li><strong>Bước 2 (em điền):</strong> $v' = \;?$ và $p' = \;?$ — gợi ý: khối lượng chuyển động là $m_1 + m_2$.</li>
 <li><strong>Bước 3 (em điền):</strong> $\delta = \;?$ rồi so với $\varepsilon$.</li>
 </ol>
-<details class="tl-details tl-more">
-<summary>Xem bước 2–3</summary>
+<p><strong>Đáp án bước 2–3:</strong></p>
 <p>$v' = \dfrac{0{,}0500}{0{,}221} \approx 0{,}226$; $p' = 0{,}803 \cdot 0{,}226 \approx 0{,}1815$. $\delta = \dfrac{0{,}1843 - 0{,}1815}{0{,}1843} \approx 1{,}5\,\% \lt 1{,}9\,\%$: bảo toàn trong sai số.</p>
 </details>
-</div>
 
 <details class="tl-details tl-more">
 <summary>🔁 Thử sức đổi chiều: xe 2 chạy ngược lại</summary>
-<p>Xe 1 ($0{,}205\ \text{kg}$) chạy sang phải với $0{,}500\ \text{m/s}$; xe 2 ($0{,}198\ \text{kg}$) chạy sang trái với $0{,}250\ \text{m/s}$, rồi dính nhau. Chọn chiều dương sang phải: $p = 0{,}205 \cdot 0{,}500 - 0{,}198 \cdot 0{,}250 = 0{,}0530\ \text{kg}\cdot\text{m/s}$. Hai xe dính nhau: $v' = \dfrac{0{,}0530}{0{,}403} \approx 0{,}1315\ \text{m/s}$, dương nên cặp xe đi sang phải, và qua tấm cản quang hết $t_1' = \dfrac{0{,}0500}{0{,}1315} \approx 0{,}380\ \text{s}$.</p>
+<p>Xe 1 ($0{,}205\ \text{kg}$) chạy sang phải với $0{,}500\ \text{m/s}$; xe 2 ($0{,}198\ \text{kg}$) chạy sang trái với $0{,}250\ \text{m/s}$, rồi dính nhau. Chọn chiều dương sang phải: $p = 0{,}205 \cdot 0{,}500 - 0{,}198 \cdot 0{,}250 = 0{,}0530\ \text{kg}\cdot\text{m/s}$. Hai xe dính nhau: $v' = \dfrac{0{,}0530}{0{,}403} \approx 0{,}1315\ \text{m/s}$, dương nên cặp xe đi sang phải, và qua tấm cản quang hết $t' = \dfrac{0{,}0500}{0{,}1315} \approx 0{,}380\ \text{s}$.</p>
 </details>
 
 <p class="tl-conf">Em chắc bao nhiêu?
@@ -469,14 +482,14 @@ $v_{\text{thật}} = \sqrt{0{,}505^2 + 2 \cdot 0{,}016 \cdot 0{,}300} \approx 0{
 <label><input type="radio" name="tl75-q7-conf" value="khong"> Không chắc</label></p>
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
-<p><strong>Câu 6.</strong> Va chạm mềm. Nhóm thêm gia trọng để <strong>cả hai xe nặng gấp đôi</strong>, vẫn đẩy xe 1 sao cho $t_1$ như cũ. Thời gian $t_1'$ của cặp xe qua cổng 2 thay đổi thế nào (bỏ qua mất mát)?</p>
+<p><strong>Câu 7.</strong> Va chạm mềm. Nhóm thêm gia trọng để <strong>cả hai xe nặng gấp đôi</strong>, vẫn đẩy xe 1 sao cho $t_1$ như cũ. Thời gian $t'$ của cặp xe qua cổng 2 thay đổi thế nào (bỏ qua mất mát)?</p>
 <div class="tl-quiz">
-<input type="radio" name="tl75-q7" id="tl75-q7a"><label for="tl75-q7a" class="tl-opt tl-no">A. Giảm một nửa, vì xe nặng hơn thì có nhiều đà hơn</label>
-<input type="radio" name="tl75-q7" id="tl75-q7b"><label for="tl75-q7b" class="tl-opt tl-ok">B. Không đổi, vì với $v_1$ như cũ, $v'$ chỉ phụ thuộc tỉ số $m_1 : m_2$</label>
-<input type="radio" name="tl75-q7" id="tl75-q7c"><label for="tl75-q7c" class="tl-opt tl-no">C. Gấp đôi, vì khối lượng của cặp xe tăng gấp đôi</label>
-<input type="radio" name="tl75-q7" id="tl75-q7d"><label for="tl75-q7d" class="tl-opt tl-no">D. Gấp bốn, vì cả $p$ lẫn $m$ cùng gấp đôi</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $v' = \dfrac{m_1}{m_1 + m_2}v_1$: nhân đôi cả $m_1$ và $m_2$ thì tỉ số không đổi, $v'$ không đổi, $t_1' = s/v'$ không đổi.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A: động lượng gấp đôi nhưng khối lượng cũng gấp đôi, tốc độ không nhanh hơn. C và D bỏ quên rằng $v'$ là thương của hai đại lượng cùng gấp đôi. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, xem lại $m_1v_1 = (m_1 + m_2)v'$.</p></div>
+<input type="radio" name="tl75-q7" id="tl75-q7a"><label for="tl75-q7a" class="tl-opt tl-no">A. Giảm một nửa</label>
+<input type="radio" name="tl75-q7" id="tl75-q7b"><label for="tl75-q7b" class="tl-opt tl-ok">B. Không đổi</label>
+<input type="radio" name="tl75-q7" id="tl75-q7c"><label for="tl75-q7c" class="tl-opt tl-no">C. Gấp đôi</label>
+<input type="radio" name="tl75-q7" id="tl75-q7d"><label for="tl75-q7d" class="tl-opt tl-no">D. Gấp bốn</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $v' = \dfrac{m_1}{m_1 + m_2}v_1$: nhân đôi cả $m_1$ và $m_2$ thì tỉ số không đổi, $v'$ không đổi, $t' = s/v'$ không đổi.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A: động lượng gấp đôi nhưng khối lượng cũng gấp đôi, tốc độ không nhanh hơn. C (khối lượng cặp xe gấp đôi) và D bỏ quên rằng $v'$ là thương của hai đại lượng cùng gấp đôi. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, xem lại $m_1v_1 = (m_1 + m_2)v'$.</p></div>
 </div>
 </div>
 

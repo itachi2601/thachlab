@@ -244,7 +244,7 @@ c.text(404, 256, "băng đệm khí", size=17, anchor="end")
 ok(c.arrows["v1"][2] > c.arrows["v1"][0], "f1: mũi tên v1 phải hướng sang phải (tới cổng 1)")
 ok(68 < 140 < 218 - 28 + 28 and 218 < 300, "f1: xe 1 ở ngoài cổng 1, xe 2 giữa hai cổng")
 fig1 = c.svg("Sơ đồ bố trí thí nghiệm va chạm mềm trên băng đệm khí: xe 1 ở bên trái cổng 1, xe 2 đứng yên giữa hai cổng, mỗi xe có một tấm cản quang rộng s dựng thẳng; cổng 1 và cổng 2 phát tia sáng nét đứt đỏ, nối dây tới đồng hồ hiện số; mũi tên v1 chỉ xe 1 chạy sang phải",
-             "Hình 1. Bố trí thí nghiệm 1.<br>Cổng 1 đo $t_1$ của xe 1.<br>Cổng 2 đo $t_1'$ của hai xe đã dính nhau.".replace("$t_1$", "<em>t</em><sub>1</sub>").replace("$t_1'$", "<em>t</em><sub>1</sub>′"))
+             "Hình 1. Bố trí thí nghiệm 1.<br>Cổng 1 đo $t_1$ của xe 1.<br>Cổng 2 đo $t'$ của hai xe đã dính nhau.".replace("$t_1$", "<em>t</em><sub>1</sub>").replace("$t'$", "<em>t</em>′"))
 ERR += c.check()
 
 # ================= Hình 2: tỉ số p'/p từng lần, kèm khoảng sai số ±ε
@@ -316,7 +316,7 @@ def table(head, rows):
             + "\n</tbody>\n</table>\n</div>")
 
 
-bang_a1 = table(["Lần", "$m_1$ ; $m_2$ (kg)", "$t_1$ ; $t_1'$ (s)"],
+bang_a1 = table(["Lần", "$m_1$ ; $m_2$ (kg)", "$t_1$ ; $t'$ (s)"],
                 [[i + 1, f"{fmt(r['m1'], 3)} ; {fmt(r['m2'], 3)}", f"{fmt(r['t1'], 3)} ; {fmt(r['tp'], 3)}"] for i, r in enumerate(A)])
 bang_a2 = table(["Lần", "$p$ → $p'$ (kg·m/s)", "$\\delta$ ; $\\varepsilon$"],
                 [[i + 1, f"{fmt(r['p'], 4)} → {fmt(r['pp'], 4)}", f"{fmt(r['delta'] * 100, 1)} % ; {fmt(r['eps'] * 100, 1)} %"] for i, r in enumerate(A)])
