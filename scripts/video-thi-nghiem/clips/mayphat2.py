@@ -30,9 +30,7 @@ assert abs(math.sin(math.radians(phi_deg(0.2) - TH[1])) * U0 - u_k(1, 0.2)) < 1e
 assert abs(u_k(1, 1 / 3) - U0) < 1e-9                                                  # den 2 dat dinh sau 1/3 s
 
 def chev(d, x, y, ang, color, L=16, w=4):
-    for s in (1, -1):
-        a = ang + math.pi - s * math.radians(30)
-        d.line([(x, y), (x + L * math.cos(a), y + L * math.sin(a))], fill=color, width=w)
+    v_nhon(d, x, y, ang, color, L, w)
 
 # ---------------- nam cham thang chuan (port PIL tu bar_magnet / svg_lib.py), xoay goc ang ----------------
 UM_EDGE = (51, 65, 85)

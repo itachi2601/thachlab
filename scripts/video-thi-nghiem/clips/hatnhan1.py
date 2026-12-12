@@ -80,9 +80,7 @@ for r in RUNS: r["L"] = _len(r["pts"])
 
 # ---------------- hinh ve ----------------
 def chevron(d, x, y, ang, color, s=14, w=4):
-    for sg in (1, -1):
-        a = ang + math.pi - sg * math.radians(30)
-        d.line([(x, y), (x + s * math.cos(a), y + s * math.sin(a))], fill=color, width=w)
+    v_nhon(d, x, y, ang, color, s, w)
 
 def dashed(d, p, q, color, w=4, seg=12, gap=9):
     L = math.dist(p, q); s = 0.0

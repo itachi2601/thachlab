@@ -48,9 +48,7 @@ def plus(d, x, y, s, color, w=6):
     d.line([(x - s, y), (x + s, y)], fill=color, width=w); d.line([(x, y - s), (x, y + s)], fill=color, width=w)
 
 def chevron(d, x, y, ang, color, s=16, w=5):
-    for sg in (1, -1):
-        a = ang + math.pi - sg * math.radians(30)
-        d.line([(x, y), (x + s * math.cos(a), y + s * math.sin(a))], fill=color, width=w)
+    v_nhon(d, x, y, ang, color, s, w)
 
 def dashed_circle(d, cx, cy, r, color, w=4, n=56):
     for i in range(n):

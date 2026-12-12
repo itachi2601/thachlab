@@ -187,9 +187,7 @@ X0, X1, L0, L1 = 150, 930, 2.9, 3.6
 def XL(v): return X0 + (v - L0) / (L1 - L0) * (X1 - X0)
 
 def chevron_r(d, x, y, s=22, w=6):
-    for sg in (1, -1):
-        a = math.pi - sg * math.radians(30)
-        d.line([(x, y), (x + s * math.cos(a), y + s * math.sin(a))], fill=NAVY, width=w)
+    v_nhon(d, x, y, 0, NAVY, s, w)
 
 def s_bay(img, d, t, sc):
     IMG_REF[0] = img; M = sc["M"]

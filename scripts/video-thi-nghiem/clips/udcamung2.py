@@ -47,9 +47,7 @@ def coil(d, c, col, front):
         if front: d.arc([x - 16, CY - CR, x + 16, CY + CR], 270, 90, fill=A(col, 0.95), width=9)
         else: d.arc([x - 16, CY - CR, x + 16, CY + CR], 90, 270, fill=mix(col, BG, 0.5), width=7)
 def chevron(d, x, y, ang, color, s=14, w=4):
-    for sg in (1, -1):
-        a = ang + math.pi - sg * math.radians(30)
-        d.line([(x, y), (x + s * math.cos(a), y + s * math.sin(a))], fill=color, width=w)
+    v_nhon(d, x, y, ang, color, s, w)
 
 def dashed_poly(d, pts, color, w=4, seg=12, gap=9):
     acc, on, cur = 0.0, True, [pts[0]]

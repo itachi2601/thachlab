@@ -24,9 +24,7 @@ def vn(x, nd=2, sign=False):
     return s.replace(".", ",").replace("-", "−")
 
 def chevron(d, x, y, ang, color, s=14, w=4):
-    for sg in (1, -1):
-        a = ang + math.pi - sg * math.radians(30)
-        d.line([(x, y), (x + s * math.cos(a), y + s * math.sin(a))], fill=color, width=w)
+    v_nhon(d, x, y, ang, color, s, w)
 
 def wire(d, x, y, sgn, r=26, ring=NAVY):
     """Day vuong goc man hinh: cham = ra khoi trang, dau x = vao trong trang (ve tay, font khong co glyph)."""

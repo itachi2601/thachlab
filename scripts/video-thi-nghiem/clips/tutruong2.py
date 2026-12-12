@@ -87,9 +87,7 @@ def dashed(d, pts, col, w=4, seg=14, gap=9):
     if on and len(cur) > 1: d.line(cur, fill=col, width=w)
 
 def chev(d, x, y, ang, col, s=26, w=6):
-    for sg in (1, -1):
-        a = ang + math.pi - sg * math.radians(30)
-        d.line([(x, y), (x + s * math.cos(a), y + s * math.sin(a))], fill=col, width=w)
+    v_nhon(d, x, y, ang, col, s, w)
 
 def field(d, k, a=1.0, hole=None):
     """Ve duong suc (k = phan da ve, tu phia N), chevron o dinh cung khi ve xong. Truc: ra N sang phai, vao S tu trai."""

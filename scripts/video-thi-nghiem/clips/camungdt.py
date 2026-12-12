@@ -70,9 +70,7 @@ def dashed_ellipse(d, box, a0, a1, color, w=4, seg=7, gap=6):
 
 
 def chevron(d, x, y, ang, color, s=13, w=4):
-    for sg in (1, -1):
-        a = ang + math.pi - sg * math.radians(30)
-        d.line([(x, y), (x + s * math.cos(a), y + s * math.sin(a))], fill=color, width=w)
+    v_nhon(d, x, y, ang, color, s, w)
 
 
 def _trace(ang, inset=10):

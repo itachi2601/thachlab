@@ -39,9 +39,7 @@ def seq(d, x, y, parts, alpha=1.0, center=False):
 
 
 def chevron(d, x, y, ang, color, s=14, w=4):
-    for sg in (1, -1):
-        a = ang + math.pi - sg * math.radians(30)
-        d.line([(x, y), (x + s * math.cos(a), y + s * math.sin(a))], fill=color, width=w)
+    v_nhon(d, x, y, ang, color, s, w)
 
 
 def dashed(d, p1, p2, color, w=3, dash=12, gap=9):

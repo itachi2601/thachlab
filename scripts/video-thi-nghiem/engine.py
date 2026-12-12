@@ -89,12 +89,35 @@ def rich(d, cx, cy, s, size, color=INK, alpha=1.0, anchor="m"):
     for t, sz, dy in segs:
         dtext(d, (x, cy + dy), t, F(sz), color, alpha, "lm"); x += tw(d, t, F(sz))
 
+def v_nhon(d, x, y, ang, color, s=18, w=5):
+    """Dau mui ten chu V tai dinh (x, y), huong `ang` (rad): hai canh nho dai s, moi canh hop voi than 30 do,
+    DINH NHON (miter) — quy uoc mui ten thay chot 12/12/2026. Ve thanh da giac de net day khong lam cun dinh
+    (hai d.line chong nhau cho dinh bang)."""
+    ux, uy = math.cos(ang), math.sin(ang)
+    h = w / 2
+    canh = []
+    for sg in (1, -1):
+        a = ang + math.pi - sg * math.radians(30)
+        bx, by = math.cos(a), math.sin(a)
+        nx, ny = -by, bx                                   # phap tuyen cua canh
+        if nx * (-sg * uy) + ny * (sg * ux) < 0:           # chon phia ngoai (xa canh kia)
+            nx, ny = -nx, -ny
+        ex, ey = x + s * bx, y + s * by
+        canh.append(((ex + h * nx, ey + h * ny), (ex - h * nx, ey - h * ny)))
+    k = h / math.sin(math.radians(30))                     # dinh ngoai/trong cach dinh hinh hoc w/2 / sin30
+    ngoai, trong = (x + k * ux, y + k * uy), (x - k * ux, y - k * uy)
+    (o1, i1), (o2, i2) = canh
+    d.polygon([ngoai, o1, i1, trong, i2, o2], fill=color)
+
+
 def arrow(d, p1, p2, color, w=6, head=22):
-    d.line([p1, p2], fill=color, width=w)
+    """Than thang p1 -> p2 + dau V 30 do dinh nhon tai p2 (than dung truoc dinh de khong lo dau bang)."""
     ang = math.atan2(p2[1] - p1[1], p2[0] - p1[0])
-    for s in (1, -1):
-        a = ang + math.pi - s * math.radians(30)
-        d.line([p2, (p2[0] + head * math.cos(a), p2[1] + head * math.sin(a))], fill=color, width=w)
+    lui = w / 2 / math.tan(math.radians(30))
+    n = math.hypot(p2[0] - p1[0], p2[1] - p1[1])
+    if n > lui:
+        d.line([p1, (p2[0] - lui * math.cos(ang), p2[1] - lui * math.sin(ang))], fill=color, width=w)
+    v_nhon(d, p2[0], p2[1], ang, color, head, w)
 
 def dot(d, x, y, r, c, outline=None):
     d.ellipse([x - r, y - r, x + r, y + r], fill=c, outline=outline, width=3 if outline else 0)

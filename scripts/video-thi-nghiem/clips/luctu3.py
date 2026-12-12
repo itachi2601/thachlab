@@ -97,9 +97,7 @@ KX, KY = 0.75, 0.45
 def mkP(ox, oy): return lambda X, Y, Z: (ox + Y + KX * X, oy - Z - KY * X)
 
 def chevron(d, x, y, ang, color, s=18, w=5):
-    for sg in (1, -1):
-        a = ang + math.pi - sg * math.radians(30)
-        d.line([(x, y), (x + s * math.cos(a), y + s * math.sin(a))], fill=color, width=w)
+    v_nhon(d, x, y, ang, color, s, w)
 
 def fline(d, p, q, color=PURPLE, w=4, at=0.5, s=18):
     """Duong suc thang p -> q, mot dau V 30 do o giua chi chieu."""

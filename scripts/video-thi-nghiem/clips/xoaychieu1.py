@@ -21,9 +21,7 @@ COP, COP_D = (196, 120, 52), (130, 72, 28)
 DGREEN = (21, 128, 61); DARK_OR = (181, 71, 8)
 
 def chev(d, x, y, ang, color, L=18, w=5):
-    for s in (1, -1):
-        a = ang + math.pi - s * math.radians(30)
-        d.line([(x, y), (x + L * math.cos(a), y + L * math.sin(a))], fill=color, width=w)
+    v_nhon(d, x, y, ang, color, L, w)
 
 # ---------------- nam cham chu U chuan (port PIL tu u_magnet / svg_lib.py) ----------------
 UM_BODY, UM_DARK, UM_EDGE = (203, 213, 225), (148, 163, 184), (51, 65, 85)

@@ -27,9 +27,7 @@ def _kiem_so():
 _kiem_so()
 
 def chevron(d, x, y, ang, color, s=18, w=5):
-    for sg in (1, -1):
-        a = ang + math.pi - sg * math.radians(30)
-        d.line([(x, y), (x + s * math.cos(a), y + s * math.sin(a))], fill=color, width=w)
+    v_nhon(d, x, y, ang, color, s, w)
 
 def dcircle(d, cx, cy, r, color, w=3, n=28):
     for i in range(n):
