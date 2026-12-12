@@ -1,9 +1,9 @@
 <div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
+<li><strong>Giải thích</strong> vì sao đáy hồ trông nông hơn thực tế.</li>
 <li><strong>Vẽ đúng</strong> tia tới, tia khúc xạ, góc $i,$ $r$ khi ánh sáng khúc xạ.</li>
 <li><strong>Dùng</strong> chiết suất và định luật khúc xạ để tính góc.</li>
-<li><strong>Giải thích</strong> vì sao đáy hồ trông nông hơn thực tế.</li>
 </ul>
 <p>Đọc ~__PHUT__ phút · học kỹ (làm câu, mở ô, xem clip) ~33 phút. Cuối bài, em phải tự trả lời được <strong>6 câu ở mục Trả bài</strong> mà không mở sách.</p>
 </div>
@@ -114,6 +114,8 @@
 </ul>
 </div>
 
+<p>Thay số với nước ($n = 1{,}33$)<sup class="tl-fn"><a href="#tl-fn-1">1</a></sup>: $v = \dfrac{3 \cdot 10^8}{1{,}33} \approx 2{,}26 \cdot 10^8\ \text{m/s}$, chậm hơn trong không khí khoảng một phần tư.</p>
+
 <ul>
 <li>Không khí $n \approx 1$, nhỏ nhất; mọi môi trường khác $n \gt 1$.</li>
 </ul>
@@ -132,7 +134,6 @@
 </table>
 </div>
 
-<p>Ví dụ: trong nước<sup class="tl-fn"><a href="#tl-fn-1">1</a></sup>, $v = \dfrac{c}{n} = \dfrac{3 \cdot 10^8}{1{,}33}$, tức khoảng ${2{,}26 \cdot 10^8}\ \text{m/s}$, chậm hơn trong không khí khoảng một phần tư.</p>
 <div class="tl-nums">
 <details class="tl-num"><summary>Tốc độ ánh sáng trong chân không</summary><p>$3 \cdot 10^8\ \text{m/s}$</p></details>
 <details class="tl-num"><summary>Chiết suất của không khí</summary><p>$\approx 1$</p></details>
@@ -141,6 +142,8 @@
 </div>
 
 <p><strong>🔑 Môi trường n lớn hơn = chiết quang hơn</strong></p>
+
+<p><strong>Chiết quang hơn</strong>: có $n$ lớn hơn, ánh sáng đi trong đó chậm hơn.</p>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
@@ -162,25 +165,22 @@
 <ul>
 <li>Tia khúc xạ nằm trong <strong>mặt phẳng tới</strong> (mặt phẳng chứa tia tới và pháp tuyến).</li>
 <li>Tia tới và tia khúc xạ nằm <strong>ở hai bên</strong> pháp tuyến.</li>
-<li>Với hai môi trường nhất định, $\dfrac{\sin i}{\sin r}$ là <strong>hằng số</strong>, gọi là chiết suất tỉ đối $n_{21}$.</li>
+<li>Với hai môi trường nhất định, $\dfrac{\sin i}{\sin r}$ là <strong>hằng số</strong>.</li>
 </ul>
 
 <div class="tl-fx">
 <p class="tl-fx-name">Định luật khúc xạ ánh sáng</p>
-<p>$$\dfrac{\sin i}{\sin r} = n_{21} = \dfrac{n_2}{n_1}$$</p>
-<p class="tl-fx-cond">Dạng thường dùng để tính</p>
 <p>$$n_1 \sin i = n_2 \sin r$$</p>
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$i$</span><span>góc tới, đo từ pháp tuyến (độ)</span></li>
 <li><span class="tl-sym">$r$</span><span>góc khúc xạ, đo từ pháp tuyến (độ)</span></li>
 <li><span class="tl-sym">$n_1$</span><span>chiết suất môi trường chứa tia tới</span></li>
 <li><span class="tl-sym">$n_2$</span><span>chiết suất môi trường chứa tia khúc xạ</span></li>
-<li><span class="tl-sym">$n_{21}$</span><span>chiết suất tỉ đối của môi trường 2 đối với môi trường 1</span></li>
 </ul>
-<p class="tl-fx-note"><strong>Điều kiện áp dụng:</strong> tia sáng truyền qua mặt phân cách giữa hai môi trường trong suốt, đồng tính.</p>
+<p class="tl-fx-note"><strong>Điều kiện áp dụng:</strong> tia sáng truyền qua mặt phân cách giữa hai môi trường trong suốt, <span class="tl-term"><input type="checkbox" id="tl83-t3"><label for="tl83-t3">đồng tính</label><span class="tl-def">Tính chất như nhau ở mọi chỗ trong môi trường, ví dụ nước trong một ly.</span></span>.</p>
 </div>
 
-<p>Rút $\sin r$ ra trước rồi mới bấm <strong>sin⁻¹</strong> (máy để chế độ độ, D). Ví dụ $i = 50^\circ$ vào thuỷ tinh: $\sin r = \dfrac{\sin 50^\circ}{1{,}5} \approx 0{,}511$, nên $r \approx 30{,}7^\circ$.</p>
+<p>Thay số: $i = 50^\circ$ vào thuỷ tinh, $\sin r = \dfrac{\sin 50^\circ}{1{,}5} \approx 0{,}511$. Bấm <strong>SHIFT sin</strong> ($\sin^{-1}$: tìm góc khi biết sin; máy để chế độ độ D) được $r \approx 30{,}7^\circ$.</p>
 
 <!--FIG3-->
 
@@ -190,13 +190,13 @@
 </ul>
 
 <details class="tl-details tl-more">
-<summary>🔁 Bấm xem: tính thuận nghịch</summary>
-<p>Ánh sáng đi theo đường nào thì đi ngược lại được theo đường ấy.<br>Đi ngược từ môi trường 2 sang môi trường 1 thì $i$ và $r$ đổi vai, nên chiết suất tỉ đối $n_{12} = \dfrac{\sin r}{\sin i} = \dfrac{1}{n_{21}}$.</p>
+<summary>🔁 Đọc thêm: chiết suất tỉ đối, thuận nghịch</summary>
+<p>Hằng số $\dfrac{\sin i}{\sin r} = \dfrac{n_2}{n_1}$ gọi là <strong>chiết suất tỉ đối</strong> $n_{21}$ của môi trường 2 đối với môi trường 1.<br>Ánh sáng đi theo đường nào thì đi ngược lại được theo đường ấy.<br>Đi ngược từ môi trường 2 sang môi trường 1 thì $i$ và $r$ đổi vai, nên $n_{12} = \dfrac{\sin r}{\sin i} = \dfrac{1}{n_{21}}$.</p>
 </details>
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l9-khucxa-02">
 <p class="tl-label">🔬 Thí nghiệm đo: khối nhựa bán trụ trên vòng chia độ</p>
-<details class="tl-details tl-more"><summary>Bấm xem cách làm</summary>
+<details class="tl-details tl-more"><summary>Cách làm</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> đặt khối nhựa trong hình bán trụ lên đĩa chia độ (vạch $1^\circ$), mặt phẳng đi qua tâm đĩa. Chiếu tia laser từ không khí vào đúng tâm, lần lượt với $i = __GOC_TN2__$; đọc góc khúc xạ $r$.</li>
 <li><strong>Quan sát:</strong> $r$ luôn nhỏ hơn $i$; $i$ tăng thì $r$ tăng. Tia ló (tia đi ra khỏi khối nhựa) không gãy thêm ở mặt cong: nó đi theo bán kính, tức vuông góc mặt cong ($i = 0^\circ$) như Câu 1.</li>
@@ -216,7 +216,7 @@
 
 
 <details class="tl-details tl-more">
-<summary>📊 Bấm xem: bảng số liệu (số liệu minh hoạ) và câu hỏi về sai số</summary>
+<summary>📊 Bảng số liệu, sai số</summary>
 <p>Số liệu minh hoạ, tính từ mô hình $n = 1{,}5$ rồi làm tròn như khi đọc trên vạch $1^\circ$:</p>
 <div class="table-scroll">
 <table class="tl-table">

@@ -2,10 +2,10 @@
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
 <li>Nêu <strong>đại lượng cần đo</strong> và dụng cụ; đọc <strong>đồ thị nhiệt độ – thời gian</strong>.</li>
-<li>Tính $c$, $\lambda$, $L$ từ số đo.</li>
+<li>Tính nhiệt dung riêng $c$, nhiệt nóng chảy riêng $\lambda$, nhiệt hoá hơi riêng $L$ từ số đo.</li>
 <li>Chỉ ra <strong>nguồn sai số</strong> và hướng lệch.</li>
 </ul>
-<p>⏱ Đọc ~14 phút · học kỹ (làm câu, mở ô, xem clip) ~42 phút · 6 mục · 5 câu trắc nghiệm tự kiểm — học 2 mục rồi quay lại cũng được.</p>
+<p>⏱ Đọc ~14 phút · học kỹ (làm câu, mở ô, xem clip) ~44 phút · 6 mục · 5 câu trắc nghiệm tự kiểm — học 2 mục rồi quay lại cũng được.</p>
 </div>
 
 <h3 data-tap="1.2-3">I. Mở bài: chọn bình đun nước cho gian bếp</h3>
@@ -36,7 +36,7 @@
 <p><strong>🔑 Không đo nhiệt trực tiếp · Đo P, τ, m, t rồi suy ra</strong></p>
 
 <ul>
-<li>$P$, $\tau$ — <strong>oát kế</strong> có tích hợp đo thời gian (W, s).</li>
+<li>$P$ (công suất bếp), $\tau$ (thời gian đun) — <strong>oát kế</strong> có tích hợp đo thời gian (W, s).</li>
 <li>$m$ — <strong>cân điện tử</strong> (kg) · $t$ — <strong>nhiệt kế</strong> chia 0,1 °C → $\Delta t$.</li>
 <li><strong>Nhiệt lượng kế</strong> vỏ xốp có nắp, que khuấy: giữ nhiệt và làm nhiệt độ đồng nhất.</li>
 </ul>
@@ -50,6 +50,8 @@
 <li><span class="tl-sym">$\tau$</span><span>thời gian đun (s)</span></li>
 </ul>
 </div>
+
+<p>Thay số mở bài: bình $P = 2000\ \text{W}$ chạy $\tau = 1200\ \text{s}$ (20 phút) nên $Q = 2000\cdot1200 = 2{,}4\cdot10^6\ \text{J}$.</p>
 
 <!--FIG2-->
 
@@ -98,6 +100,8 @@
 <li><span class="tl-sym">$k$</span><span>độ dốc của đồ thị $t$ theo $\tau$ (K/s)</span></li>
 </ul>
 </div>
+
+<p>Thay số: bếp $150\ \text{W}$, $0{,}200\ \text{kg}$ nước, đồ thị dốc $k = 0{,}178\ \text{K/s}$ nên $c = \dfrac{150}{0{,}200\cdot0{,}178} = 4{,}21\cdot10^3\ \text{J/(kg·K)}$.</p>
 
 <p>📐 Đoạn ngang: nhiệt vào <em>phá vỡ liên kết</em> giữa các phân tử, không làm chúng chuyển động nhanh thêm.</p>
 
@@ -148,8 +152,9 @@
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l12-thuchanh-01">
 <p class="tl-label">🔬 Thí nghiệm: $c$ của nước có phụ thuộc khối lượng nước?</p>
+<p>Thí nghiệm đo: $c$ của nước khi đổi khối lượng nước, cùng bếp và cùng thời gian đun.</p>
 <details class="tl-details tl-more">
-<summary>Giả thuyết – cách đo – quan sát – rút ra – giới hạn</summary>
+<summary>Giả thuyết, dụng cụ, cách đo</summary>
 <ol class="tl-steps">
 <li><strong>Giả thuyết cần kiểm:</strong> từ $c = \dfrac{Q}{m\Delta t}$, một nhóm học sinh cho rằng nhiệt dung riêng của nước phụ thuộc vào khối lượng của nước.</li>
 <li><strong>Dự đoán nếu đúng:</strong> cùng $P$ và $\tau$, đổi $m$ thì $c$ tính ra phải khác nhau rõ rệt.</li>
@@ -158,11 +163,17 @@
 <figure class="fig" data-tl="1"><img src="/assets/hinh/l12-thuc-hanh-nhiet/nhiet-luong-ke-dien.webp" alt="Nhiệt lượng kế điện thật: bình nhôm, hai cực nối dây điện trở, nhiệt kế và que khuấy cắm qua nắp" loading="lazy" width="800" height="875" style="max-width:100%;height:auto"><figcaption>Nhiệt lượng kế thật: hai cực nối dây điện trở trong bình.<br>Nhiệt kế và que khuấy cắm qua nắp.<br>Ảnh: M. J. Mrowinski, Wikimedia Commons, CC BY‑SA 4.0</figcaption></figure>
 <p><strong>Làm:</strong> (1) Cho nước khối lượng $m$ ở nhiệt độ $t_1$ (nhiệt độ phòng) vào bình. Sau khoảng thời gian $\tau$ tính từ lúc cấp điện cho dây điện trở, đọc nhiệt độ $t_2$ của nước. (2) Tính $c = \dfrac{P\tau}{m(t_2 - t_1)}$. (3) Lặp lại bước (1) và (2) với các giá trị $m$ khác nhau. Lần $m = 0{,}200\ \text{kg}$ ghi thêm nhiệt độ mỗi 100 s để tính $c$ theo hai cách: từng mốc và độ dốc.</p>
 <strong>Coi rằng</strong> toàn bộ nhiệt lượng $Q = P\tau$ dây toả ra đều làm nóng nước.</li>
+</ol>
+</details>
+<details class="tl-details tl-more">
+<summary>Quan sát, rút ra, giới hạn</summary>
+<ol class="tl-steps" start="4">
 <li><strong>Quan sát:</strong> $m$ càng lớn, nhiệt độ tăng càng ít; ba giá trị $c$ (0,200 / 0,300 / 0,400 kg) đều quanh $4{,}2 \times 10^3\ \text{J/(kg·K)}$, chênh nhau dưới 1%.</li>
 <li><strong>Rút ra:</strong> kết quả <strong>bác bỏ giả thuyết</strong>. Một phần $P\tau$ làm nóng bình, dây, nhiệt kế và mất ra môi trường nên $\Delta t$ nhỏ đi, $c$ đo được <em>lớn hơn</em> thật. Giảm: bình xốp có nắp, khuấy đều, không đun quá nóng so với phòng.</li>
 <li><strong>Chưa nói được gì:</strong> nhiệt mất ra môi trường là bao nhiêu; $c$ có đổi theo nhiệt độ không.</li>
 </ol>
 </details>
+<p><strong>Kết quả đo:</strong> nước càng nhiều thì nhiệt độ tăng càng ít, nhưng ba giá trị $c$ (0,200 / 0,300 / 0,400 kg) đều quanh $4{,}2 \times 10^3\ \text{J/(kg·K)}$, chênh nhau dưới 1%.</p>
 </div>
 <!--video:tn-l12-thuchanh-01-->
 <div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-thuchanh-01&quot;,&quot;ten&quot;:&quot;Đo nhiệt dung riêng: có phải đun nước tới sôi?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thuchanh-01-20261121.mp4&quot;,&quot;tong_giay&quot;:49.9,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Một bạn cho rằng: phải đun nước tới 100 °C (sôi) mới tính được nhiệt dung riêng c.&quot;,&quot;kiem&quot;:&quot;Nước chưa sôi thì tính được c không?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:2.4,&quot;chu&quot;:&quot;Bạn nói phải đun tới 100 °C. Đun 300 s với 0,200; 0,300; 0,400 kg nước. Ba giá trị c ra sao?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.3,&quot;chu&quot;:&quot;Nhiệt lượng kế, oát kế, nhiệt kế, cân.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:16.9,&quot;chu&quot;:&quot;Sau 300 s: 81,3; 63,7; 54,8 °C, cả ba đều chưa sôi.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:22.5,&quot;chu&quot;:&quot;c ≈ 4 221; 4 202; 4 198 J/(kg·K), gần bằng nhau. Chưa sôi vẫn tính được c, chỉ cần đo được Δt.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:37.6,&quot;chu&quot;:&quot;Chưa biết nhiệt mất ra ngoài là bao nhiêu; chưa biết c có đổi theo nhiệt độ hay không.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.15,&quot;cau_hoi&quot;:&quot;Một bạn cho rằng phải đun tới 100 °C mới tính được c. Cùng 150 W, đun 300 s với 0,200; 0,300; 0,400 kg nước. Ba giá trị c tính ra:&quot;,&quot;chon&quot;:[&quot;A. Chưa tính được, vì nước chưa sôi&quot;,&quot;B. Chỉ lần nước nóng nhất là gần đúng&quot;,&quot;C. Gần như bằng nhau&quot;,&quot;D. Tăng dần khi m tăng&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;c = P·τ/(m·Δt) chỉ cần nhiệt lượng P·τ, khối lượng và độ tăng nhiệt độ Δt. Ba lần ra ≈ 4 221; 4 202; 4 198 J/(kg·K) dù nước chỉ lên 81,3; 63,7; 54,8 °C.&quot;,&quot;giai_thich_sai&quot;:&quot;Công thức c = P·τ/(m·Δt) cần mốc 100 °C ở chỗ nào không? Chỉ cần đo được Δt trong lúc nước còn là chất lỏng.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:45,&quot;cau_hoi&quot;:&quot;Lúc đun, đầu đo nhiệt kế chạm vào điện trở đang nóng; P, τ, m vẫn đo đúng. Nhiệt dung riêng c tính ra sẽ:&quot;,&quot;chon&quot;:[&quot;A. Lớn hơn giá trị thật&quot;,&quot;B. Nhỏ hơn giá trị thật&quot;,&quot;C. Bằng giá trị thật&quot;,&quot;D. Lớn hay nhỏ tuỳ khối lượng nước&quot;],&quot;dung&quot;:1,&quot;giai_thich&quot;:[&quot;Đầu đo chạm điện trở nóng nên đọc cao hơn nhiệt độ của nước: t₂ đọc được lớn, Δt lớn. Δt nằm ở mẫu số của c = P·τ/(m·Δt) nên c nhỏ đi, không lớn lên.&quot;,&quot;Điện trở nóng hơn nước nên nhiệt kế đọc t₂ cao hơn nhiệt độ thật của nước. Δt đo được lớn hơn, mà Δt ở mẫu số của c = P·τ/(m·Δt) nên c tính ra nhỏ hơn thật.&quot;,&quot;P, τ, m đúng nhưng Δt thì sai: đầu đo chạm điện trở nóng nên đọc cao hơn nhiệt độ nước. Δt lớn hơn thật làm c tính ra nhỏ hơn.&quot;,&quot;Lỗi nằm ở số đọc nhiệt kế, với mọi khối lượng nước đều làm Δt đọc được lớn hơn thật. Vì vậy c luôn lệch về một phía: nhỏ hơn thật.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thuchanh-01-20261121.webp&quot;}">
@@ -246,10 +257,13 @@
 </ul>
 </div>
 
+<p>Thay số: bếp $100\ \text{W}$ làm tan $0{,}100\ \text{kg}$ nước đá trong $\tau_1 = 334\ \text{s}$ nên $\lambda = \dfrac{100\cdot334}{0{,}100} = 3{,}34\cdot10^5\ \text{J/kg}$.</p>
+
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l12-thuchanh-03">
 <p class="tl-label">🔬 Thí nghiệm: phễu nước đá hai giai đoạn, đo $\lambda$</p>
+<p>Thí nghiệm đo: phần đá tan do riêng dây điện trở, để tính $\lambda$ mà không bị môi trường làm lệch.</p>
 <details class="tl-details tl-more">
-<summary>Giả thuyết – cách đo – quan sát – rút ra – giới hạn</summary>
+<summary>Giả thuyết, dụng cụ, cách đo</summary>
 <ol class="tl-steps">
 <li><strong>Giả thuyết cần kiểm:</strong> xác định được khối lượng nước đá tan do nhiệt nhận từ môi trường thì giảm được ảnh hưởng của trao đổi nhiệt với môi trường.</li>
 <li><strong>Dự đoán nếu đúng:</strong> trừ phần tan do môi trường, $\lambda$ tính ra gần giá trị tra bảng hơn khi bỏ qua phần đó.</li>
@@ -258,11 +272,17 @@
 <p><strong>Giai đoạn 1</strong> — chưa cấp điện cho dây điện trở: xác định khối lượng $m_1$ của nước đá tan và đã chảy từ phễu vào cốc trong khoảng thời gian $\tau$.</p>
 <p><strong>Giai đoạn 2</strong> — cấp điện cho dây điện trở: xác định khối lượng $m_2$ của nước đá tan và đã chảy vào cốc trong cùng khoảng thời gian $\tau$.</p>
 <strong>Coi rằng</strong> trong những khoảng thời gian bằng nhau, khối lượng nước đá tan do nhiệt lượng nhận từ môi trường là như nhau. <strong>Bỏ qua</strong> bay hơi, ngưng tụ của nước.</li>
+</ol>
+</details>
+<details class="tl-details tl-more">
+<summary>Quan sát, rút ra, giới hạn</summary>
+<ol class="tl-steps" start="4">
 <li><strong>Quan sát:</strong> giai đoạn 1 nước nhỏ giọt chậm vào cốc; giai đoạn 2 chảy nhanh hơn hẳn, $m_2$ gấp nhiều lần $m_1$.</li>
 <li><strong>Rút ra:</strong> giai đoạn 1 đá tan do môi trường; giai đoạn 2 do dây điện trở <em>và</em> môi trường. Phần tan do dây là $m_2 - m_1$ nên $\lambda = \dfrac{UI\tau}{m_2 - m_1}$. Chia cho cả $m_2$ thì $\lambda$ ra <em>nhỏ hơn</em> thật.</li>
 <li><strong>Chưa nói được gì:</strong> nhiệt dây làm ấm phễu, không khí là bao nhiêu — phần này khiến $\lambda$ vẫn <em>lớn hơn</em> thật chút ít; giảm: vùi dây sâu trong đá, lặp lại.</li>
 </ol>
 </details>
+<p><strong>Kết quả đo:</strong> giai đoạn 1 (chưa cấp điện) nước nhỏ giọt chậm vào cốc, thu $m_1$; giai đoạn 2 (cấp điện, cùng thời gian $\tau$) chảy nhanh hơn hẳn, thu $m_2$ gấp khoảng 7 lần $m_1$.</p>
 </div>
 <!--video:tn-l12-thuchanh-03-->
 <div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-thuchanh-03&quot;,&quot;ten&quot;:&quot;Phễu nước đá và dây điện trở: đo λ qua hai giai đoạn&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thuchanh-03-20261126.mp4&quot;,&quot;tong_giay&quot;:49.5,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Nếu xác định được càng chính xác khối lượng nước đá tan chảy vào cốc do nhiệt lượng nhận từ môi trường thì càng giảm được ảnh hưởng của sự trao đổi nhiệt giữa nước đá với môi trường.&quot;,&quot;kiem&quot;:&quot;Chưa cấp điện thì đá trong phễu có tan không?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.6,&quot;chu&quot;:&quot;Chưa cấp điện, hứng nước 300 s: cốc có bao nhiêu nước?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.5,&quot;chu&quot;:&quot;Phễu nước đá có dây điện trở nối nguồn; cốc hứng nước đặt trên cân; đồng hồ bấm giây.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:20.1,&quot;chu&quot;:&quot;Chưa cấp điện: 5,0 g; cấp điện: 36,4 g.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:30.5,&quot;chu&quot;:&quot;Môi trường làm tan đá cả hai lần; do dây: 31,4 g, λ ≈ 3,44·10⁵ J/kg.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:38.2,&quot;chu&quot;:&quot;Chưa đo phần nhiệt dây làm ấm phễu và không khí.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.3,&quot;cau_hoi&quot;:&quot;Giai đoạn 1 chưa cấp điện, hứng nước 300 s. So với giai đoạn 2 (cấp điện, cũng 300 s), lượng nước trong cốc ở giai đoạn 1:&quot;,&quot;chon&quot;:[&quot;A. Bằng 0, vì chưa cấp điện thì đá không tan&quot;,&quot;B. Ít hơn nhiều, nhưng khác 0&quot;,&quot;C. Gần bằng giai đoạn 2&quot;,&quot;D. Nhiều hơn giai đoạn 2&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Đá đang tan ở 0 °C vẫn nhận nhiệt từ không khí trong phòng nên vẫn tan chậm: 5,0 g sau 300 s, còn khi cấp điện là 36,4 g.&quot;,&quot;giai_thich_sai&quot;:&quot;Chưa cấp điện, đá còn nhận nhiệt từ đâu? Không khí trong phòng ấm hơn 0 °C.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:43.2,&quot;cau_hoi&quot;:&quot;Làm lại thí nghiệm, nhưng phòng ấm dần lên trong giai đoạn 2; vẫn trừ m₁ = 5,0 g đo ở giai đoạn 1. So với khi phòng giữ nguyên nhiệt độ, λ tính ra sẽ:&quot;,&quot;chon&quot;:[&quot;A. Lệch lên&quot;,&quot;B. Lệch xuống&quot;,&quot;C. Không đổi&quot;,&quot;D. Không tính được&quot;],&quot;dung&quot;:1,&quot;giai_thich&quot;:[&quot;Phòng ấm thì môi trường làm tan nhiều hơn 5,0 g, nên m₂ lớn hơn mà vẫn chỉ trừ 5,0 g. Mẫu số m₂ − m₁ to ra, λ tính ra nhỏ đi.&quot;,&quot;Ở giai đoạn 2, phòng ấm làm môi trường tan nhiều hơn 5,0 g. Trừ 5,0 g là trừ thiếu, nên m₂ − m₁ lớn hơn phần do dây và λ = U·I·τ/(m₂ − m₁) nhỏ đi.&quot;,&quot;λ chỉ giữ nguyên khi phần do môi trường ở hai giai đoạn bằng nhau. Phòng ấm dần thì phần đó ở giai đoạn 2 lớn hơn 5,0 g.&quot;,&quot;Vẫn tính được λ = U·I·τ/(m₂ − m₁), chỉ là số ra bị lệch, vì m₁ = 5,0 g không còn đúng cho giai đoạn 2.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thuchanh-03-20261126.webp&quot;}">
@@ -419,9 +439,9 @@ Kết luận: nhiệt độ đứng yên ở hai mốc nóng chảy và sôi, v�
 <tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr>
 </thead>
 <tbody>
-<tr><td>"0,150 kg nước đã sôi ở 100 °C"</td><td>$m_1 = 0{,}150\ \text{kg}$, nhiệt độ không đổi</td><td>Hoá hơi xảy ra ở nhiệt độ sôi; $L$ dùng cho đoạn nằm ngang</td></tr>
+<tr><td>"0,150 kg nước đã sôi ở 100 °C"</td><td>$m_0 = 0{,}150\ \text{kg}$ (ban đầu), nhiệt độ không đổi</td><td>Hoá hơi xảy ra ở nhiệt độ sôi; $L$ dùng cho đoạn nằm ngang</td></tr>
 <tr><td>"bếp có oát kế chỉ 420 W", "sau 310 giây"</td><td>$P = 420\ \text{W}$, $\tau = 310\ \text{s}$</td><td>Nhiệt đưa vào $Q = P\tau$, đo trên đoạn nằm ngang</td></tr>
-<tr><td>"còn lại 0,100 kg"</td><td>$m_2 = 0{,}100\ \text{kg}$ → $m = m_1 - m_2 = 0{,}050\ \text{kg}$</td><td>$L = \dfrac{Q}{m}$ — chỉ tính phần <em>đã</em> hoá hơi</td></tr>
+<tr><td>"còn lại 0,100 kg"</td><td>$m' = 0{,}100\ \text{kg}$ (còn lại) → $m = m_0 - m' = 0{,}050\ \text{kg}$</td><td>$L = \dfrac{Q}{m}$ — chỉ tính phần <em>đã</em> hoá hơi</td></tr>
 <tr><td><em>ngầm hiểu</em>: bình hở, nước sôi liên tục</td><td>Không có nước trào ra ngoài</td><td>Khối lượng mất đi = khối lượng hoá hơi</td></tr>
 </tbody>
 </table></div>
@@ -429,14 +449,14 @@ Kết luận: nhiệt độ đứng yên ở hai mốc nóng chảy và sôi, v�
 <details class="tl-details tl-more">
 <summary>🧮 Bấm xem lời giải từng bước</summary>
 <ol class="tl-steps">
-<li><strong>Khối lượng đã hoá hơi:</strong> $m = 0{,}150 - 0{,}100 = 0{,}050\ \text{kg}$ — chỗ dễ sai nhất, đừng dùng nhầm $m_1$ hay $m_2$.</li>
+<li><strong>Khối lượng đã hoá hơi:</strong> $m = 0{,}150 - 0{,}100 = 0{,}050\ \text{kg}$ — chỗ dễ sai nhất, đừng dùng nhầm $m_0$ hay $m'$.</li>
 <li><strong>Nhiệt bếp truyền:</strong> $Q = P\tau = 420 \times 310 = 130\ 200\ \text{J}$.</li>
 <li><strong>Tính nhiệt hoá hơi riêng:</strong> $L = \dfrac{Q}{m} = \dfrac{130\ 200}{0{,}050} \approx 2{,}60 \times 10^6\ \text{J/kg}$.</li>
 <li><strong>So tra bảng:</strong> $2{,}26 \times 10^6\ \text{J/kg}$; kết quả đo <em>lớn hơn</em> khoảng 15 %.</li>
 <li><strong>c) Nguyên nhân và hướng lệch:</strong><br>
 Nhiệt toả ra không khí và làm nóng thành bình → nước nhận ít hơn $P\tau$ → $L$ tính ra <em>lớn hơn</em>.<br>
 Nước sôi mạnh bắn ra ngoài → khối lượng mất đi lớn hơn phần đã hoá hơi → $L$ tính ra <em>nhỏ hơn</em>.</li>
-<li><strong>Kiểm tra:</strong> $L$ phải cùng bậc $10^6\ \text{J/kg}$. Ra $8{,}68 \times 10^5$ (nhỏ hơn tra bảng khoảng 3 lần) là đã lấy $Q$ chia cho $m_1 = 0{,}150\ \text{kg}$ — khối lượng <em>ban đầu</em> — thay vì khối lượng <em>đã</em> hoá hơi $0{,}050\ \text{kg}$. Đo thật thường ra <em>lớn hơn</em> tra bảng 10–20 %; lệch tới vài lần là dấu hiệu tính nhầm.</li>
+<li><strong>Kiểm tra:</strong> $L$ phải cùng bậc $10^6\ \text{J/kg}$. Ra $8{,}68 \times 10^5$ (nhỏ hơn tra bảng khoảng 3 lần) là đã lấy $Q$ chia cho $m_0 = 0{,}150\ \text{kg}$ — khối lượng <em>ban đầu</em> — thay vì khối lượng <em>đã</em> hoá hơi $0{,}050\ \text{kg}$. Đo thật thường ra <em>lớn hơn</em> tra bảng 10–20 %; lệch tới vài lần là dấu hiệu tính nhầm.</li>
 </ol>
 </details>
 

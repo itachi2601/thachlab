@@ -58,6 +58,8 @@
 <p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Tăng góc tới, khi nào tia khúc xạ biến mất?</p>
 </div>
 
+<p><strong>Kết quả:</strong> tăng $i$, tia khúc xạ mờ dần rồi đi sát mặt phẳng; vượt góc đó chỉ còn tia phản xạ, sáng gần bằng tia tới.</p>
+
 
 
 
@@ -66,7 +68,7 @@
 <!--FIG2-->
 
 <details class="tl-details tl-more">
-<summary>📊 Bấm xem: bảng số liệu mẫu và câu hỏi về sai số</summary>
+<summary>📊 Bảng số liệu, sai số</summary>
 <p>Số liệu minh hoạ (tính từ mô hình $n = 1{,}5$, vòng chia độ chia tới $1^\circ$):</p>
 <div class="table-scroll">
 <table class="tl-table">
@@ -116,18 +118,20 @@
 <div class="tl-fx">
 <p class="tl-fx-name">Góc tới hạn</p>
 <p class="tl-fx-cond">Ánh sáng đi từ môi trường chiết suất lớn sang chiết suất nhỏ ($n_1 \gt n_2$)</p>
-<p>$$\sin i_\mathrm{th} = \dfrac{n_2}{n_1}$$</p>
+<p>$$\sin i_{th} = \dfrac{n_2}{n_1}$$</p>
 <ul class="tl-fx-def">
-<li><span class="tl-sym">$i_\mathrm{th}$</span><span>góc tới hạn (độ)</span></li>
+<li><span class="tl-sym">$i_{th}$</span><span>góc tới hạn (độ)</span></li>
 <li><span class="tl-sym">$n_1$</span><span>chiết suất của môi trường chứa tia tới, lớn hơn (không có đơn vị)</span></li>
 <li><span class="tl-sym">$n_2$</span><span>chiết suất của môi trường kia, nhỏ hơn (không có đơn vị)</span></li>
 </ul>
 </div>
 
-<p>Mẹo nhớ: <strong>"nhỏ trên lớn"</strong>, nên $\sin i_{th}$ luôn nhỏ hơn 1. Ra không khí ($n_2 = 1$) thì $\sin i_{th} = \dfrac{1}{n_1}$.</p>
+<p>Thay số mở bài, nước ($n_1 = 1{,}33$) ra không khí ($n_2 = 1$): $\sin i_{th} = \dfrac{1}{1{,}33} \approx 0{,}752$, nên $i_{th} \approx 48{,}8^\circ$.</p>
+
+<p>Mẹo nhớ: <strong>"nhỏ trên lớn"</strong>, nên $\sin i_{th}$ luôn nhỏ hơn 1.</p>
 
 <details class="tl-details tl-more">
-<summary>📐 Bấm xem: công thức này từ đâu ra?</summary>
+<summary>📐 Công thức từ đâu ra?</summary>
 <p>Định luật khúc xạ: $n_1 \sin i = n_2 \sin r$. Tại góc tới hạn, tia khúc xạ đi sát mặt phân cách nên $r = 90^\circ$, $\sin r = 1$:</p>
 $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 <p>Tại đúng $i = i_{th}$, góc khúc xạ bằng $90^\circ$: tia khúc xạ đi sát mặt phân cách và rất mờ; trường hợp này vẫn tính là phản xạ toàn phần (điều kiện có dấu bằng).<br>Khi $i$ lớn hơn $i_{th}$, không còn tia khúc xạ, ánh sáng phản xạ toàn bộ.</p>
@@ -152,7 +156,7 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 
 
 <details class="tl-details tl-more">
-<summary>📋 Bấm xem: góc tới hạn của vài chất (ra không khí)</summary>
+<summary>📋 Góc tới hạn vài chất (ra không khí)</summary>
 <ul>
 <li>Nước ($n = 1{,}33$)<sup class="tl-fn"><a href="#tl-fn-1">1</a></sup>: $i_{th} \approx 48{,}8^\circ$.</li>
 <li>Thủy tinh ($n = 1{,}5$): $i_{th} \approx 41{,}8^\circ$.</li>
@@ -237,7 +241,7 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 <h3>III. Ba cái bẫy của bài này</h3>
 
 <div class="tl-trap">
-<h4>Bẫy 1</h4>
+<h4>Bẫy 1: "Chiếu thật xiên là bật lại hết"</h4>
 
 <p>Nhiều bạn nghĩ: "cứ chiếu thật xiên là ánh sáng bật lại hết". Thử xem:</p>
 </div>
@@ -259,7 +263,7 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 <p>Đi vào môi trường chiết quang hơn thì $r \lt i$, luôn có tia khúc xạ, không bao giờ phản xạ toàn phần.</p>
 
 <div class="tl-trap">
-<h4>Bẫy 2</h4>
+<h4>Bẫy 2: lấy góc với mặt làm góc tới</h4>
 
 <p>Đề bài hay cho góc theo nhiều cách. Thử xem:</p>
 
@@ -284,7 +288,7 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 <p><strong>🔑 Góc tới = góc với pháp tuyến · không phải với mặt</strong></p>
 
 <div class="tl-trap">
-<h4>Bẫy 3</h4>
+<h4>Bẫy 3: "Phản xạ toàn phần cũng như gương"</h4>
 
 <p>Gương phẳng và phản xạ toàn phần đều là phản xạ, nhưng không giống hệt nhau. Ống nhòm và kính tiềm vọng tốt dùng <strong>lăng kính phản xạ toàn phần</strong> thay cho gương phẳng. Đó là khối thủy tinh tam giác vuông cân: tia sáng tới mặt huyền với góc tới $45^\circ \gt 41{,}8^\circ$ nên phản xạ toàn phần, đổi hướng $90^\circ$.</p>
 </div>
