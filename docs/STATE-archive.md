@@ -1078,3 +1078,7 @@ Kiểm chỉ đọc (`scripts/data/gan-chu-de-l11/kiem.sql`): 126/129 câu chủ
 - 12/12/2026 · chuyển từ STATE.md (dọn <15 KB):
 - **Chuyển lương trợ giảng (11/12)**: `/quan-tri/tro-giang/chuyen-luong` (mã VietQR tạo tại máy, đánh dấu đã chuyển). Migration `20261211150000_ta_chuyen_luong_thang` ĐÃ CHẠY 11/12 11:48 (thử rollback trước), web ĐÃ DEPLOY; T11 Hiếu + Khánh đã đánh dấu. Ô "khoản cộng thêm" (`20261211170000_ta_khoan_cong_them`, đã chạy) cộng vào số chuyển + mã QR. Chưa mở bằng tài khoản admin thật. Kiểm mã: `npx tsx scripts/kiem-vietqr.mts`.
 - **HSG 9 tách bảng xếp hạng (11/12)**: lớp 19 sang mùa 31 "Mùa 1 · Đội Tuyển Vật Lí 9" (`20261211223000`, đã chạy, RP giữ nguyên); 8 bộ luyện tập rà + đăng (đề 1579–1586); chương mới "Luyện đề HSG & chuyên" bài 235 (đề 1587, phong cách TP.HCM) ĐÃ HIỆN 12/12. Xu hướng đề: `docs/HSG9-XU-HUONG-DE-TPHCM.md`.
+
+## 12/12/2026 · Đề luyện số 2 HSG 9 đã bật Hiện
+- **HSG 9 Đề luyện số 2 (12/12)**: chỉ Cơ–Quang–Điện (4–4–4), bài 236 chương 86 (ẨN), đề 1588, RP 20 mùa 29+31; nguồn `content/hsg9/luyen-de-02-tphcm/sinh.py`; 2×kiem-code đạt 12/12. Chờ thầy xem `/lop-hoc/bai/?id=236` rồi `node scripts/bat-hien-bai.mjs 236`.
+→ Thầy duyệt, bật Hiện bài 236 ngày 12/12/2026.

@@ -11,7 +11,6 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 ## Migration — ĐANG CHỜ (nguồn đúng: `bash scripts/run-migrations.sh --list` + `scripts/logs/`; sau migration chạy `node scripts/gen-database-doc.mjs`)
 - Chuyển lương trợ giảng (11/12): đã chạy + deploy; còn mở thử bằng tài khoản admin thật (chi tiết: STATE-archive 12/12).
 - **Bài đọc SHCN dạng thẻ + câu tự chấm (10/12)**: DB đã chạy + nạp 6 câu hk1/b02; web CHƯA deploy. Chờ thầy duyệt mẫu b02 (`/dev/shcn-bai-doc?bai=hk1/b02`, thêm `&gv=1`) rồi soạn `bNN.cau-hoi.json` các bài HK1 còn lại.
-- **HSG 9 Đề luyện số 2 (12/12)**: chỉ Cơ–Quang–Điện (4–4–4), bài 236 chương 86 (ẨN), đề 1588, RP 20 mùa 29+31; nguồn `content/hsg9/luyen-de-02-tphcm/sinh.py`; 2×kiem-code đạt 12/12. Chờ thầy xem `/lop-hoc/bai/?id=236` rồi `node scripts/bat-hien-bai.mjs 236`.
 - **Thi thăng hạng khối 9 (7/12)**: bước A ĐÃ CHẠY 7/12 (`20261207200000`, mùa 29 lớp 15+19, kho 595 câu; 2 em 409/368 RP đã `can_start`). Chờ bước B: pool riêng lớp HSG 19 (từ mức TB, câu luyện tập HSG 931–940, thêm câu Khó cho Cao Thủ/Thách Đấu) — memory `project_thachlab_rank_gate_adaptive`.
 - Bàn giao buổi trợ giảng (2/12): đã chạy + deploy; chưa xem bằng tài khoản đăng nhập (chi tiết STATE-archive 7/12).
 - **Câu chùm kiểu đề Bộ (3/12)**: migration đã chạy + giao diện đã deploy 3/12; chưa có đề chùm thật trên DB, chưa thử với HS thật. Thử: `/dev/cau-chum` (máy dev).
