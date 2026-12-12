@@ -92,9 +92,7 @@ def dash(d, p1, p2, col, w=3, on=14, off=10):
 
 def chev(d, p, q, col, s=18, w=5):
     x, y = (p[0] + q[0]) / 2, (p[1] + q[1]) / 2; ang = math.atan2(q[1] - p[1], q[0] - p[0])
-    for sg in (1, -1):
-        a = ang + math.pi - sg * math.radians(30)
-        d.line([(x, y), (x + s * math.cos(a), y + s * math.sin(a))], fill=col, width=w)
+    v_nhon(d, x, y, ang, col, s, w)
 
 
 def lab(d, xy, s, size, col, alpha=1.0):

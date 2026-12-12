@@ -63,9 +63,7 @@ def dash_line(d, p, q, color, w=4, seg=16, gap=12):
 
 def chevron(d, x, y, ang, color, s=18, w=5):
     """Mui ten chevron 30 do (AGENTS.md: duong suc tu net dut, mui chevron 30 do)."""
-    for sg in (1, -1):
-        a = ang + math.pi - sg * math.radians(30)
-        d.line([(x, y), (x + s * math.cos(a), y + s * math.sin(a))], fill=color, width=w)
+    v_nhon(d, x, y, ang, color, s, w)
 
 
 def cross_in(d, x, y, r, color, w=6, alpha=1.0):

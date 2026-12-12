@@ -46,9 +46,7 @@ def vn(x): return f"{x:.1f}".replace(".", ",")
 
 def chev(d, p, q, col, s=16, w=4):
     x, y = (p[0] + q[0]) / 2, (p[1] + q[1]) / 2; ang = math.atan2(q[1] - p[1], q[0] - p[0])
-    for sg in (1, -1):
-        a = ang + math.pi - sg * math.radians(30)
-        d.line([(x, y), (x + s * math.cos(a), y + s * math.sin(a))], fill=col, width=w)
+    v_nhon(d, x, y, ang, col, s, w)
 
 
 def bulb(d, cx, cy, s, inv=False, alpha=1.0, glow=True):

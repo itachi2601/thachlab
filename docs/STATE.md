@@ -9,7 +9,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - Nền SÁNG mặc định (11/10): token `app/globals.css`, `docs/MAU-NEN-SANG.md`.
 
 ## Migration — ĐANG CHỜ (nguồn đúng: `bash scripts/run-migrations.sh --list` + `scripts/logs/`; sau migration chạy `node scripts/gen-database-doc.mjs`)
-- **Chuyển lương trợ giảng (11/12)**: `/quan-tri/tro-giang/chuyen-luong` (mã VietQR tạo tại máy, đánh dấu đã chuyển). Migration `20261211150000_ta_chuyen_luong_thang` ĐÃ CHẠY 11/12 11:48 (thử rollback trước), web ĐÃ DEPLOY; T11 Hiếu + Khánh đã đánh dấu. Ô "khoản cộng thêm" (`20261211170000_ta_khoan_cong_them`, đã chạy) cộng vào số chuyển + mã QR. Chưa mở bằng tài khoản admin thật. Kiểm mã: `npx tsx scripts/kiem-vietqr.mts`.
+- Chuyển lương trợ giảng (11/12): đã chạy + deploy; còn mở thử bằng tài khoản admin thật (chi tiết: STATE-archive 12/12).
 - **Bài đọc SHCN dạng thẻ + câu tự chấm (10/12)**: DB đã chạy + nạp 6 câu hk1/b02; web CHƯA deploy. Chờ thầy duyệt mẫu b02 (`/dev/shcn-bai-doc?bai=hk1/b02`, thêm `&gv=1`) rồi soạn `bNN.cau-hoi.json` các bài HK1 còn lại.
 - **Thi thăng hạng khối 9 (7/12)**: bước A ĐÃ CHẠY 7/12 (`20261207200000`, mùa 29 lớp 15+19, kho 595 câu; 2 em 409/368 RP đã `can_start`). Chờ bước B: pool riêng lớp HSG 19 (từ mức TB, câu luyện tập HSG 931–940, thêm câu Khó cho Cao Thủ/Thách Đấu) — memory `project_thachlab_rank_gate_adaptive`.
 - Bàn giao buổi trợ giảng (2/12): đã chạy + deploy; chưa xem bằng tài khoản đăng nhập (chi tiết STATE-archive 7/12).

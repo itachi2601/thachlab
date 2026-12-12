@@ -46,9 +46,7 @@ def sym(d, x, y, kind, r=17, color=PURPLE, w=4, alpha=1.0):
         d.line([(x - q, y - q), (x + q, y + q)], fill=c, width=w); d.line([(x - q, y + q), (x + q, y - q)], fill=c, width=w)
 
 def chevron(d, x, y, ang, color, s=22, w=7):
-    for sg in (1, -1):
-        a = ang + math.pi - sg * math.radians(30)
-        d.line([(x, y), (x + s * math.cos(a), y + s * math.sin(a))], fill=color, width=w)
+    v_nhon(d, x, y, ang, color, s, w)
 
 def circ(d, cx, cy, r, cw, color, w=8, head=22):
     """Mui ten vong: cw = True cung chieu kim dong ho tren man hinh (= nhin tu tren xuong)."""

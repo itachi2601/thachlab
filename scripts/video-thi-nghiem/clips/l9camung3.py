@@ -37,9 +37,7 @@ LAB = [True]                                # ve nhan chu bo dung cu (canh Bay t
 def turns(): return [CL + j * (CRR - CL) / (NT - 1) for j in range(NT)]
 
 def chevron(d, x, y, ang, color, s=18, w=5):
-    for sg in (1, -1):
-        a = ang + math.pi - sg * math.radians(30)
-        d.line([(x, y), (x + s * math.cos(a), y + s * math.sin(a))], fill=color, width=w)
+    v_nhon(d, x, y, ang, color, s, w)
 
 def coil(d):
     for x in turns(): d.arc([x - 17, CY - CR, x + 17, CY + CR], 90, 270, fill=mix(ORANGE, BG, 0.45), width=7)

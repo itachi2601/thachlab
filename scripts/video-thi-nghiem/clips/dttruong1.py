@@ -54,9 +54,7 @@ def dashed_poly(d, pts, color, w=4, seg=10, gap=8):
     if on and len(cur) > 1: d.line(cur, fill=color, width=w)
 
 def chevron(d, x, y, ang, color, s=16, w=4):
-    for sg in (1, -1):
-        a = ang + math.pi - sg * math.radians(30)
-        d.line([(x, y), (x + s * math.cos(a), y + s * math.sin(a))], fill=color, width=w)
+    v_nhon(d, x, y, ang, color, s, w)
 
 def field(d, ny, alpha=1.0, cx=CX):
     """Nam cham dung, cuc N o duoi (dau N tai y = ny), S o tren (y = ny - ML).

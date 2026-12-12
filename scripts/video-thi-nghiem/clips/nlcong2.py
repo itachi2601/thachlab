@@ -122,9 +122,7 @@ def seg_bar(d, y, t, t0, t1, col, a=1.0, n=6):
 
 def arrow(d, p, q, col, w=7, hl=26):
     d.line([p, q], fill=col, width=w); ang = math.atan2(q[1] - p[1], q[0] - p[0])
-    for s in (1, -1):
-        a2 = ang + math.pi - s * math.radians(30)
-        d.line([q, (q[0] + hl * math.cos(a2), q[1] + hl * math.sin(a2))], fill=col, width=w)
+    v_nhon(d, q[0], q[1], ang, col, hl, w)
 
 # ---------------- canh 1: Du doan ----------------
 def legend(d, l1, l2):
