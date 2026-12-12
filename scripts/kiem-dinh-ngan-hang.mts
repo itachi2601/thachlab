@@ -223,14 +223,35 @@ if (cmd === "xuat") {
   await chayBatch("haiku", can);
 } else if (cmd === "tang2") {
   const bank = new Map(docBank().map((c) => [c.id, c]));
-  const co = [...docKq().values()].filter((k) => k.tang === 1 && ganCo(k) && bank.get(k.id)?.hash === k.hash);
+  // --muc=A: chỉ câu nghi sai đáp án hoặc điểm ≤ 6 · --muc=B: thêm điểm 7 · mặc định: mọi câu gắn cờ
+  const muc = arg("muc");
+  const loc = (k: KetQua) =>
+    muc === "A" ? k.ket_qua!.dap_an_goc_dung === false || k.ket_qua!.diem <= 6
+    : muc === "B" ? k.ket_qua!.dap_an_goc_dung === false || k.ket_qua!.diem <= 7
+    : ganCo(k);
+  const kqAll = docKq();
+  const co = [...kqAll.values()].filter((k) => k.tang === 1 && !!k.ket_qua && loc(k) && bank.get(k.id)?.hash === k.hash);
   if (!co.length && !fs.existsSync(stateFile("opus"))) { console.log("Không có câu gắn cờ cần xem lại."); process.exit(0); }
-  console.log(`Tầng 2: ${co.length} câu gắn cờ`);
+  console.log(`Tầng 2${muc ? ` mức ${muc}` : ""}: ${co.length} câu`);
   const t1 = new Map(co.map((k) => [k.id, k.ket_qua]));
-  await chayBatch("opus", co.map((k) => bank.get(k.id)!), (c) =>
-    `\nMột người chấm trước đã nhận xét (có thể sai, hãy tự kiểm chứng độc lập): ${JSON.stringify(t1.get(c.id))}`);
+  const extra = (c: Cau) => `\nMột người chấm trước đã nhận xét (có thể sai, hãy tự kiểm chứng độc lập): ${JSON.stringify(t1.get(c.id))}`;
+  if (process.argv.includes("--chi-dem")) process.exit(0);
+  const thuN = arg("thu");
+  if (thuN) {
+    const anth = new Anthropic({ apiKey: env("ANTHROPIC_API_KEY") });
+    for (const k of co.slice(0, Number(thuN))) {
+      const c = bank.get(k.id)!;
+      const m = await anth.messages.create(params(c, "opus", extra(c)));
+      const r = docJson(m), cp = chiPhi(m.usage, "opus", false);
+      kqAll.set(c.id, { id: c.id, hash: c.hash, model: MODELS.opus.id, tang: 2, chi_phi_usd: cp + k.chi_phi_usd, ket_qua: r, tang1: { model: k.model, ket_qua: k.ket_qua, chi_phi_usd: k.chi_phi_usd } });
+      console.log(c.id, `gốc ${dapAnGoc(c.q)} · Haiku ${k.ket_qua!.dap_an_tu_giai}/${k.ket_qua!.diem} · Opus ${r.dap_an_tu_giai}/${r.diem} gốc đúng ${r.dap_an_goc_dung} · in ${m.usage.input_tokens} out ${m.usage.output_tokens} · $${cp.toFixed(4)} (batch ~$${(cp / 2).toFixed(4)})`);
+    }
+    ghiKq(kqAll);
+    process.exit(0);
+  }
+  await chayBatch("opus", co.map((k) => bank.get(k.id)!), extra);
 } else if (cmd === "bao-cao") {
   baoCao();
 } else {
-  console.log("Lệnh: xuat | dem | thu [--n=3] | tang1 [--gioi-han=N] | tang2 | bao-cao");
+  console.log("Lệnh: xuat | dem | thu [--n=3] | tang1 [--gioi-han=N] | tang2 [--muc=A|B] [--chi-dem] [--thu=N] | bao-cao");
 }

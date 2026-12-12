@@ -95,6 +95,7 @@
 - [Giải lại + gọn ngân hàng](project_thachlab_giai_lai_ngan_hang.md) — chờ duyệt ~850 câu
 - [Thống kê câu hỏi từ bài làm](project_thachlab_thong_ke_cau_hoi.md) — 18 nghi sai khoá, chờ thầy xem báo cáo
 - [Nạp ngân hàng VL10 (Word)](project_thachlab_nap_ngan_hang_vl10.md) — còn Ch.I, VII + Cơ năng
+- [Kiểm định ngân hàng 2 tầng](project_thachlab_kiem_dinh_ngan_hang_2_tang.md) — 231 câu nghi sai chờ duyệt
 - [Bảng điều hành + 4 Project claude.ai](project_dieu_hanh_4_project_claude_ai.md) — Sheets
 - [Phong cách đề Bộ GD](project_thachlab_phong_cach_de_bo_gd.md) — L12: 512 câu chờ trang duyệt
 - [Nạp ngân hàng VL12 VnTeach](project_thachlab_nap_ngan_hang_vl12_vnteach.md) — còn Đ–S, Ch.3–4
