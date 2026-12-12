@@ -487,7 +487,7 @@ export default function ExamRunner({
         </h1>
         <p className="mt-3 text-sm text-muted">
           {exam.questions.length} câu · {exam.duration_minutes} phút ·{" "}
-          {instant ? "bấm Kiểm tra là biết đúng/sai từng câu, kèm lời giải" : "nộp bài là có điểm ngay kèm lời giải"}
+          {instant ? "bấm Kiểm tra là biết đúng/sai từng câu, kèm lời giải" : "nộp bài là có điểm ngay; đạt từ 7,0 điểm thì xem được đáp án và lời giải"}
         </p>
         {memoryOnly && (
           <p className="mt-2 text-sm text-muted">
@@ -846,7 +846,7 @@ export default function ExamRunner({
         correctCount={result.correct_count}
         usedSeconds={usedSeconds}
         resultId={result.result_id}
-        passScore={exam.pass_score}
+        examId={exam.id}
       />
     );
   }

@@ -104,7 +104,7 @@ function AttemptDetail({ resultId, fromParent }: { resultId: number; fromParent:
           correctCount={correctCount}
           usedSeconds={detail.durationSeconds}
           resultId={resultId}
-          passScore={detail.passScore}
+          examId={fromParent ? undefined : detail.examId}
         />
       </>
     );

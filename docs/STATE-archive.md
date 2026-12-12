@@ -1082,3 +1082,6 @@ Kiểm chỉ đọc (`scripts/data/gan-chu-de-l11/kiem.sql`): 126/129 câu chủ
 ## 12/12/2026 · Đề luyện số 2 HSG 9 đã bật Hiện
 - **HSG 9 Đề luyện số 2 (12/12)**: chỉ Cơ–Quang–Điện (4–4–4), bài 236 chương 86 (ẨN), đề 1588, RP 20 mùa 29+31; nguồn `content/hsg9/luyen-de-02-tphcm/sinh.py`; 2×kiem-code đạt 12/12. Chờ thầy xem `/lop-hoc/bai/?id=236` rồi `node scripts/bat-hien-bai.mjs 236`.
 → Thầy duyệt, bật Hiện bài 236 ngày 12/12/2026.
+
+## Chuyển từ STATE.md 12/12/2026 (giữ STATE <15 KB)
+- Bàn giao buổi trợ giảng (2/12): đã chạy + deploy; chưa xem bằng tài khoản đăng nhập (chi tiết STATE-archive 7/12).

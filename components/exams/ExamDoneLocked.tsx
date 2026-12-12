@@ -16,8 +16,8 @@ function formatClock(totalSeconds: number) {
 }
 
 /**
- * Màn sau khi nộp khi server CHƯA mở đáp án (đề đánh giá: chưa đủ 2 lượt nộp và chưa đạt điểm đạt —
- * submit_exam_attempt trả answers_revealed = false). Hiện điểm + đúng/sai từng câu (per_question) và chính
+ * Màn sau khi nộp khi server CHƯA mở đáp án (mọi đề: chưa có lượt nào đạt từ 7,0/10 — thầy chốt 12/12/2026,
+ * hàm exam_review_unlocked; submit_exam_attempt trả answers_revealed = false). Hiện điểm + đúng/sai từng câu (per_question) và chính
  * câu hỏi cùng đáp án em đã chọn; ẩn đáp án đúng và lời giải. Không tự chấm lại ở máy (không có đáp án).
  */
 export default function ExamDoneLocked({
@@ -29,7 +29,7 @@ export default function ExamDoneLocked({
   correctCount,
   usedSeconds,
   resultId,
-  passScore,
+  examId,
 }: {
   title: string;
   questions: ExamQuestionPublic[];
@@ -39,7 +39,8 @@ export default function ExamDoneLocked({
   correctCount: number;
   usedSeconds: number;
   resultId?: number;
-  passScore?: number | null;
+  /** Có thì hiện nút "Làm lại bài" (dưới 70% phải làm lại mới xem được đáp án). */
+  examId?: number;
 }) {
   const { profile } = useAuth();
   // Gợi ý "vì sao phương án em chọn sai" (không kèm đáp án đúng). Lỗi mạng/thiếu ghi chú thì bỏ qua, không chặn màn kết quả.
@@ -65,9 +66,18 @@ export default function ExamDoneLocked({
           Đúng {correctCount}/{questions.length} câu
         </p>
         <p className="mt-3 text-sm text-muted">
-          Lời giải và đáp án đúng sẽ mở khi {passScore != null ? `đạt ${passScore} điểm hoặc ` : ""}nộp xong lượt thứ 2.
-          Trong lúc chờ, câu chọn sai có ghi chú vì sao phương án đó sai.
+          Đáp án và lời giải chỉ mở khi đạt từ 7,0 điểm (đúng từ 70%). Vui lòng xem lại các câu sai rồi làm lại bài.
+          Câu chọn sai có ghi chú vì sao phương án đó sai.
         </p>
+        {examId != null && (
+          // <a>: cùng đường dẫn /kiem-tra/lam nên cần tải lại trang (như ExamNextSteps).
+          <a
+            href={`/kiem-tra/lam?id=${examId}`}
+            className="mt-4 inline-flex min-h-11 items-center justify-center rounded-xl bg-primary px-5 font-semibold text-white"
+          >
+            Làm lại bài
+          </a>
+        )}
       </div>
 
       <h2 className="mb-4 mt-8 font-display text-xl font-semibold text-ink">Kết quả từng câu</h2>
