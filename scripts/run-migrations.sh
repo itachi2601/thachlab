@@ -174,6 +174,7 @@ FILES=(
   "supabase/migrations/20261211170000_ta_khoan_cong_them.sql|Khoản cộng thêm vào tiền chuyển tháng trợ giảng (hoàn chi phí…): bảng ta_month_extras (RLS, revoke) + RPC admin ta_extras_for_month/ta_set_extra; rollback cuối file|lúc nào cũng được (chỉ tạo bảng mới)"
   "supabase/migrations/20261212100000_mo_dap_an_khi_dat_70.sql|Mọi đề chỉ mở đáp án + lời giải khi có lượt đạt từ 7,0/10: hàm mới exam_review_unlocked, thay exam_submit_payload, get_exam_review, exam_answers_revealed (đề đánh giá bỏ nhánh 2 lượt/pass_score; Luyện tập trộn câu giữ nguyên); rollback perf/rollback/20261212100000_mo_dap_an_khi_dat_70.down.sql|lúc nào cũng được (chỉ thay/thêm hàm)"
 )
+# ĐÃ CHẠY 12/12/2026 (chạy tay từ worktree, sau dry-run rollback; 363 cặp HS–đề bị khoá mới, 673 được mở thêm): 20261212100000_mo_dap_an_khi_dat_70
 # ĐÃ CHẠY 11/12/2026 (chạy tay `supabase db query --linked -f` từ thư mục chính, sau dry-run rollback): 20261211100000_nhom_thuyet_trinh_dong_gop
 # ĐÃ CHẠY 11/12/2026 11:48 (chạy tay, sau thử trong giao dịch rollback): 20261211150000_ta_chuyen_luong_thang
 # ĐÃ CHẠY 11/12/2026 22h50 (chạy tay từ worktree, sau dry-run rollback): 20261211223000_rank_tach_mua_hsg9 — mùa 31 lớp 19, 11 em, 2065 RP giữ nguyên
