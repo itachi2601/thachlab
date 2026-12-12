@@ -1074,3 +1074,7 @@ Kiểm chỉ đọc (`scripts/data/gan-chu-de-l11/kiem.sql`): 126/129 câu chủ
 - **10/12/2026 · nhóm đề một mã QR**: migration `20261210120000_exam_groups_mot_ma_nhieu_de` ĐÃ CHẠY (`supabase db query --linked -f` từ worktree, sau dry-run rollback + thử giả lập 3 SV trong giao dịch rollback: 1449/1450/1451, quét lại ra đúng đề). Bảng exam_groups + exam_group_assignments, RPC exam_group_take/admin_list/admin_assignments/admin_upsert; nhóm AVCN13.
 
 - **10/12/2026 · bài đọc SHCN câu tự chấm**: migration `20261210150000_shcn_bai_doc_tu_kiem_tra` ĐÃ CHẠY 11:11 (thử trong giao dịch rollback trước; log `scripts/logs/20261210-111144-…`). Kiểm: 2 bảng RLS bật, anon/authenticated không đọc thẳng; 5 RPC chỉ authenticated. Nạp `hk1/b02` 6 câu bằng `scripts/shcn-bai-doc/dang-cau-hoi.mts --apply`.
+
+- 12/12/2026 · chuyển từ STATE.md (dọn <15 KB):
+- **Chuyển lương trợ giảng (11/12)**: `/quan-tri/tro-giang/chuyen-luong` (mã VietQR tạo tại máy, đánh dấu đã chuyển). Migration `20261211150000_ta_chuyen_luong_thang` ĐÃ CHẠY 11/12 11:48 (thử rollback trước), web ĐÃ DEPLOY; T11 Hiếu + Khánh đã đánh dấu. Ô "khoản cộng thêm" (`20261211170000_ta_khoan_cong_them`, đã chạy) cộng vào số chuyển + mã QR. Chưa mở bằng tài khoản admin thật. Kiểm mã: `npx tsx scripts/kiem-vietqr.mts`.
+- **HSG 9 tách bảng xếp hạng (11/12)**: lớp 19 sang mùa 31 "Mùa 1 · Đội Tuyển Vật Lí 9" (`20261211223000`, đã chạy, RP giữ nguyên); 8 bộ luyện tập rà + đăng (đề 1579–1586); chương mới "Luyện đề HSG & chuyên" bài 235 (đề 1587, phong cách TP.HCM) ĐÃ HIỆN 12/12. Xu hướng đề: `docs/HSG9-XU-HUONG-DE-TPHCM.md`.
