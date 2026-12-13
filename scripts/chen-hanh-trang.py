@@ -32,7 +32,7 @@ def render(slug: str, d: dict) -> str:
         if not 0 <= c["dung"] < len(c["pa"]) or len(c["pa"]) != 4:
             sys.exit(f"✗ {slug} câu {i}: cần 4 phương án và chỉ số đáp án hợp lệ")
         name = f"ht{lid}-q{i}"
-        out.append(f'<p><strong>Câu {i}.</strong> {c["hoi"]}</p>')
+        out.append(f'<p><strong>H{i}.</strong> {c["hoi"]}</p>')  # H1, H2: không trùng số Câu của mục II
         out.append('<div class="tl-quiz">')
         for j, pa in enumerate(c["pa"]):
             cls = "tl-ok" if j == c["dung"] else "tl-no"

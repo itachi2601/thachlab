@@ -2,7 +2,7 @@
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
 <li>Nêu <strong>ba cách đo tiêu cự</strong> thấu kính hội tụ.</li>
-<li>Tính $f$ từ số đo, viết $f = \bar f \pm \Delta f.$</li>
+<li>Tính tiêu cự từ số đo và <strong>ghi kèm sai số</strong>.</li>
 <li><strong>Vẽ sơ đồ tỉ lệ</strong> để dựng và đọc ảnh.</li>
 </ul>
 <p>Đọc ~__PHUT__ phút · học kỹ (làm câu, mở ô, xem clip) ~36 phút. Cuối bài, em phải tự trả lời được <strong>6 câu ở mục Trả bài</strong> mà không mở sách.</p>
@@ -112,12 +112,12 @@
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 1.</strong> Hứng ảnh của một cột đèn đặt cách thấu kính $1\ \text{m}.$ Ảnh nét nhất khi màn cách tâm thấu kính $15{,}2\ \text{cm}.$ Tiêu cự gần nhất với:</p>
 <div class="tl-quiz">
-<input type="radio" name="tl87-q2" id="tl87-q2a"><label for="tl87-q2a" class="tl-opt tl-no">A. $f \approx 15{,}2\ \text{cm},$ vì ảnh luôn ở tiêu điểm</label>
-<input type="radio" name="tl87-q2" id="tl87-q2b"><label for="tl87-q2b" class="tl-opt tl-no">B. $f \approx 7{,}6\ \text{cm},$ vì ảnh cách kính $2f$</label>
-<input type="radio" name="tl87-q2" id="tl87-q2c"><label for="tl87-q2c" class="tl-opt tl-no">C. $f \approx 115{,}2\ \text{cm},$ vì $f = d + d'$</label>
-<input type="radio" name="tl87-q2" id="tl87-q2d"><label for="tl87-q2d" class="tl-opt tl-ok">D. $f \approx 13{,}2\ \text{cm},$ vì $\dfrac{1}{f} = \dfrac{1}{d} + \dfrac{1}{d'}$</label>
+<input type="radio" name="tl87-q2" id="tl87-q2a"><label for="tl87-q2a" class="tl-opt tl-no">A. $f \approx 15{,}2\ \text{cm}$</label>
+<input type="radio" name="tl87-q2" id="tl87-q2b"><label for="tl87-q2b" class="tl-opt tl-no">B. $f \approx 7{,}6\ \text{cm}$</label>
+<input type="radio" name="tl87-q2" id="tl87-q2c"><label for="tl87-q2c" class="tl-opt tl-no">C. $f \approx 115{,}2\ \text{cm}$</label>
+<input type="radio" name="tl87-q2" id="tl87-q2d"><label for="tl87-q2d" class="tl-opt tl-ok">D. $f \approx 13{,}2\ \text{cm}$</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Cột đèn cách $1\ \text{m}$ chưa phải "rất xa" (với $f \approx 10\ \text{cm}$ cần từ $20\ \text{m}$). $\dfrac{1}{f} = \dfrac{1}{100} + \dfrac{1}{15{,}2} \approx 0{,}0758$ nên $f \approx 13{,}2\ \text{cm}.$</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A coi vật ở rất xa, nhưng $1\ \text{m}$ vẫn gần: $d'$ lớn hơn $f$ rõ rệt. B nhầm với cách 3 ($d' = 2f$ chỉ khi $d = 2f$ nữa). C cộng $d$ với $d'$ thay vì dùng công thức thấu kính. Khi vật chưa rất xa, quay về $\dfrac{1}{f} = \dfrac{1}{d} + \dfrac{1}{d'}.$</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A coi ảnh luôn ở tiêu điểm, tức vật ở rất xa, nhưng $1\ \text{m}$ vẫn gần: $d'$ lớn hơn $f$ rõ rệt. B nhầm với cách 3 ($d' = 2f$ chỉ khi $d = 2f$ nữa). C cộng $d$ với $d'$ thay vì dùng công thức thấu kính. Khi vật chưa rất xa, quay về $\dfrac{1}{f} = \dfrac{1}{d} + \dfrac{1}{d'}.$</p></div>
 </div>
 </div>
 
@@ -162,9 +162,11 @@
 </div>
 
 
-<details class="tl-details"><summary>Bảng số liệu (xem sau video)</summary>
+<p>Số liệu năm lần đo (minh hoạ):</p>
+
 __BANG_TN2__
-</details>
+
+<p>Ví dụ lần 1: $d = 15{,}0\ \text{cm},$ $d' = 30{,}4\ \text{cm}$ nên $f = \dfrac{15{,}0 \cdot 30{,}4}{15{,}0 + 30{,}4} = \dfrac{456}{45{,}4} \approx 10{,}0\ \text{cm}.$</p>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
@@ -182,7 +184,7 @@ __BANG_TN2__
 <p><strong>🔑 Trung bình · lệch từng lần · lấy lệch lớn nhất</strong></p>
 
 <ul>
-<li>Trung bình: lấy trung bình của $d,$ $d'$ hay của $f$ từng lần?<details class="tl-details"><summary>Kết quả (xem sau video)</summary><p>Trung bình: $\bar f = \dfrac{f_1 + f_2 + \dots + f_5}{5} = 9{,}98\ \text{cm}.$</p></details></li>
+<li>Tính $f$ từng lần rồi mới lấy trung bình (không lấy trung bình $d,$ $d'$): $\bar f = \dfrac{f_1 + f_2 + \dots + f_5}{5} = 9{,}98\ \text{cm}.$</li>
 <li>Làm tròn $\bar f = 10{,}0\ \text{cm}$ (các $f$ trong bảng có một chữ số thập phân) rồi mới tính độ lệch.</li>
 <li>Lệch từng lần: $\Delta f_i = |f_i - \bar f|,$ được $0;\ 0{,}1;\ 0{,}1;\ 0{,}2;\ 0{,}1\ \text{cm}.$</li>
 <li>Sai số lấy bằng <strong>độ lệch lớn nhất</strong>: $\Delta f = 0{,}2\ \text{cm}.$</li>
@@ -194,12 +196,11 @@ __BANG_TN2__
 <p><strong>🔑 Ảnh bằng vật · tính $f$ từ $L$</strong></p>
 
 <ul>
-<li>Khi ảnh cao bằng vật thì $d = d'.$ Thay vào $\dfrac{1}{f} = \dfrac{1}{d} + \dfrac{1}{d'}{:}$ $d$ bằng mấy lần $f$?<details class="tl-details"><summary>Công thức (xem sau video)</summary><p>Khi $d = d'{:}$ $\dfrac{1}{f} = \dfrac{2}{d}$ nên $d = d' = 2f$ và $\dfrac{h'}{h} = \dfrac{d'}{d} = 1.$</p></details></li>
-<li>Khoảng cách vật – màn $L = d + d'$ bằng mấy lần $f$? Làm thí nghiệm bên dưới rồi mở xem.<details class="tl-details"><summary>Kết luận (xem sau video)</summary><p>$L = d + d' = 4f$ (công thức tính $f$ ở khối dưới).</p></details></li>
+<li>Ảnh cao bằng vật thì $d = d'.$ Thay vào $\dfrac{1}{f} = \dfrac{1}{d} + \dfrac{1}{d'}$ được $\dfrac{1}{f} = \dfrac{2}{d},$ nên $d = d' = 2f.$</li>
+<li>Khoảng cách vật – màn: $L = d + d' = 4f.$</li>
 <li>Chỉnh màn cho ảnh nét trước, rồi mới so chiều cao: ảnh bằng vật dễ nhận ra hơn "ảnh nét nhất".</li>
 </ul>
 
-<details class="tl-details"><summary>Công thức (xem sau video)</summary>
 <div class="tl-fx">
 <p class="tl-fx-name">Tiêu cự từ khoảng cách vật – màn</p>
 <p>$$f = \dfrac{L}{4}$$</p>
@@ -209,8 +210,10 @@ __BANG_TN2__
 <li><span class="tl-sym">$L$</span><span>khoảng cách giữa vật và màn, $L = d + d'$ (cm)</span></li>
 </ul>
 </div>
+
+<p>Ví dụ: ảnh cao bằng vật khi $L = 40{,}4\ \text{cm}$ thì $f = \dfrac{40{,}4}{4} = 10{,}1\ \text{cm}.$</p>
+
 <!--FIG3-->
-</details>
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l9-tieucu-03">
 <p class="tl-label">🔬 Thí nghiệm: tìm vị trí ảnh bằng vật</p>
@@ -313,12 +316,12 @@ __BANG_TN2__
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 6.</strong> Nhóm Lan đo một lần được $f = 9{,}5\ \text{cm}.$ Nhóm Minh đo năm lần được $f = 10{,}0 \pm 0{,}2\ \text{cm}.$ Kết luận nào đúng?</p>
 <div class="tl-quiz">
-<input type="radio" name="tl87-q7" id="tl87-q7a"><label for="tl87-q7a" class="tl-opt tl-no">A. Hai nhóm như nhau, vì cùng đo một thấu kính</label>
+<input type="radio" name="tl87-q7" id="tl87-q7a"><label for="tl87-q7a" class="tl-opt tl-no">A. Hai nhóm như nhau</label>
 <input type="radio" name="tl87-q7" id="tl87-q7b"><label for="tl87-q7b" class="tl-opt tl-ok">B. Nhóm Minh đáng tin hơn, vì đo nhiều lần và biết mức dao động</label>
-<input type="radio" name="tl87-q7" id="tl87-q7c"><label for="tl87-q7c" class="tl-opt tl-no">C. Nhóm Lan đáng tin hơn, vì đo ít nên ít sai</label>
-<input type="radio" name="tl87-q7" id="tl87-q7d"><label for="tl87-q7d" class="tl-opt tl-no">D. Nhóm Minh sai, vì sai số $0{,}2\ \text{cm}$ quá lớn</label>
+<input type="radio" name="tl87-q7" id="tl87-q7c"><label for="tl87-q7c" class="tl-opt tl-no">C. Nhóm Lan đáng tin hơn</label>
+<input type="radio" name="tl87-q7" id="tl87-q7d"><label for="tl87-q7d" class="tl-opt tl-no">D. Nhóm Minh sai</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Khoảng từ $9{,}8$ đến $10{,}2$ không chứa $9{,}5{:}$ kết quả một lần của nhóm Lan nhiều khả năng dính một lỗi như Bẫy 1 hay Bẫy 2, mà nhóm không có cách nào biết.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A bỏ qua việc một lần đo không cho biết mức dao động. C: đo ít không làm sai số ít đi, chỉ làm ta không thấy nó. D: sai số $0{,}2\ \text{cm}$ chỉ cỡ $2\,\%$ của $f,$ là nhỏ.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A: cùng một thấu kính nhưng bỏ qua việc một lần đo không cho biết mức dao động. C: đo ít không làm sai số ít đi, chỉ làm ta không thấy nó. D: sai số $0{,}2\ \text{cm}$ không phải quá lớn, chỉ cỡ $2\,\%$ của $f,$ là nhỏ.</p></div>
 </div>
 </div>
 
@@ -418,19 +421,17 @@ __BANG_TN2__
 <!--FIG4-->
 </details>
 
-<div class="tl-box tl-box--think tl-check">
-<p class="tl-label">Điền bước còn thiếu</p>
+<details class="tl-details tl-more">
+<summary>✍️ Tự làm thêm: điền bước còn thiếu</summary>
 <p>Cùng $f = 20\ \text{cm}$ và $h = 10\ \text{cm}$ nhưng $d = 60\ \text{cm},$ tỉ lệ $1\ \text{ô} = 10\ \text{cm}.$</p>
 <ol class="tl-steps">
 <li>$f = 2\ \text{ô},\ d = 6\ \text{ô},\ h = 1\ \text{ô};$ dựng ba tia như trên.</li>
 <li><strong>Bước 2 (em điền):</strong> đọc $d' = \;?\ \text{ô} = \;?\ \text{cm}.$</li>
 <li><strong>Bước 3 (em điền):</strong> đọc $h' = \;?\ \text{ô} = \;?\ \text{cm}.$ Ảnh lớn hay nhỏ hơn vật?</li>
 </ol>
-<details class="tl-details tl-more">
-<summary>Xem bước 2–3</summary>
+<p><strong>Đáp án bước 2–3:</strong></p>
 <p>$d' = 3\ \text{ô} = 30\ \text{cm};$ $h' = 0{,}5\ \text{ô} = 5\ \text{cm};$ ảnh thật, ngược chiều, nhỏ hơn vật. Kiểm tra: $\dfrac{1}{d'} = \dfrac{1}{20} - \dfrac{1}{60} = \dfrac{1}{30}$ ✓ và $\dfrac{h'}{h} = \dfrac{30}{60} = 0{,}5$ ✓.</p>
 </details>
-</div>
 
 <p class="tl-conf">Em chắc bao nhiêu?
 <label><input type="radio" name="tl87-q8-conf" value="chac"> Chắc</label>

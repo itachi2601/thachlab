@@ -52,7 +52,7 @@ def text(x, y, s, c="currentColor", size=14, anchor="start", weight="700", itali
             f'text-anchor="{anchor}"{it}>{s}</text>')
 
 def person(x, ground, arm_to=None, track=True):
-    """Người que đi giày trượt. Trả (svg, toạ độ vai)."""
+    """Người que (hàm cũ, hiện không dùng). Trả (svg, toạ độ vai)."""
     hy, ty, sh = ground - 100, ground - 62, ground - 78
     g = f'<circle cx="{x}" cy="{hy}" r="12" fill="none" stroke="currentColor" stroke-width="2.5"/>'
     g += line(x, hy + 12, x, ty, w=2.5, track=track)
@@ -185,7 +185,7 @@ fig3 = wrap(f"0 0 {VB[3][0]} {VB[3][1]}",
             "Hình 3. Kéo đều xe lên độ cao $h$ bằng lực kế song song mặt nghiêng dài $s$ (hình vẽ lần $s = 0{,}80$ m).")
 fig3 = fig3.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-nang-luong-cong-02"', 1)
 
-# ---------------- Hình 4: bài toán mẫu — kéo ván trượt ----------------
+# ---------------- Hình 4: bài toán mẫu — kéo ván trượt có bánh xe trên sân trường ----------------
 CUR["fig"] = 4
 VB[4] = (440, 240)
 G4 = 172
@@ -193,6 +193,8 @@ b = defs("f4")
 b += line(10, G4, 430, G4, "currentColor", 2, track=False)
 b += f'<rect x="150" y="{G4-14}" width="110" height="12" rx="5" fill="rgba(251,146,60,.25)" stroke="currentColor" stroke-width="2"/>'
 seg(150, G4 - 14, 260, G4 - 14); seg(150, G4 - 2, 260, G4 - 2)
+for wx in (168, 242):   # bánh xe của ván
+    b += f'<circle cx="{wx}" cy="{G4-4}" r="4" fill="currentColor"/>'
 def limb(pts, w=3.2, c="currentColor"):
     out = ""
     for (xa, ya), (xb, yb) in zip(pts, pts[1:]):
@@ -218,13 +220,12 @@ RL = 116
 rope1 = (rope0[0] + RL * math.cos(A30), rope0[1] - RL * math.sin(A30))
 expect(abs(math.degrees(math.atan2(rope0[1] - rope1[1], rope1[0] - rope0[0])) - 30) < 1e-6, "Hình 4: dây phải chếch 30°")
 b += line(*rope0, *rope1, "currentColor", 1.4, track=False)
-# Lan ngả người ra sau, hai tay kéo dây, chân trước đạp lưỡi trượt
+# Lan ngả người ra sau, hai tay kéo dây, chân trụ trên mặt sân
 b += limb([(384, G4 - 2), (392, G4 - 28), (402, G4 - 52)], 3.6)            # chân trước
 b += limb([(402, G4 - 52), (412, G4 - 28), (418, G4 - 2)], 3.6)            # chân sau
 b += limb([(402, G4 - 52), (410, G4 - 92)], 4.2)                           # thân ngả sau
 b += limb([(408, G4 - 84), (386, G4 - 76), rope1], 3.0)                    # tay nắm dây
 b += head(414, G4 - 105, 11)
-b += limb([(372, G4 - 2), (396, G4 - 2)], 3, BLUE) + limb([(406, G4 - 2), (430, G4 - 2)], 3, BLUE)
 FL4 = 62
 fe = (rope0[0] + FL4 * math.cos(A30), rope0[1] - FL4 * math.sin(A30))
 b += arrow("f4", "r", *rope0, *fe, 3)
@@ -250,7 +251,7 @@ b += text(394, 62, "Lan", "currentColor", 14, "end", "600")
 expect(YC - LN > 10 and YC + LP < VB[4][1] - 4, "Hình 4: N/P vượt viewBox")
 expect(LN < LP and abs(LN / LP - 280 / 300) < 1e-9, "Hình 4: N phải ngắn hơn P theo tỉ lệ 280/300")
 fig4 = wrap(f"0 0 {VB[4][0]} {VB[4][1]}",
-            "Lan kéo ván trượt bằng dây chếch lên 30 độ; các lực lên ván: lực kéo F, trọng lực P, phản lực N, ma sát hướng ngược chiều chuyển động", b,
+            "Lan kéo ván trượt có bánh xe bằng dây chếch lên 30 độ; các lực lên ván: lực kéo F, trọng lực P, phản lực N, ma sát hướng ngược chiều chuyển động", b,
             "Hình 4. Các lực lên ván: $\\vec F$ chếch lên $30^\\circ$, $\\vec P$, $\\vec N$ và $\\vec F_{ms}$ ngược hướng chuyển động. $\\vec N$ ngắn hơn $\\vec P$ đúng tỉ lệ; $\\vec F$, $\\vec F_{ms}$ không theo tỉ lệ.")
 fig4 = fig4.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-nang-luong-cong-03"', 1)
 

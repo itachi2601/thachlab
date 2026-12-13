@@ -188,6 +188,16 @@ mục lục và nút "Ôn ngay"), nên link `#theory-sec-61-2` mở thẳng mụ
 - **Bài đọc là chỗ học** — nơi có chiều sâu, tra cứu lại được, không phải xem lại từ đầu.
 - Chiều ngược lại cũng dùng được: số liệu kênh TikTok cho biết cảnh mở bài nào hút, để chọn 情境导入.
 
+### 4.6 Ví dụ phải là cảnh học sinh đã sống qua (thầy chốt 12/12/2026)
+
+Tình huống mở bài, ví dụ, câu hỏi và ứng dụng lấy từ đời sống thường ngày của học sinh Việt Nam: đi xe
+đạp, xe máy, đá bóng, chạy ở sân trường, giờ thể dục, đẩy xe siêu thị, thang máy, ghế xoay, quạt trần,
+bếp, phòng học. **Không dùng trượt băng** (sân băng, giày trượt, lưỡi giày…) làm ví dụ: đó là môn thể
+thao riêng của thầy, phần đông học sinh chưa từng thấy, nên ví dụ không gợi được trải nghiệm nào. Cần
+ma sát rất nhỏ thì dùng ván trượt có bánh, xe đẩy trên sàn nhẵn, băng đệm khí; cần hai người đẩy nhau
+thì hai bạn đứng trên hai ván trượt có bánh; cần xoay co tay thì ghế xoay. Đổi tình huống thì giữ đúng
+ý vật lý và soát số liệu còn hợp lý với cảnh mới (đổi đồng bộ cả quiz, lời giải, hình, trang trên lớp).
+
 ---
 
 ## 5. Kiểm chứng bằng dữ liệu trong app, không chỉ tin lý thuyết
@@ -214,6 +224,7 @@ mục lục và nút "Ôn ngay"), nên link `#theory-sec-61-2` mở thẳng mụ
 7. Xem ảnh 375px bằng mắt trước khi báo xong (checklist mục 8 của `docs/QUY-TAC-THIET-KE.md`).
 8. "Tới việc đầu" ≤ 150 từ: câu dự đoán (先猜后学) đứng ngay sau tình huống mở bài, không để sau cả mục lý
    thuyết đầu tiên.
+9. Ví dụ là cảnh học sinh đã sống qua, không dùng trượt băng (mục 4.6).
 
 ---
 

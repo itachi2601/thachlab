@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "..", "..", ".claude", "skills", "soan-bai-ly-thuyet-tuong-tac", "scripts"))
 from svg_lib import RED, BLUE, ORG, GRN, text, wrap, chevron, field_line, field_path, cubic, pts_path
 
-PHUT = 18
+PHUT = 16
 
 # ═════════ SỐ LIỆU (kiểm trước khi vẽ) ═════════
 RHO_CU = 1.7e-8

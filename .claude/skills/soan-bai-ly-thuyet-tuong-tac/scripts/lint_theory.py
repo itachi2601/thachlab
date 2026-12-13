@@ -40,6 +40,40 @@ for m in re.finditer(r"<(?:li|p)[^>]*>([^<]*(?:<(?!/?(?:li|p)\b)[^>]*>[^<]*)*?)<
 for m in re.finditer(r"🔑([^<]*(?:<(?!/p)[^>]*>[^<]*)*)</p>", h):
     if len(re.sub(r"<[^>]+>|\$[^$]*\$", "", m.group(1)).split()) > 14:
         warn.append("dòng 🔑 quá dài (>14 chữ): " + re.sub(r"<[^>]+>", "", m.group(1)).strip()[:60])
+# --- Ba kiểm tra theo kế hoạch cải tiến lý thuyết 12/12/2026 (chỉ cảnh báo) ---
+def _sau_details(pos):  # đang nằm trong ô <details> (thu gọn) hay không
+    return h.count("<details", 0, pos) - h.count("</details>", 0, pos) > 0
+def _chu(s):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s)).strip()
+# M3: dòng mục tiêu đầu tiên mở bằng / chứa công thức; mục tiêu quá 6 dòng
+_mt = re.search(r'Mục tiêu.*?</p>\s*<ul>(.*?)</ul>', h, flags=re.S)
+if _mt:
+    _li = re.findall(r"<li>(.*?)</li>", _mt.group(1), flags=re.S)
+    if _li and "$" in _li[0]:
+        warn.append("M3: dòng mục tiêu đầu có công thức — viết câu đời thường, công thức để dòng sau: " + _chu(_li[0])[:60])
+    if len(_li) > 6:
+        warn.append(f"M3: mục tiêu {len(_li)} dòng (nên 3–5)")
+# M2: hộp công thức không có dòng thay số trong 60 chữ hiện ngay sau hộp
+for m in re.finditer(r'<div class="tl-fx">', h):
+    i, d = m.end(), 1
+    while d and i < len(h):
+        a, b = h.find("<div", i), h.find("</div>", i)
+        if b < 0: break
+        if 0 <= a < b: d, i = d + 1, a + 4
+        else: d, i = d - 1, b + 6
+    sau = re.split(r"<h3\b", h[i:], maxsplit=1)[0]
+    sau = re.sub(r"<details.*?</details>|<svg.*?</svg>", " ", sau, flags=re.S)
+    w = _chu(sau).split()[:60]
+    if not re.search(r"[=≈]\s*\$?\s*-?\d", " ".join(w)) and not re.search(r"\d[^$]*\$?\s*[=≈]", " ".join(w)):
+        ten = re.search(r'tl-fx-name">(.*?)</p>', h[m.end():i])
+        warn.append("M2: hộp công thức chưa có ví dụ thay số ngay sau: " + (_chu(ten.group(1))[:50] if ten else "?"))
+# M1: đề câu hỏi nhắc "bảng" mà bảng gần nhất phía trên đang nằm trong ô thu gọn
+for m in re.finditer(r'<div class="tl-quiz"', h):
+    de = _chu(h[max(0, m.start() - 500):m.start()].split("</div>")[-1])
+    if re.search(r"\bbảng (trên|ở trên|số liệu|vừa|đo)", de, flags=re.I):
+        tb = h.rfind("<table", 0, m.start())
+        if tb >= 0 and _sau_details(tb) and not _sau_details(m.start()):
+            warn.append("M1: câu hỏi dùng số trong bảng đang thu gọn — ghi số ngay trong đề: " + de[-60:])
 if "tl-table--data" not in h: warn.append("chưa có bảng Câu trong đề / Dữ liệu / Kiến thức (.tl-table--data)")
 fig = len(re.findall(r'<figure class="fig"', h))
 print(f"{len(h)/1024:.1f} KB · {fig} hình · {len(re.findall('tl-quiz', h))} quiz · {len(re.findall('<details', h))} details")

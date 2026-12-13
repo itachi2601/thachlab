@@ -94,9 +94,9 @@ class Canvas:
 
 ERR = []
 
-# ---------------- Hình 1: đường đua trượt băng nhìn từ trên xuống (mở bài, KHÔNG ghi đáp án)
+# ---------------- Hình 1: đường đạp xe quanh hồ nhìn từ trên xuống (mở bài, KHÔNG ghi đáp án)
 c = Canvas("f1", 400, 262)
-CXL, CXR, CY, RC = 130, 270, 130, 70        # đường tâm làn trượt: hai đoạn thẳng + hai nửa tròn bán kính 70
+CXL, CXR, CY, RC = 130, 270, 130, 70        # đường tâm làn xe: hai đoạn thẳng + hai nửa tròn bán kính 70
 
 
 def stadium(r):
@@ -104,23 +104,23 @@ def stadium(r):
             f"L{CXL},{CY + r} A{r},{r} 0 0 1 {CXL},{CY - r} Z")
 
 
-c.add(f'<path d="{stadium(RC)}" fill="none" stroke="rgba(56,189,248,.18)" stroke-width="30"/>')
+c.add(f'<path d="{stadium(RC)}" fill="none" stroke="rgba(148,163,184,.22)" stroke-width="30"/>')
 c.add(f'<path d="{stadium(RC + 15)}" fill="none" stroke="currentColor" stroke-width="2"/>')
-c.add(f'<path d="{stadium(RC - 15)}" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".6"/>')
+c.add(f'<path d="{stadium(RC - 15)}" fill="rgba(56,189,248,.12)" stroke="currentColor" stroke-width="1.5" opacity=".6"/>')
 SX = 200
 c.line(SX, CY + RC - 15, SX, CY + RC + 15, RED, 3.5)                  # vạch xuất phát = về đích
-c.text(SX, CY + RC + 40, "vạch xuất phát / về đích", RED, 14, "middle", "600")
+c.text(SX, CY + RC + 40, "cổng công viên: đi và về", RED, 14, "middle", "600")
 c.add(f'<circle cx="{SX + 14}" cy="{CY + RC}" r="6" fill="{ORG}" stroke="currentColor" stroke-width="1.5"/>')
-c.text(SX + 14, CY + RC - 24, "VĐV", ORG, 14, "middle")
-# chiều trượt: ngược chiều kim đồng hồ khi nhìn từ trên (đáy đi sang phải, đỉnh đi sang trái)
+c.text(SX + 14, CY + RC - 24, "Em", ORG, 14, "middle")
+# chiều đi: ngược chiều kim đồng hồ khi nhìn từ trên (đáy đi sang phải, đỉnh đi sang trái)
 c.arr("d1", "g", 236, CY + RC, 290, CY + RC, 2.6, 10)
 c.arr("d2", "g", 230, CY - RC, 170, CY - RC, 2.6, 10)
-c.text(200, CY - RC - 22, "chiều trượt", GRN, 14, "middle", "600")
-c.text(200, CY + 5, "1 vòng ≈ 111 m", size=14, anchor="middle")
-x1, y1, x2, y2 = c.arrows["d1"]; ERR += [] if x2 > x1 else ["f1: chiều trượt ở đáy phải sang phải"]
-x1, y1, x2, y2 = c.arrows["d2"]; ERR += [] if x2 < x1 else ["f1: chiều trượt ở đỉnh phải sang trái"]
-fig1 = c.svg("Đường đua trượt băng hình bầu dục nhìn từ trên xuống, vạch xuất phát trùng vạch về đích, vận động viên trượt một vòng ngược chiều kim đồng hồ",
-             "Hình 1. Đường đua trượt băng cự li ngắn nhìn từ trên xuống: xuất phát và về đích ở cùng một vạch (hình không theo tỉ lệ).")
+c.text(200, CY - RC - 22, "chiều đi", GRN, 14, "middle", "600")
+c.text(200, CY + 5, "Hồ · 1 vòng = 1 200 m", size=14, anchor="middle")
+x1, y1, x2, y2 = c.arrows["d1"]; ERR += [] if x2 > x1 else ["f1: chiều đi ở đáy phải sang phải"]
+x1, y1, x2, y2 = c.arrows["d2"]; ERR += [] if x2 < x1 else ["f1: chiều đi ở đỉnh phải sang trái"]
+fig1 = c.svg("Đường đạp xe hình bầu dục quanh hồ nhìn từ trên xuống, xuất phát và về ở cùng cổng công viên, em đạp một vòng ngược chiều kim đồng hồ",
+             "Hình 1. Đường đạp xe quanh hồ nhìn từ trên xuống: xuất phát và về ở cùng một chỗ, cổng công viên (hình không theo tỉ lệ).")
 ERR += c.check()
 
 # ---------------- Hình 2: xe đồ chơi đi nửa vòng tròn — quãng đường (cam) và độ dịch chuyển (đỏ)

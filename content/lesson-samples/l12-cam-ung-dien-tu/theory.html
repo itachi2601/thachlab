@@ -1,11 +1,12 @@
 <div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
+<li>Giải thích vì sao đèn xe đạp sáng mà không cần pin.</li>
 <li>Tính <strong>từ thông</strong> $\Phi = BS\cos\alpha$.</li>
 <li>Điều kiện và <strong>chiều</strong> (Lenz) của dòng cảm ứng.</li>
 <li>Tính suất điện động cảm ứng (<strong>Faraday</strong>).</li>
 </ul>
-<p>Đọc ~20 phút · học kỹ (làm câu, mở ô, xem clip) ~36 phút · 7 câu trắc nghiệm tự kiểm tra.</p>
+<p>Đọc ~20 phút · học kỹ (làm câu, mở ô, xem clip) ~35 phút · 7 câu trắc nghiệm tự kiểm tra.</p>
 </div>
 
 <h3 data-tap="1.2-3">I. Bắt đầu từ chiếc xe đạp: đèn sáng mà không có pin</h3>
@@ -23,7 +24,7 @@
 </div>
 
 <h3 data-tap="1.4">II. Từ thông: đếm "số đường sức xuyên qua" mặt khung</h3>
-<p><strong>🔑 Φ = BS cos α · đơn vị Wb · α là góc của pháp tuyến</strong></p>
+<p><strong>🔑 Φ = BS cos α · α là góc của pháp tuyến</strong></p>
 <p><strong>Từ thông</strong> đo lượng đường sức xuyên qua mặt phẳng $S$ trong từ trường đều $B$:</p>
 <div class="tl-fx">
 <p class="tl-fx-name">Từ thông</p>
@@ -52,7 +53,7 @@
 
 
 <details class="tl-details tl-more">
-<summary>👀 Bấm xem: hình dung bằng mưa, và sai lầm hay gặp khi lấy góc $\alpha$</summary>
+<summary>👀 Hình dung bằng mưa; lấy góc $\alpha$ cho đúng</summary>
 <p>Mưa rơi thẳng vào miệng chiếc vòng thì hứng được nhiều nhất; nghiêng vòng thì ít hơn; song song với hướng mưa thì không hứng được giọt nào.</p>
 <p>$\alpha$ là góc giữa <strong>pháp tuyến</strong> và $\vec{B}$, không phải góc giữa <em>mặt khung</em> và $\vec{B}$. Nếu đề cho "mặt khung hợp với đường sức góc $30^\circ$" thì $\alpha = 90^\circ - 30^\circ = 60^\circ$.</p>
 </details>
@@ -98,7 +99,7 @@
 
 
 <details class="tl-details tl-more">
-<summary>📊 Bấm xem: bảng số đo, tự tính hàng nào kém tin cậy</summary>
+<summary>📊 Bảng số đo: hàng nào kém tin cậy?</summary>
 <div class="table-scroll"><table class="tl-table tl-table--data">
 <thead>
 <tr><th>$v$ (m/s)</th><th>Chiều</th><th>$i$ (mA)</th></tr>
@@ -114,7 +115,7 @@
 <p><small>Số minh hoạ, không phải số đo thật (đã cộng dao động nhỏ).</small></p>
 <p><strong>Tự tính:</strong> với sai số $\pm0{,}5\ \text{mA}$, hàng nào kém tin cậy nhất? Tỉ số $i/v$ của ba hàng đưa vào là bao nhiêu?</p>
 <details class="tl-details tl-more">
-<summary>Bấm xem đáp số</summary>
+<summary>Đáp số</summary>
 <p>Hàng $v = 0{,}1$ kém tin cậy nhất: sai số tương đối $0{,}5/1{,}0 = 50\ \%$, còn hàng $v = 0{,}4$ chỉ khoảng $13\ \%$. Tỉ số $i/v$ lần lượt $10$; $10{,}5$; $9{,}75$ (mA·s/m), gần như không đổi: $i$ <strong>tỉ lệ thuận</strong> với $v$ trong phạm vi sai số.</p>
 </details>
 </details>
@@ -145,7 +146,7 @@
 </div>
 
 <details class="tl-details tl-more tl-doc-them">
-<summary>📚 Đọc thêm (không thi): thử mô phỏng PhET nam châm và cuộn dây</summary>
+<summary>📚 Đọc thêm (không thi): mô phỏng PhET</summary>
 <iframe src="https://phet.colorado.edu/sims/html/faradays-law/latest/faradays-law_all.html?locale=vi" width="100%" height="520" style="border:1px solid #ddd;border-radius:8px;box-sizing:border-box;max-width:100%;display:block" allowfullscreen loading="lazy" title="Mô phỏng PhET: Định luật Faraday"></iframe>
 <p><strong>Thử:</strong></p>
 <ol class="tl-steps">
@@ -182,13 +183,13 @@
 </ul>
 <p>Mặt có đường sức cảm ứng đi ra là <strong>mặt Bắc</strong>. Chiều dòng: <strong>quy tắc nắm tay phải</strong> (ngón cái theo từ trường cảm ứng).</p>
 <details class="tl-details tl-more">
-<summary>⚡ Bấm xem: vì sao Lenz chính là bảo toàn năng lượng</summary>
+<summary>⚡ Vì sao Lenz là bảo toàn năng lượng?</summary>
 <p>Nếu cuộn dây <em>hút</em> nam châm đang tiến vào, nam châm sẽ càng nhanh, từ thông tăng càng nhanh, dòng càng mạnh, cứ thế tự tăng mà không ai tốn công: vô lí. Thực tế em phải <em>tốn công</em> thắng lực cản, và công đó biến thành điện năng.</p>
 </details>
 <figure class="fig" data-tl="1"><img src="/assets/openstax/l12-cam-ung-dien-tu/hinh-lenz-nam-cham-tien-lai.webp" alt="Cực Bắc của thanh nam châm tiến lại cuộn dây; từ trường của nam châm và của cuộn dây" loading="lazy" width="700" height="215"><figcaption>Hình 3. Nam châm tiến lại: từ thông qua cuộn dây tăng.<br>B<sub>mag</sub>, B<sub>coil</sub> = từ trường nam châm, cuộn dây</figcaption></figure>
 <ol class="tl-fns"><li id="tl-fn-h3">Hình: OpenStax, College Physics 2e, Hình 23.7 (phần a) — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</li></ol>
 <details class="tl-details tl-more">
-<summary>🔬 Bấm xem thí nghiệm: nam châm rơi chậm trong ống nhôm</summary>
+<summary>🔬 Thí nghiệm: nam châm rơi trong ống nhôm</summary>
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l12-camungdt-02">
 <p class="tl-label">🔬 Thí nghiệm: nam châm rơi chậm trong ống nhôm</p>
 <ol class="tl-steps">
@@ -274,7 +275,7 @@
 <p class="tl-fx-note">Dấu trừ trong $e_c = -\dfrac{\Delta\Phi}{\Delta t}$ chính là định luật Lenz. Mạch hở vẫn có $e_c$, không có dòng.</p>
 <p class="tl-fx-note"><strong>Điều kiện áp dụng:</strong> $e_c$ tính ra là giá trị trung bình trong $\Delta t$; bằng giá trị tức thời khi từ thông biến thiên đều.</p>
 </div>
-<p>Đưa nam châm vào trong $1\ \text{s}$ hay $0{,}1\ \text{s}$ thì $\Delta\Phi$ như nhau, nhưng $\Delta t$ nhỏ hơn 10 lần nên $e_c$ lớn hơn 10 lần.</p>
+<p>Thay số: đưa nam châm vào làm từ thông qua mạch tăng $\Delta\Phi = 2\cdot10^{-3}$ Wb. Đưa trong $1\ \text{s}$ thì $|e_c| = 2\cdot10^{-3}$ V; đưa nhanh trong $0{,}1\ \text{s}$ thì $|e_c| = 2\cdot10^{-2}$ V, lớn hơn 10 lần.</p>
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 5.</strong> Từ thông qua một mạch kín giảm đều từ $6\ \text{mWb}$ về $0$ trong $0{,}03\ \text{s}$. Độ lớn suất điện động cảm ứng trong mạch là:</p>
@@ -302,7 +303,7 @@
 </div>
 
 <h4 data-tap="4.2">Thanh kim loại trượt cắt đường sức</h4>
-<p><strong>🔑 Diện tích tăng · $e = B\ell v$ · Lực từ cản</strong></p>
+<p><strong>🔑 Diện tích tăng · $|e_c| = B\ell v$ · Lực từ cản</strong></p>
 <p>Thanh kim loại dài $\ell$ trượt đều với tốc độ $v$ trên hai ray nối kín, từ trường đều vuông góc mặt phẳng ray: <strong>diện tích mạch</strong> đổi.</p>
 <figure class="fig" data-tl="1"><svg viewBox="0 0 400 240" role="img" aria-label="Nhìn từ trên: hai thanh ray song song nối với điện trở R ở đầu trái, thanh kim loại trượt sang phải với vận tốc v, từ trường hướng ra khỏi mặt phẳng hình vẽ, dòng điện cảm ứng trong thanh đi từ ray trên xuống ray dưới"><defs><marker id="f4-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f4-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f4-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f4-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><circle cx="84" cy="98" r="7" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="84" cy="98" r="2.2" fill="#38bdf8"/><circle cx="84" cy="160" r="7" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="84" cy="160" r="2.2" fill="#38bdf8"/><circle cx="144" cy="98" r="7" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="144" cy="98" r="2.2" fill="#38bdf8"/><circle cx="144" cy="160" r="7" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="144" cy="160" r="2.2" fill="#38bdf8"/><circle cx="204" cy="98" r="7" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="204" cy="98" r="2.2" fill="#38bdf8"/><circle cx="204" cy="160" r="7" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="204" cy="160" r="2.2" fill="#38bdf8"/><circle cx="324" cy="98" r="7" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="324" cy="98" r="2.2" fill="#38bdf8"/><circle cx="324" cy="160" r="7" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="324" cy="160" r="2.2" fill="#38bdf8"/><text x="372" y="30" fill="#38bdf8" font-size="16" font-weight="700" text-anchor="end">B</text><line x1="40" y1="60" x2="380" y2="60" stroke="currentColor" stroke-width="3"/><line x1="40" y1="200" x2="380" y2="200" stroke="currentColor" stroke-width="3"/><line x1="40" y1="60" x2="40" y2="105" stroke="currentColor" stroke-width="3"/><line x1="40" y1="155" x2="40" y2="200" stroke="currentColor" stroke-width="3"/><rect x="30" y="105" width="20" height="50" rx="3" fill="rgba(148,163,184,.2)" stroke="currentColor" stroke-width="2.2"/><text x="58" y="136" fill="currentColor" font-size="15" font-weight="700" text-anchor="start">R</text><rect x="254" y="48" width="12" height="164" rx="3" fill="rgba(148,163,184,.35)" stroke="currentColor" stroke-width="2.2"/><line x1="272" y1="130" x2="340" y2="130" stroke="#34d399" stroke-width="2.8"/><path d="M330.0,124.2 L340.0,130.0 L330.0,135.8" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="346" y="136" fill="#34d399" font-size="16" font-weight="700" text-anchor="start">v</text><line x1="240" y1="80" x2="240" y2="180" stroke="#fb923c" stroke-width="2.8"/><path d="M245.8,170.0 L240.0,180.0 L234.2,170.0" fill="none" stroke="#fb923c" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="232" y="136" fill="#fb923c" font-size="16" font-weight="700" text-anchor="end">I</text><line x1="290" y1="60" x2="290" y2="200" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4" opacity=".7"/><text x="296" y="230" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">ℓ = khoảng cách hai ray</text></svg><figcaption>Hình 4. Thanh trượt sang phải, diện tích mạch tăng nên từ thông tăng.<br>B hướng ra (⊙): dòng cảm ứng chạy theo chiều kim đồng hồ, trong thanh đi xuống.</figcaption></figure>
 <ul>
@@ -319,7 +320,7 @@
 </ul>
 </div>
 <details class="tl-details tl-more">
-<summary>👀 Bấm xem: năng lượng đi đâu?</summary>
+<summary>👀 Năng lượng đi đâu?</summary>
 <p>Lực kéo sinh công suất $F v = BI\ell v = I\,(B\ell v) = I\,e_c = I^2R$. Công của lực kéo biến hết thành nhiệt trên điện trở: cảm ứng điện từ không tạo ra năng lượng, chỉ chuyển cơ năng thành điện năng.</p>
 </details>
 
@@ -390,7 +391,7 @@
 <p>Đổi diện tích khung ra mét vuông trước, nhận ra mặt khung vuông góc đường sức nên $\Phi = BS$, rồi tính độ biến thiên từ thông $\Delta\Phi$ để dùng định luật Faraday.</p>
 </details>
 <details class="tl-details tl-more">
-<summary>Bấm xem đáp số</summary>
+<summary>Đáp số</summary>
 <p>$|e_c| = 0{,}04\ \text{V} = 40\ \text{mV}$</p>
 <p>$i = 0{,}08\ \text{A} = 80\ \text{mA}$</p>
 <p>Tự kiểm: Wb/s = V; vài chục mV là hợp lí với khung nhỏ. Nhớ đổi $200\ \text{cm}^2 = 0{,}02\ \text{m}^2$ trước khi nhân.</p>
@@ -418,7 +419,7 @@
 <li><strong>Phanh từ:</strong> dòng xoáy cản chuyển động, không mòn má phanh.</li>
 </ul>
 <details class="tl-details tl-more">
-<summary>🏅 Thử thách phân tầng ⭐ · ⭐⭐ · ⭐⭐⭐ — bấm xem đề và lời giải</summary>
+<summary>🏅 Thử thách phân tầng ⭐ đến ⭐⭐⭐</summary>
 <p><strong>⭐ Cơ bản.</strong> Khung dây $50\ \text{cm}^2$ đặt vuông góc đường sức của từ trường đều $B = 0{,}4\ \text{T}$. Tính từ thông.</p>
 <p>$S = 5\times10^{-3}\ \text{m}^2$, $\alpha = 0^\circ$ nên $\Phi = BS = 0{,}4\cdot5\times10^{-3} = 2\times10^{-3}\ \text{Wb}$. Lỗi hay gặp: quên đổi $\text{cm}^2$ sang $\text{m}^2$.</p>
 <p><strong>⭐⭐ Khá.</strong> Cuộn dây 100 vòng, từ thông qua mỗi vòng giảm đều từ $4\ \text{mWb}$ về $0$ trong $0{,}02\ \text{s}$. Tính suất điện động cảm ứng trong cả cuộn.</p>
@@ -427,7 +428,7 @@
 <p>$\Phi_1 = BS = 0{,}01\ \text{Wb}$, $\Phi_2 = 0$, nên $|\Delta\Phi| = 0{,}01\ \text{Wb}$. $|e_c| = 0{,}01/0{,}05 = 0{,}2\ \text{V}$; $i = 0{,}2/0{,}5 = 0{,}4\ \text{A}$. Từ thông <em>giảm</em> nên từ trường cảm ứng <em>cùng chiều</em> $\vec{B}$ ngoài.</p>
 </details>
 <details class="tl-details tl-more">
-<summary>🧩 Câu hỏi mở (bấm xem gợi ý)</summary>
+<summary>🧩 Câu hỏi mở: nồi bếp từ</summary>
 <p>Vì sao đáy nồi bếp từ phải làm bằng vật liệu sắt từ (nồi nhôm trơn, nồi sứ không dùng được hoặc rất kém)? <strong>Gợi ý:</strong> nghĩ tới hai thứ để nồi tự nóng lên: dòng xoáy mạnh trong đáy nồi, và điện trở đủ lớn để dòng đó sinh nhiệt.</p>
 </details>
 <div class="tl-box tl-box--rule tl-keep">

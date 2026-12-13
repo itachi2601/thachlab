@@ -45,7 +45,7 @@ def text(x, y, s, c="currentColor", size=14, anchor="start", weight="700"):
 
 
 def person(x, ground, s=1.0, hand=None):
-    """Người trượt băng dạng que; hand = (x, y) điểm bàn tay chạm vật, tay nối từ vai tới đó."""
+    """Người đứng trên ván trượt có bánh xe, dạng que; hand = (x, y) điểm bàn tay chạm vật, tay nối từ vai tới đó."""
     hy, ty, fy = ground - 100 * s, ground - 62 * s, ground - 6 * s
     r = 12 * s
     g = f'<circle cx="{x}" cy="{hy:.1f}" r="{r:.1f}" fill="none" stroke="currentColor" stroke-width="2.5"/>'
@@ -144,7 +144,7 @@ b += text(70, 46, sub("a", "A"), GRN, 14, "middle")
 b += arrow("f4", "g", 310, 52, 310 + A_B, 52, 3.4, "aB")
 b += text(350, 34, sub("a", "B"), GRN, 14, "middle")
 fig4 = wrap(f"0 0 {VB[4][0]} {VB[4][1]}",
-            "Hai bạn đẩy nhau trên giày trượt: lực đỏ bằng nhau 120 N, gia tốc xanh của bạn A (40 kg) và bạn B (60 kg)", b,
+            "Hai bạn đứng trên ván trượt đẩy nhau: lực đỏ bằng nhau 120 N, gia tốc xanh của bạn A (40 kg) và bạn B (60 kg)", b,
             "Hình 4. Lực (đỏ) bằng nhau; gia tốc (xanh lá) của bạn A và bạn B. So sánh hai mũi tên xanh.")
 
 fig2 = fig2.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-newton3-01"', 1)

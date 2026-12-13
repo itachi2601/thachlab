@@ -189,7 +189,7 @@ fig2 = ('<figure class="fig" data-tl="1"><img src="/assets/openstax/l10-bien-dan
         'alt="Hai thanh trụ có chiều dài ban đầu L0: (a) bị kéo bởi cặp lực hướng ra nên dài thêm ΔL, (b) bị nén bởi cặp lực hướng vào nên ngắn đi ΔL" '
         'loading="lazy" width="377" height="545">'
         '<figcaption>Hình 2. Nét đứt là đầu thanh sau khi biến dạng.<br>(a) Bị kéo: dài ra.<br>(b) Bị nén: ngắn lại.<br>'
-        'Nhãn: F = lực, L₀ = chiều dài ban đầu.<br>ΔL = độ biến dạng (bài viết Δl), A = tiết diện.<br>'
+        'Nhãn: F = lực; L₀, ΔL: chiều dài ban đầu, độ biến dạng (bài viết <em>l</em>₀, Δ<em>l</em>).<br>Nhãn A trong hình không dùng ở bài này.<br>'
         '<small>Hình: OpenStax, College Physics 2e, Hình 5.13 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</small>'
         '</figcaption></figure>')
 

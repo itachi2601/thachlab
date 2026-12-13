@@ -101,7 +101,7 @@ NX = (f"$p_{{\\text{{trước}}}}$: {'; '.join('$' + tex(x, 3) + '$' for x in pt
       f"đó là dấu hiệu của va chạm mềm (mục 3).")
 print("p trước", [round(x, 4) for x in pt], "p sau", [round(x, 4) for x in ps], "lệch %", [round(x, 1) for x in lech])
 
-# ---------------- Hình 1: An trượt tới, Bình đứng yên ----------------
+# ---------------- Hình 1: An đi ván trượt tới, Bình đứng yên trên ván ----------------
 CUR["fig"] = 1
 VB[1] = (440, 210)
 GY = 188
@@ -110,8 +110,12 @@ b += line(20, GY, 420, GY, BLUE, 2, "", .5, check=False)
 for xx in (60, 150, 240, 330):
     b += line(xx, GY + 8, xx + 30, GY + 8, BLUE, 1.2, "", .35, check=False)
 xa, xb = 110, 320
-b += person(xa, GY) + person(xb, GY)
-SH = GY - 78                                   # vai
+LIFT = 8                                       # nâng người lên để vẽ bánh ván trượt dưới tấm ván (nét xanh của person)
+b += person(xa, GY - LIFT) + person(xb, GY - LIFT)
+for xx in (xa, xb):
+    for dx in (-14, 14):
+        b += f'<circle cx="{xx + dx}" cy="{GY - 4}" r="4" fill="none" stroke="currentColor" stroke-width="2"/>'
+SH = GY - LIFT - 78                            # vai
 b += line(xa, SH, xa + 30, SH + 6, "currentColor", 2.5, check=False) + line(xa, SH, xa + 28, SH - 8, "currentColor", 2.5, check=False)
 b += line(xb, SH, xb - 14, SH + 34, "currentColor", 2.5, check=False) + line(xb, SH, xb + 14, SH + 34, "currentColor", 2.5, check=False)
 b += line(xa - 40, 100, xa - 22, 100, "currentColor", 1.5, "", .5, check=False)
@@ -122,7 +126,7 @@ b += text(xb, 36, "Bình đứng yên", "currentColor", 15, "middle")
 b += text(xa - 46, 150, "An", "currentColor", 15, "start")
 b += text(xb + 24, 150, "Bình", "currentColor", 15, "start")
 fig1 = wrap(f"0 0 {VB[1][0]} {VB[1][1]}",
-            "An đang trượt tới trên mặt băng, Bình đứng yên phía trước; sau cú ôm hai bạn cùng lướt đi", b,
+            "An đi ván trượt lướt tới, Bình đứng yên trên ván trượt phía trước; sau cú ôm hai bạn cùng lướt đi", b,
             "Hình 1. Trước cú ôm: An trượt tới, Bình đứng yên. Sau cú ôm hai bạn cùng lướt — nhanh bao nhiêu?")
 
 # ---------------- Hình 2: ray đệm khí, va chạm mềm (vẽ theo lần đo 1) ----------------

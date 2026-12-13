@@ -247,8 +247,8 @@ assert all(nm > t for _, nm, t in rows)
 rel = [0.05 / t for _, _, t in rows]
 worst = rel.index(max(rel))
 assert worst == 0
-NX = (f"$F_{{\\text{{trượt}}}}/N \\approx$ {'; '.join(num(r, 2) for r in ratios)}, trung bình $\\mu \\approx {num(mu_tb, 2).replace(',', '{,}')}$. "
-      f"Trong cả 4 lần đo, nghỉ cực đại đều lớn hơn trượt; $F_{{\\text{{nghỉ max}}}}/N \\approx$ {num(min(rn), 2)}–{num(max(rn), 2)} (đó là $\\mu_n$). "
+NX = (f"$F_{{\\mathrm{{mst}}}}/N \\approx$ {'; '.join(num(r, 2) for r in ratios)}, trung bình $\\mu \\approx {num(mu_tb, 2).replace(',', '{,}')}$. "
+      f"Trong cả 4 lần đo, nghỉ cực đại đều lớn hơn trượt; $F_{{\\mathrm{{msn\\,max}}}}/N \\approx$ {num(min(rn), 2)}–{num(max(rn), 2)} (đó là $\\mu_n$). "
       f"</p><p>Lần đo đầu ($N = 1{{,}}96$ N) kém tin cậy nhất: lực kế đọc sai cỡ $\\pm 0{{,}}05$ N (nửa vạch chia), "
       f"so với $0{{,}}6$ N đã là ${round(100 * rel[0])}\\,\\%$; ở lần cuối chỉ còn ${round(100 * rel[-1])}\\,\\%$. "
       f"Lần 3 có tỉ số thấp nhất ({num(min(ratios), 2)}) nhưng sai số tương đối chỉ $\\approx {round(100 * rel[2])}\\,\\%$, nên vẫn tin cậy hơn lần đầu. "

@@ -44,8 +44,8 @@ fig1 = fig("", "0 0 440 380", "Mạch gồm R1 nối tiếp với R2 song song R
 
 # ---------- Hình 2: khoá K song song R2, đóng ----------
 b, _ = c_hh("R_1", "R_2", "R_3", A=True, V=False, shortK="open")
-fig2 = fig("", "0 0 470 200", "Khoá K mắc song song với R2; ampe kế ở nhánh chính",
-           b, "Hình 2. Khoá K mắc song song với $R_2$ (đang mở).<br>Ampe kế lí tưởng ở nhánh chính.")
+fig2 = fig("", "0 0 470 200", "Khoá K nối hai nút M, N, song song với cả R2 và R3; ampe kế ở nhánh chính",
+           b, "Hình 2. Khoá K nối hai nút M, N (đang mở).<br>Ampe kế lí tưởng ở nhánh chính.")
 
 # ---------- Hình 3: cầu ----------
 b, g = c_bridge("R_1", "R_2", "R_3", "R_4", mid=("V", ""))

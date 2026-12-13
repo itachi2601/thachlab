@@ -1,6 +1,7 @@
 <div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
+<li><strong>Giải thích</strong> vì sao một bóng hỏng làm cả dây đèn tắt, còn đèn trong nhà vẫn sáng.</li>
 <li><strong>Nêu</strong> được $I,$ $U,$ $R_{td}$ của đoạn mạch nối tiếp và song song.</li>
 <li><strong>Tính</strong> được $R_{td},$ $U,$ $I$ trong mạch hỗn hợp đơn giản.</li>
 <li><strong>Mắc</strong> đúng ampe kế, vôn kế để kiểm tra.</li>
@@ -45,7 +46,7 @@
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l9-doanmach-01">
 <p class="tl-label">🔬 Thí nghiệm đo: hiệu điện thế trong mạch nối tiếp</p>
 <ol class="tl-steps">
-<li><strong>Làm:</strong> mắc $R_1 = 10\ \Omega$ nối tiếp $R_2 = 20\ \Omega$ (Hình 2). Chỉnh nguồn lần lượt khoảng $3\ \text{V},$ rồi $4{,}5\ \text{V},$ rồi $6\ \text{V}.$<br>Mỗi lần: đặt ampe kế ở ba chỗ (trước $R_1,$ giữa hai điện trở, sau $R_2$).<br>Vôn kế (độ chia $0{,}1\ \text{V}$) đo $U_1$ giữa $A$ và $M.$<br>Đo $U_2$ giữa $M$ và $B.$<br>Đo $U_{AB}.$</li>
+<li><strong>Làm:</strong> đo dòng điện và hiệu điện thế trong mạch $R_1 = 10\ \Omega$ nối tiếp $R_2 = 20\ \Omega$ (Hình 2), với nguồn khoảng $3\ \text{V},$ $4{,}5\ \text{V},$ $6\ \text{V}.$<details class="tl-details"><summary>Đặt dụng cụ đo</summary>Ampe kế lần lượt ở ba chỗ: trước $R_1,$ giữa hai điện trở, sau $R_2.$<br>Vôn kế (độ chia $0{,}1\ \text{V}$) đo $U_1$ giữa $A$ và $M,$ $U_2$ giữa $M$ và $B,$ rồi $U_{AB}.$</details></li>
 <li><strong>Quan sát:</strong> mỗi lần, ghi số chỉ ampe kế ở ba chỗ rồi so với nhau (xem video bên dưới).<sup class="tl-fn"><a href="#tl-fn-1">1</a></sup><details class="tl-details"><summary>Số đọc (xem sau video)</summary>Lần 1: $0{,}10\ \text{A}.$<br>Lần 2: $0{,}15\ \text{A}.$<br>Lần 3: $0{,}20\ \text{A}.$</details>Bảng số đo gập dưới video (số liệu minh hoạ, chưa phải số đo thật).</li>
 <li><strong>Rút ra:</strong> dòng điện ở ba chỗ có như nhau không?<br>$U_1 + U_2$ so với $U_{AB}$ thế nào?<br>So sánh $U_2$ với $U_1$ ở cả ba lần đo.<details class="tl-details"><summary>Kết luận (xem sau video)</summary>Dòng điện ở ba chỗ như nhau.<br>$U_1 + U_2$ gần bằng $U_{AB}.$</details></li>
 </ol>
@@ -78,7 +79,7 @@
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
-<p><strong>Câu 1.</strong> Ở lần đo thứ ba, $U_1 + U_2 = 6{,}0\ \text{V}$ nhưng $U_{AB} = 6{,}1\ \text{V}.$ Lí do hợp lí nhất là</p>
+<p><strong>Câu 1.</strong> Vôn kế có độ chia $0{,}1\ \text{V}.$ Ở lần đo thứ ba, $U_1 + U_2 = 6{,}0\ \text{V}$ nhưng $U_{AB} = 6{,}1\ \text{V}.$ Lí do hợp lí nhất là</p>
 <div class="tl-quiz">
 <input type="radio" name="tl90-q2" id="tl90-q2a"><label for="tl90-q2a" class="tl-opt tl-ok">A. Đọc kim vôn kế có thể lệch tới nửa vạch chia</label>
 <input type="radio" name="tl90-q2" id="tl90-q2b"><label for="tl90-q2b" class="tl-opt tl-no">B. Vôn kế đo $U_{AB}$ đã bị mắc nối tiếp vào mạch</label>
@@ -95,6 +96,8 @@
 </details>
 
 <h4>2. Công thức đoạn mạch nối tiếp</h4>
+
+<p><strong>Điện trở tương đương</strong> $R_{td}$ là một điện trở thay được cả đoạn mạch: cùng $U$ cho cùng $I.$</p>
 
 <div class="tl-fx">
 <p class="tl-fx-name">Đoạn mạch nối tiếp</p>
@@ -113,8 +116,7 @@
 </div>
 
 <ul>
-<li><strong>Điện trở tương đương</strong> $R_{td}{:}$ một điện trở thay được cả đoạn mạch, cùng $U$ cho cùng $I.$</li>
-<li>Ví dụ: $R_{td} = 10 + 20 = 30\ \Omega.$<br>Nguồn $3\ \text{V}$ cho $I = \dfrac{3}{30} = 0{,}1\ \text{A}$ (khớp lần 1).</li>
+<li>Ví dụ: $R_{td} = 10 + 20 = 30\ \Omega.$<br>Nguồn $3\ \text{V}$ cho $I = \dfrac{3}{30} = 0{,}1\ \text{A},$ khớp lần 1 (ampe kế chỉ $0{,}10\ \text{A}$).</li>
 <li>$\dfrac{U_1}{U_2} = \dfrac{R_1}{R_2}{:}$ điện trở lớn hơn, hiệu điện thế lớn hơn.</li>
 <li>Vôn kế mắc song song với đúng đoạn cần đo $U.$</li>
 </ul>
@@ -176,7 +178,7 @@
 
 <ul>
 <li>$R_{td}$ <strong>nhỏ hơn mỗi điện trở thành phần</strong>: thêm nhánh là thêm đường cho dòng đi.</li>
-<li>Ví dụ: $R_{td} = \dfrac{10 \cdot 15}{10 + 15} = 6\ \Omega.$<br>$I = \dfrac{6\ \text{V}}{6\ \Omega} = 1\ \text{A}.$<br>Khớp số chỉ ampe kế mạch chính.</li>
+<li>Ví dụ: $R_{td} = \dfrac{10 \cdot 15}{10 + 15} = 6\ \Omega.$<br>$I = \dfrac{6\ \text{V}}{6\ \Omega} = 1\ \text{A}.$<br>Khớp số chỉ ampe kế mạch chính ($1{,}00\ \text{A}$).</li>
 <li>$\dfrac{I_1}{I_2} = \dfrac{R_2}{R_1}{:}$ nhánh có điện trở nhỏ thì dòng lớn.</li>
 </ul>
 

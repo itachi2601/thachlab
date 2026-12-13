@@ -38,7 +38,7 @@
 <h4 data-tap="1.4">1. Vận tốc</h4>
 <p><strong>🔑 Sớm π/2 · Cực đại khi qua O</strong></p>
 
-<p>Nếu $x=A\cos(\omega t+\varphi)$ thì $v$ là <span class="tl-term"><input type="checkbox" id="tl22-t1"><label for="tl22-t1">đạo hàm</label><span class="tl-def">tốc độ thay đổi tức thời của một đại lượng theo thời gian.</span></span> của $x$ theo thời gian:</p>
+<p>Nhớ lại bài trước: vật là hình chiếu của điểm $M$ chạy đều trên đường tròn bán kính $A$. $M$ có tốc độ $A\omega$, hướng theo tiếp tuyến; chiếu vận tốc của $M$ lên trục $Ox$ được $v$:</p>
 
 <div class="tl-fx">
 <p class="tl-fx-name">Vận tốc</p>
@@ -57,8 +57,8 @@
 
 <ul>
 <li>$v$ biến thiên điều hoà, cùng tần số, sớm pha $\pi/2$ so với $x$; $x$ theo cm thì $v$ theo cm/s.</li>
-<li>$|v|_{min}=0$ tại hai biên. $|v|_{max}=A\omega$ khi qua vị trí cân bằng.</li>
-<li>$v_{min}=-A\omega$ khi qua O theo chiều âm. $v_{max}=+A\omega$ khi qua O theo chiều dương.</li>
+<li><strong>Tốc độ</strong> $|v|$: bằng 0 tại hai biên, lớn nhất $A\omega$ khi qua vị trí cân bằng.</li>
+<li><strong>Vận tốc</strong> $v$ có dấu: nhỏ nhất $v_{min}=-A\omega$ khi qua O theo chiều âm (không phải 0), lớn nhất $+A\omega$ khi qua O theo chiều dương.</li>
 <li>$\vec v$ cùng chiều chuyển động. $v\gt 0$ là chiều dương.</li>
 <li>Từ O ra biên: chậm dần. Từ biên về O: nhanh dần. Đổi chiều tại hai biên.</li>
 </ul>
@@ -149,7 +149,7 @@
 <h4 data-tap="2.1-2">2. Gia tốc</h4>
 <p><strong>🔑 Trái dấu với x · Luôn hướng về O</strong></p>
 
-<p>$a$ là đạo hàm của $v$:</p>
+<p>$M$ có gia tốc hướng tâm $A\omega^{2}$, luôn chĩa vào O; chiếu lên trục $Ox$ được $a$:</p>
 
 <div class="tl-fx">
 <p class="tl-fx-name">Gia tốc</p>
@@ -457,21 +457,26 @@
 <p>$|v|_{max}=A\omega$ do biên độ và tần số của vật. Tốc độ truyền sóng (chương 2) do môi trường quyết định.</p>
 </div>
 
-<p>Con lắc có $A=2$ cm, $f=5$ Hz. Tốc độ cực đại của vật là bao nhiêu?</p>
-<div class="tl-quiz">
-<input type="radio" name="tl22-q7" id="tl22-q7a"><label for="tl22-q7a" class="tl-opt tl-no">A. $10$ cm/s</label>
-<input type="radio" name="tl22-q7" id="tl22-q7b"><label for="tl22-q7b" class="tl-opt tl-ok">B. $20\pi$ cm/s</label>
-<input type="radio" name="tl22-q7" id="tl22-q7c"><label for="tl22-q7c" class="tl-opt tl-no">C. $5$ cm/s</label>
-<input type="radio" name="tl22-q7" id="tl22-q7d"><label for="tl22-q7d" class="tl-opt tl-no">D. $2$ cm/s</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $\omega=2\pi f=10\pi$ rad/s, $|v|_{max}=A\omega=20\pi$ cm/s. Đây không phải tốc độ lan của một sóng.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A là $A\cdot f$, quên $2\pi$. C lấy mỗi tần số. D lấy mỗi biên độ. Công thức là $|v|_{max}=2\pi f A$.</p></div>
-</div>
+<details class="tl-details tl-more">
+<summary>Ví dụ: con lắc $A=2$ cm, $f=5$ Hz có tốc độ cực đại bao nhiêu?</summary>
+<p>$\omega=2\pi f=10\pi$ rad/s, nên $|v|_{max}=A\omega=20\pi\approx63$ cm/s. Đây là tốc độ của vật, không phải tốc độ lan của một sóng.</p>
+</details>
 
 <h3 data-tap="4.2">IV. Trả bài</h3>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Trả bài</p>
 <p>Gấp bài lại, trả lời 6 câu ở Tập ô 4·2 (năm câu trong đó là câu 🎯 của năm ô Chốt mục ở trên); câu nào vướng thì mở lại ô đó.</p>
+<details class="tl-details tl-more">
+<summary>Bấm xem lại 5 câu 🎯</summary>
+<ol>
+<li>Viết $v$ khi $x=A\cos(\omega t+\varphi)$. Tốc độ $|v|$ và vận tốc $v$ cực trị ở đâu?</li>
+<li>Viết $a$ và chỗ $a_{max}$, $a_{min}$.</li>
+<li>Pha giữa $x$, $v$, $a$.</li>
+<li>Ba hệ thức bỏ $t$.</li>
+<li>Thời gian từ O tới $A/2$, $A\sqrt2/2$, $A\sqrt3/2$, $A$.</li>
+</ol>
+</details>
 </div>
 
 <h3 data-tap="5.1-2">V. Bài toán mẫu</h3>
@@ -514,7 +519,7 @@
 <p>Viết lời giải ra nháp theo bảng trên, mỗi câu một dòng công thức.</p>
 <details class="tl-details tl-more">
 <summary>💡 Gợi ý bước đầu</summary>
-<p>Từ vị trí ban đầu ở biên dương, tìm pha ban đầu $\varphi$ để viết $x(t)$ dạng cosin, rồi suy ra $v(t)$ và $a(t)$ bằng cách lấy đạo hàm theo thời gian, giữ nguyên đơn vị cm và s.</p>
+<p>Từ vị trí ban đầu ở biên dương, tìm pha ban đầu $\varphi$ để viết $x(t)$ dạng cosin, rồi viết $v(t)$, $a(t)$ theo công thức ở mục 1, 2, giữ nguyên đơn vị cm và s.</p>
 </details>
 <details class="tl-details tl-more">
 <summary>Bấm xem đáp số</summary>

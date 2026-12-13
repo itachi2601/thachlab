@@ -141,7 +141,7 @@ def P(cx, cy, r, deg):
     return cx + r * math.cos(math.radians(deg)), cy - r * math.sin(math.radians(deg))
 
 
-# ================= Hình 1: đội hình xoay trên sân băng (nhìn từ trên) =================
+# ================= Hình 1: đội hình xoay trên sân trường (nhìn từ trên) =================
 f = Fig("f1", 420, 222)
 O = (62, 160)
 PHI, PHI0 = 22, -6             # vị trí hiện tại của hàng và vị trí lúc trước (mờ); quay ngược chiều kim đồng hồ
@@ -171,14 +171,14 @@ f.line(*O, xe, ye, "currentColor", 3.5)
 for r in RS:
     skater(*P(*O, r, PHI), PHI)
 f.arc(*O, 180, PHI0 + 4, PHI - 4, GRN, 2.6, head="g")          # chiều xoay: ngược chiều kim đồng hồ
-f.text(20, 22, "Sân băng nhìn từ trên xuống", "currentColor", FS, "start", "400")
+f.text(20, 22, "Sân trường nhìn từ trên xuống", "currentColor", FS, "start", "400")
 f.text(O[0], O[1] + 38, "người trụ", "currentColor", FS, "middle", "700")
 f.text(xe, ye - 28, "người ngoài cùng", "currentColor", FS, "middle", "700")
 mx, my = P(*O, 180, (PHI0 + PHI) / 2)
 f.text(mx + 14, my + 2, "chiều xoay", GRN, FS, "start", "700")
 f.text(xg + 27, yg + 6, "lúc trước", "currentColor", FS, "start", "400")
 f.check("Hình 1")
-fig1 = f.svg("Sân băng nhìn từ trên: bốn người nắm tay thành một hàng thẳng, người trụ ở tâm, bốn người nhìn từ trên (vai và đầu) nắm tay thành hàng thẳng xoay ngược chiều kim đồng hồ quanh người trụ; vị trí lúc trước của hàng vẽ mờ, vẫn thẳng",
+fig1 = f.svg("Sân trường nhìn từ trên: bốn người nắm tay thành một hàng thẳng, người trụ ở tâm, bốn người nhìn từ trên (vai và đầu) nắm tay thành hàng thẳng xoay ngược chiều kim đồng hồ quanh người trụ; vị trí lúc trước của hàng vẽ mờ, vẫn thẳng",
              "Hình 1. Đội hình xoay: cả hàng luôn thẳng, quay quanh người trụ.",
              None)
 
