@@ -92,8 +92,8 @@ export default function WorkoutLogger({ draft, history, exercises, onChange, onF
     // tạ của hiệp sau chưa nhập → lấy theo hiệp vừa xong
     if (nextDone && filled.kg != null) for (let k = si + 1; k < sets.length; k++) if (sets[k].kind === filled.kind && sets[k].kg == null && !sets[k].done) sets[k] = { ...sets[k], kg: filled.kg };
     setEx(i, { ...e, sets });
-    if (nextDone) {
-      const secs = s.kind === "w" ? 45 : e.rest;
+    const secs = s.kind === "w" ? 45 : e.rest;
+    if (nextDone && secs > 0) { // nghỉ 0 = cặp superset: sang ngay bài sau, không bật đồng hồ
       beeped.current = false;
       setRest({ endsAt: now + secs * 1000, total: secs }); // `now` (đồng hồ 1 giây) cùng gốc với ô đếm ngược
     }
@@ -218,7 +218,7 @@ function ExerciseCard({
         <div className="min-w-0 flex-1">
           <p className="font-bold leading-snug text-primary">{e.name}</p>
           <p className="text-xs text-muted">
-            {target && <>Mục tiêu {target} · </>}nghỉ {fmtClock(e.rest)}
+            {target && <>Mục tiêu {target} · </>}{e.rest > 0 ? <>nghỉ {fmtClock(e.rest)}</> : "làm liền bài sau, không nghỉ"}
           </p>
         </div>
         <div className="relative">
@@ -236,6 +236,7 @@ function ExerciseCard({
         </div>
       </div>
       {/* C1: hướng dẫn động tác là chữ cần đọc (an toàn) → 14px, không 12px */}
+      {e.tip && <p className="mt-1 text-sm font-semibold text-ink">{e.tip}</p>}
       {meta?.cue && <p className="mt-1 text-sm leading-relaxed text-muted">{meta.cue}</p>}
       {hit && track !== "reps" && (
         <p className="mt-2 flex items-center gap-1.5 rounded-lg bg-primary-soft px-2 py-1.5 text-xs font-semibold text-primary">

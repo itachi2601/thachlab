@@ -1,7 +1,7 @@
 "use client";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { BarChart3, ChevronDown, CloudOff, Dumbbell, History, Lock, Play, Ruler, Trophy } from "lucide-react";
-import { exerciseById, programFor, weeklySets, type Program, type Routine } from "@/lib/tap-luyen/chuong-trinh";
+import { exerciseById, programFor, weeklySets, type Program, type Routine, type WeekDay } from "@/lib/tap-luyen/chuong-trinh";
 import { useAuth } from "@/components/auth/AuthProvider";
 import {
   bestCountHistory, bestE1rmHistory, deleteWorkout, e1rm, fetchWorkouts, flushQueue, fmtKg, lastSetsOf, loadDraft, newId, pendingCount,
@@ -38,6 +38,7 @@ function buildDraft(r: Routine | null, history: Workout[]): Draft {
     return {
       id: it.ex,
       name: meta.name,
+      ...(it.note ? { tip: it.note } : {}),
       rest: it.rest,
       lo: it.lo,
       hi: it.hi,
@@ -199,6 +200,37 @@ function TabBar({ tabs, tab, setTab, live }: { tabs: typeof TABS; tab: Tab; setT
   );
 }
 
+const WEEKDAY_VI = ["Chủ nhật", "Thứ 2", "Thứ 3", "Thứ 4", "Thứ 5", "Thứ 6", "Thứ 7"];
+
+/** Lịch tuần mẫu: trượt băng + buổi gym từng ngày, hôm nay tô nổi. */
+function WeekCard({ week, rules }: { week: WeekDay[]; rules: string[] }) {
+  const today = WEEKDAY_VI[new Date().getDay()];
+  return (
+    <Card>
+      <p className="font-bold text-ink">Lịch tuần</p>
+      <ul className="mt-2 divide-y divide-line rounded-xl bg-surface-2 text-sm">
+        {week.map((d) => (
+          <li key={d.day} className={`px-3 py-2 ${d.day === today ? "bg-primary-soft" : ""}`}>
+            <div className="flex items-baseline gap-2">
+              <span className={`w-20 shrink-0 ${d.day === today ? "font-bold text-primary" : "font-semibold text-ink"}`}>{d.day}</span>
+              <span className="min-w-0 flex-1 text-ink">
+                {[d.skate ? "Trượt băng" : null, d.gym ? `Gym ${d.gym}` : null].filter(Boolean).join(" + ") || "Nghỉ"}
+              </span>
+            </div>
+            {d.note && <p className="mt-0.5 pl-22 text-xs text-muted">{d.note}</p>}
+          </li>
+        ))}
+      </ul>
+      <details className="mt-2">
+        <summary className="min-h-8 cursor-pointer text-sm font-semibold text-primary">Lịch trượt đổi thì xếp lại thế nào</summary>
+        <ol className="mt-1 list-decimal space-y-1 pl-5 text-sm text-ink">
+          {rules.map((t) => <li key={t}>{t}</li>)}
+        </ol>
+      </details>
+    </Card>
+  );
+}
+
 function StartTab({ program, history, loaded, focus, onStart }: { program: Program; history: Workout[]; loaded: boolean; focus: string | null; onStart: (r: Routine | null) => void }) {
   const ROUTINES = program.routines;
   const hs = program.kind === "hoc-sinh";
@@ -219,6 +251,7 @@ function StartTab({ program, history, loaded, focus, onStart }: { program: Progr
           )}
         </Card>
       )}
+      {program.week && <WeekCard week={program.week} rules={program.weekRules ?? []} />}
       {hs && weekCount > 0 && (
         <Card>
           <p className="text-sm text-muted">Tuần này</p>
@@ -263,12 +296,15 @@ function StartTab({ program, history, loaded, focus, onStart }: { program: Progr
                     const m = exerciseById(it.ex)!;
                     const p = lastSetsOf(history, it.ex).filter((s) => s.kind === "n")[0];
                     return (
-                      <li key={it.ex} className="flex items-baseline gap-2 px-3 py-2">
-                        <span className="min-w-0 flex-1 text-ink">{m.name}</span>
-                        <span className="shrink-0 tabular-nums text-muted">
-                          {it.sets}×{it.lo === it.hi ? it.lo : `${it.lo}–${it.hi}`}{m.track === "time" ? "″" : ""}
-                          {p?.kg != null && <> · {fmtKg(p.kg)} kg</>}
-                        </span>
+                      <li key={it.ex} className="px-3 py-2">
+                        <div className="flex items-baseline gap-2">
+                          <span className="min-w-0 flex-1 text-ink">{m.name}</span>
+                          <span className="shrink-0 tabular-nums text-muted">
+                            {it.sets}×{it.lo === it.hi ? it.lo : `${it.lo}–${it.hi}`}{m.track === "time" ? "″" : ""}
+                            {p?.kg != null && <> · {fmtKg(p.kg)} kg</>}
+                          </span>
+                        </div>
+                        {it.note && <p className="mt-0.5 text-xs text-muted">{it.note}</p>}
                       </li>
                     );
                   })}
@@ -291,6 +327,16 @@ function StartTab({ program, history, loaded, focus, onStart }: { program: Progr
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-ink">
           {program.rules.map((t) => <li key={t}>{t}</li>)}
         </ul>
+        {program.cycle && (
+          <>
+            <p className="mt-3 text-sm font-semibold text-ink">Chu kỳ 6 tuần</p>
+            <ul className="mt-1 space-y-1 text-sm text-ink">
+              {program.cycle.map((c) => (
+                <li key={c.week}><span className="font-semibold">Tuần {c.week}</span> · {c.sets} · RIR {c.rir} · <span className="text-muted">{c.main}</span></li>
+              ))}
+            </ul>
+          </>
+        )}
         {!hs && (
           <>
             <p className="mt-3 text-sm font-semibold text-ink">Hiệp làm việc mỗi tuần (A+B+C)</p>
@@ -298,6 +344,24 @@ function StartTab({ program, history, loaded, focus, onStart }: { program: Progr
           </>
         )}
       </details>
+
+      {program.mobility && (
+        <details className="rounded-2xl border border-line bg-panel p-4">
+          <summary className="min-h-8 cursor-pointer font-bold text-ink">Độ dẻo và tư thế · 10′ cuối buổi B, C</summary>
+          <p className="mt-2 text-sm text-muted">Giãn tới mức căng vừa, không đau; thở chậm, mỗi lần thở ra thả lỏng thêm. Ngày trượt: làm động tác 1, 2, 4 sau khởi động, trước khi lên băng.</p>
+          <ol className="mt-2 divide-y divide-line rounded-xl bg-surface-2 text-sm">
+            {program.mobility.map((m, i) => (
+              <li key={m.name} className="px-3 py-2">
+                <div className="flex items-baseline gap-2">
+                  <span className="min-w-0 flex-1 text-ink">{i + 1}. {m.name}</span>
+                  <span className="shrink-0 text-muted">{m.dose}</span>
+                </div>
+                <p className="mt-0.5 text-xs text-muted">{m.why}</p>
+              </li>
+            ))}
+          </ol>
+        </details>
+      )}
     </div>
   );
 }
