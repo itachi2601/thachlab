@@ -13,6 +13,7 @@ import ContentHtml from "@/components/exams/ContentHtmlLazy";
 import type { ExamReviewData } from "@/services/analytics";
 import { buildAiPayload, computeReviewInsights, type TopicInsight } from "@/lib/review-analysis";
 import { analyzeExamResults, type AiExamAnalysis } from "@/services/ai-exam-analysis";
+import ClassTrapPicker from "./ClassTrapPicker";
 
 const LEVEL_LABEL: Record<TopicInsight["level"], string> = { cao: "Cần ôn ngay", vua: "Nên ôn", thap: "Ổn" };
 
@@ -225,6 +226,8 @@ export default function ReviewPrep({
                 </>
               )}
             </section>
+
+            <ClassTrapPicker data={data} examId={examId} classId={classId} ai={ai} insights={insights} />
 
             {order.length > 0 && (
               <section className="rp-sec">

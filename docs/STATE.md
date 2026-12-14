@@ -9,6 +9,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - Nền SÁNG mặc định (11/10): token `app/globals.css`, `docs/MAU-NEN-SANG.md`.
 
 ## Migration — ĐANG CHỜ (nguồn đúng: `bash scripts/run-migrations.sh --list` + `scripts/logs/`; sau migration chạy `node scripts/gen-database-doc.mjs`)
+- **Bẫy của lớp (14/12)**: `20261214150000_bay_cua_lop.sql` CHỜ CHẠY (bảng class_traps + 6 RPC; lúc nào cũng được). GV chọn bẫy ở bảng chữa bài → HS luyện câu tương tự ở /luyen-tap; web chưa deploy.
 - **Mở đáp án khi đạt 70% (12/12)**: `20261212100000` + `20261212140000` ĐÃ CHẠY — chỉ đề Kiểm tra kho giữa/cuối kì các trường + thi thử trường/sở (823 đề, `exam_reveal_at_70`); mục khác giữ quy tắc 9/11. Web (ExamDoneLocked, nút Làm lại bài) chưa deploy.
 - Chuyển lương trợ giảng (11/12): đã chạy + deploy; còn mở thử bằng tài khoản admin thật (chi tiết: STATE-archive 12/12).
 - **Bài đọc SHCN dạng thẻ + câu tự chấm (10/12)**: DB đã chạy + nạp 6 câu hk1/b02; web CHƯA deploy. Chờ thầy duyệt mẫu b02 (`/dev/shcn-bai-doc?bai=hk1/b02`, thêm `&gv=1`) rồi soạn `bNN.cau-hoi.json` các bài HK1 còn lại.

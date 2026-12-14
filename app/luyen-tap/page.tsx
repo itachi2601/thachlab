@@ -3,6 +3,7 @@
 import ForYouRow from "@/components/mastery/ForYouRow";
 import LateNightNudge from "@/components/rank/LateNightNudge";
 import MistakeVaultCard from "@/components/rank/MistakeVaultCard";
+import ClassTrapCard from "@/components/rank/ClassTrapCard";
 import { useEffect, useMemo, useState, type ComponentProps } from "react";
 import dynamic from "next/dynamic";
 import Navbar from "@/components/layout/Navbar";
@@ -354,6 +355,7 @@ function Content() {
           <LateNightNudge />
           <ForYouRow />
           <MistakeVaultCard />
+          <ClassTrapCard />
         </div>
       )}
 
