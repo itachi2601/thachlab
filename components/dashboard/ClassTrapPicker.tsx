@@ -16,6 +16,18 @@ import { fetchClassTrapsOfExam, removeClassTrap, saveClassTrap, type SavedClassT
 const TRAP_BELOW = 60; // cùng ngưỡng slide "Bẫy ở Câu X"
 const MAX_ROWS = 8;
 const LETTERS = ["A", "B", "C", "D"];
+const TEXTAREA = {
+  width: "100%",
+  marginTop: 4,
+  padding: "8px 10px",
+  border: "1px solid var(--rb-line)",
+  borderRadius: 10,
+  background: "var(--rb-surface)",
+  color: "var(--rb-ink)",
+  font: "inherit",
+  fontSize: ".93rem",
+  lineHeight: 1.5,
+} as const;
 
 /** Khoá ghi chú phương án nhiễu của phương án/ý bị sai nhiều nhất (xem QuestionTags.distractorNotes). */
 function trapKey(q: ExamQuestion, stat: ExamReviewData["stats"][number] | undefined): string | null {
@@ -204,7 +216,7 @@ function TrapRow({
                 onChange={(e) => setWhy(e.target.value)}
                 rows={3}
                 maxLength={1000}
-                style={{ width: "100%", marginTop: 4 }}
+                style={TEXTAREA}
               />
             </label>
             <label className="rp-small">
@@ -214,7 +226,7 @@ function TrapRow({
                 onChange={(e) => setAvoid(e.target.value)}
                 rows={2}
                 maxLength={1000}
-                style={{ width: "100%", marginTop: 4 }}
+                style={TEXTAREA}
               />
             </label>
             <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
