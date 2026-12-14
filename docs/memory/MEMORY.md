@@ -78,6 +78,7 @@
 - [Chữa bài mobile + TA](project_thachlab_chua_bai_mobile_ta.md) — treo thử máy thật
 - [Kiểm tra hiểu bài](project_thachlab_kiem_tra_hieu_bai.md) — chờ ví dụ
 ## Giao diện & sản phẩm
+- [Bẫy của lớp](project_thachlab_bay_cua_lop.md) — DB đã chạy 14/12, chưa deploy, chưa thử TK thật
 - [Câu tương tự đúng dạng](project_thachlab_cau_tuong_tu_dung_dang.md) — chờ xem bài 18
 - [Ôn tập theo chặng](project_thachlab_on_tap_theo_chang.md) — deploy, chưa thử HS thật
 - [Ôn 5 phút + rút bài toán mẫu](project_thachlab_on_5_phut.md) — chưa deploy; chờ triển khai 81 bài
