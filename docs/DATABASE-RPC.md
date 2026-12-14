@@ -1,4 +1,4 @@
-# Hàm SQL / RPC (schema public) — 504 hàm, sinh tự động 2026-12-12
+# Hàm SQL / RPC (schema public) — 513 hàm, sinh tự động 2026-12-14
 
 Sinh bằng `node scripts/gen-database-doc.mjs`. Gọi từ client bằng `supabase.rpc("ten_ham", {...})`.
 Định nghĩa đầy đủ: grep tên hàm trong `supabase/migrations/` (hàm cũ hơn 9/2026 không có trong
@@ -40,6 +40,15 @@ repo — xem trên Supabase Dashboard).
 - `claim_push_reminders_due(p_now timestamp with time zone)` → TABLE(subscription_id bigint, student_id uuid, endpoint text, p256dh text, auth_key text, topic_name text, lesson_id bigint, level text, inactive_days integer)
 - `claim_staff_invite(p_code text)` → TABLE(role text, class_name text, tier text)
 - `class_call_roster(p_class_id bigint)` → TABLE(student_id uuid, full_name text)
+- `class_trap_answer(p_session_id bigint, p_item integer, p_response jsonb)` → jsonb
+- `class_trap_answer_key(q jsonb)` → jsonb
+- `class_trap_overview()` → jsonb
+- `class_trap_q_public(p_item integer, q jsonb, p_is_original boolean)` → jsonb
+- `class_trap_remove(p_class_id bigint, p_exam_id bigint, p_question_index integer)` → void
+- `class_trap_save(p_class_id bigint, p_exam_id bigint, p_question_index integer, p_pct_correct integer, p_trap_note text, p_why text, p_avoid text)` → bigint
+- `class_trap_session_start(p_class_id bigint, p_chapter_id bigint, p_count integer)` → jsonb
+- `class_trap_state(p_class_ids bigint[], p_uid uuid)` → TABLE(trap_id bigint, class_id bigint, chapter_id bigint, tried_n integer, cleared_n integer, class_cleared boolean, my_tried boolean, my_cleared boolean, my_last_at timestamp with time zone)
+- `class_traps_of_exam(p_class_id bigint, p_exam_id bigint)` → TABLE(question_index integer, trap_id bigint, why text, avoid text, trap_note text)
 - `cleanup_old_machine_photos(p_course_id bigint, p_keep_session_id bigint)` → text[]
 - `cnc_milling_quiz_save(p_course_id bigint, p_participant_key uuid, p_participant_name text, p_class_name text, p_answers jsonb, p_score integer, p_total integer, p_status text)` → void
 - `cnc_quiz_bank_of(p_lesson_id text, p_assessment_id text)` → TABLE(cnc_key text, pass_ratio numeric)
