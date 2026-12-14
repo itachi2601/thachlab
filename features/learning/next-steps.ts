@@ -3,7 +3,22 @@
 // Thầy chốt 8/10/2026: trang chủ chỉ gợi việc THÍCH ỨNG theo hồ sơ em. Thầy chốt lại 17/10/2026: đề KIỂM TRA lớp đã giao mà em
 // chưa làm (class_assessments, 21 ngày gần nhất) quay lại thẻ, chung 2 suất đầu với BTVN — em bỏ lỡ chuông thì vẫn thấy.
 
-export type NextStepKind = "resume" | "session" | "homework" | "assigned" | "unlock" | "weak" | "retry" | "lesson" | "review";
+// Thầy chốt 14/12/2026: vào mùa thi (features/learning/exam-season.ts) thì sau BTVN/đề lớp giao là "Xoá bẫy của lớp" + "Luyện đề ôn thi",
+// bỏ "Ôn lại" một bài lẻ, "Học tiếp" xuống cuối (chỉ khi còn suất).
+import type { ExamSeason } from "@/features/learning/exam-season";
+
+export type NextStepKind =
+  | "resume"
+  | "session"
+  | "homework"
+  | "assigned"
+  | "trap"
+  | "exam"
+  | "unlock"
+  | "weak"
+  | "retry"
+  | "lesson"
+  | "review";
 
 export interface NextStep {
   kind: NextStepKind;
@@ -87,6 +102,10 @@ export interface NextStepInput {
   weak?: WeakInput[];
   /** Bài đã học xong gần nhất — việc "ôn lại" khi hết việc khác. */
   reviewLesson?: { id: number; chapterId: number; title: string } | null;
+  /** Mùa thi đang tới (null = ngày thường). */
+  season?: ExamSeason | null;
+  /** Bẫy của lớp: số bẫy học sinh chưa xoá / tổng bẫy lớp / lớp đã xoá. Chỉ dùng trong mùa thi. */
+  classTrap?: { mine: number; total: number; classCleared: number } | null;
 }
 
 function formatLeft(secs: number): string {
@@ -178,6 +197,30 @@ export function rankNextSteps(input: NextStepInput): NextStep[] {
   }
   const homeworkCount = steps.length; // BTVN + đề lớp đã giao (tối đa 2)
 
+  // Mùa thi: xoá bẫy của lớp rồi luyện đề như đề thật, đứng trước việc sửa lỗi lẻ và trước "Học tiếp".
+  const season = input.season ?? null;
+  if (season) {
+    const t = input.classTrap;
+    if (t && t.mine > 0) {
+      steps.push({
+        kind: "trap",
+        key: "class-trap",
+        action: "Xoá bẫy của lớp",
+        title: "Câu cả lớp hay sai",
+        hint: `Còn ${t.mine} bẫy chưa xoá. Lớp đã xoá ${t.classCleared}/${t.total}`,
+        href: "/luyen-tap#bay-cua-lop",
+      });
+    }
+    steps.push({
+      kind: "exam",
+      key: `exam-${season.key}`,
+      action: "Luyện đề",
+      title: `Đề ôn thi ${season.label}`,
+      hint: "28 câu, 45 phút như đề thật, câu lấy từ các bài đã học",
+      href: "/luyen-tap?mode=term",
+    });
+  }
+
   if (input.need) {
     const step: NextStep = {
       kind: "unlock",
@@ -193,7 +236,7 @@ export function rankNextSteps(input: NextStepInput): NextStep[] {
 
   const weak = input.weak ?? [];
   // Có BTVN thì chỉ 1 kỹ năng yếu, để "Học tiếp" không bị cắt khỏi 4 việc.
-  for (const w of weak.slice(0, homeworkCount > 0 ? 1 : 2)) {
+  for (const w of weak.slice(0, homeworkCount > 0 || season ? 1 : 2)) {
     steps.push({
       kind: "weak",
       key: `weak-${w.topicId}`,
@@ -217,7 +260,7 @@ export function rankNextSteps(input: NextStepInput): NextStep[] {
     });
   }
 
-  if (input.nextLesson) {
+  if (input.nextLesson && (!season || steps.length < MAX_STEPS)) {
     const l = input.nextLesson;
     const remedial = steps.length > 0;
     const part = l.total && l.completed ? `Đang dở: ${l.completed}/${l.total} mục` : (l.chapterTitle ?? "");

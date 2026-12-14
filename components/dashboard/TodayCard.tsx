@@ -25,7 +25,10 @@ export default function TodayCard({
   doneToday = 0,
   onUnlock,
   onQuickPractice,
+  seasonNote,
 }: {
+  /** Mùa thi (features/learning/exam-season.ts): một dòng nhắc dưới tiêu đề, vì sao thứ tự việc đổi. */
+  seasonNote?: string | null;
   /** Số bài em đã nộp hôm nay — dòng "Hôm nay đã xong n bài" để em thấy mình tiến tới đâu (không cộng RP riêng, L3). */
   doneToday?: number;
   primary: NextStep | null;
@@ -45,6 +48,7 @@ export default function TodayCard({
         <h2 className="font-display font-bold text-ink">Việc hôm nay</h2>
         {steps.length > 0 && <span className="text-[13px] text-muted">còn {steps.length} việc</span>}
       </div>
+      {seasonNote && <p className="mt-1 text-[13px] leading-snug text-muted">{seasonNote}</p>}
       {doneToday > 0 && (
         <p className="mt-1 text-[13px] font-semibold text-ok">✓ Hôm nay đã xong {doneToday} bài</p>
       )}
@@ -152,6 +156,8 @@ const KIND_TAG: Record<NextStep["kind"], { label: string; cls: string }> = {
   session: { label: "Ôn tập", cls: "bg-primary-soft text-primary" },
   homework: { label: "Bài về nhà", cls: "bg-primary-soft text-primary" },
   assigned: { label: "Kiểm tra lớp", cls: "bg-warn/10 text-warn" },
+  trap: { label: "Bẫy của lớp", cls: "bg-warn/10 text-warn" },
+  exam: { label: "Luyện đề", cls: "bg-primary-soft text-primary" },
   unlock: { label: "Phụ đạo", cls: "bg-warn/10 text-warn" },
   weak: { label: "Kỹ năng yếu", cls: "bg-primary-soft text-primary" },
   retry: { label: "Làm lại", cls: "bg-primary-soft text-primary" },

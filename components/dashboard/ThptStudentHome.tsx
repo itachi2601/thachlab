@@ -19,6 +19,8 @@ import CuriosityCard from "@/components/dashboard/CuriosityCard";
 import TutoringSection, { liveExitWindows } from "@/components/dashboard/TutoringSection";
 import SlotTopicPicker from "@/components/results/SlotTopicPicker";
 import { rankNextSteps, shouldOfferRetry } from "@/features/learning/next-steps";
+import { currentExamSeason, gradeFromClassName } from "@/features/learning/exam-season";
+import { fetchClassTrapOverview, type ClassTrapOverview } from "@/services/class-traps";
 import { fetchMyOpenExamAttempts, type MyOpenExamAttempt } from "@/services/progress";
 import { fetchMyPendingHomework, type PendingHomework } from "@/services/ta-homework";
 import { getMyReviewState, type MyReviewState } from "@/services/review-session";
@@ -155,6 +157,8 @@ export default function ThptStudentHome({
   const [reviewLoaded, setReviewLoaded] = useState(false);
   // Đề kiểm tra lớp đã giao (17/10/2026: quay lại thẻ Hôm nay khi em chưa làm). null = đang tải.
   const [assessments, setAssessments] = useState<ClassAssessment[] | null>(null);
+  // Bẫy của lớp: chỉ tải trong mùa thi (một RPC, cùng lúc với các lời gọi khác) — ngày thường thẻ không gợi bẫy nên không tốn round-trip.
+  const [classTrap, setClassTrap] = useState<ClassTrapOverview | null | undefined>(undefined);
   const [quizNeed, setQuizNeed] = useState<TutoringNeed | null>(null);
   // Bài kiểm tra cuối buổi do trợ giảng mở: cửa sổ còn mở + các lượt em đã làm trong từng cửa sổ.
   const [openWindows, setOpenWindows] = useState<ExitWindow[]>([]);
@@ -235,6 +239,21 @@ export default function ThptStudentHome({
       .then((lists) => setAssessments(lists.flat()))
       .catch(() => setAssessments([]));
   }, [studentId, classId]);
+
+  const season = useMemo(
+    () => currentExamSeason(new Date(nowMs), gradeFromClassName(classes?.find((c) => c.id === classId)?.name)),
+    [nowMs, classes, classId],
+  );
+  const inSeason = season !== null;
+  useEffect(() => {
+    if (!inSeason) return;
+    fetchClassTrapOverview().then(setClassTrap).catch(() => setClassTrap(null));
+  }, [inSeason, studentId]);
+  const classTrapInput = useMemo(() => {
+    if (!inSeason || !classTrap || classTrap.class_total === 0) return null;
+    const mine = classTrap.sets.reduce((sum, st) => sum + Math.max(0, st.total - st.my_cleared), 0);
+    return { mine, total: classTrap.class_total, classCleared: classTrap.class_cleared };
+  }, [inSeason, classTrap]);
 
   const classChapters = useMemo(() => {
     if (!classes || !chapters) return null;
@@ -381,13 +400,15 @@ export default function ThptStudentHome({
           : null,
         weak: weakList,
         reviewLesson,
+        season,
+        classTrap: classTrapInput,
       }),
-    [openAttempts, reviewSession, assignedTodo, pendingHomework, needs, lastExitAttempt, nowMs, retryExam, nextLesson, nextChapter, progress, weakList, reviewLesson],
+    [openAttempts, reviewSession, assignedTodo, pendingHomework, needs, lastExitAttempt, nowMs, retryExam, nextLesson, nextChapter, progress, weakList, reviewLesson, season, classTrapInput],
   );
 
   // Thẻ "Hôm nay em làm gì": chỉ việc thích ứng theo hồ sơ em (rankNextSteps). Việc đầu là nút nổi duy nhất của trang (B2, L5);
   // tối đa 3 lựa chọn khác (N2). Chờ đủ điểm + kỹ năng yếu + danh mục mới vẽ (tránh chớp "Ôn lại").
-  const attentionReady = scoresLoaded && catalogLoaded && homeworkLoaded && reviewLoaded && assessments !== null && weakTopics !== undefined;
+  const attentionReady = scoresLoaded && catalogLoaded && homeworkLoaded && reviewLoaded && assessments !== null && weakTopics !== undefined && (!inSeason || classTrap !== undefined);
   const todaySteps = attentionReady ? nextSteps : [];
   const primaryStep = todaySteps[0] ?? null;
   const secondarySteps = todaySteps.slice(1);
@@ -510,6 +531,7 @@ export default function ThptStudentHome({
           alertText={alertText}
           days={streakDays}
           doneToday={doneToday}
+          seasonNote={season?.note}
           onUnlock={(needId) => setQuizNeed(needs.find((n) => n.id === needId) ?? null)}
           onQuickPractice={(step) => step.practice && setPractice(step.practice)}
         />

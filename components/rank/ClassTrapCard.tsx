@@ -1,7 +1,7 @@
 "use client";
 
 /**
- * Bẫy của lớp (14/12/2026) — đặt ngay dưới Kho bẫy cá nhân ở /luyen-tap.
+ * Bẫy của lớp (14/12/2026) — ở /luyen-tap đứng cạnh "Gợi ý luyện tập" (mùa thi thì lên đầu); mùa thi trang chủ gợi "Xoá bẫy của lớp".
  * Bẫy do giáo viên chọn từ bài chữa (câu nhiều học sinh trong lớp sa bẫy), gom thành bộ theo chương.
  * Quy tắc: N3 (không có bẫy → ẩn hẳn), N2 (≤ 4 bộ hiện cùng lúc, còn lại sau "Xem thêm"),
  * L3 (không RP, không xếp hạng cá nhân — chỉ mục tiêu chung "lớp đã xoá a/b"), M4 (tiến độ có chữ, không chỉ màu),
@@ -29,6 +29,14 @@ export default function ClassTrapCard() {
   useEffect(() => {
     reload();
   }, []);
+
+  // Link "/luyen-tap#bay-cua-lop" từ thẻ Việc hôm nay: thẻ chỉ hiện sau khi tải xong nên trình duyệt không tự cuộn tới được.
+  const ready = Boolean(ov && ov.class_total > 0 && ov.sets.length > 0);
+  useEffect(() => {
+    if (ready && window.location.hash === "#bay-cua-lop") {
+      document.getElementById("bay-cua-lop")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }, [ready]);
 
   if (!ov || ov.class_total === 0 || ov.sets.length === 0) return null;
 

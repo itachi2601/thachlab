@@ -21,6 +21,7 @@ import { fetchExamsForPractice, type LessonWithItemRefs } from "@/services/lesso
 import { fetchLearnedLessonIds } from "@/services/progress";
 import { fetchChaptersStatic, fetchClassesStatic, fetchLessonsStatic } from "@/services/static-content";
 import { supabaseConfigured } from "@/services/supabase";
+import { currentExamSeason } from "@/features/learning/exam-season";
 
 // Modal luyện: cùng chunk lazy với thẻ mastery ở trang bài học (perf4) — không vào JS ban đầu.
 const PracticeModalLazy = dynamic(() => import("@/components/mastery/TopicPracticeModal"), {
@@ -152,6 +153,13 @@ function LessonPicker({
 function Content() {
   const { session, profile } = useAuth();
   const [mode, setMode] = useState<Mode>("single");
+  const inSeason = useMemo(() => currentExamSeason() !== null, []); // lớp 12 mùa TN không tính ở đây: đủ cho việc xếp thẻ
+  // "?mode=term" (từ thẻ Việc hôm nay mùa thi) mở sẵn tab Ôn thi HK.
+  useEffect(() => {
+    const m = new URLSearchParams(window.location.search).get("mode");
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- đọc query sau hydrate (tránh lệch SSR), chạy một lần
+    if (m === "term" || m === "quiz15") setMode(m);
+  }, []);
   const [learned, setLearned] = useState<Set<number> | null>(null);
   const [myClassIds, setMyClassIds] = useState<number[] | null>(null);
   // null = em chưa tự chọn gì → dùng mặc định; có giá trị = em đã chỉnh tay. Mỗi chế độ giữ lựa chọn riêng.
@@ -353,9 +361,11 @@ function Content() {
       {session && (
         <div className="mt-4 space-y-4">
           <LateNightNudge />
+          {/* Bẫy của lớp đứng cạnh Gợi ý luyện tập (thầy chốt 14/12/2026): mùa thi thì lên đầu, ngày thường ngay sau gợi ý. */}
+          {inSeason && <ClassTrapCard />}
           <ForYouRow />
+          {!inSeason && <ClassTrapCard />}
           <MistakeVaultCard />
-          <ClassTrapCard />
         </div>
       )}
 
