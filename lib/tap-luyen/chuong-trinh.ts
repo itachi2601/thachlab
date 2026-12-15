@@ -1,4 +1,4 @@
-// Chương trình tập A/B/C của thầy Thạch — giáo án thầy duyệt 12/12/2026 (thay bản 18/11/2026).
+// Chương trình tập A/B/C của thầy Thạch — giáo án thầy duyệt 13/12/2026 (thay bản 18/11/2026).
 // Mục tiêu dáng khi trượt: lưng thẳng, vai mở, lưng trên + vai sau rõ để eo trông nhỏ lại, chân thon săn,
 // hông và đùi sau đủ dẻo cho spiral/arabesque, thăng bằng một chân vững. KHÔNG có bài bật nhảy (plyometric):
 // chỉ cần single jump. Dùng máy là chính, mỗi buổi 55–65 phút, không tập tới kiệt sức (ghi RIR ở từng bài).
@@ -83,7 +83,7 @@ export const ROUTINES: Routine[] = [
     key: "A",
     name: "A · Thân trên — lưng, vai, ngực",
     focus: "Dồn sức vào lưng xô và vai giữa để tạo dáng chữ V, làm eo trông nhỏ hơn. Vai sau và chống xoay giữ ngực mở, thân thẳng khi xoay trên băng. Khoảng 60 phút.",
-    when: "Ghép được vào ngày trượt (không đụng chân); cùng ngày thì trượt trước hoặc cách nhau ít nhất 4 tiếng. Lịch mẫu: Thứ 3.",
+    when: "Ghép được vào ngày trượt (không đụng chân); cùng ngày thì trượt trước hoặc cách nhau ít nhất 4 tiếng. Lịch mẫu: sáng Thứ 3, trượt sau.",
     items: [
       { ex: "lat_pulldown", sets: 3, lo: 8, hi: 12, rest: 90, warmup: 2, note: "RIR 2 · máy bận: kéo xà có hỗ trợ" },
       { ex: "chest_press_machine", sets: 3, lo: 8, hi: 12, rest: 90, note: "RIR 2 · máy bận: đẩy ngực tạ đơn ghế phẳng" },
@@ -130,11 +130,11 @@ export const ROUTINES: Routine[] = [
   },
 ];
 
-/** Lịch tuần mẫu với 4 buổi trượt (thầy duyệt 12/12/2026). */
+/** Lịch tuần mẫu với 4 buổi trượt (thầy duyệt 13/12/2026). */
 export type WeekDay = { day: string; skate: boolean; gym: string | null; note: string };
 export const WEEK_THAY: WeekDay[] = [
   { day: "Thứ 2", skate: true, gym: null, note: "Chân đã hồi sau B và Chủ nhật nghỉ" },
-  { day: "Thứ 3", skate: true, gym: "A", note: "A không đụng chân nên ghép cùng ngày trượt được" },
+  { day: "Thứ 3", skate: true, gym: "A", note: "A buổi sáng, trượt sau (cách ít nhất 4 tiếng); A không đụng chân nên ghép được" },
   { day: "Thứ 4", skate: false, gym: "C", note: "Chân nhẹ, nằm giữa hai ngày trượt" },
   { day: "Thứ 5", skate: true, gym: null, note: "" },
   { day: "Thứ 6", skate: true, gym: null, note: "" },
