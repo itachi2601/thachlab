@@ -42,3 +42,6 @@ Tab Bài mẫu: đưa 2 câu tự luận ở mục 4 dưới dạng bài mẫu. 
 - Mỗi bài: thư mục `content/lesson-samples/<tên ở bảng>/` với `theory.src.html` (+ `build_figs.py` nếu có hình), `theory.html`, `bundle.json`; quy trình dựng/kiểm như skill `soan-bai-ly-thuyet-tuong-tac` (lint, `validate_bundle.mts`, xem thử 375px). Mẫu thực tế: `cnctm1-bai-*`.
 - **Không ghi DB** (migration chờ chạy); chưa có id bài. Khi thầy chạy migration: `upload-lesson.mts … --lesson <id>`.
 - Không sửa file chung (STATE.md, run-migrations.sh, services/classes.ts…). Commit theo đường dẫn thư mục bài của mình; push nhánh; báo lại bài nào xong/còn treo.
+
+## Nhật ký rút kinh nghiệm
+- 2026-12-15 · Bài song ngữ (7b USM) + đề 20 câu theo yêu cầu thầy (ngoại lệ "không làm 20 câu") → khối `.tl-bi` (EN | VI), bảng thuật ngữ có 🔊 `data-tl-speak`; song ngữ gấp đôi số từ nên `lint_do_dai` báo >2.200 — chấp nhận, nhưng dồn số liệu/an toàn vào `<details>` và tách mục con. `kiem-code` bắt: EN/VI lệch số ("thousands" ≠ "hàng chục nghìn"), số liệu khác bài gốc (overcut), đáp án đúng dài gấp đôi nhiễu, câu sau lộ đáp án câu trước → đo độ dài phương án bằng script trước khi soát. Đăng đề không phải Vật lí bằng SQL sinh từ bundle (`sql.py`), tắt cả hai trigger sync ngân hàng, dry-run bằng bản `rollback;`, kiểm `question_bank` theo `source_exam_id` = 0.
