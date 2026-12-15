@@ -241,7 +241,7 @@ A(quiz("q1",
        1,
        "<p><strong>Right.</strong> Same principle as EDM (Lesson 2): sparks across a dielectric gap.</p>"
        "<p>Cùng nguyên lý EDM (Bài 2): tia lửa qua khe điện môi. Đoạn dây bị mòn đã chạy ra khỏi vùng cắt.</p>",
-       "<p>Brass is softer than hardened steel; the wire does not spin and is not heated red.</p>"
+       "<p>Brass is softer than hardened steel; the wire does not spin and is not heated red. Hint: what cuts, and does the wire touch the workpiece?</p>"
        "<p>Đồng thau mềm hơn thép tôi; dây không quay, cũng không nung đỏ. Gợi ý: cái gì cắt, và dây có chạm phôi không?</p>"))
 
 A('<h3>II. Key terms / Thuật ngữ chính</h3>')
@@ -253,8 +253,8 @@ A('<p class="tl-meo">🧠 <b>Wire – Water – Table · Dây – Nước – B�
 A(bi_list([
     ("<strong>Wire:</strong> thin (about 0.1–0.3 mm, reference value), usually brass or zinc-coated. It runs from the supply spool to the take-up spool, held by an upper and a lower guide.",
      "<strong>Dây:</strong> mảnh (khoảng 0,1–0,3 mm, giá trị tham khảo), thường bằng đồng thau hoặc phủ kẽm. Dây chạy từ cuộn cấp sang cuộn thu, căng giữa ống dẫn trên và ống dẫn dưới."),
-    ("<strong>Water:</strong> deionised water is the dielectric. It is jetted through both guides, flushes debris out and cools the cut.",
-     "<strong>Nước:</strong> nước khử ion làm điện môi. Nước phun qua hai ống dẫn, cuốn mạt ra và làm nguội vùng cắt."),
+    ("<strong>Water:</strong> deionised water is the dielectric. It is jetted through both guides for flushing and cools the cut.",
+     "<strong>Nước:</strong> nước khử ion làm điện môi. Nước phun qua hai ống dẫn để phun rửa mạt và làm nguội vùng cắt."),
     ("<strong>Table:</strong> a CNC X–Y table moves the workpiece along the contour. The wire only runs along its own axis.",
      "<strong>Bàn:</strong> bàn X–Y điều khiển CNC mang phôi chạy theo biên dạng. Dây chỉ chạy dọc theo trục của nó."),
 ]))
@@ -268,8 +268,8 @@ A(bi_list([
 
 A('<h4>Material removal / Cơ chế bóc vật liệu</h4>')
 A(bi_list([
-    ("Many short sparks per second melt and vaporise tiny craters; the water flushes them out. Poor flushing → unstable sparks, wire breakage.",
-     "Rất nhiều tia lửa ngắn mỗi giây làm chảy, bốc hơi những hố nhỏ; nước cuốn chúng đi. Phun rửa kém → tia lửa không ổn định, đứt dây."),
+    ("Many short sparks per second melt and vaporise tiny craters; flushing carries them out. Poor flushing → unstable sparks, wire breakage.",
+     "Rất nhiều tia lửa ngắn mỗi giây làm chảy, bốc hơi những hố nhỏ; phun rửa cuốn chúng đi. Phun rửa kém → tia lửa không ổn định, đứt dây."),
     ("Sparks also erode the wire. The wire keeps moving, so fresh wire always enters the cut and the kerf stays constant.",
      "Tia lửa cũng ăn mòn dây. Dây chạy liên tục nên luôn có đoạn mới vào vùng cắt, khe cắt giữ ổn định."),
 ]))
@@ -297,8 +297,8 @@ A(quiz("q2",
        "<p>A cộng thay vì trừ (đó là đường tâm khi cắt chày). B chỉ trừ một bên. D quên khe g.</p>"))
 
 A(bi_list([
-    ("Offset to the correct side: <strong>outside</strong> the contour for a punch, <strong>inside</strong> for a die opening. The wrong side makes the part too small or too large by 2 × (d/2 + g).",
-     "Bù đúng phía: <strong>ra ngoài</strong> biên khi cắt chày, <strong>vào trong</strong> khi cắt lỗ cối. Bù sai phía thì chi tiết hụt hoặc dư 2 × (d/2 + g)."),
+    ("Offset to the correct side: <strong>outside</strong> the contour for a punch, <strong>inside</strong> for a die opening. The wrong side shifts each edge by 2 × (d/2 + g), so the size is wrong by 4 × (d/2 + g): a 20 mm punch with d = 0.25, g = 0.02 comes out 19.42 mm.",
+     "Bù đúng phía: <strong>ra ngoài</strong> biên khi cắt chày, <strong>vào trong</strong> khi cắt lỗ cối. Bù sai phía thì mỗi cạnh lệch 2 × (d/2 + g), kích thước sai 4 × (d/2 + g): chày 20 mm với d = 0,25, g = 0,02 ra 19,42 mm."),
     ("An inner corner always has a radius of at least d/2 + g, so it is never perfectly sharp.",
      "Góc trong luôn có bán kính ít nhất d/2 + g, nên không bao giờ nhọn tuyệt đối."),
 ]))
@@ -538,7 +538,7 @@ QS = [
       "Nước khử ion làm điện môi; nước muối dẫn điện quá tốt. EDM khuôn chìm thường dùng dầu."),
     Q("Why does the wire run continuously from spool to spool?",
       "Vì sao dây phải chạy liên tục từ cuộn này sang cuộn kia?",
-      [("So fresh wire always enters the cut", "luôn có đoạn dây mới vào vùng cắt"),
+      [("So fresh wire always enters the cut", "luôn có dây mới vào vùng cắt"),
        ("To cut the workpiece by friction", "để cắt phôi bằng ma sát"),
        ("To pump the water into the kerf", "để bơm nước vào khe cắt"),
        ("To cool the CNC table and guides", "để làm mát bàn CNC và ống dẫn")], 0,
@@ -603,24 +603,24 @@ QS = [
     Q("After the rough cut, a hardened part moves slightly out of shape. The main cause is…",
       "Sau lượt cắt thô, chi tiết đã tôi bị lệch hình nhẹ. Nguyên nhân chính là…",
       [("released residual stress", "ứng suất dư nhả ra"),
-       ("a worn wire guide", "ống dẫn dây bị mòn"),
-       ("cold deionised water", "nước khử ion quá lạnh"),
-       ("too thin a wire", "dây quá mảnh")], 0,
+       ("a worn upper wire guide", "ống dẫn dây bị mòn"),
+       ("too cold deionised water", "nước khử ion quá lạnh"),
+       ("a too thin brass wire", "dây quá mảnh")], 0,
       "Removing material releases residual stress in the hardened blank; skim cuts correct the shape.",
       "Cắt bớt vật liệu làm ứng suất dư trong phôi tôi nhả ra; lượt tinh sửa lại hình.", "trung-binh"),
     Q("How does a WEDM machine cut a tapered wall?",
       "Máy cắt dây cắt thành côn bằng cách nào?",
       [("By tilting the workpiece by hand", "nghiêng phôi bằng tay"),
        ("By shifting the upper guide (U–V)", "dịch ống dẫn trên (U–V)"),
-       ("By using a conical wire", "dùng dây hình côn"),
-       ("By raising the current", "tăng dòng điện")], 1,
+       ("By using a conical wire", "dùng dây có dạng hình côn"),
+       ("By raising the current", "tăng dòng phóng điện")], 1,
       "The upper guide moves sideways relative to the lower guide, so the wire tilts.",
       "Ống dẫn trên dịch ngang so với ống dẫn dưới nên dây nghiêng."),
     Q("Why can WEDM not make a perfectly sharp inner corner?",
       "Vì sao cắt dây không tạo được góc trong nhọn tuyệt đối?",
       [("The water pressure rounds it", "áp lực nước làm tròn góc"),
        ("The table cannot stop in time", "bàn máy không dừng kịp"),
-       ("Corner radius ≥ d/2 + g", "bán kính góc ≥ d/2 + g"),
+       ("The wire is round, with a gap", "dây tròn, có khe hở bao quanh"),
        ("The recast layer fills it", "lớp tái đúc lấp đầy góc")], 2,
       "The wire is round and has a gap around it, so the smallest inner radius is d/2 + g.",
       "Dây tròn và có khe bao quanh nên bán kính góc trong nhỏ nhất là d/2 + g.", "trung-binh"),
@@ -652,12 +652,18 @@ QS = [
       "Tấm cối: thép đã tôi, dày 25 mm, lỗ thông biên dạng phức tạp, khe hở nhỏ đều, làm một bộ. Chọn phương pháp nào?",
       [("Laser cutting", "cắt laser"),
        ("Milling with HSS", "phay bằng dao thép gió"),
-       ("Wire EDM", "cắt dây tia lửa điện"),
+       ("Wire EDM", "cắt dây"),
        ("Punching", "đột dập")], 2,
       "Conductive, hard, through profile, high accuracy, single piece → WEDM. Laser loses accuracy at 25 mm; HSS cannot cut hardened steel; punching would need a die that does not exist yet.",
       "Dẫn điện, cứng, xuyên suốt, chính xác cao, một bộ → cắt dây. Laser kém chính xác ở 25 mm; dao thép gió không cắt nổi thép tôi; đột dập lại cần chính cái cối chưa có.", "trung-binh"),
 ]
 assert len(QS) == 20
+# Xáo vị trí đáp án (tránh chu kỳ ABCD): đổi chỗ phương án đúng với phương án ở vị trí đích, nội dung không đổi.
+POS = [2, 0, 3, 1, 1, 3, 0, 2, 0, 2, 3, 1, 3, 0, 2, 1, 0, 3, 2, 1]
+for q, t in zip(QS, POS):
+    a = q["answer"]
+    q["options"][a], q["options"][t] = q["options"][t], q["options"][a]
+    q["answer"] = t
 cnt = [sum(q["answer"] == i for q in QS) for i in range(4)]
 assert cnt == [5, 5, 5, 5], cnt
 

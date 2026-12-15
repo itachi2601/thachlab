@@ -2,7 +2,9 @@
 """Sinh migration dựng môn `gcpt-en` (GCPT song ngữ Anh–Việt) + đăng mọi bài song ngữ + chuyển Bài 7b (lesson 238) sang.
 
 Dùng (từ gốc repo, sau khi đã chạy build.py của từng bài):
-  python3 content/lesson-samples/gcpt-en-chung/sql_mon.py > supabase/migrations/<ts>_mon_gcpt_en_song_ngu.sql
+  python3 content/lesson-samples/gcpt-en-chung/sql_mon.py 1 > supabase/migrations/<ts>_mon_gcpt_en_song_ngu_1.sql   # dựng môn + bài 1–5 + chuyển 7b
+  python3 content/lesson-samples/gcpt-en-chung/sql_mon.py 2 > supabase/migrations/<ts+1>_mon_gcpt_en_song_ngu_2.sql # bài 6–10
+Tách 2 file vì `supabase db query -f` báo 413 khi file > ~0,8 MB.
 Đề không phải Vật lí → tắt CẢ HAI trigger chép câu vào ngân hàng (AGENTS.md, sự cố 3/12/2026).
 Chạy lại an toàn: bài/đề đã có (theo tên bài trong chương) thì cập nhật, không tạo mới.
 Bài mới published=false (bật sau khi thầy duyệt), is_preview=true (khách đọc được lý thuyết); đề KHÔNG gán lớp
@@ -11,6 +13,7 @@ Bài mới published=false (bật sau khi thầy duyệt), is_preview=true (khá
 import json
 import pathlib
 import re
+import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 LS = HERE.parent
@@ -50,7 +53,16 @@ for d in sorted(LS.glob("gcpt-en-bai-*")):
     assert e["subject_code"] == CODE and len(e["questions"]) == 20, d
     bundles.append((so, d.name, b))
 assert len({so for so, _, _ in bundles}) == len(bundles)
+PHAN = int(sys.argv[1]) if len(sys.argv) > 1 else 0  # 0 = tất cả (chỉ để xem), 1 = bài ≤5, 2 = bài >5
+if PHAN:
+    bundles = [x for x in bundles if (x[0] <= 5) == (PHAN == 1)]
 
+HEAD2 = f"""-- Môn `{CODE}` phần 2: đăng {", ".join(n for _, n, _ in bundles)} (môn/lớp/chương đã dựng ở phần 1).
+-- Sinh bởi content/lesson-samples/gcpt-en-chung/sql_mon.py 2. Chạy SAU phần 1. Rollback: xem cuối file phần 1.
+begin;
+alter table public.exams disable trigger trg_exams_sync_bank;
+alter table public.exam_classes disable trigger trg_exam_classes_sync_bank;
+"""
 out = [f"""-- Môn mới `{CODE}`: "{CLASS_NAME}" — tách các bài song ngữ GCPT thành học phần riêng (15/12/2026).
 -- Sinh bởi content/lesson-samples/gcpt-en-chung/sql_mon.py từ bundle.json của {len(bundles)} bài: {", ".join(n for _, n, _ in bundles)}.
 --   1. academic_subjects + subjects + classes '{CODE}' (vào tự do) + 10 chương (cùng số bài với môn gcpt) + chapter_classes.
@@ -90,6 +102,8 @@ from public.chapters x
 where y.id = {USM_LESSON_ID} and x.subject_code = '{CODE}' and x.sort_order = 7;
 update public.exams set subject_code = '{CODE}' where id = {USM_EXAM_ID};
 """]
+if PHAN == 2:
+    out = [HEAD2]
 
 for so, name, b in bundles:
     e = b["exam"]
@@ -145,6 +159,7 @@ from public.chapters x join public.lessons y on y.chapter_id = x.id
 left join public.lesson_items i on i.lesson_id = y.id
 where x.subject_code = '{CODE}' order by x.sort_order, i.sort_order;
 
+{"-- (rollback cả môn: xem cuối file phần 1)" if PHAN == 2 else ""}
 -- ROLLBACK (chạy tay; kiểm exam_results của các đề trước khi xoá):
 -- begin;
 -- update public.lessons y set chapter_id = x.id, title = 'Bài 7b. Ultrasonic Machining (USM) — song ngữ Anh–Việt', sort_order = 8

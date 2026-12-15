@@ -168,8 +168,8 @@ GLOSSARY = [
     ("feed rate", "tốc độ tiến", "tốc độ dụng cụ tiến về phía phôi, mm/phút"),
     ("hydrogen gas", "khí hiđrô", "khí sinh ở dụng cụ; dễ cháy nổ"),
     ("sludge", "bùn", "hiđroxit kim loại tạo thành trong dung dịch"),
-    ("stray cutting", "ăn mòn lan", "kim loại tan cả ở vùng không cần gia công"),
-    ("overcut", "lượng rộng lỗ", "phần hốc rộng hơn dụng cụ do khe hở hai bên"),
+    ("stray cutting", "ăn mòn lan (ăn mòn tản mạn)", "kim loại tan cả ở vùng không cần gia công"),
+    ("overcut", "khe hở bên (overcut)", "phần hốc rộng hơn dụng cụ do khe hở hai bên"),
     ("heat-affected zone (HAZ)", "vùng ảnh hưởng nhiệt", "lớp vật liệu bị biến đổi do nhiệt; ECM không có"),
     ("electrochemical grinding (ECG)", "mài điện hoá", "đá mài dẫn điện làm cực âm; điện phân bóc phần lớn"),
 ]
@@ -337,7 +337,7 @@ A(bi_list([
     ("Where the gap is narrow, resistance is low, current density is high and the metal dissolves faster. So the gap evens out by itself and the surface copies the tool.",
      "Chỗ khe hẹp thì điện trở nhỏ, mật độ dòng lớn, kim loại tan nhanh hơn. Nên khe tự san đều và mặt phôi sao lại hình dụng cụ."),
     ("The cavity is <strong>larger</strong> than the tool (overcut), so the tool is made smaller to compensate.",
-     "Hốc <strong>rộng hơn</strong> dụng cụ (lượng rộng lỗ) nên dụng cụ phải làm nhỏ hơn để bù."),
+     "Hốc <strong>rộng hơn</strong> dụng cụ (khe hở bên, overcut) nên dụng cụ phải làm nhỏ hơn để bù."),
 ]))
 A('''<div class="tl-box tl-note tl-mo-phong" data-mo-phong="gcpt-ecm-khe-ho">
 <p class="tl-label">🧪 Try it / Tự chạy: the ECM gap balances itself</p>
@@ -628,10 +628,10 @@ QS = [
       "Khí hiđrô dễ cháy nổ (thông gió); bùn chứa kim loại nặng như crôm, phải xử lý."),
     Q("Nickel-alloy turbine blades, complex 3D shape, 2 000 parts a year, no recast layer or residual stress allowed. Best process?",
       "Cánh tuabin hợp kim niken, hình 3D phức tạp, 2 000 chi tiết mỗi năm, không được có lớp tái đúc hay ứng suất dư. Chọn phương pháp nào?",
-      [("Die-sinking EDM", "EDM khuôn chìm"),
+      [("Die-sinking EDM", "gia công EDM khuôn chìm"),
        ("Milling with carbide cutters", "phay bằng dao hợp kim"),
        ("CO₂ laser cutting", "cắt bằng laser CO₂"),
-       ("ECM with a shaped tool", "ECM với dụng cụ định hình")], 3,
+       ("ECM with a shaped tool", "ECM, dụng cụ định hình")], 3,
       "Conductive, hard alloy; repeated 3D shape in a batch pays for the tool; no HAZ, no stress. EDM leaves a recast layer, milling leaves stress and wears the cutter, laser is thermal.",
       "Hợp kim cứng, dẫn điện; hình 3D lặp lại theo loạt bù được tiền dụng cụ; không HAZ, không ứng suất. EDM có lớp tái đúc, phay để ứng suất và mòn dao, laser là nhiệt.", "trung-binh"),
     Q("In electrochemical grinding (ECG), most of the metal is removed by…",
@@ -644,6 +644,14 @@ QS = [
       "Đá mài dẫn điện làm cực âm; điện phân bóc phần lớn kim loại, hạt mài chỉ cạo lớp màng ôxit.", "trung-binh"),
 ]
 assert len(QS) == 20
+# Vị trí đáp án đúng không tuần hoàn (5-5-5-5, không có đoạn ABCD): đổi chỗ phương án đúng với phương án ở vị trí đích.
+TARGET = "CADABDCBACBDDACBADBC"
+assert "ABCD" not in TARGET and len(TARGET) == 20
+for q, t in zip(QS, TARGET):
+    k = "ABCD".index(t)
+    o = q["options"]
+    o[q["answer"]], o[k] = o[k], o[q["answer"]]
+    q["answer"] = k
 cnt = [sum(q["answer"] == i for q in QS) for i in range(4)]
 assert cnt == [5, 5, 5, 5], cnt
 

@@ -302,10 +302,10 @@ A(quiz("q2",
 
 A('<h3>IV. Laser types / Các loại laser</h3>')
 A('''<div class="tl-scroll"><table class="tl-table tl-table--bi">
-<thead><tr><th lang="en">Laser</th><th lang="vi">Bước sóng (tham khảo)</th><th>Đặc điểm · Features</th></tr></thead>
+<thead><tr><th lang="en">Laser</th><th lang="vi">Wavelength · Bước sóng (tham khảo)</th><th>Features · Đặc điểm</th></tr></thead>
 <tbody>
 <tr><td lang="en">CO₂</td><td lang="vi">10,6 µm</td><td>Non-metals (wood, acrylic, fabric), steel sheet; mirror delivery. · Phi kim (gỗ, acrylic, vải), thép tấm; dẫn bằng gương.</td></tr>
-<tr><td lang="en">Fiber</td><td lang="vi">≈ 1,06 – 1,08 µm</td><td>Metals absorb it well; fibre delivery; efficient; most common for sheet metal. · Kim loại hấp thụ tốt; dẫn bằng sợi quang; hiệu suất cao; phổ biến nhất cho kim loại tấm.</td></tr>
+<tr><td lang="en">Fiber</td><td lang="vi">≈ 1,06 – 1,08 µm</td><td>Metals absorb it well; fiber delivery; efficient; most common for sheet metal. · Kim loại hấp thụ tốt; dẫn bằng sợi quang; hiệu suất cao; phổ biến nhất cho kim loại tấm.</td></tr>
 <tr><td lang="en">Nd:YAG</td><td lang="vi">1,064 µm</td><td>Often pulsed, high peak power: drilling, spot welding, marking. · Hay chạy xung, công suất đỉnh cao: khoan, hàn điểm, khắc.</td></tr>
 </tbody></table></div>''')
 
@@ -322,7 +322,7 @@ A(bi_list([
 ]))
 A('<h4>Assist gas / Khí trợ</h4>')
 A('''<div class="tl-scroll"><table class="tl-table tl-table--bi">
-<thead><tr><th lang="en">Gas / Khí</th><th lang="vi">Tác dụng · Effect</th><th>Hợp với · Suits</th></tr></thead>
+<thead><tr><th lang="en">Gas / Khí</th><th lang="vi">Effect · Tác dụng</th><th>Suits · Hợp với</th></tr></thead>
 <tbody>
 <tr><td lang="en">Oxygen (O₂)</td><td lang="vi">Burns the iron, adds heat → faster, thicker cuts; oxidised edge. · Cháy với sắt, thêm nhiệt → cắt nhanh, dày hơn; cạnh ôxit.</td><td>carbon steel · thép cacbon</td></tr>
 <tr><td lang="en">Nitrogen (N₂)</td><td lang="vi">Only blows, no reaction → bright edge, ready to weld. · Chỉ thổi, không phản ứng → cạnh sáng, hàn được ngay.</td><td>stainless steel, aluminium · inox, nhôm</td></tr>
@@ -518,11 +518,11 @@ QS = [
     # 5 — a
     Q("How is the beam of a fiber laser delivered to the cutting head?",
       "Chùm của laser fiber được dẫn tới đầu cắt bằng gì?",
-      [("Through an optical fibre", "qua sợi quang"),
+      [("Through an optical fiber", "qua sợi quang"),
        ("Through a set of mirrors", "qua hệ gương"),
        ("Through a copper cable", "qua cáp đồng"),
        ("Through a water jet", "qua tia nước")], 0,
-      "A flexible optical fibre carries the beam; CO₂ lasers need mirrors instead.",
+      "A flexible optical fiber carries the beam; CO₂ lasers need mirrors instead.",
       "Sợi quang mềm dẫn chùm tia; laser CO₂ thì phải dùng gương."),
     # 6 — b
     Q("Which laser best suits cutting acrylic and wood?",
@@ -537,7 +537,7 @@ QS = [
     Q("A pulsed Nd:YAG laser is typically used for…",
       "Laser Nd:YAG chạy xung thường được dùng để…",
       [("cutting 50 mm steel plate", "cắt tấm thép dày 50 mm"),
-       ("cutting PVC pipes", "cắt ống nhựa PVC"),
+       ("cutting plywood boards", "cắt tấm gỗ dán"),
        ("drilling, spot welding, marking", "khoan, hàn điểm, khắc"),
        ("grinding hardened steel shafts", "mài trục thép đã tôi")], 2,
       "Short pulses with high peak power suit drilling, spot welding and marking.",
@@ -563,9 +563,9 @@ QS = [
     # 10 — a
     Q("Why is the beam of a fiber laser (about 1.06 µm) especially dangerous to the eyes?",
       "Vì sao chùm laser fiber (khoảng 1,06 µm) đặc biệt nguy hiểm cho mắt?",
-      [("It is invisible yet reaches the retina", "vô hình, tới võng mạc"),
+      [("It is invisible and hits the retina", "vô hình, tới võng mạc"),
        ("It is bright red and dazzles the eye", "đỏ chói, làm loá mắt"),
-       ("It burns only the skin", "chỉ làm bỏng da"),
+       ("It burns only the skin surface", "chỉ làm bỏng mặt da"),
        ("It gives off strong X-rays", "phát ra tia X rất mạnh")], 0,
       "Near-infrared light is invisible, so you do not know you are exposed, and the eye focuses it on the retina.",
       "Hồng ngoại gần không nhìn thấy nên không biết mình bị chiếu, và mắt hội tụ nó lên võng mạc.", "trung-binh"),
@@ -654,9 +654,9 @@ QS = [
     Q("Stainless steel 3 mm, complex profile with small holes, new design every month, bright edge for welding. Best choice?",
       "Inox dày 3 mm, biên dạng phức tạp nhiều lỗ nhỏ, mỗi tháng đổi mẫu, cạnh sáng để hàn. Chọn phương án nào?",
       [("Fiber laser with oxygen", "laser fiber, khí trợ ôxy"),
-       ("Plasma with compressed air", "plasma, khí nén"),
+       ("Plasma with compressed air", "cắt plasma, khí nén"),
        ("Fiber laser with nitrogen", "laser fiber, khí trợ nitơ"),
-       ("Punching with a new die", "dập bằng khuôn mới")], 2,
+       ("Punching with a new die", "dập bằng bộ khuôn mới")], 2,
       "Thin sheet and complex profiles suit the fiber laser; N₂ gives a bright edge; a new die every month is too costly; plasma has a wide HAZ and poor small holes.",
       "Tấm mỏng, biên dạng phức tạp hợp laser fiber; N₂ cho cạnh sáng; khuôn mới mỗi tháng quá đắt; plasma HAZ rộng, lỗ nhỏ kém chính xác.",
       "trung-binh"),

@@ -193,7 +193,7 @@ GLOSSARY = [
     ("on-time (Ton)", "thời gian phóng xung", "lúc dòng chạy trong một xung"),
     ("off-time (Toff)", "thời gian nghỉ", "khoảng nghỉ để rửa mạt"),
     ("peak current (Ip)", "dòng đỉnh", "dòng lớn nhất trong một xung"),
-    ("flushing", "rửa khe", "điện môi cuốn mạt ra khỏi khe"),
+    ("flushing", "phun rửa", "dòng điện môi cuốn mạt ra khỏi khe"),
     ("debris", "mạt", "hạt kim loại nhỏ sau mỗi tia lửa"),
     ("arcing", "hồ quang", "phóng điện một chỗ liên tục, gây cháy"),
     ("graphite", "than chì", "điện cực dễ phay, hợp bóc thô"),
@@ -250,7 +250,7 @@ A(quiz("q1",
        2,
        "<p><strong>Right.</strong> The electrode never touches the work; sparks do the job, so hardness does not matter.</p>"
        "<p>Điện cực không chạm phôi; tia lửa làm việc nên độ cứng không còn quan trọng.</p>",
-       "<p>The electrode does not rotate or touch the work, and there is no chemical reaction.</p>"
+       "<p>The electrode does not rotate or touch the work, and there is no chemical reaction. Hint: both are conductive, immersed in an insulating fluid and very close to each other.</p>"
        "<p>Điện cực không quay, không chạm phôi, cũng không có phản ứng hoá học. Gợi ý: cả hai đều dẫn điện, ngâm trong chất cách điện, đặt rất gần nhau.</p>"))
 
 A('<h3>II. Key terms / Thuật ngữ chính</h3>')
@@ -294,7 +294,7 @@ A('''<div class="tl-scroll"><table class="tl-table tl-table--bi">
 <tbody>
 <tr><td lang="en">Ip · dòng đỉnh</td><td lang="vi">faster removal · bóc nhanh hơn</td><td>rougher, thicker recast layer · nhám hơn, lớp tái đúc dày hơn</td></tr>
 <tr><td lang="en">Ton · xung phóng</td><td lang="vi">faster removal · bóc nhanh hơn</td><td>rougher, thicker recast layer · nhám hơn, lớp tái đúc dày hơn</td></tr>
-<tr><td lang="en">Toff · xung nghỉ</td><td lang="vi">better flushing, stable · thoát mạt tốt, ổn định</td><td>slower · chậm hơn</td></tr>
+<tr><td lang="en">Toff · xung nghỉ</td><td lang="vi">better flushing, stable · phun rửa, thoát mạt tốt, ổn định</td><td>slower · chậm hơn</td></tr>
 </tbody></table></div>''')
 A(bi_list([
     ("<strong>Roughing:</strong> high Ip, long Ton → fast but rough.",
@@ -371,8 +371,8 @@ A(bi_list([
 
 A('<h3>VI. Materials, pros and cons, applications / Vật liệu, ưu nhược, ứng dụng</h3>')
 A('<h4>1. Materials / Vật liệu</h4>')
-A(bi("The work must <strong>conduct electricity</strong>: hardened steel, cemented carbide, titanium alloys. Ceramics, plastics and glass cannot be EDMed.",
-     "Phôi phải <strong>dẫn điện</strong>: thép tôi, hợp kim cứng (carbide), hợp kim titan. Gốm, nhựa, kính thì không EDM được."))
+A(bi("The work must <strong>conduct electricity</strong>: hardened steel, cemented carbide, titanium alloys. Non-conductive ceramics, plastics and glass cannot be EDMed.",
+     "Phôi phải <strong>dẫn điện</strong>: thép tôi, hợp kim cứng (carbide), hợp kim titan. Gốm không dẫn điện, nhựa, kính thì không EDM được."))
 A('<h4>2. Pros and cons / Ưu và nhược</h4>')
 A('''<div class="tl-scroll"><table class="tl-table tl-table--bi">
 <thead><tr><th lang="en">Advantages / Ưu điểm</th><th lang="vi">Limitations / Nhược điểm</th></tr></thead>
@@ -517,7 +517,7 @@ QS = [
       "Đâu KHÔNG phải vai trò của dung dịch điện môi?",
       [("Dissolving the work chemically", "hoà tan phôi bằng hoá chất"),
        ("Breaking down to form the spark", "bị đánh thủng để tạo tia lửa"),
-       ("Flushing debris out of the gap", "cuốn mạt ra khỏi khe"),
+       ("Flushing debris out of the gap", "phun rửa, cuốn mạt ra khỏi khe"),
        ("Cooling the spark area", "làm nguội vùng phóng điện")], 0,
       "EDM is electro-thermal, not chemical; the dielectric insulates, breaks down, flushes and cools.",
       "EDM là gia công điện – nhiệt, không phải hoá học; điện môi cách điện, bị đánh thủng, rửa mạt và làm nguội."),
@@ -558,9 +558,9 @@ QS = [
       [("High Ip, long Ton", "Ip lớn, Ton dài"),
        ("Low Ip, short Ton", "Ip nhỏ, Ton ngắn"),
        ("High Ip, very short Toff", "Ip lớn, Toff rất ngắn"),
-       ("High Ip, no Toff at all", "Ip lớn, không có Toff")], 1,
-      "Small, short sparks leave small craters: slow but smooth.",
-      "Tia lửa nhỏ, ngắn để lại hố nhỏ: chậm nhưng mịn.", "trung-binh"),
+       ("Low Ip, long Ton", "Ip nhỏ, Ton dài")], 1,
+      "Small, short sparks leave small craters: slow but smooth. A long Ton still makes bigger craters.",
+      "Tia lửa nhỏ, ngắn để lại hố nhỏ: chậm nhưng mịn. Ton dài vẫn tạo hố lớn hơn.", "trung-binh"),
     Q("Graphite electrodes are mainly chosen for…",
       "Điện cực than chì chủ yếu được chọn cho…",
       [("the finest mirror finish", "bề mặt bóng nhất"),
@@ -571,7 +571,7 @@ QS = [
       "Than chì nhẹ, dễ phay, chịu nhiệt; đồng mới cho bề mặt mịn hơn."),
     Q("What is the main fire hazard of a die-sinking EDM machine?",
       "Nguy cơ cháy chính của máy EDM khuôn chìm là gì?",
-      [("The graphite dust explodes in air", "bụi than chì nổ trong không khí"),
+      [("The pulse generator emits X-rays", "bộ phát xung phát ra tia X"),
        ("The workpiece melts completely", "phôi chảy hoàn toàn"),
        ("The servo motor overheats", "động cơ servo quá nóng"),
        ("The dielectric oil can catch fire", "dầu điện môi có thể bắt cháy")], 3,
@@ -640,6 +640,12 @@ QS = [
       "Hình đơn giản, bóc nhiều trên thép mềm: phay nhanh hơn nhiều.", "trung-binh"),
 ]
 assert len(QS) == 20
+# Xáo vị trí đáp án (không tuần hoàn), chỉ hoán đổi phương án đúng với phương án ở vị trí đích.
+TARGET = [2, 0, 3, 1, 1, 3, 0, 2, 3, 0, 2, 1, 0, 1, 3, 2, 1, 2, 0, 3]
+for q, t in zip(QS, TARGET):
+    o, a = q["options"], q["answer"]
+    o[a], o[t] = o[t], o[a]
+    q["answer"] = t
 cnt = [sum(q["answer"] == i for q in QS) for i in range(4)]
 assert cnt == [5, 5, 5, 5], cnt
 

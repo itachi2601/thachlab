@@ -233,7 +233,7 @@ A(quiz("q1",
        2,
        "<p><strong>Right.</strong> Milling works by <em>force</em>. The tool is over 30 times longer than its diameter, and hard steel needs a large force. The tool is also round, so inside corners are always rounded.</p>"
        "<p>Phay cắt bằng <em>lực</em>. Dao dài hơn 30 lần đường kính, thép cứng lại đòi lực lớn. Dao còn tròn nên góc trong luôn bo theo dao.</p>",
-       "<p>The tool breaks long before the machine is overloaded. Hardened steel can be machined — just in another way.</p>"
+       "<p>The tool breaks long before the machine is overloaded. Hardened steel can be machined — just in another way. Hint: what does milling cut with?</p>"
        "<p>Dao gãy trước khi máy quá tải. Thép tôi vẫn gia công được, chỉ là bằng cách khác. Gợi ý: phay cắt bằng gì?</p>"))
 
 A('<h3>II. Key terms / Thuật ngữ chính</h3>')
@@ -412,7 +412,7 @@ A(quiz("q4",
        1,
        "<p><strong>Right.</strong> No conduction, no spark. USM or AWJ suit brittle glass (Lessons 6, 7).</p>"
        "<p>Không dẫn điện thì không có tia lửa. Siêu âm hoặc tia nước hợp với kính giòn (Bài 6, 7).</p>",
-       "<p>EDM ignores hardness but needs a conductive workpiece. Glass is hard and brittle, not soft.</p>"
+       "<p>EDM ignores hardness but needs a conductive workpiece. Glass is hard and brittle, not soft. Ask first: is the workpiece conductive?</p>"
        "<p>EDM không ngại độ cứng nhưng cần phôi dẫn điện. Kính cứng và giòn, không mềm. Hỏi trước: phôi có dẫn điện không?</p>"))
 
 A('<h3>VIII. Say it back / Trả bài</h3>')
@@ -584,19 +584,19 @@ QS = [
        ("Milling machines cannot use coolant", "máy phay không dùng được dung dịch")], 2,
       "The tool would be over 30 times longer than its diameter and too weak for the cutting force.",
       "Dao dài hơn 30 lần đường kính, quá yếu so với lực cắt.", "trung-binh"),
-    Q("Before choosing EDM or ECM, which property of the workpiece is checked first?",
-      "Trước khi chọn EDM hay ECM, cần kiểm tra tính chất nào của phôi trước?",
+    Q("When choosing an NTM process for a new part, which workpiece property is checked first?",
+      "Khi chọn công nghệ phi truyền thống cho một chi tiết mới, cần kiểm tra tính chất nào của phôi trước tiên?",
       [("Colour of the surface", "màu bề mặt"),
        ("Electrical conductivity", "tính dẫn điện"),
        ("Density of the material", "khối lượng riêng của vật liệu"),
        ("Price per kilogram", "giá mỗi kilôgam")], 1,
-      "Both processes need current through the workpiece.",
-      "Cả hai đều cần dòng điện chạy qua phôi."),
+      "It decides at once whether EDM, WEDM, ECM and plasma are possible.",
+      "Tính chất này cho biết ngay có dùng được EDM, cắt dây, ECM, plasma hay không."),
     Q("Hardened tool steel (about 55–65 HRC) needs a sharp inside corner. Which group suits it best?",
       "Thép dụng cụ đã tôi (khoảng 55–65 HRC) cần góc trong nhọn. Nhóm nào hợp nhất?",
       [("Electro-thermal, e.g. EDM", "điện – nhiệt, ví dụ EDM"),
        ("Mechanical, e.g. USM", "cơ, ví dụ siêu âm"),
-       ("Conventional milling", "phay truyền thống"),
+       ("Conventional carbide milling", "phay truyền thống, dao carbide"),
        ("Chemical, e.g. PCM", "hoá học, ví dụ PCM")], 0,
       "The steel is conductive, so a shaped EDM electrode prints the sharp corner; the steel is not brittle, so USM is slow; PCM is for thin sheet.",
       "Thép dẫn điện nên điện cực EDM in được góc nhọn; thép không giòn nên siêu âm chậm; PCM dành cho tấm mỏng.", "trung-binh"),
@@ -618,10 +618,10 @@ QS = [
       "Hạt mài giúp tia nước cắt được vật liệu cứng như kim loại, đá, kính."),
     Q("Which process uses a thin, moving wire as the electrode?",
       "Công nghệ nào dùng một dây mảnh chạy liên tục làm điện cực?",
-      [("WEDM", "cắt dây tia lửa điện"),
-       ("ECM", "gia công điện hoá"),
-       ("LBM", "gia công laser"),
-       ("CHM", "gia công hoá học")], 0,
+      [("Wire EDM (WEDM)", "cắt dây tia lửa điện"),
+       ("Laser (LBM)", "gia công laser"),
+       ("Electrochemical (ECM)", "gia công điện hoá"),
+       ("Chemical (CHM)", "gia công hoá học")], 0,
       "In wire EDM a brass wire (about 0.1–0.3 mm, reference) is fed continuously.",
       "Trong cắt dây, dây đồng thau (cỡ 0,1–0,3 mm, tham khảo) được cấp liên tục."),
 ]
