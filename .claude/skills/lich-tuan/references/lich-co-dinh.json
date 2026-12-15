@@ -175,5 +175,23 @@
       "where": "",
       "note": "Từ lịch điện thoại; giờ kết thúc ước 1 giờ"
     }
-  ]
+  ],
+  "lich_mau_tap": {
+    "_ghi_chu": "Thầy duyệt 12/12/2026 (WEEK_THAY trong lib/tap-luyen/chuong-trinh.ts — sửa cả hai chỗ). Có mục này thì script xếp theo ngày cố định thay cho xếp tự động: gym vào khung sáng 5h00 nếu trống (bỏ điều kiện 'sau tối không dạy'), không trống thì giờ trống đầu tiên theo the_thao.gym.gio_uu_tien; trượt băng vào giờ trống đầu tiên theo the_thao.truot_bang.gio_uu_tien, cùng ngày gym A thì cách buổi gym ≥4 giờ. Ngày nào không xếp được thì cảnh báo, không dời sang ngày khác.",
+    "truot_bang": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "gym": {
+      "2": "A",
+      "3": "C",
+      "6": "B"
+    },
+    "nghi": [
+      7
+    ],
+    "cach_gym_truot_phut": 240
+  }
 }
