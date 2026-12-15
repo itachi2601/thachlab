@@ -176,6 +176,7 @@ FILES=(
   "supabase/migrations/20261212140000_mo_dap_an_70_chi_de_truong_so.sql|Thu hẹp ngưỡng 70%: chỉ đề mục Kiểm tra của bài giữa/cuối kì (kho đề các trường) + bài 132 thi thử trường/sở (trừ Đề nhanh) — hàm exam_reveal_at_70; đề khác về quy tắc 9/11; payload thêm reveal_at_70; bỏ exam_review_unlocked; rollback perf/rollback/20261212140000_mo_dap_an_70_chi_de_truong_so.down.sql|lúc nào cũng được (chỉ thay hàm)"
   "supabase/migrations/20261214150000_bay_cua_lop.sql|Bẫy của lớp: bảng class_traps + class_trap_sessions + class_trap_results (RLS, revoke), RPC GV/TG class_trap_save/_remove/class_traps_of_exam, RPC HS class_trap_overview/_session_start/_answer (câu tương tự cùng dạng từ ngân hàng, sai → student_mistakes); rollback cuối file|lúc nào cũng được (chỉ tạo bảng mới + hàm)"
   "supabase/migrations/20261215100000_gcpt_bai_7b_usm_song_ngu.sql|GCPT: thêm Bài 7b Ultrasonic Machining song ngữ (published=false) + đề Kiểm tra 20 câu gán lớp gcpt; tắt 2 trigger sync ngân hàng trong giao dịch; rollback cuối file|lúc nào cũng được (chỉ chèn 1 bài + 1 đề)"
+  "supabase/migrations/20261215110000_gcpt_bai_7b_mo_hoc_tu_do.sql|GCPT Bài 7b học tự do: is_preview=true, bỏ gán lớp đề 1614, mô tả bài; rollback cuối file|lúc nào cũng được"
 )
 # ĐÃ CHẠY 12/12/2026 (chạy tay từ worktree, sau dry-run rollback; 823 đề theo 70%, so với 9/11: 48 cặp HS–đề khoá, 229 mở thêm): 20261212140000_mo_dap_an_70_chi_de_truong_so
 # ĐÃ CHẠY 12/12/2026 (chạy tay từ worktree, sau dry-run rollback; 363 cặp HS–đề bị khoá mới, 673 được mở thêm): 20261212100000_mo_dap_an_khi_dat_70
@@ -183,6 +184,7 @@ FILES=(
 # ĐÃ CHẠY 11/12/2026 11:48 (chạy tay, sau thử trong giao dịch rollback): 20261211150000_ta_chuyen_luong_thang
 # ĐÃ CHẠY 11/12/2026 22h50 (chạy tay từ worktree, sau dry-run rollback): 20261211223000_rank_tach_mua_hsg9 — mùa 31 lớp 19, 11 em, 2065 RP giữ nguyên
 # ĐÃ CHẠY 15/12/2026 (chạy tay `supabase db query --linked -f` từ worktree, sau dry-run rollback): 20261215100000_gcpt_bai_7b_usm_song_ngu
+# ĐÃ CHẠY 15/12/2026 (chạy tay, sau dry-run rollback): 20261215110000_gcpt_bai_7b_mo_hoc_tu_do
 # ĐÃ CHẠY 11/12/2026 (chạy tay, sau thử trong giao dịch rollback): 20261211170000_ta_khoan_cong_them
 # ĐÃ CHẠY 11/12/2026 (chạy tay `supabase db query --linked -f` từ worktree, sau dry-run rollback): 20261211090000_nhom_thuyet_trinh_lam_tron_1
 # ĐÃ CHẠY 10/12/2026 (chạy tay `supabase db query --linked -f` từ worktree, sau dry-run rollback): 20261210120000_exam_groups_mot_ma_nhieu_de
