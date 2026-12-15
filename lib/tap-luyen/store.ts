@@ -6,7 +6,7 @@ import { getSupabase } from "@/services/supabase";
 
 export type SetKind = "w" | "n"; // khởi động | làm việc
 export type LoggedSet = { kind: SetKind; kg: number | null; reps: number | null; sec: number | null; done: boolean };
-export type LoggedExercise = { id: string; name: string; note?: string; rest: number; lo?: number; hi?: number; sets: LoggedSet[] };
+export type LoggedExercise = { id: string; name: string; note?: string; /** ghi chú của chương trình (RIR, cặp, bài thay) */ tip?: string; rest: number; lo?: number; hi?: number; sets: LoggedSet[] };
 export type Workout = {
   client_id: string;
   routine_key: string | null;

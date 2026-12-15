@@ -97,7 +97,7 @@
   "noi_dung_tap": {
     "_ghi_chu": "Nội dung từng buổi tập (Claude đề xuất 19/10/2026, thầy duyệt). Script gán: trượt băng bắt đầu ≥17:00 → 'Ôn nhẹ'; cùng ngày có gym → 'Edge & turn'; còn lại theo thứ tự danh sách. Gym cùng ngày trượt băng → 'Thân trên + core' (chân để cho buổi băng); còn lại theo thứ tự. `lesson` = tên buổi (hiện rõ), `note` = chi tiết (gập).",
     "khung_truot_bang": "Khung 2 giờ: 10′ khởi động ngoài băng (hông, cổ chân, đứng một chân) → 15′ stroking + edge FO/FI/BO/BI, crossover hai chiều → 60′ trọng tâm → 15′ tự do, thả lỏng.",
-    "khung_gym": "Khung 90′: 10′ khởi động (hông, cổ chân, xoay ngực) → bài chính 60–65′ → 10′ giãn.",
+    "khung_gym": "Khung ~75′: 8–10′ khởi động (xe đạp/máy chèo nhẹ, xoay khớp, cat-cow, glute bridge) → bài chính 55–65′ → giãn cơ (A) hoặc 10′ độ dẻo (B, C).",
     "truot_bang": [
       {
         "ten": "Trượt băng · Edge & turn",
@@ -118,19 +118,19 @@
     ],
     "gym": [
       {
-        "ten": "Gym · A Thân trên (ngực–vai)",
-        "note": "Buổi trọng tâm, tuần nào cũng có. Ép ngực máy 4×8–12; kéo xô 4×8–12; đẩy vai máy 3×8–10; đẩy ngực dốc lên tạ đơn 3×8–12; dang vai bên 4×12–20; kéo cáp ngồi 3×10–12; pec deck 2×12–15; face pull 2×15–20. Cách thất bại 1–2 lần. Ghi trong /suc-khoe/tap-luyen."
+        "ten": "Gym · A Thân trên (lưng–vai–ngực)",
+        "note": "Kéo xô cáp 3×8–12; đẩy ngực máy 3×8–12; kéo lưng ngồi máy 3×10–12; đẩy vai máy 2×10–12; nâng vai ngang máy 3×12–15; bay ngược vai sau máy 2×12–15; cặp đẩy tay sau cáp + cuốn tay trước cáp 2×12; Pallof press 2×10/bên. RIR 2 (vai 1–2). Ghép được ngày trượt. Ghi trong /suc-khoe/tap-luyen."
       },
       {
-        "ten": "Gym · B Chân + ngực phụ",
-        "note": "Squat 3×6–8; RDL 3×8–10; Bulgarian split squat 2×8–10/chân (chân cách thất bại 2–3 lần, giữ sức cho băng); đẩy ngực dốc lên máy 3×8–12; dang vai bên cáp 3×12–20; nâng bắp chân 3×12–15; dạng hông 2×15–20. Không xếp sát trước buổi nhảy."
+        "ten": "Gym · B Thân dưới (mông–đùi sau)",
+        "note": "Đạp đùi máy chân cao 3×10–12; đẩy hông máy 3×10–12; cuốn đùi sau ngồi 3×10–12; Bulgarian split squat 2×8–10/chân (tuần 1–2 tay không); dạng hông máy 2×15–20; nhón gót ngồi 2×12–15; cặp duỗi lưng ghế La Mã 2×12 + dead bug 2×8/bên. Buổi nặng chân nhất: cách buổi trượt kế tiếp ≥48 giờ. Cuối buổi 10′ độ dẻo."
       },
       {
-        "ten": "Gym · C Toàn thân + sức bật",
-        "note": "Box jump 3×5, hop một chân 3×5/chân (làm đầu buổi); hip thrust 3×8–10; kéo xà 3×6–10; đẩy ngực tạ đơn ghế phẳng 3×8–12; dang vai bên 3×12–20; bay vai sau 2×15–20; Copenhagen plank 2×20–30″; Pallof press 2×10–12/bên."
+        "ten": "Gym · C Toàn thân + core xoay",
+        "note": "Đẩy ngực dốc máy 3×8–12; kéo cáp một tay 3×10–12/bên; gập hông một chân (arabesque) 2×8/chân; nâng vai ngang cáp một tay 2×12–15/bên; cặp Pallof press 3×10/bên + plank nghiêng 3×25–40″/bên; gập bụng cáp 2×12–15; xách tạ một tay 3×20–30 m/tay. Không bật nhảy. Không đặt ngay sau B. Cuối buổi 10′ độ dẻo."
       }
     ],
-    "_ghi_chu_gym": "Lập lại 18/11/2026 theo mục tiêu tăng ngực + vai, giữ eo 72 (1m60 · 53 kg · 82–72–85). Bản đầy đủ (bài, hiệp, nghỉ, tăng tạ) ở lib/tap-luyen/chuong-trinh.ts — sửa cả hai chỗ."
+    "_ghi_chu_gym": "Giáo án thầy duyệt 12/12/2026 (thay bản 18/11): dáng trượt băng — lưng, vai sau, chân săn, dẻo hông; không plyometric. Lịch mẫu: trượt T2, T3, T5, T6 · A T3 · C T4 · B T7 · CN nghỉ. Bản đầy đủ (bài, hiệp, nghỉ, tăng tạ) ở lib/tap-luyen/chuong-trinh.ts — sửa cả hai chỗ."
   },
   "khung_sang": {
     "_ghi_chu": "Thầy chốt 30/11/2026: gym chuyển sang sáng sớm 5h00–6h15 (thay xếp gym rải trong ngày). Script chọn 3 sáng gym không liền nhau (CN–T2 tính là liền), CHỈ sáng sau tối KHÔNG dạy (ngủ được từ 20h45); thiếu buổi thì xếp trưa/chiều trống theo the_thao.gym.gio_uu_tien (thầy chốt 30/11/2026: 'không đủ thì cứ tập vào trưa chiều trống tiết'). Sáng không gym sau tối dạy: chỉ việc nhẹ + giãn cơ. Làm việc sâu lấp các khoảng trống trong khung lam_viec_sau.",
