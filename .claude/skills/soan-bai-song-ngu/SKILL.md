@@ -72,3 +72,8 @@ Báo thầy: link bài, giọng đã dùng (Microsoft Azure, tên giọng), đi�
 - 2026-12-15 · Nút 🔊 chỉ có giọng trình duyệt → nhiều máy không phát; thầy hỏi "sao không lấy giọng Microsoft đã cài" → sinh mp3 Azure ngay khi soạn (bước 3), báo rõ tên giọng Microsoft trong báo cáo.
 - 2026-12-15 · `upload-lesson.mts` không tắt trigger ngân hàng → đề môn không phải Vật lí đăng bằng SQL sinh từ bundle (bước 4).
 - 2026-12-15 · `run_in_terminal` không gõ được "y" vào lời nhắc đang chờ → xem dry-run, Ctrl-C, chạy lại với `--yes`.
+- 2026-12-15 · Bài 9 GCPT-EN: `\approx` trong chuỗi Python thường thành ký tự BEL (6 chỗ, mắt không thấy) → chuỗi có `\` dùng r-string; quét ký tự điều khiển (`[\x00-\x08\x0b\x0c\x0e-\x1f]`) trong theory.html trước khi đăng.
+- 2026-12-15 · 4/9 bài có khoá đáp án xoay vòng ABCDABCD… (đủ 5-5-5-5 nhưng đoán được) → assert thêm không có đoạn ABCD lặp liên tiếp; đo tỉ lệ độ dài phương án riêng phần EN và phần VI (≤1,3).
+- 2026-12-15 · Làm cả môn (9 bài): mỗi bài một agent viết song song từ một file brief chung, `kiem-code` soát 3 bài/agent, lỗi gửi ngược agent viết bằng SendMessage → nhanh, ít context phiên chính; brief viết ra file trước rồi mới gọi Agent (lần đầu gửi nhầm chữ giữ chỗ).
+- 2026-12-15 · Migration gộp 9 bài 1,1 MB > giới hạn 0,8 MB của `db query -f` → bộ sinh nhận tham số phần (setup+bài 1–5 / bài 6–10), mỗi phần một file; bản thử (rollback) phải đặt select kiểm TRƯỚC `rollback;` mới thấy kết quả.
+- 2026-12-15 · Tách môn song ngữ riêng (gcpt-en): ngoài migration (academic_subjects, subjects, classes, chapters) phải sửa 6 chỗ code (services/classes.ts, /lop-hoc, metadata, OpenClasses, ExamLibraryAdmin, TeacherCourseDashboard) + public/du-lieu/cttc-hoc-phan.json, rồi deploy.
