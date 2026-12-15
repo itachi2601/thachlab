@@ -25,8 +25,15 @@ def bi_list(pairs):
     return "\n".join(bi(en, vi) for en, vi in pairs)
 
 
+# mp3 giọng neural (tao_giong_doc.py); thiếu file thì trang rơi về giọng máy của trình duyệt.
+_AUDIO_MAN = HERE.parents[2] / "public/assets/gcpt/bai-7b/audio.json"
+AUDIO = json.loads(_AUDIO_MAN.read_text(encoding="utf-8")) if _AUDIO_MAN.exists() else {}
+
+
 def speak(word):
-    return f'<button type="button" class="tl-speak" data-tl-speak="{word}" aria-label="Nghe">🔊</button>'
+    f = AUDIO.get(word)
+    audio = f' data-tl-audio="/assets/gcpt/bai-7b/audio/{f}"' if f else ""
+    return f'<button type="button" class="tl-speak" data-tl-speak="{word}"{audio} aria-label="Nghe">🔊</button>'
 
 
 def quiz(name, q_en, q_vi, opts, ok, fb_ok, fb_no):
