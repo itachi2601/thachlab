@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Sinh migration đăng Bài 7b (USM song ngữ) + đề Kiểm tra 20 câu cho lớp gcpt, từ bundle.json.
+"""ĐÃ THAY THẾ (15/12/2026): bài này chuyển sang môn gcpt-en — dùng content/lesson-samples/gcpt-en-chung/sql_mon.py.
+Bản dưới chỉ giữ để đối chiếu migration 20261215100000.
+
+Sinh migration đăng Bài 7b (USM song ngữ) + đề Kiểm tra 20 câu cho lớp gcpt, từ bundle.json.
 
 Dùng: python3 build.py && python3 sql.py > ../../../supabase/migrations/20261215100000_gcpt_bai_7b_usm_song_ngu.sql
 Đề không phải Vật lí → tắt CẢ HAI trigger chép câu vào ngân hàng (AGENTS.md, sự cố 3/12/2026).

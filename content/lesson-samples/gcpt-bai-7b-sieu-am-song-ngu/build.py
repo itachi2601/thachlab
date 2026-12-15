@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""GCPT – Bài 7b. Ultrasonic Machining (USM) — bài song ngữ Anh–Việt + đề kiểm tra 20 câu.
+"""GCPT song ngữ (môn gcpt-en, từ 15/12/2026 là Bài 7; lesson 238) – trước là Bài 7b. Ultrasonic Machining (USM) — bài song ngữ Anh–Việt + đề kiểm tra 20 câu.
 
 Dùng: python3 build.py  → theory.html + bundle.json
 Song ngữ theo khuôn `.tl-bi` (EN trái | VI phải trên màn rộng, xếp dọc trên điện thoại; CSS sẵn trong globals.css).
@@ -588,7 +588,7 @@ assert cnt == [5, 5, 5, 5], cnt
 exam = {
     "title": "Kiểm tra: Ultrasonic Machining (USM) — 20 câu song ngữ",
     "topic": TOPIC,
-    "subject_code": "gcpt",
+    "subject_code": "gcpt-en",
     "difficulty": "de",
     "duration_minutes": 25,
     "new_topics": [TOPIC],
@@ -596,8 +596,8 @@ exam = {
 }
 bundle = {
     "schema": "thachlab.lesson-bundle/v1",
-    "target": {"class_name": "Các phương pháp gia công phi truyền thống",
-               "lesson_title": "Bài 7b. Ultrasonic Machining (USM) — song ngữ Anh–Việt"},
+    "target": {"class_name": "Non-traditional Machining — Gia công phi truyền thống (song ngữ)",
+               "lesson_title": "Bài 7. Ultrasonic Machining (USM) — Gia công siêu âm"},
     "theory_title": "Ultrasonic Machining · Gia công siêu âm (song ngữ)",
     "theory_subtitle": "Key terms · Principle · Material removal · Parameters · Pros & cons · 20-question test",
     "theory_html": theory,
