@@ -27,6 +27,7 @@ Nguyên tắc giữ qua các đợt (thầy chốt 12–13/11, 24/11/2026):
 - Không chấm cột Dao, Đồ gá, Dụng cụ đo, Chế độ cắt, Bậc thợ; NC chuẩn bị phôi không cộng không trừ.
 - Lỗ đúc sẵn không khoan; lỗ đặc phải khoan trước.
 - Sơ đồ chấm 4 ý: định vị · kẹp · chuyển động · bề mặt tô đậm + KT/Ra. Siêu định vị mất ý định vị.
+- **Lỗ H7 và trụ k6: chỉ cần tiện thô → tiện tinh** (thầy chốt 15/12/2026), kể cả khi bản vẽ ghi Ra 0,8; mài/doa tinh là phương án nâng cao, không trừ điểm khi thiếu.
 - Mã lỗi L1–L13 giữ số như cũ (để so ABET); mã mới đánh tiếp L14…
 - Mục "Phương án khác vẫn đủ điểm" phải có (CNC một lần gá, mài thay tiện tinh, chuẩn ngoài trước…).
 Thầy chưa duyệt barem thì vẫn chấm, nhưng báo rõ "barem chưa duyệt".
@@ -64,3 +65,4 @@ node .claude/skills/cham-cnctm2/xuat-bang-diem.mjs $SCR/cham "<thư mục chấm
 - 2026-12-15 · Thi lại đề 3–4: đề phát cho SV là bản 30/11 (lỗ/trụ Ra 0,8, mặt đầu Ra 3,2, phôi lỗ Ø34/Ø26), đáp án kho là bản đã sửa (Ra 1,6, Rz 40) → luôn diff bản đề đã phát với bản kho trước khi dùng đáp án kho (mục 1).
 - 2026-12-15 · 3/7 SV ghi kích thước phôi khớp bản KHO (Ø24/Ø34/72, 77/21) chứ không khớp PDF trong thư mục chấm → PDF trong thư mục chấm chưa chắc là bản đã in; đối chiếu số SV chép từ lồng phôi rồi hỏi thầy bản nào đã phát TRƯỚC khi chấm các tiêu chí Ra.
 - 2026-12-15 · Agent nhận diện (haiku) gán sai trang không header (5485 của Khang gán cho Lâm) → brief agent chấm luôn kèm "trang nghi ngờ + ảnh của SV kề" để so nét chữ, mạch số NC; phiên chính đối chiếu hai agent trước khi xuất.
+- 2026-12-15 · Barem đòi mài/doa tinh cho Ra 0,8 → thầy: tiện tinh là đủ; chấm lại 7 bài, mỗi bài +0 → +0,7. Barem mới bỏ L14 và dòng sơ đồ "Mài".
