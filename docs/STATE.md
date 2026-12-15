@@ -19,7 +19,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - **Video thông báo SHCN + kiểm tra (30/11)**: migration `20261130120000` ĐÃ CHẠY 30/11 09:20, web đã deploy 30/11; (đủ: STATE-archive 7/12)
 - **Đồng bộ portal GVCN Cao Thắng (6/12)**: migration `20261206100000` ĐÃ CHẠY 6/12 (RLS đã kiểm: anon bị chặn, SV 0 dòng); (đủ: STATE-archive 7/12)
 - **Nhóm thuyết trình GCPT (4/12)**: migration `20261204150000` ĐÃ CHẠY 4/12 06:51, giao diện ĐÃ DEPLOY 06:53 (`/lop-hoc/nhom-thuyet-trinh` 200); chưa thử bằng tài khoản GV/SV thật → GV tạo nhóm, mở chọn ở tab "Nhóm thuyết trình".
-- **GCPT Bài 7b USM song ngữ (15/12)**: migration `20261215100000` ĐÃ CHẠY 15/12 — lesson 238 (`published=false`, chờ thầy duyệt rồi bật), đề Kiểm tra 20 câu 1614 gán lớp 24, 0 câu lọt ngân hàng. Nguồn `content/lesson-samples/gcpt-bai-7b-sieu-am-song-ngu/`.
+- **GCPT Bài 7b USM song ngữ (15/12)**: migration `20261215100000` ĐÃ CHẠY 15/12 — lesson 238 ĐÃ BẬT HIỆN 15/12, đề Kiểm tra 20 câu 1614 gán lớp 24, 0 câu lọt ngân hàng. Nguồn `content/lesson-samples/gcpt-bai-7b-sieu-am-song-ngu/`.
 - **GCPT (26/11)**: lớp `gcpt` id 24, 12 bài id 216–227 đã đăng và BẬT HIỆN (26/11); còn: thầy đối chiếu số liệu "tham khảo".
 - GCPT lớp học phần 25B (27/11): đã chạy + deploy; chờ thầy mở tab lớp môn GCPT kiểm bảng điểm 10 SV.
 - **CNCTM 2 (27/11)**: đã đăng 6 bài (lesson 229–234, đề 1424–1429); còn thiếu course_offering (chờ thầy báo lớp/năm học).
