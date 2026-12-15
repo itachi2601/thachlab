@@ -45,3 +45,4 @@ Tab Bài mẫu: đưa 2 câu tự luận ở mục 4 dưới dạng bài mẫu. 
 
 ## Nhật ký rút kinh nghiệm
 - 2026-12-15 · Bài song ngữ (7b USM) + đề 20 câu theo yêu cầu thầy (ngoại lệ "không làm 20 câu") → khối `.tl-bi` (EN | VI), bảng thuật ngữ có 🔊 `data-tl-speak`; song ngữ gấp đôi số từ nên `lint_do_dai` báo >2.200 — chấp nhận, nhưng dồn số liệu/an toàn vào `<details>` và tách mục con. `kiem-code` bắt: EN/VI lệch số ("thousands" ≠ "hàng chục nghìn"), số liệu khác bài gốc (overcut), đáp án đúng dài gấp đôi nhiễu, câu sau lộ đáp án câu trước → đo độ dài phương án bằng script trước khi soát. Đăng đề không phải Vật lí bằng SQL sinh từ bundle (`sql.py`), tắt cả hai trigger sync ngân hàng, dry-run bằng bản `rollback;`, kiểm `question_bank` theo `source_exam_id` = 0.
+- 2026-12-15 · Nút 🔊 bài 7b chỉ có giọng trình duyệt → nhiều máy không phát → sinh mp3 Microsoft Azure ngay khi soạn. Quy trình bài song ngữ đóng thành skill `/soan-bai-song-ngu` (`.claude/skills/soan-bai-song-ngu/`).
