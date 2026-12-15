@@ -52,11 +52,13 @@ Chỉ hỏi điều chưa có trong lời thầy:
  {"loai":"so","tieu_de":"KHOA CƠ KHÍ QUA CÁC CON SỐ","o":[{"so":"59","nhan":"giảng viên","ghi":"toàn Khoa"}],"nguon":"Nguồn: …"},
  {"loai":"bang","tieu_de":"…","cot":["A","B"],"rong":[2,5],"dong":[["…","…"]],"ghi":"…"},
  {"loai":"anh","tieu_de":"…","anh":[{"tep":"anh/a.jpg","chu":"một dòng chú thích"}]},
+ {"loai":"phong_nen","nhan":"DÒNG NHỎ","tieu_de":"TÊN SỰ KIỆN\nDÒNG 2","phu":"…","dong_hanh":"DN A · DN B","thoi_gian":"Thứ Ba, 08/12/2026"},
+ {"loai":"moc","tieu_de":"THỜI GIAN …","muc":[{"moc":"14/12/2026","dau":"Bắt đầu","phu":"…"}],"ghi":"…"},
  {"loai":"qr","tieu_de":"XIN Ý KIẾN ANH CHỊ","cau":["câu gợi ý 1","câu 2"],"url":"https://…","loi":"Quét mã để góp ý (khoảng 5 phút)"}
 ]}
 ```
 
-`the` >4 mục tự chia hai cột; `so` tối đa 6 ô; `bang` ≤5 dòng (dài hơn thì tách slide). Kiểu slide khác (dòng thời gian, sơ đồ tổ chức) → viết thêm hàm trong `slide_khoa.py`, đừng vẽ tay từng bài.
+`phong_nen` = phông nền sự kiện (nền xanh đậm tràn slide, logo `mau/logo.png`); `moc` = dòng thời gian ngang ≤5 mốc; `anh_y` = {"tep","chu","y":[≤4 từ khoá ngắn]}: ảnh lớn trái + từ khoá phải — mặc định cho slide ý, thay `the`; `video` = {"bia","url","ten","noi","nguon"}: ảnh bìa bấm mở link + QR (bìa YouTube: img.youtube.com/vi/<id>/hqdefault.jpg); `the` >4 mục tự chia hai cột; `so` tối đa 6 ô; `bang` ≤5 dòng (dài hơn thì tách slide). Kiểu slide khác (dòng thời gian, sơ đồ tổ chức) → viết thêm hàm trong `slide_khoa.py`, đừng vẽ tay từng bài.
 
 Lấy ảnh từ pptx cũ: `unzip -j <file.pptx> 'ppt/media/*' -d <thư mục mới, trống>`, dựng bảng ảnh thu nhỏ có tên file rồi mới chọn (giao subagent xem ảnh nếu nhiều).
 
@@ -82,3 +84,13 @@ Gửi file bằng SendUserFile; báo cáo một lần: số slide, đã đổi g
 - 2026-11-15 · Để ô vàng chờ số liệu, thầy cũng không có số → nguồn không có thì bỏ, viết định tính.
 - 2026-11-15 · Lưới 3–4 ảnh/slide bị chê nhỏ → 1–2 ảnh/slide, thêm slide.
 - 2026-11-15 · File bị đổi tên/chuyển thư mục giữa hai lượt và đang mở trong PowerPoint → tìm lại vị trí file, kiểm `~$` trước khi ghi.
+- 2026-11-30 · Sinh hoạt thực tập + trao học bổng: thêm kiểu `phong_nen` (phông nền sự kiện) và `moc` (dòng thời gian). Ảnh clipart trong ppt cũ (có watermark) không dùng lại; với sinh viên xưng "các em".
+- 2026-12-01 · Thầy nhắc: buổi sinh hoạt trước thực tập thì trọng tâm là thái độ, đạo đức, tác phong công nghiệp và an toàn lao động (ảnh + video tai nạn); thủ tục thực tập chỉ là phần phụ, để sau. Bài nội bộ: được dùng ảnh/video không cần bản quyền, vẫn ghi nguồn. Số liệu TNLĐ chính thức: thông báo TNLĐ hằng năm của Bộ Nội vụ (moha.gov.vn).
+- 2026-12-01 · Thầy: "phong cách vẫn như cũ, hình ảnh nhiều chữ ít" → slide ý dùng `anh_y` (ảnh + ≤4 từ khoá, không dòng phụ); `the` chỉ cho phần thủ tục. Biển ISO 7010 lấy qua commons.wikimedia.org/wiki/Special:FilePath/ISO_7010_<mã>.svg?width=800. Kiểm `~$` TRƯỚC khi cp vào thư mục thầy, không chỉ khi dựng (lần này lỡ ghi đè file thầy đang mở).
+- 2026-12-01 · Banner trao học bổng: `phong_nen` thêm `"logo":["anh-tai/logo-a.png",…]` (≤4, PNG nền trong) → dải trắng "CÁC DOANH NGHIỆP ĐỒNG HÀNH" + vòng tròn trang trí, ngày ở dải chân. Logo lấy từ web chính hãng (thẻ `<img …logo…>`); logo chữ trắng thì đổi chữ sang xanh đậm để nằm trên nền trắng. Hỏi đủ số công ty trước (thầy nói 3, tin nhắn chỉ có 2).
+- 2026-12-01 · Góp ý "sinh viên ngồi xa" (bản 6): chú thích ảnh = ý ngắn ≤6 chữ 24 pt đậm (`chu`) + ghi công 13 pt (`nguon`), ảnh cắt bằng `cat:[l,t,r,b]`, làm sáng `sang`; `anh_y` tối đa 3 ý 28 pt, ý bắt đầu "!" tô đỏ; video nhúng `mp4` (yt-dlp ≤720p, nén crf 27), bỏ QR; `so` có `ket` (câu rút ra 30 pt đỏ); `the` có `so_lon`; kiểu mới `ngang` (3–5 thẻ, vd. 5S) và `dn` (logo doanh nghiệp + ≤3 dòng 28 pt); banner `phong_nen` có `logo`: khung logo ở bên phải nửa trên vì người đứng trao học bổng che nửa dưới.
+- 2026-12-01 · Video nhúng bằng `add_movie` không có lệnh phát → bấm vào video lúc trình chiếu bị hiểu là sang slide. `s_video` giờ gọi `bam_la_phat()` (Start: When Clicked On). Đã thử trên PowerPoint Mac: bấm khung hình là phát, **phím cách** để tạm dừng/chạy tiếp (bấm chuột lần hai thì sang slide). Video nên h264 + AAC.
+- 2026-12-01 · Quan hệ giữa các công ty (bản 10): ghi chú người nói cũng là nội dung, phải đúng như slide. Trước khi viết "công ty con / hỗ trợ / thuộc tập đoàn" thì tìm nguồn; chưa tra được cơ cấu sở hữu thì chỉ viết "cùng hệ sinh thái <tập đoàn>" / "công ty anh em", không suy ra từ việc hai bên cùng đến. Ví dụ: MIDA và DUYTAN Recycling cùng thuộc DUYTAN Group; LIPHOCO là công ty độc lập.
+- 2026-12-01 · Dựng lại bản cũ: kịch bản chỉ trỏ tới `bia` (.jpg) và `mp4` bằng đường dẫn tương đối thư mục kịch bản. Thiếu ảnh bìa → script lỗi (tạo lại từ video: `ffmpeg -ss 2 -i x.mp4 -frames:v 1 -vf scale=1280:-2 bia.jpg`); thiếu mp4 → slide lặng lẽ thành ảnh bìa mở link (nay in CẢNH BÁO). Dựng xong **đếm `unzip -l ra.pptx | grep -c 'ppt/media/.*mp4'` = số slide video** trước khi báo. Để video đúng thư mục `anh-tai/video/` như kịch bản ghi, không rải sang `video/`.
+- 2026-12-01 · Quản lý phiên bản: mỗi sự kiện một thư mục; bản mới nhất ở ngoài cùng, bản cũ gom vào `Bản cũ/` (không xoá, vài chục MB mỗi bản); tên "bản N (điểm đổi chính)". Có `~$` của bản đang mở thì chưa dời bản đó. Sao lưu kịch bản trước khi sửa hàng loạt.
+- 2026-12-01 · Logo Trường góc trên trái (ảnh trong slide master của `mau/khoa-co-khi-mau.pptx`) bị kéo ngang 33% so với ảnh gốc. Đã sửa khuôn (khung 0,672 = ảnh sau khi trừ phần cắt viền; bản gốc khuôn lưu ở scratchpad nếu cần). Soát tỉ lệ ảnh phải tính cả `crop_*`, và kiểm cả master/layout chứ không chỉ slide. Logo doanh nghiệp (`s_dn`, banner) dựng theo tỉ lệ file, đã đối chiếu logo chính hãng trên web: không méo.

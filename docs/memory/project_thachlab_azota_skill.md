@@ -56,7 +56,7 @@ song kiểu này.
 
 **2026-09-25 (phiên khác, cùng ngày) — bài học đắt giá:** một phiên Claude Code (không phải phiên viết
 mục trên) nhận lệnh y hệt "30 agent MT7-OMML-Azota, 20 agent Azota+MT7-OMML" nhưng KHÔNG kiểm tra thư
-mục dự án thật trước — tự chọn nhầm thư mục cá nhân `~/Documents/Chuyen_doi_Office_Math/Ngan_hang_de/`
+mục dự án thật trước — tự chọn nhầm thư mục cá nhân `~/Documents/Ky-thuat/Chuyen_doi_Office_Math/Ngan_hang_de/`
 (khác hẳn `THPT/Lop12/NamHoc/2026-2027/06_Azota_so_hoa/`) và cho 2 agent pilot (6+7 file) tự viết lại từ
 đầu bộ giải mã MTEF — tốn **552.927 token** — trong khi công cụ đã có sẵn ở `_CongCu/mtef_to_omml/`
 (do phiên kia dựng). Tệ hơn: 6/6 file pilot đó **trùng hoàn toàn** với file đã có sẵn trong

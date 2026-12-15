@@ -6,6 +6,7 @@
 - [Kế hoạch tự tuyển sinh + phòng thuê](user_thach_ke_hoach_tu_tuyen_sinh.md)
 - [Chiến lược chuyển đổi tuyển sinh](user_thach_chien_luoc_chuyen_doi_tuyen_sinh.md)
 - [Thương hiệu cá nhân trong + ngoài trường](user_thach_thuong_hieu_ca_nhan.md) — chờ 9 câu hỏi, cổng 3/1
+- [Định hướng học lên](user_thach_dinh_huong_hoc_len.md) — ThS PPDH Vật lý 2027: bằng SP Kỹ thuật đủ ĐK, học bổ sung tháng 6
 ## Cách làm việc (feedback)
 - [Token discipline](feedback_token_discipline.md) — ảnh vào subagent
 - [Giảm token](project_thachlab_token_hygiene.md) — 87k/request cố định
@@ -59,6 +60,9 @@
 - [Ảnh xấu ngân hàng → SVG](project_thachlab_anh_xau_ngan_hang.md) — 20 câu chờ thầy
 - [Sửa đề đã đăng](project_thachlab_sua_de_admin.md) — treo deploy 8 điểm UI
 - [Ngân hàng câu hỏi](project_thachlab_question_bank.md) — Dễ/TB/Khó
+- [Đề thi thử trường/sở](project_thachlab_de_thi_thu_truong_so.md) — CK1 25-26: 27 đề đã Hiện 3/12
+- [Đề MapStudy VL10–12](project_thachlab_de_mapstudy.md) — 33 đề 1512–1544 đã sửa, Hiện 13/12; treo 1532 c10
+- [Đề thi thử MapStudy 2026](project_thachlab_mapstudy_thi_thu_2026.md) — 26 đề đã Hiện (1505–1511, 1547–1565)
 - [Đề VL10 24-25](project_thachlab_de_lop10_24_25.md) — 167 bộ chưa đăng
 - [Đề lớp 11 GHK/HK](project_thachlab_de_lop11_ghk_hk.md) — 40 bộ cần vá tay
 - [Đề ôn cuối HK1 L11](project_thachlab_de_on_cuoi_hk1_l11.md) — 6 đề 1572–1577 đã Hiện 11/12; 7 câu bank lỗi đã sửa
@@ -125,3 +129,11 @@
 - [Rà soát website 18/11](project_thachlab_ra_soat_website_2026_11_18.md) — đợt 2, 3 chờ chọn
 - [Quy ước mũi tên](feedback_quy_uoc_mui_ten.md) — đầu V nhọn, cạnh nhỏ 30° với thân
 - [Hồ sơ CBQL-BNL](project_ho_so_cbql_bnl.md) — ngoài repo; chờ gia đình + tài sản
+- [Rà quiz + độ dài theo chương](project_thachlab_ra_soat_quiz_do_dai.md) — L12 Ch.3 xong; 8 câu mới chờ duyệt
+- [CNC thi tiện + bảng điểm SV](project_thachlab_cnc_thi_tien_diem.md) — chấm web trên điện thoại, đã deploy 28/11
+- [Website Khoa Cơ khí mới](project_ck_caothang_website.md) — ~/Projects/ck-caothang; bản thử chờ thầy tạo repo + tên miền
+- [ABET thu dữ liệu PI](project_abet_thu_du_lieu_pi.md) — ĐÃ CHUYỂN sang ck-caothang 01/12/2026; thachlab chỉ còn trang chuyển hướng
+- [Ca thực hành /giang-vien](project_thachlab_giang_vien_ca_thuc_hanh.md) — DB đã chạy, chưa deploy, chưa thử TK thật
+- [Trình chiếu chữ to + clip ngang 16:9](project_thachlab_trinh_chieu_video_ngang.md) — 2 nhánh chưa vào main, chờ thầy thử tivi
+- [Bản chiếu 11 bước](project_thachlab_ban_chieu_11_buoc.md) — đợt 0 xong; đợt 1–4 xem docs/BAN-GIAO-BAN-CHIEU-11-BUOC.md
+- [Thư giáo viên khoa + nhóm AVCN](feedback_thu_giang_vien_khoa_co_khi.md) — chỉ email Khoa CK; 3 cô; nhóm AVCN = GV TACN lớp CĐ CK

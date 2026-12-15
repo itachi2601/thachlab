@@ -201,7 +201,9 @@ class S:
             s._box(x0 + h / 2 + 0.15, y, h, size, "middle", 0, "□")
             return
         tr = f' transform="rotate({rot} {x:.2f} {y:.2f})"' if rot else ""
-        s.add(f'<text x="{x:.2f}" y="{y:.2f}" font-family="{FONT}" font-size="{size}" text-anchor="{anchor}" font-weight="{weight}" font-style="{style}"{tr}>{t}</text>')
+        # Arial Narrow thieu dau thanh tren chu hoa co mu (vd Ế in ra Ê) -> dung Arial cho chuoi do
+        ff = "Arial, sans-serif" if any(0x1EA4 <= ord(c) <= 0x1EF8 and ord(c) % 2 == 0 for c in t) else FONT
+        s.add(f'<text x="{x:.2f}" y="{y:.2f}" font-family="{ff}" font-size="{size}" text-anchor="{anchor}" font-weight="{weight}" font-style="{style}"{tr}>{t}</text>')
         if plain(t).strip():
             s._box(x, y, tw(t, size), size, anchor, rot, plain(t))
 
@@ -411,7 +413,11 @@ class S:
                 head = head.replace('</g></mask>', f'</g><rect x="{x0 - 0.5:.2f}" y="{ya - 0.4:.2f}" width="{x1 - x0 + 1:.2f}" '
                                     f'height="{yb - ya + 0.8:.2f}" transform="translate({x:.2f} {y:.2f}) rotate({rot})" fill="#000"/></mask>')
             body = body.replace('<path clip-path=', '<path mask="url(#dm)" clip-path=')
-        return head + body + "</svg>"
+        out = head + body + "</svg>"
+        # Arial Narrow ve thieu dau sac tren chu co mu/trang (Ấ ấ Ắ ắ Ế ế Ố ố) -> rieng cac chu nay dung Arial
+        for c in "ẤấẮắẾếỐố":
+            out = out.replace(c, f'<tspan font-family="Arial, sans-serif">{c}</tspan>')
+        return out
 
 
 def _flatten(d):

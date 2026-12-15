@@ -86,6 +86,14 @@ Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong 
 - Mặt cắt theo đường chéo: **không** vẽ đường chấm gạch nối hai nét cắt.
 - Tên hình cắt "A-A" đặt phía trên hình cắt, gạch dưới bằng **nét liền đậm** (`title()`, không dùng `text-decoration`).
 
+**Giao tuyến và cạnh sau mặt cắt (thầy nhắc 01/12/2026, lỗi hay gặp):** trên hình cắt qua lỗ phải vẽ đủ mọi cạnh nằm sau mặt phẳng cắt mà nhìn thấy được:
+- đường bao mặt đầu lỗ, mép vát, bậc lỗ chạy ngang qua khoảng trống của lỗ;
+- rãnh vòng trong lỗ (rãnh dầu, rãnh thoát dao): 2 đường của rãnh ở thành sau chạy suốt qua khoảng trống lỗ, không chỉ vẽ ở phần thành bị cắt;
+- rãnh then trong lỗ nằm ở thành sau: 2 đường cạnh rãnh suốt chiều dài lỗ;
+- lỗ ngang/lỗ dầu/cửa ren đâm vào lỗ chính hoặc xuyên qua trục: vẽ giao tuyến hai mặt trụ (đường cong tính điểm, hoặc quy ước cung tròn bán kính bằng bán kính trụ lớn, cong về phía trục trụ lớn; hai trụ bằng nhau là đường thẳng);
+- giao tuyến mặt phẳng (thân, gân, mặt dẹt) với mặt trụ.
+Áp dụng cả trên lồng phôi (trừ vát). Soi vùng có lỗ ở 200 dpi trước khi gửi.
+
 **Gạch vật liệu:** nét mảnh nghiêng 45°, bước 2–10 mm (`#h1`, bước 2,2).
 - **Nét vẽ như CAD: mọi nét đen đặc, liền mạch, chỉ khác nhau bề rộng.** Gạch vật liệu vẽ bằng nét vector thật cắt theo vùng (`S._hatch`, tự gọi khi `fill="url(#h1)"`/`"url(#hx)"`). Không dùng `<pattern>` SVG: nét nằm ở mép ô mẫu bị xén nửa bề rộng nên in ra mờ xám, và đứt ở mép mỗi ô.
 - Kiểm bằng `pdftoppm -r 250` một vùng nhỏ, đặt cạnh đề mẫu 1 cùng độ phóng.
@@ -190,3 +198,6 @@ Theo `dap-an-mau.md`. Gồm:
 - 2026-12-11 · Bài tập tra lượng dư CNCTM1 Bài 3: số Phụ lục C3 khác quy ước lồng phôi → mỗi câu ghi rõ "tra Bảng N" hay "theo quy ước", lời giải bài khó có 1 dòng đối chiếu; hỏi thầy trước khi chọn đáp án. C3 có lớp chữ: `pdftotext -layout` tìm trang, chỉ ô dùng làm đáp án mới cho subagent đối chiếu ảnh trang.
 - 2026-12-11 · kiem-code bắt: đề tra bảng thiếu "mặt nào phía trên khi rót" → tra ra số khác; Đúng/Sai dựa "sát giới hạn" Bảng 23 đọc theo chữ thành đúng → viết ý dứt khoát; trả lời ngắn số nguyên ghi "(Ghi số nguyên.)".
 - 2026-12-11 · Lồng phôi SVG trên web: viewBox 480 co ở 375px còn chữ ~8px → `min-width:440px` trong `.table-scroll` (cuộn ngang); kiểm chạm chữ bằng JS so getBBox với toạ độ line, Chrome headless không chụp được 375 (cửa sổ tối thiểu ~500).
+- 2026-12-01 · Bộ 10 đề CNCTM1+2: Arial Narrow vẽ thiếu dấu sắc trên Ấ ấ Ắ ắ Ế ế Ố ố ("CHẾ TẠO" → "CHÊ", "khuyết" → "khuyêt", "Số răng" → "Sô") → `S.svg()` bọc riêng 8 chữ này bằng tspan Arial, chuỗi có chữ hoa mũ+dấu dùng Arial; soi khung tên + YCKT ở 150 dpi trước khi gửi. Đề CNCTM1 = bìa 3 câu + bản vẽ chi tiết; lồng phôi đi kèm đáp án. Khung chung: `2026/CNCTM 1-2 - 10 đề/_chung/` (lam-bia.py, dong-goi.sh, CAU-TRUC-DAP-AN.md).
+- 2026-12-01 · Thân bơm đề 08: đặt lỗ bắt vít Ø9 đúng chỗ cửa hút/xả M18 khoan vào → soát giao nhau giữa các lỗ khác phương trước khi chốt bản vẽ.
+- 2026-12-01 · Bộ 10 đề: thầy nhận xét các hình hay thiếu giao tuyến mặt cắt của lỗ (rãnh dầu, rãnh then ở thành sau, lỗ ngang vào lỗ chính) → thêm mục "Giao tuyến và cạnh sau mặt cắt" ở phần quy ước; soát từng lỗ trên mọi hình cắt.

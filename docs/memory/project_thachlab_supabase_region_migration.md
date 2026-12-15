@@ -75,7 +75,7 @@ gần hết phí, vẫn giữ dữ liệu để rollback vài ngày đầu), Del
 hardcode, migration đã xong, không cần giữ trong repo).
 
 ## Vị trí các file còn lại (KHÔNG trong repo git, chứa secret)
-`~/Documents/migration/` — `HANDOFF.md` (bàn giao gốc, chứa cả 2 service role key + DB password
+`~/Documents/Ky-thuat/migration/` — `HANDOFF.md` (bàn giao gốc, chứa cả 2 service role key + DB password
 plaintext), `backup.dump`, `migrate.sh` (script pg_dump/restore, viết cho project đích TRỐNG —
 không an toàn để chạy lại nguyên trạng khi cả 2 project đã có data, xem "Sự cố" ở trên). Giữ lại vài
 ngày phòng cần đối chiếu, sau đó nên xoá cùng lúc quyết định Sydney.
