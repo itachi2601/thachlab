@@ -96,7 +96,7 @@ export default function TeacherCourseDashboard() {
   const [liveExamOpen,setLiveExamOpen]=useState(false);
   const [activeStudent, setActiveStudent] = useState(0);
   // Môn lý thuyết ("khac", "avcn", "gcpt", "cnctm") không có chương trình học nhưng vẫn cần tab Nhập danh sách & điểm.
-  const THEORY_SUBJECT_CODES = ["khac", "avcn", "gcpt", "cnctm", HOMEROOM_SUBJECT_CODE];
+  const THEORY_SUBJECT_CODES = ["khac", "avcn", "gcpt", "gcpt-en", "cnctm", HOMEROOM_SUBJECT_CODE];
   const availableSubjects = isInstructor ? SUBJECTS.filter((item) => item.isPracticum || THEORY_SUBJECT_CODES.includes(item.code)) : SUBJECTS;
   const urlSubject=availableSubjects.find((item)=>item.code===urlParams.get("mon"))?.code;
   const [subjectCode, setSubjectCode] = useState<string>(urlSubject ?? availableSubjects[0]?.code ?? SUBJECTS[0].code);

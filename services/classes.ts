@@ -33,8 +33,12 @@ export const GCPT_SUBJECT_CODE = "gcpt";
 export const CNCTM2_CLASS_SLUG = "cnctm2";
 export const CNCTM2_SUBJECT_CODE = "cnctm2";
 
+/** Học phần CTTC "Non-traditional Machining — GCPT song ngữ Anh–Việt" (15/12/2026): tách từ 'gcpt', vào tự do, bài mở học tự do. */
+export const GCPT_EN_CLASS_SLUG = "gcpt-en";
+export const GCPT_EN_SUBJECT_CODE = "gcpt-en";
+
 /** Các lớp thuộc không gian CTTC: gốc đường dẫn về /lop-hoc/cttc, không về bộ chọn lớp THPT. */
-export const CTTC_CLASS_SLUGS: ReadonlySet<string> = new Set([AVCN_CLASS_SLUG, WORLDSKILLS_CLASS_SLUG, CNCTM_CLASS_SLUG, GCPT_CLASS_SLUG, CNCTM2_CLASS_SLUG]);
+export const CTTC_CLASS_SLUGS: ReadonlySet<string> = new Set([AVCN_CLASS_SLUG, WORLDSKILLS_CLASS_SLUG, CNCTM_CLASS_SLUG, GCPT_CLASS_SLUG, CNCTM2_CLASS_SLUG, GCPT_EN_CLASS_SLUG]);
 export const isCttcClassSlug = (slug: string | null | undefined) => !!slug && CTTC_CLASS_SLUGS.has(slug);
 
 export const MANAGED_CLASSES: ManagedClassSeed[] = [
@@ -113,6 +117,14 @@ export const MANAGED_CLASSES: ManagedClassSeed[] = [
     color: "#334155",
     icon: "🔩",
     sort_order: 11,
+  },
+  // Học phần CTTC "GCPT song ngữ Anh–Việt" (15/12/2026): vào tự do; mỗi bài một chương, cùng số bài với 'gcpt'; môn 'gcpt-en'.
+  {
+    name: "Non-traditional Machining — Gia công phi truyền thống (song ngữ)",
+    slug: GCPT_EN_CLASS_SLUG,
+    color: "#6D28D9",
+    icon: "🌐",
+    sort_order: 12,
   },
 ];
 
