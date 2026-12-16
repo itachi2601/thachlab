@@ -25,6 +25,8 @@ import { TARGET } from "@/lib/tap-luyen/chuong-trinh";
 import { fetchMeasurements, newId, type Measurement } from "@/lib/tap-luyen/store";
 import { analyzeBuild } from "@/lib/suc-khoe/build";
 import { Card, NumInput, fmtDay, todayIso, vn } from "@/components/tap-luyen/ui";
+import { fetchLatestCheckup, type Checkup } from "@/lib/suc-khoe/kham";
+import LuuYDinhDuong from "@/components/suc-khoe/LuuYDinhDuong";
 
 const shiftDay = (iso: string, n: number) => {
   const d = new Date(`${iso}T00:00:00`);
@@ -73,6 +75,7 @@ export default function DinhDuongApp() {
   const [dirtyProf, setDirtyProf] = useState(false);
   const [sync, setSync] = useState<"ok" | "pending" | null>(null);
   const [picker, setPicker] = useState(false);
+  const [kham, setKham] = useState<Checkup | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const ptimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -82,6 +85,7 @@ export default function DinhDuongApp() {
       setOffline(r.offline);
     });
     fetchProfile().then(setProf);
+    fetchLatestCheckup().then(setKham);
     fetchMeasurements().then((r) => {
       const withW = [...r.list].reverse().find((m) => m.weight_kg);
       const withH = [...r.list].reverse().find((m) => m.height_cm);
@@ -213,6 +217,9 @@ export default function DinhDuongApp() {
           <p className="text-sm text-ink">Điền <b>năm sinh</b> ở mục “Mục tiêu của tôi” bên dưới để tính năng lượng cần mỗi ngày.</p>
         )}
       </Card>
+
+      {/* lưu ý từ lần khám gần nhất (Khám sức khoẻ) */}
+      {kham && <LuuYDinhDuong checkup={kham} proteinG={t?.p} link />}
 
       {/* món đã ăn */}
       <Card>
