@@ -1,11 +1,11 @@
 ---
 name: cap-nhat-thi-nghiem-l12
-description: Rà và viết lại PHẦN THÍ NGHIỆM (hộp .tl-box--exp, hộp Dự đoán, quiz sau thí nghiệm, bước Thử PhET) của bài lý thuyết lớp 12 đã đăng theo khung 6 ô đề TN THPT (T1–T12), đăng bằng cap-nhat-ly-thuyet.sh. Dùng khi thầy nói "cập nhật thí nghiệm bài X lớp 12", "rà hộp thí nghiệm chương 2", "/cap-nhat-thi-nghiem-l12". KHÁC soan-bai-ly-thuyet-tuong-tac, cap-nhat-bai-hoc-theo-gemini.
+description: Rà và viết lại PHẦN THÍ NGHIỆM (hộp .tl-box--exp, hộp Dự đoán, quiz sau thí nghiệm, bước Thử PhET) của bài lý thuyết lớp 12 đã đăng theo khung 6 ô đề TN THPT (T1–T14), đăng bằng cap-nhat-ly-thuyet.sh. Dùng khi thầy nói "cập nhật thí nghiệm bài X lớp 12", "rà hộp thí nghiệm chương 2", "/cap-nhat-thi-nghiem-l12". KHÁC soan-bai-ly-thuyet-tuong-tac, cap-nhat-bai-hoc-theo-gemini.
 ---
 
 # Cập nhật phần thí nghiệm các bài lớp 12 theo khung đề thi
 
-Nguồn quy tắc (đọc trước, không chép lại ở đây): `docs/QUY-TAC-THI-NGHIEM-TRONG-BAI.md` — mục 1 (đề hỏi gì), mục 2 (T1–T12), mục 3 (checklist soát hộp). Bài mẫu đã làm: `content/lesson-samples/l12-hat-nhan-mo-hinh-nguyen-tu/` (commit `ff7746044`, 25/10/2026): xem mục I và II.3 của `theory.src.html` + `content/thi-nghiem/tn-l12-hatnhan-03.json` để chép đúng cấu trúc HTML.
+Nguồn quy tắc (đọc trước, không chép lại ở đây): `docs/QUY-TAC-THI-NGHIEM-TRONG-BAI.md` — mục 1 (đề hỏi gì), mục 2 (T1–T14), mục 3 (checklist soát hộp). Bài mẫu đã làm: `content/lesson-samples/l12-hat-nhan-mo-hinh-nguyen-tu/` (commit `ff7746044`, 25/10/2026): xem mục I và II.3 của `theory.src.html` + `content/thi-nghiem/tn-l12-hatnhan-03.json` để chép đúng cấu trúc HTML.
 
 ## 0. Phạm vi của một lượt
 - Một lượt = 1–3 bài cùng chương (chung ký hiệu, chung bẫy). Không làm cả lớp 12 trong một phiên.

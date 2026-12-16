@@ -1,4 +1,4 @@
-# Thí nghiệm trong bài lý thuyết tương tác — viết theo cách đề thi tốt nghiệp hỏi (T1–T12)
+# Thí nghiệm trong bài lý thuyết tương tác — viết theo cách đề thi tốt nghiệp hỏi (T1–T14)
 
 Soạn 25/10/2026, thử nghiệm đầu tiên trên Bài 14 L12 (Hạt nhân và mô hình nguyên tử, `lesson_id` 15). Áp cho mọi hộp
 `.tl-box--exp` của bài lý thuyết lớp 10–12; bổ sung (không thay) các quy tắc N/C/M/B/H/V trong `docs/QUY-TAC-THIET-KE.md`
@@ -59,6 +59,17 @@ làm này; chưa có trong tài liệu repo, ghi để tra sau.
 - **T12 Mô phỏng có mô hình đối chứng** (PhET Rutherford có cả "bánh pudding" và "Rutherford"): bước Thử bắt học sinh chạy
   **mô hình sai trước** để thấy dự đoán của nó, rồi mới chạy mô hình đúng và so sánh. Chạy mô hình đúng trước là bỏ mất
   câu dự đoán.
+- **T13 Học sinh tự thiết kế phương án** (thêm 16/12/2026, từ bài viết của thầy Túc, Edison: "biết giải bài tập không
+  đồng nghĩa với biết thiết kế thí nghiệm"). Mỗi bài có thí nghiệm T1 thêm **một** câu "Thiết kế phương án" đặt **trước**
+  ô Dụng cụ/Làm: nêu câu hỏi cần trả lời, học sinh chọn dụng cụ (có một hai dụng cụ nhiễu), chỉ ra đại lượng **thay đổi**,
+  đại lượng **đo**, đại lượng **giữ không đổi**, và cách đo. Viết dạng quiz chọn/ghép (tự chấm), phản hồi so với phương án
+  thật ở ô Làm. Nhiễu là lỗi thiết kế thật: quên giữ một biến, đo sai đại lượng, thiếu bước đối chứng (nối T7). Từ ngữ
+  theo đề: "phương án thí nghiệm", "biến độc lập/phụ thuộc" chỉ khi chương trình dùng (T10). Không thêm hộp mới — một câu.
+- **T14 Học sinh tự xử lí số liệu** (cùng nguồn: chuỗi "đo lường – xử lí dữ liệu – lập luận"). Thí nghiệm **định lượng** có
+  clip hoặc mô phỏng: học sinh tự đọc 3–5 số đo từ clip/PhET (mốc giây ghi sẵn), điền vào bảng tương tác; bảng tự tính cột
+  kiểm mô hình (tích/tỉ số của T8) và vẽ đồ thị từ chính số học sinh nhập, **rồi** mới mở ô Rút ra. Có nút "Dùng số mẫu" cho
+  học sinh không xem được clip; chấm theo khoảng sai lệch hợp lí, không đòi khớp từng chữ số. Khối JS bảng/đồ thị nạp
+  `next/dynamic({ssr:false})` (AGENTS.md mục tốc độ). Thí nghiệm định tính hoặc lịch sử (`loai: "vi_du"`) giữ T8 như cũ.
 
 ## 3. Checklist khi soát một hộp thí nghiệm
 
@@ -69,7 +80,9 @@ làm này; chưa có trong tài liệu repo, ghi để tra sau.
 4. Có dòng "Coi rằng / Bỏ qua" (T6) và "Chưa nói được gì" (T5) chưa?
 5. Thí nghiệm đo: sai số nói rõ chiều và cách giảm chưa (T7)? Bảng số liệu có câu kiểm mô hình chưa (T8)?
 6. `tn-*.json` đã có `gia_thuyet` / `du_doan_neu_dung` / `khong_chung_minh` (T11) và chạy `thi_nghiem.py` sạch.
-7. Lint độ dài vẫn trong hạn (`lint_do_dai.py`): khung 6 ô dài hơn 3 ô, nên bảng và thí nghiệm mô hình phụ đưa vào `<details>`.
+7. Bài có thí nghiệm T1 đã có câu "Thiết kế phương án" đặt trước ô Làm, nhiễu là lỗi thiết kế thật (T13)?
+8. Thí nghiệm định lượng có clip/PhET: học sinh tự đọc số, bảng tự tính + đồ thị trước ô Rút ra, có "Dùng số mẫu" (T14)?
+9. Lint độ dài vẫn trong hạn (`lint_do_dai.py`): khung 6 ô dài hơn 3 ô, nên bảng và thí nghiệm mô hình phụ đưa vào `<details>`.
 
 ## 4. Bài đã áp dụng
 

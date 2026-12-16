@@ -10,3 +10,5 @@ metadata:
 **Treo chờ thầy:** caption Hình 3 Bài 13 "dòng đổi chiều" → "điện áp đổi dấu"; mô phỏng Bài 11 còn đầu mũi tên tam giác; bảng cường độ Bài 9 (1000→129 vs nền 30 µT); nhãn clip Bài 11/16 lệch giây; câu lặp trong `content/thi-nghiem/video-khung/tn-l12-camungdt-01.json` dòng 31; thư mục thừa `l12-ung-dung-cam-ung.cu`. Bài 15 đổi chỗ phương án quiz → đăng bằng `cap-nhat-ly-thuyet.sh`.
 
 **Why:** ghi lại để phiên sau không rà lại. **How to apply:** chương này coi như đã rà; chỉ còn duyệt ảnh + đăng ngoài giờ HS.
+
+- 16/12/2026: rà lại việc treo — đã xử lý hết phần sửa được (caption, nhãn, mũi tên, số chưa có nguồn) và đăng DB bài 12, 14, 46, 63; các mục còn lại đã được đợt khác sửa trước. Còn treo: hình OpenStax, quiz Đ/S bài 13/17/126 chờ thầy duyệt.

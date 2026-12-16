@@ -213,7 +213,7 @@ b += arrow("f4", "r", 182, GY - 12, 246, GY - 12, 3, name="Fmsn")
 b += arrow("f4", "b", 184, GY + 16, 120, GY + 16, 3, name="chân đẩy đất")
 b += arrow("f4", "g", 300, 60, 380, 60, 3, name="hướng đi")
 b += text(340, 46, "hướng đi", GRN, 14, "middle")
-b += text(216, GY - 28, sub("F", "msn"), RED, 16, "middle", "700")
+b += text(222, GY - 28, sub("F", "msn"), RED, 16, "middle", "700")
 b += text(40, GY + 38, "chân đẩy đất lùi", BLUE, 14, "start")
 fig4 = wrap(f"0 0 {VB[4][0]} {VB[4][1]}",
             "Người bước đi: chân sau đẩy mặt đất ra sau, mặt đất tác dụng lên chân lực ma sát nghỉ hướng tới trước", b,
