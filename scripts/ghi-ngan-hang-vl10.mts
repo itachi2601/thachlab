@@ -29,6 +29,8 @@ for (const q of cau) {
   if (q.type === "multiple_choice") { jq.options = q.options; jq.answer = q.answer; }
   else if (q.type === "true_false") jq.statements = q.statements;
   else jq.answer = String(q.answer);
+  // câu chùm (dan/nhom/noiCauTruoc) + ghi chú phương án sai — giữ nếu nguồn có (16/12/2026)
+  for (const k of ["dan", "nhom", "noiCauTruoc", "distractorNotes"]) if (q[k] !== undefined) jq[k] = q[k];
   const s = sig(jq);
   if (have.has(s)) { trung.push({ key: q.key, bankId: have.get(s) }); continue; }
   have.set(s, -1); // trùng ngay trong lô
