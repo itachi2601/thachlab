@@ -56,6 +56,7 @@ Kiểm lại: `select count(*), count(*) filter (where archived), count(*) filte
 ## Tình huống đã dùng (thêm dòng sau mỗi lô)
 - VL12 Ch.1 (16/12/2026): ấm siêu tốc · khay đá tủ lạnh · phanh đĩa xe máy · đo thân nhiệt · nấu nhôm tái chế · TN đo nhiệt dung riêng nước · mồ hôi khi chạy bộ · bình nóng lạnh pha nước tắm.
 - VL12 Ch.2 Khí lí tưởng (16/12/2026): bơm lốp xe đạp · bình oxy y tế · bọt khí thợ lặn · khinh khí cầu · không khí phòng học · TN kiểm chứng Boyle · bóng bay heli · máy nén khí xưởng cơ khí.
+- VL12 Ch.3 Từ trường (16/12/2026): cáp điện mặt trời trên mái xưởng · TN đo B bằng cân điện tử · máy phát thuỷ điện mini · nồi cơm điện ổ 220 V · trạm biến áp khu dân cư · máy bay qua từ trường Trái Đất · đế sạc không dây · lò vi sóng và wifi.
 
 ## Nhật ký rút kinh nghiệm
 - 2026-12-16 · Lô Ch.2: agent giải 24/24 khớp nhưng bắt 2 ý Đ/S mơ hồ/trùng khái niệm ("không khí bên ngoài" không ghi nhiệt độ; ý pV = hằng số kéo theo ý hypebol cùng chùm) → ý so sánh hai khí phải ghi rõ "cùng nhiệt độ X"; mỗi chùm Đ/S không để hai ý suy ra nhau. `ghi-ngan-hang-vl10.mts` có lúc ETIMEDOUT ở lần chạy đầu → chạy lại, không đổi gì.
@@ -64,3 +65,4 @@ Kiểm lại: `select count(*), count(*) filter (where archived), count(*) filte
 - 2026-12-16 · Thay chuỗi hàng loạt trong soan.py: lệch thụt đầu dòng làm một cặp trượt trong khi lời giải vẫn đổi → khoá Đ/S lệch lời giải; `kiem.py` đối chiếu tự động.
 - 2026-12-16 · `ghi-ngan-hang-vl10.mts` từng bỏ dan/nhom/noiCauTruoc/distractorNotes → đã sửa giữ; vẫn kiểm `ghi.sql` có `"dan"` trước khi chạy.
 - 2026-12-16 · Supabase MCP `execute_sql` báo không có quyền → dùng `supabase db query --linked` trong tab terminal.
+- 2026-12-16 · Ch.3: kiem-code bắt 2 câu Đ/S có hai ý suy ra nhau (cùng một lập luận), ý chỉ lặp giả thiết (U₀ từ biểu thức u, f từ số vòng/s), nhiễu ABCD là hiện tượng có thật trong thiết bị (toả nhiệt ở máy biến áp), phương án trái giả thiết câu dẫn ("cùng B" mà D đổi B) → khi soạn ý Đ/S tự hỏi "ý này có suy ra từ ý khác/giả thiết không?"; câu hỏi nguyên tắc ghi rõ "nguyên tắc hoạt động dựa trên".

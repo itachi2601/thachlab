@@ -1,6 +1,6 @@
 ---
 name: project_thachlab_doi_chieu_nen_tang_luyen_thi
-description: 16/12/2026 khảo sát MapStudy, HOCMAI, Tuyensinh247, Moon, VietJack, OLM, Hoc24, Khan, Isaac → 12 đề xuất học liệu A1–C4 trong docs/DOI-CHIEU-NEN-TANG-LUYEN-THI-2026-12-16.md; A1 L12 Ch.1 + Ch.2 đã ghi mỗi chương 24 câu ẨN, chờ duyệt
+description: 16/12/2026 khảo sát MapStudy, HOCMAI, Tuyensinh247, Moon, VietJack, OLM, Hoc24, Khan, Isaac → 12 đề xuất học liệu A1–C4 trong docs/DOI-CHIEU-NEN-TANG-LUYEN-THI-2026-12-16.md; A1 L12 Ch.1 + Ch.2 + Ch.3 đã ghi mỗi chương 24 câu ẨN, chờ duyệt
 metadata:
   type: project
 ---
@@ -10,4 +10,6 @@ Bản đối chiếu + đề xuất: `docs/DOI-CHIEU-NEN-TANG-LUYEN-THI-2026-12-
 
 **16/12 — A1 Chương 1 Vật lí nhiệt L12 xong bản nháp:** 8 tình huống × 3 câu (5 ABCD, 5 Đ–S, 14 TLN) tự soạn, nguồn `scripts/data/nap-ngan-hang-vl12/tinh-huong-c1/soan.py`; kiem-code giải độc lập khớp 24/24, đã áp góp ý (B6, B9, mẫu Đ/S, làm tròn, KaTeX). Đã ghi `question_bank` ẨN, note `tinh-huong-vl12-c1-20261216` (24 dòng, 8 chùm). Thầy duyệt: `duyet.html` cùng thư mục, hoặc giao diện HS thật `/dev/cau-chum/tinh-huong` (máy dev). Bật hiện: `supabase db query --linked -f .../tinh-huong-c1/hien.sql` từ repo chính. `ghi-ngan-hang-vl10.mts` nay giữ dan/nhom/noiCauTruoc/distractorNotes. Tiếp: chương Khí lí tưởng, Từ trường, Hạt nhân; ghép thành đề luyện tình huống sau khi duyệt.
 
-**16/12 — A1 Chương 2 Khí lí tưởng L12:** 8 tình huống × 3 câu (7 ABCD, 6 Đ–S, 11 TLN), nguồn `scripts/data/nap-ngan-hang-vl12/tinh-huong-c2/soan.py`; kiem.py sạch, kiem-code giải độc lập 24/24 khớp, đã sửa 21c (mơ hồ nhiệt độ), 9b (trùng ý 9d), 15c, lời giải 22, B6 câu 1. Đã ghi ẨN note `tinh-huong-vl12-c2-20261216` (24 dòng, 8 chùm, 24 có dan, 2 noi). Xem: `/dev/cau-chum/tinh-huong?bo=c2`. Bật hiện: `tinh-huong-c2/hien.sql`. Tiếp: Từ trường, Hạt nhân.
+**16/12 — A1 Chương 2 Khí lí tưởng L12:** 8 tình huống × 3 câu (7 ABCD, 6 Đ–S, 11 TLN), nguồn `scripts/data/nap-ngan-hang-vl12/tinh-huong-c2/soan.py`; kiem.py sạch, kiem-code giải độc lập 24/24 khớp, đã sửa 21c (mơ hồ nhiệt độ), 9b (trùng ý 9d), 15c, lời giải 22, B6 câu 1. Đã ghi ẨN note `tinh-huong-vl12-c2-20261216` (24 dòng, 8 chùm, 24 có dan, 2 noi). Xem: `/dev/cau-chum/tinh-huong?bo=c2`. Bật hiện: `tinh-huong-c2/hien.sql`. 
+
+**16/12 — A1 Chương 3 Từ trường L12:** 8 tình huống × 3 câu (8 ABCD, 7 Đ–S, 9 TLN; TN cân điện tử có bảng số liệu), nguồn `tinh-huong-c3/soan.py`; kiem.py sạch, kiem-code 24/24 khớp, đã sửa 9 ý (ý suy ra nhau 01-3, 06-3; ý lặp giả thiết 03-2, 04-3, 05-3; câu dẫn 05-1; phương án D 07-1). Đã ghi ẨN note `tinh-huong-vl12-c3-20261216` (24 dòng, 8 chùm, 1 noi, 3 có bảng). Xem: `/dev/cau-chum/tinh-huong?bo=c3`. Bật hiện: `tinh-huong-c3/hien.sql`. Tiếp: Hạt nhân (Ch.4).
