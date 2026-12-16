@@ -1085,3 +1085,9 @@ Kiểm chỉ đọc (`scripts/data/gan-chu-de-l11/kiem.sql`): 126/129 câu chủ
 
 ## Chuyển từ STATE.md 12/12/2026 (giữ STATE <15 KB)
 - Bàn giao buổi trợ giảng (2/12): đã chạy + deploy; chưa xem bằng tài khoản đăng nhập (chi tiết STATE-archive 7/12).
+
+## Chuyển từ STATE.md 16/12/2026
+- **Video thông báo SHCN + kiểm tra (30/11)**: migration `20261130120000` ĐÃ CHẠY 30/11 09:20, web đã deploy 30/11; (đủ: STATE-archive 7/12)
+- **Đồng bộ portal GVCN Cao Thắng (6/12)**: migration `20261206100000` ĐÃ CHẠY 6/12 (RLS đã kiểm: anon bị chặn, SV 0 dòng); (đủ: STATE-archive 7/12)
+- **GCPT Bài 7b USM song ngữ (15/12)**: migration `20261215100000` ĐÃ CHẠY 15/12 — lesson 238 ĐÃ BẬT HIỆN, **học tự do** (migration `20261215110000`: is_preview, đề 1614 bỏ gán lớp — mọi tài khoản làm được), 0 câu lọt ngân hàng; nút 🔊 có mp3 `public/assets/gcpt/bai-7b/`. Nguồn `content/lesson-samples/gcpt-bai-7b-sieu-am-song-ngu/`.
+- **Khám sức khoẻ (16/12)**: `20261216100000_health_checkups` ĐÃ CHẠY 16/12 (dry-run rollback trước; anon không có quyền), nạp lần khám 18/09/2026 của thầy (16 chỉ số). Trang `/suc-khoe/kham` + thẻ lưu ý ăn uống ở `/suc-khoe/dinh-duong`, chỉ giáo viên.
