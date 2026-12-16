@@ -76,7 +76,7 @@ Dùng `<h3>` làm mốc — `wrapTheorySections` cắt đoạn theo `<h3>` để
 **Hộp thí nghiệm có tên trong chương trình** (Rutherford, Joule, Boyle, Faraday, đo nhiệt dung riêng…) viết theo khung 6 ô
 Giả thuyết → Dự đoán nếu đúng → Dụng cụ & cách đo → Quan sát → Rút ra → Chưa nói được gì, đúng thứ tự đề TN THPT hỏi;
 kết quả không lộ trước hộp Dự đoán; quiz sau hộp kiểu "phát biểu nào sai" trộn hiện tượng–kết luận–cơ chế–giới hạn.
-Quy tắc T1–T12 + checklist: `docs/QUY-TAC-THI-NGHIEM-TRONG-BAI.md` (thử nghiệm đầu: L12 Bài 14, 25/10/2026).
+Quy tắc T1–T14 + checklist: `docs/QUY-TAC-THI-NGHIEM-TRONG-BAI.md` (thử nghiệm đầu: L12 Bài 14, 25/10/2026).
 
 ## Giọng văn (thầy chốt lại 2/10/2026)
 
