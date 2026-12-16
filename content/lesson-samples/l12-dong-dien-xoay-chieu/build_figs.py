@@ -105,7 +105,7 @@ b += text(round(xb) + 10, yb + 5, "T = 20 ms", ORG, 14, "start", "700")
 b += f'<line x1="14" y1="300" x2="40" y2="300" stroke="{RED}" stroke-width="1.8" stroke-dasharray="6 4"/>' + text(46, 305, "đỉnh (cực đại)", RED, 14)
 b += f'<line x1="200" y1="300" x2="226" y2="300" stroke="{BLUE}" stroke-width="1.8" stroke-dasharray="3 4"/>' + text(232, 305, "hiệu dụng", BLUE, 14)
 fig3 = wrap("0 0 430 316", "Đồ thị điện áp lưới 220 V 50 Hz: đỉnh 311 V, hiệu dụng 220 V, chu kì 20 mili giây",
-            b, "Hình 3. Điện áp ổ điện nhà em. Chấm xanh: lúc dòng đổi chiều, 2 lần mỗi chu kì, tức 100 lần mỗi giây.",
+            b, "Hình 3. Điện áp ổ điện nhà em. Chấm xanh: lúc điện áp đổi dấu (dòng đổi chiều), 2 lần mỗi chu kì, tức 100 lần mỗi giây.",
             exp="tn-l12-xoaychieu-03")
 
 # ---- Hình 2 (mới): ảnh OpenStax Hình 23.21 (vành trượt + chổi than + đồ thị e theo t), chèn trực tiếp, không vẽ lại

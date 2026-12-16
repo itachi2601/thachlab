@@ -186,7 +186,7 @@ def arr(cx, cy, key, cls, w):
     c = COL[key]
     return (f'<g transform="translate({cx},{cy})">'
             f'<rect class="sim-sh {cls}" x="{-w/2}" y="-120" width="{w}" height="120" fill="{c}"/>'
-            f'<polygon class="sim-hd {cls}" points="0,0 -7,13 7,13" fill="{c}"/></g>')
+            f'<path class="sim-hd {cls}" d="M-7.5,13 L0,0 L7.5,13" fill="none" stroke="{c}" stroke-width="3" stroke-linejoin="miter" stroke-linecap="round"/></g>')
 
 
 def wire(cx, cy):
