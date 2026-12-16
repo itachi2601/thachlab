@@ -24,3 +24,5 @@ metadata:
 - Vợ/con/anh chị em ruột/cha mẹ vợ — đang trống hoàn toàn (ô "không có vợ/chồng" chưa tick).
 - Tài sản (mẫu 05): mới có tiền cho vay 600 triệu (cần ghi cho ai vay, minh chứng); nhà, xe, tiết kiệm, thu nhập; tick "đã kê đủ" để mục trống in "Không có".
 - Sau mỗi lần bổ sung: chạy lại script, quét ô còn dấu chấm trong `Đã làm/`.
+
+**Sức khoẻ (cập nhật 2026-12-16):** khám định kỳ 18/09/2026 tại BV Nhân dân Gia Định (ảnh HEIC ở `5 - Hồ sơ cá nhân/hồ sơ sức khoẻ 2026/`): phân loại Loại I, 160 cm, 52 kg, BMI 20,3, HA 106/72; mọi xét nghiệm trong khoảng tham chiếu (acid uric 409/416, creatinine 101/106 sát ngưỡng). Giấy khám không ghi nhóm máu, giữ O. Đã ghi "Tốt (Loại I)", 52 kg vào `du-lieu-ho-so.json` (dựng lại 5 mẫu) và `16122026_…_2c_TT06.docx` (trước ghi 53 kg; bản gốc lưu tạm ở scratchpad).
