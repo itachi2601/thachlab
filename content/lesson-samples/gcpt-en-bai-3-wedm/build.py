@@ -369,7 +369,7 @@ A('''<details class="tl-details tl-more">
 <tr><td>Accuracy · độ chính xác</td><td>a few µm to over ten µm after several skim cuts · vài µm đến hơn chục µm sau nhiều lượt tinh</td></tr>
 <tr><td>Roughness after skim cuts · độ nhám sau cắt tinh</td><td>below 1 µm Ra is possible · dưới 1 µm Ra là đạt được</td></tr>
 <tr><td>Cutting rate · tốc độ cắt</td><td>tens to hundreds of mm² per minute · vài chục đến vài trăm mm²/phút</td></tr>
-<tr><td>Taper angle · góc côn</td><td>a few degrees to over ten degrees · vài độ đến hơn chục độ</td></tr>
+<tr><td>Taper angle · góc côn</td><td>about ±15–30° depending on the machine · khoảng ±15–30° tuỳ máy (tham khảo)</td></tr>
 </tbody></table>
 <p>Exact values depend on the machine, wire and material; check the machine catalogue. / Số cụ thể tuỳ máy, dây, vật liệu; xem catalô máy.</p>
 </details>''')

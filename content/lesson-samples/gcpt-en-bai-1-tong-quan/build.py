@@ -309,11 +309,6 @@ A(bi_list([
     ("<strong>Chemical / electrochemical</strong> (ECM, CHM, PCM): the metal is dissolved — no heat, no force.",
      "<strong>Hoá – điện hoá</strong> (ECM, CHM, PCM): kim loại bị hoà tan — không nhiệt, không lực."),
 ]))
-A(video("Principle", "Nguyên lý", "j8_nZVIsNdI",
-        "Non-traditional machining processes", "Tổng quan các phương pháp phi truyền thống", "Manufacturing Processes course",
-        "the reasons for NTM (hard materials, complex shapes, no surface damage) and the energy groups. The lecture splits chemical and electrochemical into two groups; this lesson puts them together.",
-        "các lý do cần phi truyền thống (vật liệu cứng, hình phức tạp, không hại bề mặt) và các nhóm năng lượng. Bài giảng tách hoá và điện hoá thành hai nhóm; bài này gộp làm một.",
-        start=0, end=185))
 A('<h4>Rough comparison / So sánh sơ bộ</h4>')
 A('''<div class="tl-scroll"><table class="tl-table tl-table--bi">
 <thead><tr><th lang="en">Process · Công nghệ</th><th lang="en">Mechanism · Cơ chế</th><th>Workpiece · Vật liệu hợp</th><th>Accuracy · Độ chính xác</th></tr></thead>

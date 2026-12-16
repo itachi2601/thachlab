@@ -306,8 +306,8 @@ A(quiz("q2",
        2,
        "<p><strong>Right.</strong> Adding material to a large existing part is DED's strong point. Then turn or grind it to size.</p>"
        "<p>Thêm vật liệu lên chi tiết lớn có sẵn là thế mạnh của DED. Sau đó tiện hoặc mài lại kích thước.</p>",
-       "<p>Wire EDM and ECM remove material; a 1.5 m shaft does not fit in an L-PBF powder bed.</p>"
-       "<p>Cắt dây và điện hoá đều bóc vật liệu; buồng bột LPBF không chứa nổi trục 1,5 m.</p>"))
+       "<p>Wire EDM and ECM remove material; L-PBF builds new parts in a powder bed and cannot add material onto an existing shaft.</p>"
+       "<p>Cắt dây và điện hoá đều bóc vật liệu; LPBF in chi tiết mới trong buồng bột, không đắp được lên trục có sẵn.</p>"))
 
 A('<h3>IV. Deposition mechanism / Cơ chế đắp vật liệu</h3>')
 A(bi_list([
