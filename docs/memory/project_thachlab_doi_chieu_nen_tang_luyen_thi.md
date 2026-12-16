@@ -1,9 +1,11 @@
 ---
 name: project_thachlab_doi_chieu_nen_tang_luyen_thi
-description: 16/12/2026 khảo sát MapStudy, HOCMAI, Tuyensinh247, Moon, VietJack, OLM, Hoc24, Khan, Isaac → 12 đề xuất học liệu A1–C4 trong docs/DOI-CHIEU-NEN-TANG-LUYEN-THI-2026-12-16.md; chờ thầy chọn
+description: 16/12/2026 khảo sát MapStudy, HOCMAI, Tuyensinh247, Moon, VietJack, OLM, Hoc24, Khan, Isaac → 12 đề xuất học liệu A1–C4 trong docs/DOI-CHIEU-NEN-TANG-LUYEN-THI-2026-12-16.md; A1 L12 Ch.1 đã ghi 24 câu ẨN, chờ duyệt
 metadata:
   type: project
 ---
 Bản đối chiếu + đề xuất: `docs/DOI-CHIEU-NEN-TANG-LUYEN-THI-2026-12-16.md`. Đề xuất bắt đầu A1 (tình huống thực tế dạng câu chùm 4 chương L12 — hạ tầng câu chùm đã deploy 3/12 nhưng chưa có đề chùm thật) → A2 (lối luyện riêng Phần II/III) → A3 (phản hồi đáp số chẩn đoán đơn vị/lũy thừa) + A4 (hiện biểu điểm Phần II, `TF_SCALE` ở `features/exams/types.ts`).
 **Why:** MapStudy lấy "mô hình thực tế" làm trục, mở luyện đề 11/2026, tổng ôn 3/2027; 2K9 thi 6/2027.
 **How to apply:** chờ thầy chọn mục; mục đổi UI HS phải tư vấn theo nghiên cứu trước (đã ghi sẵn mã quy tắc trong file). Liên quan [[project_thachlab_phong_cach_de_bo_gd]], [[project_thachlab_de_mapstudy]].
+
+**16/12 — A1 Chương 1 Vật lí nhiệt L12 xong bản nháp:** 8 tình huống × 3 câu (5 ABCD, 5 Đ–S, 14 TLN) tự soạn, nguồn `scripts/data/nap-ngan-hang-vl12/tinh-huong-c1/soan.py`; kiem-code giải độc lập khớp 24/24, đã áp góp ý (B6, B9, mẫu Đ/S, làm tròn, KaTeX). Đã ghi `question_bank` ẨN, note `tinh-huong-vl12-c1-20261216` (24 dòng, 8 chùm). Thầy duyệt: `duyet.html` cùng thư mục, hoặc giao diện HS thật `/dev/cau-chum/tinh-huong` (máy dev). Bật hiện: `supabase db query --linked -f .../tinh-huong-c1/hien.sql` từ repo chính. `ghi-ngan-hang-vl10.mts` nay giữ dan/nhom/noiCauTruoc/distractorNotes. Tiếp: chương Khí lí tưởng, Từ trường, Hạt nhân; ghép thành đề luyện tình huống sau khi duyệt.
