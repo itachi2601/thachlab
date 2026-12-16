@@ -65,8 +65,8 @@
 - [Đề thi thử MapStudy 2026](project_thachlab_mapstudy_thi_thu_2026.md) — 26 đề đã Hiện (1505–1511, 1547–1565)
 - [Đề VL10 24-25](project_thachlab_de_lop10_24_25.md) — 167 bộ chưa đăng
 - [Đề lớp 11 GHK/HK](project_thachlab_de_lop11_ghk_hk.md) — 40 bộ cần vá tay
-- [Đề ôn cuối HK1 L11](project_thachlab_de_on_cuoi_hk1_l11.md) — 6 đề 1572–1577 đã Hiện 11/12; 7 câu bank lỗi đã sửa
-- [Đề ôn cuối HK1 L10, L12](project_thachlab_de_on_cuoi_hk1_l10_l12.md) — 1601–1612 đã Hiện 12/12, rà 2 lượt
+- [Đề ôn cuối HK1 L11](project_thachlab_de_on_cuoi_hk1_l11.md) — Đề 1–6 (1572–1577) + Đề 7–12 (1644–1649, 16/12) đã Hiện; Đề 1–6 gửi BTVN hạn 20/12
+- [Đề ôn cuối HK1 L10, L12](project_thachlab_de_on_cuoi_hk1_l10_l12.md) — Đề 1–6 (1601–1612) + Đề 7–12 (L10 1638–1643, L12 1650–1655) đã Hiện; Đề 7–12 chưa gửi HS
 - [Mã QR cho đề](project_thachlab_ma_qr_de_thi.md) — treo thử
 - [Khoá HSG KHTN 9 Vật lí](project_thachlab_khoa_hsg9_vat_ly.md) — còn Âm, Nhiệt, Quang
 - [Phong cách đề HSG 9 thật](project_hsg9_phong_cach_de_that.md) — bối cảnh thực, đọc hình
