@@ -55,8 +55,10 @@ Kiểm lại: `select count(*), count(*) filter (where archived), count(*) filte
 
 ## Tình huống đã dùng (thêm dòng sau mỗi lô)
 - VL12 Ch.1 (16/12/2026): ấm siêu tốc · khay đá tủ lạnh · phanh đĩa xe máy · đo thân nhiệt · nấu nhôm tái chế · TN đo nhiệt dung riêng nước · mồ hôi khi chạy bộ · bình nóng lạnh pha nước tắm.
+- VL12 Ch.2 Khí lí tưởng (16/12/2026): bơm lốp xe đạp · bình oxy y tế · bọt khí thợ lặn · khinh khí cầu · không khí phòng học · TN kiểm chứng Boyle · bóng bay heli · máy nén khí xưởng cơ khí.
 
 ## Nhật ký rút kinh nghiệm
+- 2026-12-16 · Lô Ch.2: agent giải 24/24 khớp nhưng bắt 2 ý Đ/S mơ hồ/trùng khái niệm ("không khí bên ngoài" không ghi nhiệt độ; ý pV = hằng số kéo theo ý hypebol cùng chùm) → ý so sánh hai khí phải ghi rõ "cùng nhiệt độ X"; mỗi chùm Đ/S không để hai ý suy ra nhau. `ghi-ngan-hang-vl10.mts` có lúc ETIMEDOUT ở lần chạy đầu → chạy lại, không đổi gì.
 - 2026-12-16 · Giải độc lập 24/24 khớp nhưng soát hình thức bắt thêm 4 loại lỗi (đáp án dài nhất B6, ý Đ/S lộ đáp số câu cùng chùm B9, mẫu Đ/S lặp, thiếu "làm tròn" B10) → bước 4 luôn có phần (c) sau phần giải; các lỗi máy bắt được nay nằm trong `kiem.py`.
 - 2026-12-16 · `$W_đ$`, `$Q_{toả}$` render được nhưng KaTeX strict cảnh báo → bọc `\text{}`.
 - 2026-12-16 · Thay chuỗi hàng loạt trong soan.py: lệch thụt đầu dòng làm một cặp trượt trong khi lời giải vẫn đổi → khoá Đ/S lệch lời giải; `kiem.py` đối chiếu tự động.

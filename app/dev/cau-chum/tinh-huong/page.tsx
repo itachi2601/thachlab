@@ -6,11 +6,12 @@ import QuestionCard from "@/components/exams/QuestionCard";
 import { chumListProps, chumOf } from "@/features/exams/cau-chum";
 import type { ExamQuestion, QuestionResponse } from "@/features/exams/types";
 import c1 from "@/scripts/data/nap-ngan-hang-vl12/tinh-huong-c1/cau-final.json";
+import c2 from "@/scripts/data/nap-ngan-hang-vl12/tinh-huong-c2/cau-final.json";
 
 /** XEM THỬ bộ câu chùm "tình huống thực tế" tự soạn (skill soan-cau-chum-tinh-huong) bằng đúng QuestionCard của trang HS.
  *  http://localhost:3000/dev/cau-chum/tinh-huong?bo=c1 — trên: màn làm bài từng câu; dưới: màn xem lại có đáp án.
  *  Bộ mới: thêm một dòng import + một khoá vào BO. Chỉ dùng ở máy dev. */
-const BO: Record<string, unknown> = { c1 };
+const BO: Record<string, unknown> = { c1, c2 };
 
 export default function Page() {
   return (
