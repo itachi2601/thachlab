@@ -187,6 +187,7 @@ FILES=(
 # ĐÃ CHẠY 11/12/2026 11:48 (chạy tay, sau thử trong giao dịch rollback): 20261211150000_ta_chuyen_luong_thang
 # ĐÃ CHẠY 11/12/2026 22h50 (chạy tay từ worktree, sau dry-run rollback): 20261211223000_rank_tach_mua_hsg9 — mùa 31 lớp 19, 11 em, 2065 RP giữ nguyên
 # ĐÃ CHẠY 15/12/2026 (chạy tay `supabase db query --linked -f` từ worktree, sau dry-run rollback): 20261215100000_gcpt_bai_7b_usm_song_ngu
+# ĐÃ CHẠY 16/12/2026 (chạy tay `supabase db query --linked -f`, sau dry-run rollback): 20261216100000_health_checkups
 # ĐÃ CHẠY 15/12/2026 (chạy tay, sau dry-run rollback): 20261215110000_gcpt_bai_7b_mo_hoc_tu_do
 # ĐÃ CHẠY 15/12/2026 (chạy tay `supabase db query --linked -f` từ worktree, sau dry-run rollback): 20261215140000_mon_gcpt_en_song_ngu_1, 20261215140100_mon_gcpt_en_song_ngu_2
 # ĐÃ CHẠY 11/12/2026 (chạy tay, sau thử trong giao dịch rollback): 20261211170000_ta_khoan_cong_them
