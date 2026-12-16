@@ -4,6 +4,7 @@
 Dùng: python3 build.py  → theory.html + bundle.json
 Song ngữ theo khuôn `.tl-bi` (EN | VI). Số liệu thống nhất với bài tiếng Việt gcpt-bai-4-ecm (khoảng + "tham khảo").
 """
+import html
 import json
 import pathlib
 import sys
@@ -22,6 +23,20 @@ def bi(en, vi):
 
 def bi_list(pairs):
     return "\n".join(bi(en, vi) for en, vi in pairs)
+
+
+def video(kind_en, kind_vi, vid, title_en, title_vi, author, watch_en, watch_vi, start=None, end=None):
+    """Khung nhúng video YouTube (CSS .tl-box--video/.tl-video có sẵn). Chỉ nhúng, không tải về."""
+    q = "?rel=0" + (f"&amp;start={start}" if start is not None else "") + (f"&amp;end={end}" if end is not None else "")
+    e = html.escape
+    return (f'<div class="tl-box tl-box--video">\n'
+            f'<p class="tl-label">🎬 Video · {kind_en} / {kind_vi}: {e(title_en)} — {e(title_vi)}</p>\n'
+            f'<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/{vid}{q}" title="{e(title_en)}" '
+            f'loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>\n'
+            f'<div class="tl-bi"><p class="tl-bi-en" lang="en"><strong>Watch for:</strong> {watch_en}</p>'
+            f'<p class="tl-bi-vi" lang="vi"><strong>Nhìn vào:</strong> {watch_vi}</p></div>\n'
+            f'<p class="tl-video-nguon">Source / Nguồn: <a href="https://www.youtube.com/watch?v={vid}" target="_blank" '
+            f'rel="noopener">{e(author)} (YouTube)</a></p>\n</div>')
 
 
 # mp3 giọng neural (tao_giong_doc.py); thiếu file thì trang rơi về giọng máy của trình duyệt.
@@ -258,6 +273,10 @@ A(bi_list([
      "Vì vậy dung dịch chảy qua khe với vận tốc từ vài m/s đến vài chục m/s (giá trị tham khảo)."),
 ]))
 A('</details>')
+A(video("Principle", "Nguyên lý", "DLzyGezKrJQ", "Discover the Power of PECM – part 1: Galvanic process",
+        "Nguyên lý điện phân của gia công điện hoá", "Ter Hoek - Precision Solutions",
+        "the workpiece is the anode (+) and the tool the cathode (−); the metal removed follows Faraday's law.",
+        "phôi là cực dương (+), dụng cụ là cực âm (−); lượng kim loại bóc đi theo định luật Faraday."))
 
 A('<h4>Equipment / Thiết bị chính</h4>')
 A(bi_list([
@@ -284,7 +303,7 @@ A(r'''<div class="tl-fx">
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$m$</span><span>dissolved mass · khối lượng kim loại tan (g)</span></li>
 <li><span class="tl-sym">$\eta$</span><span>current efficiency · hiệu suất dòng điện (0–1), thực tế nhỏ hơn 1 vì một phần dòng sinh khí</span></li>
-<li><span class="tl-sym">$A$</span><span>molar mass · khối lượng mol (g/mol); iron / sắt: 55,85</span></li>
+<li><span class="tl-sym">$A$</span><span>molar mass · khối lượng mol (g/mol); iron: 55.85 · sắt: 55,85</span></li>
 <li><span class="tl-sym">$I,\ t$</span><span>current (A), time (s) · cường độ dòng, thời gian</span></li>
 <li><span class="tl-sym">$z$</span><span>valency · hoá trị khi tan (Fe → Fe²⁺: $z=2$)</span></li>
 <li><span class="tl-sym">$F$</span><span>Faraday constant · hằng số Faraday, 96 485 C/mol</span></li>
@@ -296,7 +315,7 @@ A(r'''<div class="tl-fx">
 <p>$$\dot V=\dfrac{\eta\,A\,I}{z\,F\,\rho}\qquad v=\dfrac{\dot V}{S}=\dfrac{\eta\,A\,J}{z\,F\,\rho}$$</p>
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$\dot V$</span><span>volume removed per second · thể tích bóc mỗi giây (cm³/s)</span></li>
-<li><span class="tl-sym">$\rho$</span><span>density · khối lượng riêng (g/cm³); iron / sắt: 7,86</span></li>
+<li><span class="tl-sym">$\rho$</span><span>density · khối lượng riêng (g/cm³); iron: 7.86 · sắt: 7,86</span></li>
 <li><span class="tl-sym">$J$</span><span>current density · mật độ dòng $=I/S$ (A/cm²)</span></li>
 <li><span class="tl-sym">$v$</span><span>tool feed rate · tốc độ tiến dụng cụ (cm/s)</span></li>
 </ul>
@@ -423,6 +442,10 @@ A(bi_list([
 ]))
 A('<p>So sánh với EDM, cắt dây, laser: xem Bài 11.</p>')
 A('</div>')
+A(video("In the shop", "Gia công thực tế", "VzmVrJAIhew", "Electro chemical machining EMAG ECM/PECM",
+        "Máy gia công điện hoá EMAG", "EMAG",
+        "the tool comes close to the part but never touches it, and the finished parts need no deburring.",
+        "dụng cụ tiến sát phôi nhưng không chạm, chi tiết làm xong không cần làm sạch bavia."))
 A(quiz("q4",
        "A mould maker needs ONE small cavity in a hardened-steel insert, with sharp inside corners. Best choice?",
        "Xưởng khuôn cần MỘT hốc nhỏ trên miếng ghép thép tôi, góc trong sắc. Chọn phương án nào?",

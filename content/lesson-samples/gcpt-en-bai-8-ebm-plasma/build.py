@@ -6,6 +6,7 @@ Khuôn song ngữ `.tl-bi` như bài mẫu gcpt-bai-7b-sieu-am-song-ngu (môn `g
 Số liệu kỹ thuật thống nhất với bài tiếng Việt gcpt-bai-8-ebm-plasma, ghi dạng khoảng + "tham khảo"
 (docs/MON-GCPT-QUY-CACH.md).
 """
+import html
 import json
 import pathlib
 import sys
@@ -24,6 +25,20 @@ def bi(en, vi):
 
 def bi_list(pairs):
     return "\n".join(bi(en, vi) for en, vi in pairs)
+
+
+def video(kind_en, kind_vi, vid, title_en, title_vi, author, watch_en, watch_vi, start=None, end=None):
+    """Khung nhúng video YouTube (CSS .tl-box--video/.tl-video có sẵn). Chỉ nhúng, không tải về."""
+    q = "?rel=0" + (f"&amp;start={start}" if start is not None else "") + (f"&amp;end={end}" if end is not None else "")
+    e = html.escape
+    return (f'<div class="tl-box tl-box--video">\n'
+            f'<p class="tl-label">🎬 Video · {kind_en} / {kind_vi}: {e(title_en)} — {e(title_vi)}</p>\n'
+            f'<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/{vid}{q}" title="{e(title_en)}" '
+            f'loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>\n'
+            f'<div class="tl-bi"><p class="tl-bi-en" lang="en"><strong>Watch for:</strong> {watch_en}</p>'
+            f'<p class="tl-bi-vi" lang="vi"><strong>Nhìn vào:</strong> {watch_vi}</p></div>\n'
+            f'<p class="tl-video-nguon">Source / Nguồn: <a href="https://www.youtube.com/watch?v={vid}" target="_blank" '
+            f'rel="noopener">{e(author)} (YouTube)</a></p>\n</div>')
 
 
 # mp3 giọng neural (tao_giong_doc.py); thiếu file thì trang rơi về giọng máy của trình duyệt.
@@ -253,7 +268,7 @@ A('<p>Đọc lướt bảng một lượt; các mục sau dùng lại đúng nh�
 A(glossary())
 
 A('<h3>III. EBM principle / Nguyên lý EBM</h3>')
-A('<p class="tl-meo">🧠 <b>Accelerate – Focus – Hit – Heat · Tăng tốc – Hội tụ – Va – Nóng</b></p>')
+A('<p class="tl-meo">🧠 <b>Emit – Accelerate – Focus – Hit – Heat · Phát – Tăng tốc – Hội tụ – Va – Nóng</b></p>')
 A(bi_list([
     ("<strong>Emit:</strong> the heated <strong>cathode</strong> of the <strong>electron gun</strong> releases electrons.",
      "<strong>Phát:</strong> <strong>catốt</strong> nung nóng của <strong>súng điện tử</strong> phát ra electron."),
@@ -267,6 +282,10 @@ A(bi_list([
 A('<!--FIG1-->')
 A(bi("Why a vacuum? Electrons are very light. Gas molecules scatter them, so the beam spreads and loses energy.",
      "Vì sao cần chân không? Electron rất nhẹ. Phân tử khí làm chúng tán xạ, chùm loe ra và mất năng lượng."))
+A(video("Principle", "Nguyên lý", "Cy_R-iZpH8Q", "Electron beam welding animation: CGI explainer", "Hoạt hình chùm điện tử (hàn chùm điện tử)",
+        "Cambridge Vacuum Engineering",
+        "the heated cathode, the high voltage that accelerates the electrons, the magnetic lens and deflection coils, and the vacuum chamber. The same gun is used for EBM; here the beam welds.",
+        "catốt nung nóng, điện áp cao tăng tốc electron, thấu kính từ và cuộn lệch, buồng chân không. Súng điện tử này cũng dùng cho EBM; trong video chùm được dùng để hàn."))
 A(r'''<details class="tl-details tl-more">
 <summary>🧮 Worked example / Ví dụ: power density of a small beam</summary>
 <p>$U = 100\ \text{kV}$, beam current / dòng chùm $I_b = 1\ \text{mA}$: $P = U\cdot I_b = 100\ \text{W}$.</p>
@@ -326,6 +345,10 @@ A('''<div class="tl-scroll"><table class="tl-table tl-table--bi">
 <tr><td>Cons · Nhược</td><td lang="en">expensive; vacuum pump-down for every load; part size limited by the chamber; slightly tapered holes</td><td lang="vi">đắt; mỗi lần nạp phôi phải hút chân không; phôi giới hạn theo buồng; lỗ hơi côn</td></tr>
 <tr><td>Uses · Ứng dụng</td><td lang="en">turbine-blade cooling holes, filter-screen holes, micro-drilling, <strong>electron beam welding</strong> (deep, narrow welds)</td><td lang="vi">lỗ làm mát cánh tuabin, lỗ lưới lọc, khoan vi mô, <strong>hàn chùm điện tử</strong> (mối hàn sâu, hẹp)</td></tr>
 </tbody></table></div>''')
+A(video("In the shop", "Gia công thực tế", "-Ghqda-s45w", "Electron beam perforation", "Khoan lỗ hàng loạt bằng chùm điện tử",
+        "pro beam Group",
+        "the pulsed beam drilling hole after hole while the part turns — thousands of equal holes of about 0.1 mm, like a filter screen.",
+        "chùm xung khoan hết lỗ này tới lỗ khác khi phôi quay — hàng nghìn lỗ đều nhau cỡ 0,1 mm, như lưới lọc."))
 A('''<div class="tl-trap">
 <h4>Trap / Bẫy: “X-rays, so everyone nearby is exposed”?</h4>''')
 A(bi("X-rays appear when electrons are stopped in the workpiece. The chamber is fully shielded (often with lead); the operator stays outside. The real danger: opening the door wrongly or repairing without the interlock.",
@@ -355,6 +378,14 @@ A('<!--FIG2-->')
 A(bi(
     "<strong>Conductive metals only:</strong> the arc must pass through the plate to close the circuit. Steel, stainless steel, aluminium and copper: yes. Wood, plastic, glass, ceramics: no (with an ordinary transferred-arc torch).",
     "<strong>Chỉ kim loại dẫn điện:</strong> hồ quang phải đi qua tấm để khép mạch. Thép, inox, nhôm, đồng: cắt được. Gỗ, nhựa, kính, gốm: không (với đầu cắt hồ quang chuyển thông thường)."))
+A(video("Principle", "Nguyên lý", "aQ7pfjtlVUk", "How does plasma cutting work", "Cắt plasma hoạt động thế nào",
+        "Hypertherm Asia Pacific",
+        "gas becomes plasma when the arc ionises it; the nozzle squeezes the arc; the jet melts the metal and blows it out of the kerf.",
+        "khí thành plasma khi hồ quang ion hoá nó; vòi phun thắt hồ quang; tia làm chảy kim loại và thổi khỏi rãnh cắt."))
+A(video("In the shop", "Gia công thực tế", "k_KFfgF9HNw", "XPR460: pierce and cut 50 mm aluminium", "XPR460: xuyên lỗ và cắt nhôm dày 50 mm",
+        "Hypertherm Asia Pacific",
+        "the torch pierces first, then moves; watch the bright arc and the molten metal blown out under the plate.",
+        "mỏ cắt xuyên lỗ trước rồi mới chạy; nhìn hồ quang sáng và kim loại chảy bị thổi ra phía dưới tấm."))
 A('<details class="tl-details tl-more"><summary>🔥 Plasma vs oxy-fuel / Plasma khác cắt oxy – khí cháy</summary>')
 A(bi_list([
     ("<strong>Not oxy-fuel:</strong> an oxy-fuel flame burns (oxidises) carbon steel, so it cannot cut stainless steel or aluminium. Plasma melts and blows, so it cuts any conductive metal.",

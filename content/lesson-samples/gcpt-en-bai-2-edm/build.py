@@ -5,6 +5,7 @@ Dùng: python3 build.py  → theory.html + bundle.json
 Khuôn theo gcpt-bai-7b-sieu-am-song-ngu/build.py. Số liệu thống nhất với Bài 2 tiếng Việt (gcpt-bai-2-edm),
 ghi dạng khoảng + "tham khảo" (docs/MON-GCPT-QUY-CACH.md).
 """
+import html
 import json
 import pathlib
 import sys
@@ -23,6 +24,20 @@ def bi(en, vi):
 
 def bi_list(pairs):
     return "\n".join(bi(en, vi) for en, vi in pairs)
+
+
+def video(kind_en, kind_vi, vid, title_en, title_vi, author, watch_en, watch_vi, start=None, end=None):
+    """Khung nhúng YouTube (chỉ nhúng, không tải về). kind: Principle/Nguyên lý hoặc In the shop/Gia công thực tế."""
+    q = "?rel=0" + (f"&amp;start={start}" if start is not None else "") + (f"&amp;end={end}" if end is not None else "")
+    t = html.escape(f"{title_en} — {title_vi}")
+    return ('<div class="tl-box tl-box--video">\n'
+            f'<p class="tl-label">🎬 Video · {kind_en} / {kind_vi}: {html.escape(title_en)} — {html.escape(title_vi)}</p>\n'
+            f'<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/{vid}{q}" title="{t}" loading="lazy" '
+            'allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>\n'
+            f'<div class="tl-bi"><p class="tl-bi-en" lang="en"><strong>Watch for:</strong> {watch_en}</p>'
+            f'<p class="tl-bi-vi" lang="vi"><strong>Nhìn vào:</strong> {watch_vi}</p></div>\n'
+            f'<p class="tl-video-nguon">Source / Nguồn: <a href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener">{html.escape(author)} (YouTube)</a></p>\n'
+            '</div>')
 
 
 # mp3 giọng neural (tao_giong_doc.py); thiếu file thì trang rơi về giọng máy của trình duyệt.
@@ -274,6 +289,10 @@ A(bi_list([
     ("No contact means almost no cutting force: thin ribs do not bend, and the electrode need not be harder than the work.",
      "Không tiếp xúc nên gần như không có lực cắt: gân mỏng không bị cong, điện cực không cần cứng hơn phôi."),
 ]))
+A(video("Principle", "Nguyên lý", "L1D5DLWWMp8",
+        "Electrical Discharge Machining", "Gia công tia lửa điện", "Tooling U-SME",
+        "each spark melts a tiny spot, and the electrode never touches the work — there is no cutting force.",
+        "mỗi tia lửa làm chảy một điểm nhỏ, điện cực không bao giờ chạm phôi — không có lực cắt."))
 A(quiz("q2",
        "Which statement about die-sinking EDM is correct?",
        "Phát biểu nào về EDM khuôn chìm là đúng?",
@@ -309,7 +328,7 @@ A('''<details class="tl-details tl-more">
 <table class="tl-table">
 <thead><tr><th>Quantity / Đại lượng</th><th>Range / Khoảng</th></tr></thead>
 <tbody>
-<tr><td>Spark gap · khe phóng điện</td><td>a few tens to a few hundred µm · vài chục đến vài trăm µm</td></tr>
+<tr><td>Spark gap · khe phóng điện</td><td>about 10 µm (finishing) to a few hundred µm (heavy roughing) · cỡ 10 µm (xung tinh) đến vài trăm µm (xung thô mạnh)</td></tr>
 <tr><td>Pulse rate · số xung</td><td>thousands to hundreds of thousands per second · hàng nghìn đến hàng trăm nghìn xung/giây</td></tr>
 <tr><td>Surface roughness Ra · độ nhám</td><td>below 1 µm (finishing) to over 10 µm (roughing) · dưới 1 µm đến hơn chục µm</td></tr>
 <tr><td>Accuracy · độ chính xác</td><td>tens of µm under stable conditions · cỡ hàng chục µm</td></tr>
@@ -385,6 +404,11 @@ A('''<div class="tl-scroll"><table class="tl-table tl-table--bi">
 A('<h4>3. Applications / Ứng dụng</h4>')
 A(bi("Cavities of injection moulds, stamping dies and forging dies; deep narrow ribs; sharp inner corners; parts machined after hardening.",
      "Lòng khuôn ép nhựa, khuôn dập, khuôn rèn; gân sâu hẹp; góc trong nhọn; chi tiết gia công sau khi tôi."))
+A(video("In the shop", "Gia công thực tế", "GKFLnJNxc6w",
+        "Introduction to Sinker/Ram EDM", "EDM khuôn chìm tại xưởng", "ReliableEDM",
+        "a hex electrode plunges a blind hex cavity: the oil turns dark with debris, fumes are extracted, then lower-energy finishing pulses give a fine surface.",
+        "điện cực lục giác khoét hốc kín đáy: dầu đen dần vì mạt, khói được hút, rồi xung tinh năng lượng thấp cho bề mặt mịn.",
+        start=188, end=345))
 A('''<details class="tl-details tl-more">
 <summary>⚠️ Safety / An toàn</summary>''')
 A(bi_list([

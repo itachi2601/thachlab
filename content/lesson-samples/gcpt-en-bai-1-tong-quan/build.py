@@ -6,6 +6,7 @@ Song ngữ theo khuôn `.tl-bi` (EN trái | VI phải trên màn rộng, xếp d
 Số liệu thống nhất với Bài 1 tiếng Việt (gcpt-bai-1-tong-quan) và các bài công nghệ 2–9; ghi dạng khoảng + "tham khảo"
 (docs/MON-GCPT-QUY-CACH.md). Bỏ phần "cách học môn / nhóm / rubric" (để ở bài tiếng Việt).
 """
+import html
 import json
 import pathlib
 import sys
@@ -24,6 +25,20 @@ def bi(en, vi):
 
 def bi_list(pairs):
     return "\n".join(bi(en, vi) for en, vi in pairs)
+
+
+def video(kind_en, kind_vi, vid, title_en, title_vi, author, watch_en, watch_vi, start=None, end=None):
+    """Khung nhúng YouTube (chỉ nhúng, không tải về). kind: Principle/Nguyên lý hoặc In the shop/Gia công thực tế."""
+    q = "?rel=0" + (f"&amp;start={start}" if start is not None else "") + (f"&amp;end={end}" if end is not None else "")
+    t = html.escape(f"{title_en} — {title_vi}")
+    return ('<div class="tl-box tl-box--video">\n'
+            f'<p class="tl-label">🎬 Video · {kind_en} / {kind_vi}: {html.escape(title_en)} — {html.escape(title_vi)}</p>\n'
+            f'<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/{vid}{q}" title="{t}" loading="lazy" '
+            'allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>\n'
+            f'<div class="tl-bi"><p class="tl-bi-en" lang="en"><strong>Watch for:</strong> {watch_en}</p>'
+            f'<p class="tl-bi-vi" lang="vi"><strong>Nhìn vào:</strong> {watch_vi}</p></div>\n'
+            f'<p class="tl-video-nguon">Source / Nguồn: <a href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener">{html.escape(author)} (YouTube)</a></p>\n'
+            '</div>')
 
 
 # mp3 giọng neural (tao_giong_doc.py); thiếu file thì trang rơi về giọng máy của trình duyệt.
@@ -294,6 +309,11 @@ A(bi_list([
     ("<strong>Chemical / electrochemical</strong> (ECM, CHM, PCM): the metal is dissolved — no heat, no force.",
      "<strong>Hoá – điện hoá</strong> (ECM, CHM, PCM): kim loại bị hoà tan — không nhiệt, không lực."),
 ]))
+A(video("Principle", "Nguyên lý", "j8_nZVIsNdI",
+        "Non-traditional machining processes", "Tổng quan các phương pháp phi truyền thống", "Manufacturing Processes course",
+        "the reasons for NTM (hard materials, complex shapes, no surface damage) and the energy groups. The lecture splits chemical and electrochemical into two groups; this lesson puts them together.",
+        "các lý do cần phi truyền thống (vật liệu cứng, hình phức tạp, không hại bề mặt) và các nhóm năng lượng. Bài giảng tách hoá và điện hoá thành hai nhóm; bài này gộp làm một.",
+        start=0, end=185))
 A('<h4>Rough comparison / So sánh sơ bộ</h4>')
 A('''<div class="tl-scroll"><table class="tl-table tl-table--bi">
 <thead><tr><th lang="en">Process · Công nghệ</th><th lang="en">Mechanism · Cơ chế</th><th>Workpiece · Vật liệu hợp</th><th>Accuracy · Độ chính xác</th></tr></thead>
@@ -304,7 +324,7 @@ A('''<div class="tl-scroll"><table class="tl-table tl-table--bi">
 <tr><td lang="en"><strong>PAM</strong></td><td>plasma arc melts<br><em>hồ quang plasma làm chảy</em></td><td>conductive plates, thick<br><em>tấm kim loại dẫn điện, dày</em></td><td>low · thấp</td></tr>
 <tr><td lang="en"><strong>ECM</strong></td><td>anodic dissolution<br><em>hoà tan anode</em></td><td>conductive only<br><em>chỉ vật liệu dẫn điện</em></td><td>medium · trung bình</td></tr>
 <tr><td lang="en"><strong>CHM, PCM</strong></td><td>etching through a mask<br><em>ăn mòn qua mặt nạ</em></td><td>thin sheet metal<br><em>tấm kim loại mỏng</em></td><td>good on thin sheet · tốt với tấm mỏng</td></tr>
-<tr><td lang="en"><strong>USM</strong></td><td>grains hammered in<br><em>hạt mài bị đập vào phôi</em></td><td>brittle: glass, ceramics<br><em>giòn: kính, gốm, silic</em></td><td>medium · trung bình</td></tr>
+<tr><td lang="en"><strong>USM</strong></td><td>grains hammered in<br><em>hạt mài bị đập vào phôi</em></td><td>brittle: glass, ceramics, silicon<br><em>giòn: kính, gốm, silic</em></td><td>medium · trung bình</td></tr>
 <tr><td lang="en"><strong>WJM, AWJ</strong></td><td>jet erosion<br><em>tia nước bào mòn</em></td><td>almost all (AWJ)<br><em>hầu hết (AWJ)</em></td><td>medium · trung bình</td></tr>
 </tbody></table></div>''')
 A(bi("Qualitative only (reference). Each row is studied in its own lesson.",
@@ -366,6 +386,10 @@ A(bi_list([
     ("<strong>Sheet and plate cutting:</strong> composites, stone, glass (AWJ); thick steel plate (PAM).",
      "<strong>Cắt tấm:</strong> composite, đá, kính (tia nước có hạt mài); thép tấm dày (plasma)."),
 ]))
+A(video("In the shop", "Gia công thực tế", "5OMH00G7JJM",
+        "Blade and Vane Cooling Hole EDM Drilling", "Khoan lỗ làm mát cánh tuabin bằng EDM", "Makino Inc.",
+        "a tube electrode sparks a cooling hole with a shaped diffuser into 5 mm thick Inconel 718 — a nickel alloy that is hard to drill.",
+        "điện cực ống phóng tia lửa khoan lỗ làm mát có miệng loe trên Inconel 718 dày 5 mm — hợp kim niken khó khoan."))
 
 A('''<div class="tl-trap">
 <h4>Trap / Bẫy: “NTM is better, so always use it”</h4>''')
