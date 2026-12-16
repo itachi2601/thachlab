@@ -6,6 +6,7 @@ Khuôn: content/lesson-samples/gcpt-bai-7b-sieu-am-song-ngu/build.py (`.tl-bi`, 
 Số liệu kỹ thuật thống nhất với Bài 9 tiếng Việt (gcpt-bai-9-hoa-hoc), ghi dạng khoảng + "tham khảo"
 (docs/MON-GCPT-QUY-CACH.md).
 """
+import html
 import json
 import pathlib
 import sys
@@ -24,6 +25,21 @@ def bi(en, vi):
 
 def bi_list(pairs):
     return "\n".join(bi(en, vi) for en, vi in pairs)
+
+
+def video(kind_en, kind_vi, vid, title_en, title_vi, author, watch_en, watch_vi, start=None, end=None):
+    """Khung nhúng video YouTube (chỉ nhúng, không tải về) — CSS .tl-box--video/.tl-video có sẵn."""
+    q = "?rel=0" + (f"&amp;start={start}" if start else "") + (f"&amp;end={end}" if end else "")
+    t = html.escape(title_en)
+    return (f'<div class="tl-box tl-box--video">\n'
+            f'<p class="tl-label">🎬 Video · {kind_en} / {kind_vi}: {t} — {html.escape(title_vi)}</p>\n'
+            f'<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/{vid}{q}" title="{t}" '
+            f'loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>\n'
+            f'<div class="tl-bi"><p class="tl-bi-en" lang="en"><strong>Watch for:</strong> {watch_en}</p>'
+            f'<p class="tl-bi-vi" lang="vi"><strong>Nhìn vào:</strong> {watch_vi}</p></div>\n'
+            f'<p class="tl-video-nguon">Source / Nguồn: <a href="https://www.youtube.com/watch?v={vid}" '
+            f'target="_blank" rel="noopener">{html.escape(author)} (YouTube)</a></p>\n'
+            f'</div>')
 
 
 # mp3 giọng neural (tao_giong_doc.py); thiếu file thì trang rơi về giọng máy của trình duyệt.
@@ -276,6 +292,11 @@ A(bi_list([
      "<strong>Ăn rồi tẩy:</strong> phun dung dịch đồng thời hai mặt; bỏ cản quang, rửa, sấy."),
 ]))
 A('<!--FIG1-->')
+A(video("Principle", "Nguyên lý", "A691Jqi14fI",
+         "Chemical Etching Process: A Step-by-Step Guide", "Quy trình ăn mòn hoá học từng bước",
+         "Precision Micro",
+         "the seven steps in order: clean, laminate the photoresist, print with UV through the phototool, develop, etch, strip.",
+         "bảy bước theo thứ tự: làm sạch, cán lớp cản quang, chiếu UV qua phim, hiện hình, ăn mòn, tẩy."))
 A(quiz("q2",
        "What is the main difference between CHM/PCM and ECM (Lesson 4)?",
        "Điểm khác chính giữa CHM/PCM và ECM (Bài 4) là gì?",
@@ -418,6 +439,11 @@ A(bi_list([
      "Dung dịch đã dùng và nước rửa phải được xử lý, <strong>trung hoà</strong> trước khi xả, không đổ thẳng xuống cống."),
 ]))
 A('</details>')
+A(video("In the shop", "Gia công thực tế", "2HR7qtbXM_4",
+         "Chemical Etching Process Video", "Video quy trình ăn mòn hoá học tại xưởng",
+         "Precision Micro",
+         "the sheet sandwiched between front and rear phototools, then sprayed with etchant from both sides — the burr-free edges come from etching, not cutting.",
+         "tấm kẹp giữa phim mặt trước và mặt sau, rồi được phun dung dịch từ hai phía — mép không bavia vì được ăn mòn, không phải cắt."))
 A('<h4>Choosing CHM/PCM / Chọn CHM/PCM</h4>')
 A('''<div class="tl-box tl-note">
 <p class="tl-label">🧭 When to choose / Khi nào chọn (nối sang Bài 11)</p>''')

@@ -6,6 +6,7 @@ Song ngữ theo khuôn `.tl-bi` (EN trái | VI phải trên màn rộng, xếp d
 Số liệu kỹ thuật thống nhất với Bài 5 tiếng Việt (gcpt-bai-5-laser), ghi dạng khoảng + "tham khảo"
 (docs/MON-GCPT-QUY-CACH.md). Phiếu nhóm và câu tự luận mẫu để ở bài tiếng Việt.
 """
+import html
 import json
 import pathlib
 import sys
@@ -24,6 +25,21 @@ def bi(en, vi):
 
 def bi_list(pairs):
     return "\n".join(bi(en, vi) for en, vi in pairs)
+
+
+def video(kind_en, kind_vi, vid, title_en, title_vi, author, watch_en, watch_vi, start=None, end=None):
+    """Khung nhúng video YouTube (chỉ nhúng, không tải về) — CSS .tl-box--video/.tl-video có sẵn."""
+    q = "?rel=0" + (f"&amp;start={start}" if start else "") + (f"&amp;end={end}" if end else "")
+    t = html.escape(title_en)
+    return (f'<div class="tl-box tl-box--video">\n'
+            f'<p class="tl-label">🎬 Video · {kind_en} / {kind_vi}: {t} — {html.escape(title_vi)}</p>\n'
+            f'<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/{vid}{q}" title="{t}" '
+            f'loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>\n'
+            f'<div class="tl-bi"><p class="tl-bi-en" lang="en"><strong>Watch for:</strong> {watch_en}</p>'
+            f'<p class="tl-bi-vi" lang="vi"><strong>Nhìn vào:</strong> {watch_vi}</p></div>\n'
+            f'<p class="tl-video-nguon">Source / Nguồn: <a href="https://www.youtube.com/watch?v={vid}" '
+            f'target="_blank" rel="noopener">{html.escape(author)} (YouTube)</a></p>\n'
+            f'</div>')
 
 
 # mp3 giọng neural (tao_giong_doc.py); thiếu file thì trang rơi về giọng máy của trình duyệt.
@@ -253,6 +269,11 @@ A(bi_list([
 A('<!--FIG1-->')
 A(bi("No contact: no cutting force, no tool wear. Material is removed by <strong>heat</strong>.",
      "Không tiếp xúc: không lực cắt, không mòn dụng cụ. Vật liệu bị bóc bằng <strong>nhiệt</strong>."))
+A(video("Principle", "Nguyên lý", "SIjUVCho_xU",
+        "How does laser cutting work? Basics explained", "Cắt laser hoạt động thế nào",
+        "Trotec Laser",
+        "the lens focusing the beam to a tiny spot, and how power and speed decide whether the cut goes through.",
+        "thấu kính dồn chùm tia vào một điểm rất nhỏ, và công suất – tốc độ quyết định vết cắt có thủng hết hay không."))
 A('<h4>Two key numbers / Hai con số then chốt</h4>')
 A(r'''<div class="tl-fx">
 <p class="tl-fx-name">Power density and line energy / Cường độ chùm và năng lượng đường</p>
@@ -340,6 +361,16 @@ A(quiz("q3",
        "<p>Oxygen leaves a dark oxide that must be ground off; without gas the melt sticks to the bottom of the kerf.</p>"
        "<p>Ôxy để lại lớp ôxit đen phải mài trước khi hàn; không có khí trợ thì kim loại lỏng bám lại đáy rãnh. Gợi ý: cạnh sáng nghĩa là không ôxit.</p>"))
 
+A(video("In the shop", "Gia công thực tế", "2slJeVFwwyU",
+        "TRUMPF laser cutting: TruDisk 24001", "Cắt laser 24 kW trên tấm dày",
+        "TRUMPFtube",
+        "a 24 kW solid-state laser (same ≈1 µm band as fiber) cutting thick sheet: the molten metal is blown out of the bottom of the kerf.",
+        "laser rắn 24 kW (cùng dải ≈1 µm như laser fiber) cắt tấm dày: kim loại lỏng bị khí trợ thổi ra ở đáy rãnh cắt."))
+A(video("In the shop", "Gia công thực tế", "ZEnQr5XTtdk",
+        "Laser Drilling with LASERTEC PowerDrill Series by DMG MORI", "Khoan lỗ làm mát cánh tuabin bằng laser",
+        "DMG MORI",
+        "the 5-axis head drilling rows of angled cooling holes in turbine parts — the starting problem of this lesson.",
+        "đầu 5 trục khoan từng dãy lỗ làm mát xiên trên chi tiết tuabin — chính là tình huống mở bài."))
 A('<h3>VI. Quality, materials and pitfalls / Chất lượng, vật liệu và bẫy</h3>')
 A('<h4>1. Heat effects and defects / Ảnh hưởng nhiệt và khuyết tật</h4>')
 A('<!--FIG2-->')
@@ -642,14 +673,14 @@ QS = [
       "Class 4 is the highest hazard class: direct and reflected beams injure eyes and skin and can start fires.",
       "Cấp 4 là cấp nguy hiểm cao nhất: chùm trực tiếp và phản xạ đều gây tổn thương mắt, da và gây cháy."),
     # 19 — b
-    Q("A carbon steel plate 80 mm thick must be cut into simple shapes. Which process is the most economical?",
-      "Cần cắt tấm thép cacbon dày 80 mm thành các hình đơn giản. Phương pháp nào kinh tế nhất?",
+    Q("A carbon steel plate 80 mm thick must be cut into simple shapes. Of the four processes below, which is the most economical?",
+      "Cần cắt tấm thép cacbon dày 80 mm thành các hình đơn giản. Trong bốn phương pháp dưới đây, phương pháp nào kinh tế nhất?",
       [("Fiber laser cutting", "cắt laser fiber"),
        ("Plasma cutting", "cắt plasma"),
        ("CO₂ laser cutting", "cắt laser CO₂"),
        ("Laser marking", "khắc laser")], 1,
-      "Laser cutting is economical only up to a few tens of mm; very thick plate goes to plasma (or water jet).",
-      "Laser chỉ cắt kinh tế tới vài chục mm; tấm rất dày chuyển sang plasma (hoặc tia nước).", "trung-binh"),
+      "Laser cutting is economical only up to a few tens of mm (a 24 kW machine reaches about 40–60 mm); thicker plate goes to high-power plasma, and in practice oxy-fuel is often the cheapest for very thick carbon steel.",
+      "Laser chỉ cắt kinh tế tới vài chục mm (máy 24 kW tới khoảng 40–60 mm); tấm dày hơn chuyển sang plasma công suất lớn, thực tế thép cacbon rất dày còn hay cắt bằng ôxy–khí cháy cho rẻ nhất.", "trung-binh"),
     # 20 — c
     Q("Stainless steel 3 mm, complex profile with small holes, new design every month, bright edge for welding. Best choice?",
       "Inox dày 3 mm, biên dạng phức tạp nhiều lỗ nhỏ, mỗi tháng đổi mẫu, cạnh sáng để hàn. Chọn phương án nào?",

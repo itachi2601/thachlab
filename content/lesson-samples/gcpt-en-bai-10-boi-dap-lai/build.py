@@ -6,6 +6,7 @@ Song ngữ theo khuôn `.tl-bi` (EN trái | VI phải trên màn rộng, xếp d
 Số liệu kỹ thuật thống nhất với Bài 10 tiếng Việt (gcpt-bai-10-boi-dap-lai), ghi dạng khoảng + "tham khảo"
 (docs/MON-GCPT-QUY-CACH.md).
 """
+import html
 import json
 import pathlib
 import sys
@@ -24,6 +25,21 @@ def bi(en, vi):
 
 def bi_list(pairs):
     return "\n".join(bi(en, vi) for en, vi in pairs)
+
+
+def video(kind_en, kind_vi, vid, title_en, title_vi, author, watch_en, watch_vi, start=None, end=None):
+    """Khung nhúng video YouTube (chỉ nhúng, không tải về) — CSS .tl-box--video/.tl-video có sẵn."""
+    q = "?rel=0" + (f"&amp;start={start}" if start else "") + (f"&amp;end={end}" if end else "")
+    t = html.escape(title_en)
+    return (f'<div class="tl-box tl-box--video">\n'
+            f'<p class="tl-label">🎬 Video · {kind_en} / {kind_vi}: {t} — {html.escape(title_vi)}</p>\n'
+            f'<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/{vid}{q}" title="{t}" '
+            f'loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>\n'
+            f'<div class="tl-bi"><p class="tl-bi-en" lang="en"><strong>Watch for:</strong> {watch_en}</p>'
+            f'<p class="tl-bi-vi" lang="vi"><strong>Nhìn vào:</strong> {watch_vi}</p></div>\n'
+            f'<p class="tl-video-nguon">Source / Nguồn: <a href="https://www.youtube.com/watch?v={vid}" '
+            f'target="_blank" rel="noopener">{html.escape(author)} (YouTube)</a></p>\n'
+            f'</div>')
 
 
 # mp3 giọng neural (tao_giong_doc.py); thiếu file thì trang rơi về giọng máy của trình duyệt.
@@ -262,6 +278,12 @@ A(bi_list([
      "<strong>Hạ – Lặp:</strong> bàn hạ một lớp; lặp hàng nghìn lần trong <strong>khí trơ</strong>."),
 ]))
 A('<!--FIG1-->')
+A(video("Principle", "Nguyên lý", "r8_M995cwAA",
+         "What Is Laser Powder Bed Fusion?", "Nung chảy lớp bột bằng laser là gì?",
+         "AM Media | The Cool Parts Show",
+         "the recoater spreading a thin powder layer, the laser melting only the slice, the plate dropping one layer.",
+         "lưỡi gạt trải lớp bột mỏng, laser chỉ nung chảy lát cắt, bàn hạ xuống một lớp.",
+         start=30, end=235))
 A(bi("Overhangs need <strong>supports</strong>: they hold, anchor and cool the part.",
      "Phần nhô ra cần <strong>chống đỡ</strong>: đỡ, neo và dẫn nhiệt cho chi tiết."))
 A('<h4>2. DED / Đắp năng lượng định hướng</h4>')
@@ -401,6 +423,11 @@ A(bi_list([
     ("<strong>Assisted machining:</strong> tool vibration (ultrasonic) or a laser heating the metal ahead of the tool lowers cutting force.",
      "<strong>Gia công có hỗ trợ:</strong> rung siêu âm dụng cụ hoặc laser nung mềm kim loại trước dao làm giảm lực cắt."),
 ]))
+A(video("In the shop", "Gia công thực tế", "L3CkzQQFZXs",
+         "Additive Manufacturing – LASERTEC 65 DED", "Máy lai đắp laser + phay LASERTEC 65 DED",
+         "DMG MORI",
+         "the powder nozzle building up a wall, then the milling cutter finishing faces that will later be hard to reach.",
+         "vòi bột đắp thành vách, rồi dao phay làm tinh các mặt mà về sau khó tiếp cận."))
 A(quiz("q4",
        "Why is a metal part usually printed near-net and then machined, instead of printed to final size?",
        "Vì sao chi tiết kim loại thường được in gần hình rồi gia công tinh, thay vì in đúng kích thước cuối?",
@@ -428,6 +455,11 @@ A(bi_list([
     ("<strong>Applications:</strong> conformal-cooled mould inserts, lattice titanium implants, light aerospace brackets, repair of turbine blades, dies and shafts.",
      "<strong>Ứng dụng:</strong> lõi khuôn có kênh làm mát bám dạng, cấy ghép titan dạng lưới, giá đỡ hàng không nhẹ, sửa cánh tuabin, khuôn, trục."),
 ]))
+A(video("In the shop", "Gia công thực tế", "eMKojh1ynA4",
+         "DED for Gas Turbine Blade MRO", "DED sửa chữa cánh tuabin khí",
+         "Optomec",
+         "the machine first locating the worn blade tip, then cladding new metal only where it is missing.",
+         "máy dò vị trí đỉnh cánh mòn trước, rồi chỉ đắp kim loại mới vào chỗ bị thiếu."))
 A('''<div class="tl-trap">
 <h4>Trap / Bẫy: “AM will replace machining”</h4>''')
 A(bi("No. Simple solid parts in large numbers are much faster and cheaper by turning and milling.",

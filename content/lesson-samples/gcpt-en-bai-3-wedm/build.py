@@ -5,6 +5,7 @@ Dùng: python3 build.py  → theory.html + bundle.json
 Khuôn: content/lesson-samples/gcpt-bai-7b-sieu-am-song-ngu/build.py (khối `.tl-bi`, 🔊 `data-tl-speak`).
 Số liệu kỹ thuật thống nhất với bài tiếng Việt gcpt-bai-3-wedm, ghi dạng khoảng + "tham khảo" (docs/MON-GCPT-QUY-CACH.md).
 """
+import html
 import json
 import pathlib
 import sys
@@ -23,6 +24,20 @@ def bi(en, vi):
 
 def bi_list(pairs):
     return "\n".join(bi(en, vi) for en, vi in pairs)
+
+
+def video(kind_en, kind_vi, vid, title_en, title_vi, author, watch_en, watch_vi, start=None, end=None):
+    """Khung nhúng video YouTube (CSS .tl-box--video/.tl-video có sẵn). Chỉ nhúng, không tải về."""
+    q = "?rel=0" + (f"&amp;start={start}" if start is not None else "") + (f"&amp;end={end}" if end is not None else "")
+    e = html.escape
+    return (f'<div class="tl-box tl-box--video">\n'
+            f'<p class="tl-label">🎬 Video · {kind_en} / {kind_vi}: {e(title_en)} — {e(title_vi)}</p>\n'
+            f'<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/{vid}{q}" title="{e(title_en)}" '
+            f'loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>\n'
+            f'<div class="tl-bi"><p class="tl-bi-en" lang="en"><strong>Watch for:</strong> {watch_en}</p>'
+            f'<p class="tl-bi-vi" lang="vi"><strong>Nhìn vào:</strong> {watch_vi}</p></div>\n'
+            f'<p class="tl-video-nguon">Source / Nguồn: <a href="https://www.youtube.com/watch?v={vid}" target="_blank" '
+            f'rel="noopener">{e(author)} (YouTube)</a></p>\n</div>')
 
 
 # mp3 giọng neural (tao_giong_doc.py); thiếu file thì trang rơi về giọng máy của trình duyệt.
@@ -273,6 +288,9 @@ A(bi_list([
     ("Sparks also erode the wire. The wire keeps moving, so fresh wire always enters the cut and the kerf stays constant.",
      "Tia lửa cũng ăn mòn dây. Dây chạy liên tục nên luôn có đoạn mới vào vùng cắt, khe cắt giữ ổn định."),
 ]))
+A(video("Principle", "Nguyên lý", "pBueWfzb7P0", "How Wire EDM Works", "Máy cắt dây làm việc thế nào", "wireedmguy",
+        "the thin wire passes through the part without touching it; sparks in the water gap do the cutting.",
+        "sợi dây mảnh đi xuyên qua phôi mà không chạm; tia lửa trong khe nước làm nhiệm vụ cắt."))
 
 A('<h3>IV. Kerf and wire offset / Khe cắt và lượng bù dây</h3>')
 A('<p><strong>🔑 The kerf is wider than the wire.</strong><br><strong>Khe cắt rộng hơn dây.</strong></p>')
@@ -388,6 +406,11 @@ A(bi_list([
     ("<strong>Applications:</strong> punches and dies, gauges, cams, extrusion dies, electrodes for die-sinking EDM.",
      "<strong>Ứng dụng:</strong> chày, cối khuôn dập; dưỡng kiểm; cam; khuôn ép đùn; điện cực cho EDM khuôn chìm."),
 ]))
+A(video("In the shop", "Gia công thực tế", "KDFkRl-FHEM", "Machining 15 Flawless Parts Using a Brass Wire",
+        "Cắt 15 miếng ghép khuôn bằng dây đồng thau", "TITANS of CNC MACHINING",
+        "the operator threads the brass wire, then the rough pass and the next passes cut mould inserts from one plate.",
+        "người thợ xâu dây đồng thau, rồi lượt cắt thô và các lượt sau cắt các miếng ghép khuôn từ một tấm phôi.",
+        start=82, end=291))
 
 A('<h3>VIII. Traps and choice / Bẫy và lựa chọn</h3>')
 A('''<div class="tl-trap">

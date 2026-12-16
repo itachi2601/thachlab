@@ -6,6 +6,7 @@ Song ngữ theo khuôn `.tl-bi` (EN trái | VI phải trên màn rộng, xếp d
 Số liệu kỹ thuật thống nhất với bài tiếng Việt gcpt-bai-6-tia-nuoc, ghi dạng khoảng + "tham khảo"
 (docs/MON-GCPT-QUY-CACH.md). Khuôn code: gcpt-bai-7b-sieu-am-song-ngu/build.py.
 """
+import html
 import json
 import pathlib
 import sys
@@ -24,6 +25,21 @@ def bi(en, vi):
 
 def bi_list(pairs):
     return "\n".join(bi(en, vi) for en, vi in pairs)
+
+
+def video(kind_en, kind_vi, vid, title_en, title_vi, author, watch_en, watch_vi, start=None, end=None):
+    """Khung nhúng video YouTube (chỉ nhúng, không tải về) — CSS .tl-box--video/.tl-video có sẵn."""
+    q = "?rel=0" + (f"&amp;start={start}" if start else "") + (f"&amp;end={end}" if end else "")
+    t = html.escape(title_en)
+    return (f'<div class="tl-box tl-box--video">\n'
+            f'<p class="tl-label">🎬 Video · {kind_en} / {kind_vi}: {t} — {html.escape(title_vi)}</p>\n'
+            f'<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/{vid}{q}" title="{t}" '
+            f'loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>\n'
+            f'<div class="tl-bi"><p class="tl-bi-en" lang="en"><strong>Watch for:</strong> {watch_en}</p>'
+            f'<p class="tl-bi-vi" lang="vi"><strong>Nhìn vào:</strong> {watch_vi}</p></div>\n'
+            f'<p class="tl-video-nguon">Source / Nguồn: <a href="https://www.youtube.com/watch?v={vid}" '
+            f'target="_blank" rel="noopener">{html.escape(author)} (YouTube)</a></p>\n'
+            f'</div>')
 
 
 # mp3 giọng neural (tao_giong_doc.py); thiếu file thì trang rơi về giọng máy của trình duyệt.
@@ -278,6 +294,11 @@ A(bi_list([
     ("In AWJ the <strong>grains</strong> cut: each one erodes a tiny chip (micro-cutting in metals, micro-cracking in stone or glass). Water is only the carrier; garnet is used once.",
      "Trong AWJ, <strong>hạt mài</strong> mới cắt: mỗi hạt bóc một mảnh rất nhỏ (cắt vi mô ở kim loại, nứt vi mô ở đá, kính). Nước chỉ là chất mang; garnet dùng một lần."),
 ]))
+A(video("Principle", "Nguyên lý", "1dk0FxLaDg8",
+        "An Introduction to Waterjet Abrasive Cutting Heads", "Cấu tạo đầu cắt tia nước hạt mài",
+        "Hennco Waterjet Supply",
+        "the path inside the head: orifice → mixing chamber (garnet drawn in) → mixing tube — compare with Figure 1.",
+        "đường đi trong đầu cắt: lỗ phun → buồng trộn (garnet bị hút vào) → ống trộn — so với Hình 1."))
 A('''<div class="tl-scroll"><table class="tl-table tl-table--bi">
 <thead><tr><th>Item / Mục</th><th lang="en">WJM</th><th lang="en">AWJ</th></tr></thead>
 <tbody>
@@ -396,6 +417,16 @@ A(bi_list([
      "<strong>WJM:</strong> gioăng cao su, xốp, giấy, thực phẩm (bánh, đồ đông lạnh) — sạch, vệ sinh."),
 ]))
 A('</details>')
+A(video("In the shop", "Gia công thực tế", "0QldRMYen98",
+        "Cutting Composites", "Cắt composite bằng AWJ",
+        "OMAXCorp",
+        "clean composite edges with no burnt resin — the CFRP plate of the starting problem.",
+        "mép composite gọn, nhựa không cháy — đúng tấm CFRP ở tình huống mở bài."))
+A(video("In the shop", "Gia công thực tế", "b1Gan91P3aI",
+        "KMT Waterjet - Cutting fresh and frozen fish with pure water", "Cắt cá tươi và cá đông lạnh bằng nước thuần",
+        "KMTWaterjetCuttingEU",
+        "pure water (no abrasive) cutting fresh and frozen fish at about 360 MPa: WJM for soft materials and food.",
+        "nước thuần (không hạt mài) cắt cá tươi và đông lạnh ở khoảng 360 MPa: WJM cho vật liệu mềm và thực phẩm."))
 A('''<details class="tl-details tl-more">
 <summary>⚠️ Safety / An toàn</summary>''')
 A(bi_list([
