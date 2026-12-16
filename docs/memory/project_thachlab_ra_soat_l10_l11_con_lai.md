@@ -18,3 +18,5 @@ lesson_id: L10 B1–3 = 46,47,48; B13–22 = 58–67; L11 B1 = 20, B16–21 = 35
 - L10 B18 fig-4: dời nhãn F_msn sang phải ~6 px (góp ý kiem-code, chưa làm).
 - Dòng 🔑/Trả bài/Mang về nối ý bằng " · " ở hầu hết bài (lint) — chưa tách, văn có sẵn.
 - Bản sửa chỉ số cuối của L10 B15, 17, 19, 20, 21, 13 chưa soát độc lập vòng 3.
+
+- 16/12/2026: rà lại việc treo — đã xử lý hết phần sửa được (caption, nhãn, mũi tên, số chưa có nguồn) và đăng DB bài 12, 14, 46, 63; các mục còn lại đã được đợt khác sửa trước. Còn treo: hình OpenStax, quiz Đ/S bài 13/17/126 chờ thầy duyệt.
