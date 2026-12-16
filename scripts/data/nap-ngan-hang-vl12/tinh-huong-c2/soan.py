@@ -6,6 +6,10 @@ import json, os, html
 
 P = lambda s: f'<p class="text-base leading-relaxed my-2">{s}</p>'
 def H(*lines): return "".join(P(x) for x in lines)
+def BANG(h, rows):  # bảng số liệu đo nhiều lần (hàng tiêu đề + mỗi lần đo một hàng) — lib/question-table.ts dùng cùng class
+    th = "".join(f"<th>{x}</th>" for x in h)
+    tr = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows)
+    return f'<div class="q-table-wrap"><table class="q-table"><tbody><tr>{th}</tr>{tr}</tbody></table></div>'
 
 T204 = "Nội dung thuyết động học phân tử"
 T205 = "Mol, số Avogadro và lượng chất khí"
@@ -190,9 +194,8 @@ tf(T212, "trung-binh",
 
 # ---------------- 6. Thí nghiệm kiểm chứng định luật Boyle ----------------
 chum("th12c2-06", "Thí nghiệm kiểm chứng định luật Boyle",
-     r"Một nhóm học sinh nhốt một lượng không khí trong xi lanh kín có pít-tông, đầu xi lanh nối với áp kế. Học sinh đẩy pít-tông thật chậm và ghi lại thể tích $V$, áp suất $p$ của khí:",
-     r"$V$ (cm$^3$): $20$; $16$; $12$; $10$; $8$.",
-     r"$p$ ($10^{5}$ Pa): $1{,}01$; $1{,}24$; $1{,}66$; $2{,}01$; $2{,}48$.")
+     r"Một nhóm học sinh nhốt một lượng không khí trong xi lanh kín có pít-tông, đầu xi lanh nối với áp kế. Học sinh đẩy pít-tông thật chậm và ghi lại thể tích $V$, áp suất $p$ của khí ở bảng sau.")
+cur["dan"] += BANG([r"Lần đo", r"$V$ (cm$^3$)", r"$p$ ($10^{5}$ Pa)"], [(r"$1$", r"$20$", r"$1{,}01$"), (r"$2$", r"$16$", r"$1{,}24$"), (r"$3$", r"$12$", r"$1{,}66$"), (r"$4$", r"$10$", r"$2{,}01$"), (r"$5$", r"$8$", r"$2{,}48$")]); GROUPS[-1]["dan"] = cur["dan"]
 mc(T206, "de",
    r"Học sinh phải đẩy pít-tông thật chậm để",
    [r"giữ cho khối lượng khí trong xi lanh không đổi.",

@@ -7,6 +7,10 @@ import json, os, html
 
 P = lambda s: f'<p class="text-base leading-relaxed my-2">{s}</p>'
 def H(*lines): return "".join(P(x) for x in lines)
+def BANG(h, rows):  # bảng số liệu đo nhiều lần (hàng tiêu đề + mỗi lần đo một hàng) — lib/question-table.ts dùng cùng class
+    th = "".join(f"<th>{x}</th>" for x in h)
+    tr = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows)
+    return f'<div class="q-table-wrap"><table class="q-table"><tbody><tr>{th}</tr>{tr}</tbody></table></div>'
 
 T195 = "Cấu trúc chất rắn, lỏng, khí theo mô hình động học phân tử"
 T196 = "Nóng chảy, đông đặc, hoá hơi, ngưng tụ"
@@ -181,9 +185,8 @@ sa(T202, "trung-binh",
 
 # ---------------- 6. Thí nghiệm đo nhiệt dung riêng của nước ----------------
 chum("th12c1-06", "Thí nghiệm đo nhiệt dung riêng của nước",
-     r"Một nhóm học sinh đo nhiệt dung riêng của nước: cho $0{,}300$ kg nước vào bình nhiệt lượng kế có nắp, nhúng dây điện trở vào nước và nối với nguồn qua oát kế. Oát kế chỉ ổn định $24{,}0$ W. Khuấy đều và ghi nhiệt độ nước sau mỗi $60$ s:",
-     r"$t$ (s): $0$; $60$; $120$; $180$; $240$.",
-     r"Nhiệt độ ($^\circ\text{C}$): $25{,}0$; $26{,}1$; $27{,}2$; $28{,}3$; $29{,}4$.")
+     r"Một nhóm học sinh đo nhiệt dung riêng của nước: cho $0{,}300$ kg nước vào bình nhiệt lượng kế có nắp, nhúng dây điện trở vào nước và nối với nguồn qua oát kế. Oát kế chỉ ổn định $24{,}0$ W. Khuấy đều và ghi nhiệt độ nước sau mỗi $60$ s, kết quả ở bảng sau.")
+cur["dan"] += BANG([r"Thời gian $t$ (s)", r"Nhiệt độ ($^\circ\text{C}$)"], [(r"$0$", r"$25{,}0$"), (r"$60$", r"$26{,}1$"), (r"$120$", r"$27{,}2$"), (r"$180$", r"$28{,}3$"), (r"$240$", r"$29{,}4$")]); GROUPS[-1]["dan"] = cur["dan"]
 mc(T203, "de",
    r"Trong thí nghiệm này, nhiệt lượng cung cấp cho nước được xác định nhờ số chỉ của",
    [r"nhiệt kế và cân.",
