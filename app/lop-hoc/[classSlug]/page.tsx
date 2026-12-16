@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import ClassHubPage from "../page";
-import { MANAGED_CLASSES, AVCN_CLASS_SLUG, CASIO_CLASS_SLUG, WORLDSKILLS_CLASS_SLUG, CNCTM_CLASS_SLUG, GCPT_CLASS_SLUG, CNCTM2_CLASS_SLUG } from "@/services/classes";
+import { MANAGED_CLASSES, AVCN_CLASS_SLUG, CASIO_CLASS_SLUG, WORLDSKILLS_CLASS_SLUG, CNCTM_CLASS_SLUG, GCPT_CLASS_SLUG, CNCTM2_CLASS_SLUG, GCPT_EN_CLASS_SLUG } from "@/services/classes";
 
 export const dynamicParams = false;
 
@@ -50,6 +50,13 @@ export async function generateMetadata({
     return {
       title: "Công nghệ chế tạo máy 2 — CTTC",
       description: "Quy trình công nghệ gia công chi tiết điển hình (trục, càng, bạc, hộp, bánh răng) và công nghệ lắp ráp: bài lý thuyết tương tác có câu tự kiểm cho sinh viên Cơ khí.",
+    };
+  }
+
+  if (classSlug === GCPT_EN_CLASS_SLUG) {
+    return {
+      title: "Non-traditional Machining — Gia công phi truyền thống song ngữ Anh–Việt — CTTC",
+      description: "EDM, wire EDM, ECM, laser, water jet, ultrasonic, EBM, plasma, chemical machining and additive manufacturing: bilingual English–Vietnamese lessons with key terms, audio and 20-question tests.",
     };
   }
 

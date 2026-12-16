@@ -13,7 +13,7 @@ const arg = (k: string) => (process.argv.includes(k) ? process.argv[process.argv
 const envLocal = (k: string) => fs.readFileSync(path.join(root, ".env.local"), "utf8").split("\n").find((l) => l.startsWith(`${k}=`))?.slice(k.length + 1).trim();
 const rules = JSON.parse(fs.readFileSync(path.join(root, ".claude/skills/lich-tuan/references/lich-co-dinh.json"), "utf8"));
 
-type Ev = { weekday: number; start: string; end: string; title: string; where?: string; src: string; note?: string; lesson?: string };
+type Ev = { weekday: number; start: string; end: string; title: string; where?: string; src: string; note?: string; lesson?: string; buoi?: string };
 const iso = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 const vnNow = new Date(new Date().toLocaleString("en-US", { timeZone: "Asia/Ho_Chi_Minh" }));
 const base = arg("--tuan") ? new Date(`${arg("--tuan")}T00:00:00`) : vnNow;
@@ -164,7 +164,7 @@ if (ct && !blocks.length) warn.push("Tải được trang công tác nhưng khô
 
 // 5. xếp thể thao vào chỗ trống
 const PAD = 45; // đệm di chuyển/thay đồ trước-sau buổi tập
-const busy = (w: number, a: number, b: number) => evs.some((e) => e.weekday === w && toMin(e.start) < b + PAD && toMin(e.end) > a - PAD);
+const busy = (w: number, a: number, b: number) => evs.some((e) => e.weekday === w && e.src !== "ta-to-khai" && toMin(e.start) < b + PAD && toMin(e.end) > a - PAD);
 const slots = (spec: any, kind: string, n: number, avoidDays: number[], seed: number[] = []) => {
   n += seed.length;
   const base = [2, 4, 6, 3, 5, 7, 1].filter((d) => !avoidDays.includes(d)); // tránh T2 (họp) và T7 (dạy HSG) nếu được
@@ -198,7 +198,7 @@ if (ks) {
   const toiDay = (w: number) => evs.some((e) => e.weekday === w && /^Dạy/.test(e.title) && toMin(e.start) >= toMin(ks.toi_day_tu));
   const prev = (w: number) => (w === 1 ? 7 : w - 1); // T2 nhìn tối CN (giả định tuần trước giống tuần này)
   const g0 = toMin(ks.gym_sang[0].start), g1 = toMin(ks.gym_sang[ks.gym_sang.length - 1].end);
-  const ok = [1, 2, 3, 4, 5, 6, 7].filter((w) => !toiDay(prev(w))).filter((w) => !evs.some((e) => e.weekday === w && toMin(e.start) < g1 + 15 && toMin(e.end) > g0));
+  const ok = [1, 2, 3, 4, 5, 6, 7].filter((w) => !toiDay(prev(w))).filter((w) => !evs.some((e) => e.weekday === w && e.src !== "ta-to-khai" && toMin(e.start) < g1 + 15 && toMin(e.end) > g0));
   const adj = (a: number, b: number) => Math.abs(a - b) === 1 || Math.abs(a - b) === 6;
   let best: number[] = [];
   const score = (s: number[]) => s.length;
@@ -208,6 +208,7 @@ if (ks) {
     for (let j = i; j < ok.length; j++) if (!cur.some((c) => adj(c, ok[j]))) go(j + 1, [...cur, ok[j]]);
   };
   go(0, []);
+  if (rules.lich_mau_tap) best = Object.keys(rules.lich_mau_tap.gym).map(Number).filter((w) => !evs.some((e) => e.weekday === w && e.src !== "ta-to-khai" && toMin(e.start) < g1 + 15 && toMin(e.end) > g0)); // lịch mẫu 12/12/2026: ngày gym cố định
   for (const w of best) for (const m of ks.gym_sang) evs.push({ weekday: w, start: m.start, end: m.end, title: m.title, note: m.note, src: "khung sáng" });
   gymSang = best; // thiếu buổi → xếp trưa/chiều trống ở bước 5 (thầy chốt 30/11/2026)
   // làm việc sâu: lấp khoảng trống trong khung, mỗi khoảng ≥ toi_thieu_phut
@@ -215,7 +216,7 @@ if (ks) {
   for (let w = 1; w <= 7; w++) {
     const ev = evs.filter((e) => e.weekday === w).map((e) => [toMin(e.start), toMin(e.end)]).sort((x, y) => x[0] - y[0]);
     let cur = toMin(lv.tu);
-    const nhe = !best.includes(w) && toiDay(prev(w));
+    const nhe = !best.includes(w) && toiDay(prev(w)) && !rules.lich_mau_tap;
     for (const [a, b] of [...ev, [toMin(lv.den), toMin(lv.den)]]) {
       const gs = cur, ge = Math.min(a, toMin(lv.den)) - (a < toMin(lv.den) ? lv.dem : 0);
       if (ge - gs >= lv.toi_thieu_phut) evs.push({ weekday: w, start: hhmm(gs), end: hhmm(ge), title: lv.title, src: "khung sáng", note: nhe ? ks.sau_toi_day_khong_gym : undefined });
@@ -223,9 +224,34 @@ if (ks) {
     }
   }
 }
+// 5-mẫu. lịch tập mẫu (lich-co-dinh.json → lich_mau_tap, thầy duyệt 12/12/2026): ngày cố định, không dời ngày
+const lm = rules.lich_mau_tap;
+const placeOn = (spec: any, kind: string, d: number, after = 0) => {
+  for (const g of spec.gio_uu_tien as string[]) {
+    const [a] = g.split("-").map(toMin);
+    if (a < after) continue;
+    if (!busy(d, a, a + spec.thoi_luong_phut)) { evs.push({ weekday: d, start: hhmm(a), end: hhmm(a + spec.thoi_luong_phut), title: kind, src: "lịch mẫu" }); return true; }
+  }
+  warn.push(`${kind} ${["", "T2", "T3", "T4", "T5", "T6", "T7", "CN"][d]}: không còn giờ trống theo lịch mẫu — xếp tay hoặc bỏ buổi này.`);
+  return false;
+};
+if (lm) {
+  for (const [w, buoi] of Object.entries(lm.gym as Record<string, string>)) {
+    const d = Number(w);
+    if (!gymSang.includes(d)) placeOn(rules.the_thao.gym, "Tập gym", d);
+    const g = evs.find((e) => e.weekday === d && /gym/i.test(e.title) && !/Dậy|Tắm/.test(e.title));
+    if (g) g.buoi = buoi;
+  }
+  for (const d of lm.truot_bang as number[]) {
+    const g = evs.find((e) => e.weekday === d && /gym/i.test(e.title) && !/Dậy|Tắm/.test(e.title));
+    placeOn(rules.the_thao.truot_bang, "Trượt băng", d, g ? toMin(g.end) + (lm.cach_gym_truot_phut ?? 0) : 0);
+  }
+  for (const d of lm.nghi ?? []) evs.push({ weekday: d, start: "06:00", end: "06:30", title: "Nghỉ tập hẳn", note: "Đi bộ nhẹ nếu muốn", src: "lịch mẫu" });
+} else {
 const sk = slots(rules.the_thao.truot_bang, "Trượt băng", rules.the_thao.truot_bang.min_buoi, [1]);
 if (!ks) slots(rules.the_thao.gym, "Tập gym", rules.the_thao.gym.min_buoi, []);
 else if (gymSang.length < ks.so_buoi_gym) slots(rules.the_thao.gym, "Tập gym", ks.so_buoi_gym - gymSang.length, [], gymSang); // gym được cùng ngày với trượt băng (gym trước, trượt sau)
+}
 
 // 5a. nội dung từng buổi tập (references/lich-co-dinh.json → noi_dung_tap): lesson = tên buổi, note = chi tiết
 {
@@ -246,7 +272,7 @@ else if (gymSang.length < ks.so_buoi_gym) slots(rules.the_thao.gym, "Tập gym",
       if (sameDay(e, "Tập gym")) return left.find((x) => /Edge/.test(x.ten));
       return left.find((x) => !/Ôn nhẹ|Edge/.test(x.ten)) ?? left[0];
     });
-    pick("Tập gym", nd.gym, nd.khung_gym, (e, left) => (sameDay(e, "Trượt băng") ? left.find((x) => /Thân trên/.test(x.ten)) : left.find((x) => !/Thân trên/.test(x.ten)) ?? left[0]));
+    pick("Tập gym", nd.gym, nd.khung_gym, (e, left) => e.buoi ? left.find((x) => x.ten.startsWith(`Gym · ${e.buoi} `)) : (sameDay(e, "Trượt băng") ? left.find((x) => /Thân trên/.test(x.ten)) : left.find((x) => !/Thân trên/.test(x.ten)) ?? left[0]));
   }
 }
 

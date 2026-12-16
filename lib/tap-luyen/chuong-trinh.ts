@@ -1,9 +1,11 @@
-// Chương trình tập A/B/C của thầy Thạch (lập lại 18/11/2026) — mục tiêu: tăng ngực + vai, giữ eo.
-// Xuất phát: 1m60 · 53 kg · ngực 82 · eo 72 · mông 85 → ngực/eo 1,14, ngực < mông → thân trên chưa có dáng chữ V.
-// Eo đã gọn (eo/chiều cao 0,45) nên KHÔNG giảm mỡ thêm; dồn thể tích vào ngực, vai, lưng xô; chân giữ mức
-// đủ cho trượt băng 4 buổi/tuần. Tổng tuần (hiệp nặng): ngực ~15, vai giữa ~10, lưng ~10–14, chân ~15.
+// Chương trình tập A/B/C của thầy Thạch — giáo án thầy duyệt 13/12/2026 (thay bản 18/11/2026).
+// Mục tiêu dáng khi trượt: lưng thẳng, vai mở, lưng trên + vai sau rõ để eo trông nhỏ lại, chân thon săn,
+// hông và đùi sau đủ dẻo cho spiral/arabesque, thăng bằng một chân vững. KHÔNG có bài bật nhảy (plyometric):
+// chỉ cần single jump. Dùng máy là chính, mỗi buổi 55–65 phút, không tập tới kiệt sức (ghi RIR ở từng bài).
+// Lịch tuần mẫu (WEEK_THAY): trượt băng T2, T3, T5, T6 · A thân trên T3 · C toàn thân T4 · B chân nặng T7 · CN nghỉ.
 // Tăng tạ kiểu "double progression": mọi hiệp làm việc chạm đỉnh khoảng lặp → buổi sau tăng tạ bước nhỏ nhất.
 // Sửa bài/hiệp ở đây; nội dung tóm tắt cho lịch tuần nằm ở .claude/skills/lich-tuan/references/lich-co-dinh.json.
+// Bài cũ (squat, box jump…) giữ trong EXERCISES để lịch sử các buổi trước vẫn hiện đúng tên.
 
 export type Track = "kg_reps" | "reps" | "time";
 export type Exercise = {
@@ -48,6 +50,19 @@ export const EXERCISES: Exercise[] = [
   { id: "side_plank", name: "Side plank (mỗi bên)", group: "Core", track: "time" },
   { id: "db_curl", name: "Cuốn tay trước tạ đơn", group: "Tay", track: "kg_reps", step: 1 },
   { id: "triceps_pushdown", name: "Duỗi tay sau cáp", group: "Tay", track: "kg_reps", step: 2.5 },
+  // ---- thêm 12/12/2026 cho giáo án mới ----
+  { id: "seated_row_machine", name: "Kéo lưng ngồi máy", group: "Lưng", track: "kg_reps", step: 2.5, cue: "Ngực tì đệm, kéo khuỷu ra sau sát thân, siết hai bả vai 1 giây." },
+  { id: "lateral_raise_machine", name: "Nâng vai ngang máy", group: "Vai", track: "kg_reps", step: 2.5, cue: "Dẫn bằng khuỷu tới ngang vai, không nhún vai." },
+  { id: "cable_curl", name: "Cuốn tay trước cáp", group: "Tay", track: "kg_reps", step: 2.5 },
+  { id: "leg_press_high", name: "Đạp đùi máy, đặt chân cao", group: "Chân", track: "kg_reps", step: 5, cue: "Chân đặt cao trên bàn đạp để dồn vào mông, đùi sau; hạ tới khi lưng dưới còn áp đệm." },
+  { id: "hip_thrust_machine", name: "Đẩy hông máy (hip thrust)", group: "Mông", track: "kg_reps", step: 2.5, cue: "Đẩy tới khi thân thẳng từ vai tới gối, siết mông giữ 1 giây, cằm hơi cúi." },
+  { id: "seated_leg_curl", name: "Cuốn đùi sau ngồi", group: "Chân", track: "kg_reps", step: 2.5 },
+  { id: "seated_calf_raise", name: "Nhón gót ngồi", group: "Chân", track: "kg_reps", step: 2.5, cue: "Nhón chậm, giữ 1 giây ở điểm cao: tốt cho cổ chân khi đứng giày trượt." },
+  { id: "back_extension", name: "Duỗi lưng ghế La Mã", group: "Lưng", track: "kg_reps", step: 2.5, cue: "Gập ở hông, lưng thẳng; lên tới thân thẳng, không ưỡn quá. Tay không thì bỏ trống ô kg." },
+  { id: "single_arm_cable_row", name: "Kéo cáp một tay (mỗi bên)", group: "Lưng", track: "kg_reps", step: 2.5, cue: "Thân đứng yên, không xoay vẹo theo tay: đây là kỹ năng giữ trục khi xoay." },
+  { id: "single_leg_rdl", name: "Gập hông một chân tạ đơn (mỗi chân)", group: "Mông", track: "kg_reps", step: 1, cue: "Tạ nhẹ, lưng thẳng, chân sau duỗi dài ra sau như arabesque; vịn nhẹ vào giá nếu cần." },
+  { id: "cable_crunch", name: "Gập bụng cáp quỳ", group: "Core", track: "kg_reps", step: 2.5 },
+  { id: "suitcase_carry", name: "Xách tạ một tay đi bộ (mét, mỗi tay)", group: "Core", track: "kg_reps", step: 2, cue: "Ô “lần” ghi số mét. Thân thẳng, không nghiêng về phía tạ: làm eo săn kiểu chống nghiêng." },
 ];
 
 export type RoutineItem = {
@@ -56,60 +71,101 @@ export type RoutineItem = {
   /** khoảng lặp (hoặc giây với track "time") */
   lo: number;
   hi: number;
-  rest: number; // giây
+  rest: number; // giây; 0 = làm liền sang bài sau (cặp superset)
   warmup?: number; // số hiệp khởi động gợi ý
+  /** ghi chú ngắn của buổi: RIR, cặp superset, bài thay khi máy bận */
+  note?: string;
 };
 export type Routine = { key: string; name: string; focus: string; when: string; items: RoutineItem[] };
 
 export const ROUTINES: Routine[] = [
   {
     key: "A",
-    name: "A · Thân trên — ngực, vai",
-    focus: "Buổi trọng tâm của tuần: nhiều hiệp nhất cho ngực, vai giữa, lưng xô. Cách thất bại 1–2 lần ở mọi hiệp làm việc.",
-    when: "Hợp với ngày có trượt băng (chân để nguyên). Tuần nào cũng phải có.",
+    name: "A · Thân trên — lưng, vai, ngực",
+    focus: "Dồn sức vào lưng xô và vai giữa để tạo dáng chữ V, làm eo trông nhỏ hơn. Vai sau và chống xoay giữ ngực mở, thân thẳng khi xoay trên băng. Khoảng 60 phút.",
+    when: "Ghép được vào ngày trượt (không đụng chân); cùng ngày thì trượt trước hoặc cách nhau ít nhất 4 tiếng. Lịch mẫu: sáng Thứ 3, trượt sau.",
     items: [
-      { ex: "chest_press_machine", sets: 4, lo: 8, hi: 12, rest: 120, warmup: 2 },
-      { ex: "lat_pulldown", sets: 4, lo: 8, hi: 12, rest: 120, warmup: 1 },
-      { ex: "shoulder_press_machine", sets: 3, lo: 8, hi: 10, rest: 120, warmup: 1 },
-      { ex: "incline_db_press", sets: 3, lo: 8, hi: 12, rest: 90 },
-      { ex: "lateral_raise_db", sets: 4, lo: 12, hi: 20, rest: 60 },
-      { ex: "seated_cable_row", sets: 3, lo: 10, hi: 12, rest: 90 },
-      { ex: "pec_deck", sets: 2, lo: 12, hi: 15, rest: 60 },
-      { ex: "face_pull", sets: 2, lo: 15, hi: 20, rest: 60 },
+      { ex: "lat_pulldown", sets: 3, lo: 8, hi: 12, rest: 90, warmup: 2, note: "RIR 2 · máy bận: kéo xà có hỗ trợ" },
+      { ex: "chest_press_machine", sets: 3, lo: 8, hi: 12, rest: 90, note: "RIR 2 · máy bận: đẩy ngực tạ đơn ghế phẳng" },
+      { ex: "seated_row_machine", sets: 3, lo: 10, hi: 12, rest: 90, note: "RIR 2 · máy bận: kéo cáp ngồi tay chữ V" },
+      { ex: "shoulder_press_machine", sets: 2, lo: 10, hi: 12, rest: 90, note: "RIR 2 · máy bận: đẩy vai tạ đơn ngồi" },
+      { ex: "lateral_raise_machine", sets: 3, lo: 12, hi: 15, rest: 60, note: "RIR 1–2 · máy bận: nâng vai ngang cáp" },
+      { ex: "reverse_pec_deck", sets: 2, lo: 12, hi: 15, rest: 60, note: "RIR 1–2 · máy bận: face pull" },
+      { ex: "triceps_pushdown", sets: 2, lo: 12, hi: 12, rest: 0, note: "7a · làm xong sang ngay bài sau (cặp) · RIR 2" },
+      { ex: "cable_curl", sets: 2, lo: 12, hi: 12, rest: 60, note: "7b · nghỉ sau cặp · RIR 2 · máy bận: cuốn tay máy preacher" },
+      { ex: "pallof_press", sets: 2, lo: 10, hi: 10, rest: 45, note: "Mỗi bên · RIR 2 · không có cáp: dây kháng lực" },
     ],
   },
   {
     key: "B",
-    name: "B · Chân + ngực, vai phụ",
-    focus: "Chân giữ sức cho trượt băng (cách thất bại 2–3 lần), thêm một lượt ngực dốc lên và vai bên để ngực–vai được tập 3 lần/tuần.",
-    when: "Không đặt ngay trước buổi nhảy trên băng.",
+    name: "B · Thân dưới — mông, đùi sau, ổn định hông",
+    focus: "Ưu tiên mông và đùi sau hơn đùi trước để chân săn mà hông không to ra; luyện thăng bằng một chân cho trượt băng. Buổi nặng chân nhất, khoảng 60 phút. Cuối buổi làm 10 phút Độ dẻo.",
+    when: "Cách buổi trượt kế tiếp ít nhất 48 giờ; không được thì mỗi bài 2 hiệp, RIR 3. Lịch mẫu: Thứ 7.",
     items: [
-      { ex: "squat", sets: 3, lo: 6, hi: 8, rest: 150, warmup: 2 },
-      { ex: "rdl", sets: 3, lo: 8, hi: 10, rest: 120, warmup: 1 },
-      { ex: "bulgarian_split_squat", sets: 2, lo: 8, hi: 10, rest: 90 },
-      { ex: "incline_machine_press", sets: 3, lo: 8, hi: 12, rest: 90, warmup: 1 },
-      { ex: "lateral_raise_cable", sets: 3, lo: 12, hi: 20, rest: 60 },
-      { ex: "calf_raise", sets: 3, lo: 12, hi: 15, rest: 60 },
-      { ex: "hip_abduction", sets: 2, lo: 15, hi: 20, rest: 45 },
+      { ex: "leg_press_high", sets: 3, lo: 10, hi: 12, rest: 120, warmup: 2, note: "RIR 2–3 · máy bận: hack squat máy" },
+      { ex: "hip_thrust_machine", sets: 3, lo: 10, hi: 12, rest: 90, warmup: 1, note: "RIR 2 · máy bận: hip thrust máy Smith" },
+      { ex: "seated_leg_curl", sets: 3, lo: 10, hi: 12, rest: 90, note: "RIR 2 · máy bận: cuốn đùi sau nằm" },
+      { ex: "bulgarian_split_squat", sets: 2, lo: 8, hi: 10, rest: 90, note: "Mỗi chân · RIR 3 · tuần 1–2 tay không, sau mới cầm tạ đơn · máy bận: lunge lùi tạ đơn" },
+      { ex: "hip_abduction", sets: 2, lo: 15, hi: 20, rest: 60, note: "RIR 2 · tạ vừa: giữ gối không đổ vào trong khi tiếp đất, xoay" },
+      { ex: "seated_calf_raise", sets: 2, lo: 12, hi: 15, rest: 60, note: "RIR 2 · máy bận: nhón gót máy đạp" },
+      { ex: "back_extension", sets: 2, lo: 12, hi: 12, rest: 0, note: "7a · làm xong sang ngay bài sau (cặp) · RIR 3" },
+      { ex: "dead_bug", sets: 2, lo: 8, hi: 8, rest: 60, note: "7b · mỗi bên, lưng sát sàn · thay: bird dog" },
     ],
   },
   {
     key: "C",
-    name: "C · Toàn thân + sức bật",
-    focus: "Bật nhảy làm trước khi mỏi; sau đó kéo xà, ngực phẳng, vai bên, vai sau, core chống xoay cho spin.",
-    when: "Ngày còn lại; cách buổi A ít nhất 1 ngày.",
+    name: "C · Toàn thân và core cho xoay",
+    focus: "Chân nhẹ, tay vừa, nhiều thời gian cho core chống xoay, chống nghiêng (giữ trục thân khi spin) và thăng bằng một chân cho spiral. Bài một bên: thân đứng yên, không xoay vẹo theo tay. Khoảng 55 phút, cuối buổi làm 10 phút Độ dẻo.",
+    when: "Đặt giữa hai ngày trượt được; không đặt ngay sau buổi B. Lịch mẫu: Thứ 4.",
     items: [
-      { ex: "box_jump", sets: 3, lo: 5, hi: 5, rest: 90 },
-      { ex: "single_leg_hop", sets: 3, lo: 5, hi: 5, rest: 60 },
-      { ex: "hip_thrust", sets: 3, lo: 8, hi: 10, rest: 120, warmup: 1 },
-      { ex: "assisted_pull_up", sets: 3, lo: 6, hi: 10, rest: 120 },
-      { ex: "flat_db_press", sets: 3, lo: 8, hi: 12, rest: 90, warmup: 1 },
-      { ex: "lateral_raise_db", sets: 3, lo: 12, hi: 20, rest: 60 },
-      { ex: "reverse_pec_deck", sets: 2, lo: 15, hi: 20, rest: 60 },
-      { ex: "copenhagen_plank", sets: 2, lo: 20, hi: 30, rest: 45 },
-      { ex: "pallof_press", sets: 2, lo: 10, hi: 12, rest: 45 },
+      { ex: "incline_machine_press", sets: 3, lo: 8, hi: 12, rest: 90, warmup: 2, note: "RIR 2 · máy bận: đẩy ngực dốc tạ đơn" },
+      { ex: "single_arm_cable_row", sets: 3, lo: 10, hi: 12, rest: 60, note: "Mỗi bên · RIR 2 · máy bận: chèo tạ đơn" },
+      { ex: "single_leg_rdl", sets: 2, lo: 8, hi: 8, rest: 60, note: "Mỗi chân · RIR 3 · thay: tay không, vịn nhẹ vào giá" },
+      { ex: "lateral_raise_cable", sets: 2, lo: 12, hi: 15, rest: 60, note: "Một tay, mỗi bên · RIR 1–2 · máy bận: tạ đơn" },
+      { ex: "pallof_press", sets: 3, lo: 10, hi: 10, rest: 0, note: "5a · mỗi bên, làm xong sang ngay bài sau (cặp) · RIR 2" },
+      { ex: "side_plank", sets: 3, lo: 25, hi: 40, rest: 60, note: "5b · mỗi bên · khó quá thì chống gối" },
+      { ex: "cable_crunch", sets: 2, lo: 12, hi: 15, rest: 60, note: "RIR 2 · máy bận: treo xà co gối" },
+      { ex: "suitcase_carry", sets: 3, lo: 20, hi: 30, rest: 60, note: "20–30 m mỗi tay · thay: farmer walk" },
     ],
   },
+];
+
+/** Lịch tuần mẫu với 4 buổi trượt (thầy duyệt 13/12/2026). */
+export type WeekDay = { day: string; skate: boolean; gym: string | null; note: string };
+export const WEEK_THAY: WeekDay[] = [
+  { day: "Thứ 2", skate: true, gym: null, note: "Chân đã hồi sau B và Chủ nhật nghỉ" },
+  { day: "Thứ 3", skate: true, gym: "A", note: "A buổi sáng, trượt sau (cách ít nhất 4 tiếng); A không đụng chân nên ghép được" },
+  { day: "Thứ 4", skate: false, gym: "C", note: "Chân nhẹ, nằm giữa hai ngày trượt" },
+  { day: "Thứ 5", skate: true, gym: null, note: "" },
+  { day: "Thứ 6", skate: true, gym: null, note: "" },
+  { day: "Thứ 7", skate: false, gym: "B", note: "Buổi nặng chân, còn 2 ngày mới trượt lại" },
+  { day: "Chủ nhật", skate: false, gym: null, note: "Nghỉ hẳn, đi bộ nhẹ nếu muốn" },
+];
+export const WEEK_RULES = [
+  "Buổi B cách buổi trượt kế tiếp ít nhất 48 giờ. Không được thì giảm B xuống 2 hiệp mỗi bài, RIR 3.",
+  "Buổi A ghép được vào ngày trượt; cùng ngày thì trượt trước hoặc cách nhau ít nhất 4 tiếng.",
+  "Buổi C đặt đâu cũng được, không đặt ngay sau B.",
+  "Giữ ít nhất 1 ngày nghỉ hẳn mỗi tuần.",
+];
+
+/** Độ dẻo và tư thế cho spiral, arabesque: 10 phút cuối buổi B và C, thay phần giãn cơ thường. */
+export const MOBILITY: { name: string; dose: string; why: string }[] = [
+  { name: "Quỳ một gối giãn cơ gập hông, tay vươn lên cao", dose: "2 × 40 giây mỗi bên", why: "Mở hông trước, chân sau duỗi cao hơn" },
+  { name: "Gác gót lên ghế, gập người giãn đùi sau, lưng thẳng", dose: "2 × 40 giây mỗi bên", why: "Đùi sau dài cho spiral" },
+  { name: "Pigeon (chim bồ câu)", dose: "40 giây mỗi bên", why: "Mở hông, đỡ căng mông" },
+  { name: "Nằm sấp nâng ngực, tay hình chữ Y", dose: "2 × 10 lần", why: "Lưng trên duỗi, vai mở ra sau" },
+  { name: "Nằm sấp nâng chân thẳng ra sau", dose: "2 × 10 lần mỗi bên", why: "Sức giữ chân sau trong arabesque" },
+  { name: "Đứng giữ arabesque, tay vịn nhẹ vào giá", dose: "3 × 15–20 giây mỗi bên", why: "Thăng bằng một chân, giữ ngực mở" },
+];
+
+/** Chu kỳ 6 tuần: tăng tải rồi giảm tải. */
+export const CYCLE_6W: { week: string; sets: string; rir: string; main: string }[] = [
+  { week: "1", sets: "Như bảng, bỏ 1 hiệp ở bài 3 hiệp", rir: "3", main: "Tìm mức tạ, ghi số ghế và vị trí máy vào ghi chú" },
+  { week: "2", sets: "Như bảng", rir: "3", main: "Giữ tạ, tập đúng nhịp hạ 2–3 giây" },
+  { week: "3", sets: "Như bảng", rir: "2", main: "Bắt đầu tăng số lần, đủ thì thêm tạ" },
+  { week: "4", sets: "Như bảng", rir: "2", main: "Tiếp tục tăng lần hoặc tạ" },
+  { week: "5", sets: "Thêm 1 hiệp cho bài 1 và 2 mỗi buổi", rir: "1–2", main: "Tuần nặng nhất; core và chân ở buổi C vẫn RIR 3" },
+  { week: "6 (giảm tải)", sets: "Mỗi bài 2 hiệp", rir: "4", main: "Giữ nguyên tạ tuần 5, chỉ giảm số hiệp" },
 ];
 
 /** Tổng hiệp làm việc/tuần theo nhóm cơ (để hiện ở trang Chương trình). */
@@ -134,13 +190,16 @@ export const TARGET = {
 };
 
 export const RULES_TEXT = [
-  "Khởi động 10′ (hông, cổ chân, xoay ngực) + 1–2 hiệp nhẹ cho bài đầu mỗi nhóm.",
-  "Hiệp làm việc dừng khi còn 1–2 lần nữa là hỏng (chân: 2–3 lần, để giữ sức cho băng).",
-  "Mọi hiệp chạm đỉnh khoảng lặp → buổi sau tăng tạ bước nhỏ nhất, quay về đáy khoảng lặp.",
-  "Ăn nhỉnh hơn duy trì ~200–300 kcal/ngày, đạm 1,6–2,2 g/kg (≈ 90–110 g/ngày); ngày trượt băng ăn thêm tinh bột.",
-  "Cân tăng >0,4 kg/tuần hai tuần liền hoặc eo tăng >1 cm → bớt 150–200 kcal. Cân đứng yên 2 tuần → thêm 150 kcal.",
-  "Đo lại mỗi 4 tuần: cùng giờ (sáng, trước ăn), cùng thước, cùng chỗ đặt thước.",
-  "Mỗi 6–8 tuần hoặc khi tạ đứng yên 2 buổi liền: một tuần nhẹ (bớt 1/3 số hiệp).",
+  "3 buổi/tuần: A thân trên, B thân dưới, C toàn thân + core; mỗi buổi 55–65 phút, dùng máy là chính, không tập tới kiệt sức.",
+  "RIR (số lần còn dư): RIR 2 là dừng hiệp khi còn đủ sức làm thêm 2 lần đúng kỹ thuật (RIR 3 = RPE 7, RIR 2 = RPE 8, RIR 1 = RPE 9).",
+  "Nhịp động tác: hạ tạ 2–3 giây, đẩy hoặc kéo 1 giây, không giật. Đau nhói ở khớp (vai, gối, lưng dưới) thì dừng bài ngay; mỏi cơ là bình thường.",
+  "Khởi động 8–10′: xe đạp hoặc máy chèo nhẹ 5′ (sáng sớm 7′); xoay cổ, vai, hông, gối, cổ chân mỗi khớp ~20 giây; cat-cow 8, glute bridge 10, thêm band pull-apart 15 (A, C) hoặc đá chân trước sau 10/chân (B); bài đầu 1–2 hiệp nhẹ ~50% tạ.",
+  "Cuối buổi A giãn cơ 5–7′ (giữ 30 giây mỗi động tác: cơ gập hông, đùi sau, ngực ở khung cửa, nằm vặn lưng, bắp chân). Cuối buổi B và C làm 10′ Độ dẻo.",
+  "Đủ số lần rồi mới thêm tạ: mọi hiệp đạt số lần cao nhất đúng RIR → buổi sau tăng 1 nấc tạ máy (thường 2,5–5 kg), quay về số lần thấp nhất.",
+  "Chu kỳ 6 tuần (bảng dưới); sau tuần 6 bắt đầu vòng mới từ tuần 3 với mức tạ đã đạt, có thể đổi 1–2 bài bằng bài thay thế.",
+  "Giảm tải sớm hơn tuần 6 nếu: ngủ dưới 6 tiếng nhiều đêm liền, đau khớp kéo dài hơn 2 ngày, hoặc buổi trượt thấy chân nặng, xoay kém hẳn.",
+  "Tập lúc 4:30–5:00 sáng: khởi động 10′, bài đầu 2 hiệp làm nóng; hôm ngủ dưới 6 tiếng thì mỗi bài bớt 1 hiệp.",
+  "Eo và hông gọn chủ yếu nhờ giảm mỡ toàn thân (ăn, ngủ, trượt băng), không giảm mỡ tại chỗ được. Không tập nghiêng lườn với tạ nặng để eo không dày thêm.",
 ];
 
 // ---------------------------------------------------------------------------------------------
@@ -239,15 +298,24 @@ export type Program = {
   minutes: string;
   /** được dùng phần Số đo cơ thể (cân nặng, vòng đo)? */
   measurements: boolean;
+  /** lịch tuần mẫu, độ dẻo, chu kỳ 6 tuần (chỉ chương trình của thầy) */
+  week?: WeekDay[];
+  weekRules?: string[];
+  mobility?: typeof MOBILITY;
+  cycle?: typeof CYCLE_6W;
 };
 export const PROGRAM_THAY: Program = {
   kind: "thay",
   routines: ROUTINES,
   rules: RULES_TEXT,
   exercises: EXERCISES,
-  groups: ["Ngực", "Vai", "Lưng", "Chân", "Mông", "Sức bật", "Core"],
-  minutes: "khoảng 75–90 phút",
+  groups: ["Lưng", "Vai", "Ngực", "Chân", "Mông", "Core", "Tay"],
+  minutes: "khoảng 55–65 phút",
   measurements: true,
+  week: WEEK_THAY,
+  weekRules: WEEK_RULES,
+  mobility: MOBILITY,
+  cycle: CYCLE_6W,
 };
 export const PROGRAM_HS: Program = {
   kind: "hoc-sinh",

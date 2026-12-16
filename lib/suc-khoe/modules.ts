@@ -25,6 +25,8 @@ export const MODULES: HealthModule[] = [
   { key: "tien-bo", title: "Tiến bộ", desc: "Đường sức mạnh từng bài, số hiệp mỗi nhóm cơ trong tuần.", descHs: "Số lần, số giây tăng thế nào qua từng buổi.", href: "/suc-khoe/tap-luyen?tab=tien-bo", status: "dang-dung", forStudents: true },
   // Dinh dưỡng bản hiện tại tính theo cân nặng, kcal dư/thiếu cho người lớn → chưa mở cho HS (G2; trang chặn bằng staffOnly)
   { key: "dinh-duong", title: "Dinh dưỡng", desc: "Năng lượng và đạm cần mỗi ngày, ghi món đã ăn, chỉnh theo xu hướng cân.", href: "/suc-khoe/dinh-duong", status: "dang-dung", forStudents: false },
+  // Kết quả khám định kỳ: dữ liệu y tế cá nhân, chỉ giáo viên tự xem (RLS chủ sở hữu)
+  { key: "kham", title: "Khám sức khoẻ", desc: "Kết quả khám định kỳ, chỉ số cần để ý, lưu ý ăn uống rút từ xét nghiệm.", href: "/suc-khoe/kham", status: "dang-dung", forStudents: false },
   { key: "ngu-hoi-phuc", title: "Giấc ngủ & hồi phục", desc: "Giờ ngủ, mức mệt sau buổi tập, tuần nhẹ.", status: "sap-co", forStudents: true },
   { key: "bai-hoc", title: "Bài học sức khỏe", desc: "Cơ thể vận động thế nào, khởi động an toàn, ăn uống tuổi lớn — phần sẽ thành môn học.", status: "sap-co", forStudents: true },
 ];

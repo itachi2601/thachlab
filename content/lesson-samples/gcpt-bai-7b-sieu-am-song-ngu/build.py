@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""GCPT – Bài 7b. Ultrasonic Machining (USM) — bài song ngữ Anh–Việt + đề kiểm tra 20 câu.
+"""GCPT song ngữ (môn gcpt-en, từ 15/12/2026 là Bài 7; lesson 238) – trước là Bài 7b. Ultrasonic Machining (USM) — bài song ngữ Anh–Việt + đề kiểm tra 20 câu.
 
 Dùng: python3 build.py  → theory.html + bundle.json
 Song ngữ theo khuôn `.tl-bi` (EN trái | VI phải trên màn rộng, xếp dọc trên điện thoại; CSS sẵn trong globals.css).
 Số liệu kỹ thuật thống nhất với Bài 7 (gcpt-bai-7-sieu-am), ghi dạng khoảng + "tham khảo" (docs/MON-GCPT-QUY-CACH.md).
 """
+import html
 import json
 import pathlib
 import sys
@@ -23,6 +24,20 @@ def bi(en, vi):
 
 def bi_list(pairs):
     return "\n".join(bi(en, vi) for en, vi in pairs)
+
+
+def video(kind_en, kind_vi, vid, title_en, title_vi, author, watch_en, watch_vi, start=None, end=None):
+    """Khung nhúng video YouTube (CSS .tl-box--video/.tl-video có sẵn). Chỉ nhúng, không tải về."""
+    q = "?rel=0" + (f"&amp;start={start}" if start is not None else "") + (f"&amp;end={end}" if end is not None else "")
+    e = html.escape
+    return (f'<div class="tl-box tl-box--video">\n'
+            f'<p class="tl-label">🎬 Video · {kind_en} / {kind_vi}: {e(title_en)} — {e(title_vi)}</p>\n'
+            f'<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/{vid}{q}" title="{e(title_en)}" '
+            f'loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>\n'
+            f'<div class="tl-bi"><p class="tl-bi-en" lang="en"><strong>Watch for:</strong> {watch_en}</p>'
+            f'<p class="tl-bi-vi" lang="vi"><strong>Nhìn vào:</strong> {watch_vi}</p></div>\n'
+            f'<p class="tl-video-nguon">Source / Nguồn: <a href="https://www.youtube.com/watch?v={vid}" target="_blank" '
+            f'rel="noopener">{e(author)} (YouTube)</a></p>\n</div>')
 
 
 # mp3 giọng neural (tao_giong_doc.py); thiếu file thì trang rơi về giọng máy của trình duyệt.
@@ -227,6 +242,10 @@ A(bi_list([
     ("The slurry is abrasive grains (B₄C, SiC, Al₂O₃) in water. The water carries fresh grains in, flushes chips out and cools the gap.",
      "Bùn là hạt mài (B₄C, SiC, Al₂O₃) trộn trong nước. Nước đưa hạt mới vào, cuốn mảnh vụn ra và làm mát khe gia công."),
 ]))
+A(video("Principle", "Nguyên lý", "Xt5Oo8vsmn8", "Ultrasonic machining animation", "Hoạt hình gia công siêu âm",
+        "Bullen Ultrasonics",
+        "the tool only moves up and down a tiny distance; the abrasive grains in the slurry do the chipping.",
+        "dụng cụ chỉ rung lên xuống rất ngắn; hạt mài trong bùn mới là thứ làm bong mảnh."))
 A('<h4>Resonance / Cộng hưởng</h4>')
 A(bi("The generator, transducer, horn and tool must work at <strong>resonance</strong>: the horn length is about half a wavelength.",
      "Bộ phát, đầu biến đổi, cần và dụng cụ phải <strong>cộng hưởng</strong>: chiều dài cần xấp xỉ nửa bước sóng."))
@@ -334,6 +353,14 @@ A(bi_list([
     ("<strong>RUM:</strong> a diamond tool rotates and vibrates at the same time, with coolant instead of slurry — faster and cleaner for drilling ceramics and glass.",
      "<strong>RUM:</strong> dụng cụ kim cương vừa quay vừa rung, dùng dung dịch làm mát thay bùn — khoan gốm, kính nhanh và sạch hơn."),
 ]))
+A(video("In the shop", "Gia công thực tế", "x-2Qp-Tb9do", "Ultrasonic drill overview", "Máy khoan siêu âm",
+        "Highland Park Lapidary",
+        "a stainless-steel tip (softer than the stone) and a pump that keeps grit and water flowing over the hole.",
+        "đầu khoan thép không gỉ (mềm hơn đá) và bơm giữ dòng hạt mài – nước chảy liên tục qua chỗ khoan."))
+A(video("In the shop", "Gia công thực tế", "XRIeI7c9cQ8", "Ultrasonic machining with ULTRASONIC 50", "Gia công siêu âm quay (RUM) trên máy ULTRASONIC 50",
+        "DMG MORI",
+        "this is RUM: a rotating diamond tool with coolant, no slurry, machining glass and ceramic parts.",
+        "đây là RUM: dụng cụ kim cương quay, có dung dịch làm mát, không dùng bùn, gia công chi tiết kính và gốm."))
 A('''<details class="tl-details tl-more">
 <summary>⚠️ Safety / An toàn</summary>''')
 A(bi_list([
@@ -588,7 +615,7 @@ assert cnt == [5, 5, 5, 5], cnt
 exam = {
     "title": "Kiểm tra: Ultrasonic Machining (USM) — 20 câu song ngữ",
     "topic": TOPIC,
-    "subject_code": "gcpt",
+    "subject_code": "gcpt-en",
     "difficulty": "de",
     "duration_minutes": 25,
     "new_topics": [TOPIC],
@@ -596,8 +623,8 @@ exam = {
 }
 bundle = {
     "schema": "thachlab.lesson-bundle/v1",
-    "target": {"class_name": "Các phương pháp gia công phi truyền thống",
-               "lesson_title": "Bài 7b. Ultrasonic Machining (USM) — song ngữ Anh–Việt"},
+    "target": {"class_name": "Non-traditional Machining — Gia công phi truyền thống (song ngữ)",
+               "lesson_title": "Bài 7. Ultrasonic Machining (USM) — Gia công siêu âm"},
     "theory_title": "Ultrasonic Machining · Gia công siêu âm (song ngữ)",
     "theory_subtitle": "Key terms · Principle · Material removal · Parameters · Pros & cons · 20-question test",
     "theory_html": theory,
