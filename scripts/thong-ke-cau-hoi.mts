@@ -2,6 +2,7 @@
 //   p  = độ khó thực (tỉ lệ điểm đạt được, chấm lại theo ĐÁP ÁN HIỆN TẠI của đề)
 //   D  = độ phân biệt = p(nhóm 27% điểm cao) − p(nhóm 27% điểm thấp) trong cùng đề
 //   phân bố phương án (trắc nghiệm), tỉ lệ chọn Đúng/Sai từng ý, đáp án sai hay gặp (trả lời ngắn)
+// Ngưỡng D âm = −0,2: lớp ~50 HS thì nhóm 27% chỉ ~13 em, D dao động ±0,15 (11/12/2026: 16/18 câu D −0,08…−0,15 Opus giải mù khớp khoá).
 // Mỗi học sinh chỉ lấy LƯỢT ĐẦU của mỗi đề (lượt sau đã thấy đáp án). Bỏ tài khoản thử, giáo viên.
 // Gộp theo câu ngân hàng (khớp nội dung như so-dap-an-exams-ngan-hang.mts): một câu nằm ở nhiều đề thì cộng dồn.
 //   npx tsx scripts/thong-ke-cau-hoi.mts [--gioi-han-de=N]
@@ -204,7 +205,7 @@ const dong = [...gop.values()].map((g) => {
   if (q.type === "multiple_choice" && g.n >= 20) {
     const key = q.answer as number;
     const nhieuCao = [0, 1, 2, 3].filter((i) => i !== key && g.chonCao[i] > g.chonCao[key] && g.chonCao[i] >= 3);
-    if (D != null && D <= -0.05 && p < 0.9) { co.push("nghi_sai_dap_an"); lyDo.push(`D = ${r2(D)} < 0: nhóm điểm cao làm câu này kém nhóm điểm thấp`); }
+    if (D != null && D <= -0.2 && p < 0.9) { co.push("nghi_sai_dap_an"); lyDo.push(`D = ${r2(D)} < 0: nhóm điểm cao làm câu này kém nhóm điểm thấp`); }
     if (nhieuCao.length) { if (!co.includes("nghi_sai_dap_an")) co.push("nghi_sai_dap_an"); lyDo.push(`nhóm điểm cao chọn ${nhieuCao.map((i) => CHU[i]).join(", ")} nhiều hơn đáp án ${CHU[key]}`); }
     if (p < 0.2) { if (!co.includes("nghi_sai_dap_an")) co.push("nghi_sai_dap_an"); lyDo.push(`p = ${r2(p)} thấp hơn mức đoán mò 0,25`); }
     // HS khá vẫn làm đúng (D ≥ 0,2) → khoá đúng, đa số vướng một hiểu lầm: chuyển sang nhóm "hiểu lầm phổ biến".
