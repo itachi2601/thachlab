@@ -9,11 +9,12 @@ import c1 from "@/scripts/data/nap-ngan-hang-vl12/tinh-huong-c1/cau-final.json";
 import c2 from "@/scripts/data/nap-ngan-hang-vl12/tinh-huong-c2/cau-final.json";
 import c3 from "@/scripts/data/nap-ngan-hang-vl12/tinh-huong-c3/cau-final.json";
 import c3b from "@/scripts/data/nap-ngan-hang-vl12/tinh-huong-c3b/cau-final.json";
+import c4 from "@/scripts/data/nap-ngan-hang-vl12/tinh-huong-c4/cau-final.json";
 
 /** XEM THỬ bộ câu chùm "tình huống thực tế" tự soạn (skill soan-cau-chum-tinh-huong) bằng đúng QuestionCard của trang HS.
  *  http://localhost:3000/dev/cau-chum/tinh-huong?bo=c1 — trên: màn làm bài từng câu; dưới: màn xem lại có đáp án.
  *  Bộ mới: thêm một dòng import + một khoá vào BO. Chỉ dùng ở máy dev. */
-const BO: Record<string, unknown> = { c1, c2, c3, c3b };
+const BO: Record<string, unknown> = { c1, c2, c3, c3b, c4 };
 
 export default function Page() {
   return (

@@ -137,4 +137,4 @@
 - [Trình chiếu chữ to + clip ngang 16:9](project_thachlab_trinh_chieu_video_ngang.md) — 2 nhánh chưa vào main, chờ thầy thử tivi
 - [Bản chiếu 11 bước](project_thachlab_ban_chieu_11_buoc.md) — đợt 0 xong; đợt 1–4 xem docs/BAN-GIAO-BAN-CHIEU-11-BUOC.md
 - [Thư giáo viên khoa + nhóm AVCN](feedback_thu_giang_vien_khoa_co_khi.md) — chỉ email Khoa CK; 3 cô; nhóm AVCN = GV TACN lớp CĐ CK
-- [Đối chiếu nền tảng luyện thi](project_thachlab_doi_chieu_nen_tang_luyen_thi.md) — A1 L12 Ch.1–3: 72 câu chùm ẨN chờ duyệt
+- [Đối chiếu nền tảng luyện thi](project_thachlab_doi_chieu_nen_tang_luyen_thi.md) — A1 L12: Ch.1–3 đã Hiện, Ch.4 24 câu ẨN chờ duyệt
