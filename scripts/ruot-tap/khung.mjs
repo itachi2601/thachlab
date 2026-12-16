@@ -75,7 +75,7 @@ const hoaDau = (x, hoa = true) => {
   }).join('');
 };
 // 'BÀI 1 · SỰ CHUYỂN THỂ' → 'Bài 1. Sự chuyển thể'; 'BA CÁI BẪY · TRẢ BÀI' → 'Ba cái bẫy, trả bài'
-const tieuDeThuong = (t) => { const [a, ...r] = t.split(' · '); if (!r.length) return hoaDau(a); return /^BÀI \d+$/i.test(a) ? `${hoaDau(a)}. ${hoaDau(r.join(', '))}` : `${hoaDau(a)}, ${hoaDau(r.join(', '), false)}`; };
+export const tieuDeThuong = (t) => { const [a, ...r] = t.split(' · '); if (!r.length) return hoaDau(a); return /^BÀI \d+$/i.test(a) ? `${hoaDau(a)}. ${hoaDau(r.join(', '))}` : `${hoaDau(a)}, ${hoaDau(r.join(', '), false)}`; };
 const SAO = { 'Dễ': '★', 'Trung bình': '★★', 'Khó': '★★★', 'Nâng cao': '★★★' };
 export const BAI_DAU = 14, TRANG_MOI_BAI = 12;
 export const TRANG_DAU = Number(process.env.BOOK_PAGE_START ?? 1);
@@ -294,7 +294,7 @@ ${foot(n)}</section>`).join('')}`}
 // Chạy trong trang (puppeteer) khi RUOT_TAP_CHU=to. `nhom`: số trang gốc CUỐI mỗi nhóm (trang trong cùng nhóm chảy nối nhau: phần tràn
 // dồn lên đầu trang sau, trước tiêu đề trang đó; hết nhóm mới thêm trang "(tiếp)"). `catDong`: trang gốc chỉ có dòng kẻ để viết
 // (sửa bài, làm lại) — tràn thì bớt dòng kẻ ở khối nhiều dòng nhất trước. Trang GHI CHÉP chèn sau trang gốc `ghiSau`. Rồi đánh số lại.
-function tachTrang({ start, bai, ghiSau, nhom, catDong }) {
+export function tachTrang({ start, bai, ghiSau, nhom, catDong }) {
   const MM = 3.7795;
   const pages = () => [...document.querySelectorAll('body>section.page')];
   const limitOf = (pg) => { const gt = pg.querySelector(':scope>.gt'); return gt ? gt.getBoundingClientRect().top - MM : pg.getBoundingClientRect().bottom - 14 * MM; };

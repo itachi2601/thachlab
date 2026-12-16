@@ -11,8 +11,9 @@ import { chuanHoa, fontsBu } from './ky-tu-in.mjs';
 import { btmCss, btmPages } from './bai14-btm.mjs';
 import { ttCss, ttPages } from './bai14-tuongtu.mjs';
 import { hinh } from './hinh.mjs';
-import { TRANG_DAU } from './khung.mjs';
-const OFF = TRANG_DAU - 1;   // đánh số liền mạch cả quyển: BOOK_PAGE_START (mặc định 1) = số trang của trang đầu bài 14
+import { TRANG_DAU, CHU_TO, MOC, tachTrang, tieuDeThuong } from './khung.mjs';
+const TRANG_BAI = process.env.RUOT_TAP_TRANG_BAI ? Number(process.env.RUOT_TAP_TRANG_BAI) : null;
+const OFF = (TRANG_BAI ?? TRANG_DAU) - 1;   // đánh số liền mạch cả quyển: BOOK_PAGE_START (mặc định 1) = số trang của trang đầu bài 14
 const ABS = (s) => String(s).replace(/(\d+)(·\d+)/g, (_, a, k) => Number(a) + OFF + k);
 const HERE = dirname(fileURLToPath(import.meta.url));
 const BOOK = [resolve(HERE, '../../book/'), '/Users/MAC/Projects/thachlab/book'].find((d) => existsSync(d + '/node_modules')) + '/';
@@ -42,10 +43,10 @@ const lines = (n) => Array.from({ length: n }, () => '<div class="ln"></div>').j
 const wl = (label, n) => `<div class="ln"><b>${label}</b></div>` + lines(n - 1);
 
 // Nhãn góc phải: mã "trang·ô" trùng nhãn "✍ Tập: trang · ô" khi trình chiếu (data-tap trong theory.src.html).
-const tag = (t) => `<span class="tag">Tập ${String(t).replace(/^(\d+)/, (_, a) => Number(a) + OFF)}</span>`;
+const tag = (t) => `<span class="tag">${MOC ? '' : 'Tập '}${String(t).replace(/^(\d+)/, (_, a) => Number(a) + OFF)}</span>`;
 const foot = (n) => `<div class="foot"><span></span><span>Bài 17 · tr. ${n + OFF}</span></div>`;
 // Không Ngày/Tên (các tờ đóng thành sách — thầy chốt 25/10); phụ đề chỉ khi thật cần, thầy tự điều phối nhịp buổi.
-const head = (t, s = '') => `<div class="top"><div><b>${t}</b>${s ? `<small>${s}</small>` : ''}</div></div>`;
+const head = (t, s = '') => `<div class="top"><div><b>${MOC ? tieuDeThuong(t) : t}</b>${s ? `<small>${s}</small>` : ''}</div></div>`;
 const yn = `<td style="white-space:nowrap;padding:.2mm 1.8mm"><span class="ck"></span>Có &nbsp;<span class="ck"></span>Không</td>`;
 const box = (inner, extra = '') => `<div style="background:#fff;border:.3mm solid var(--grid);border-radius:1.5mm;padding:1mm 3mm;${extra}">${inner}</div>`;
 const rkRow = (i) => `<tr><td><b>${i}</b></td><td></td><td><span class="ck"></span></td><td><span class="ck"></span></td></tr>`;
@@ -138,7 +139,15 @@ th{background:var(--soft);font-weight:700;text-align:left}
 .kw{font-weight:700;padding-left:5.2mm;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg fill='none' stroke='%231c2540' stroke-width='2'%3E%3Ccircle cx='6' cy='10' r='4'/%3E%3Cpath d='M10 10h9M16 10v4M19 10v3'/%3E%3C/g%3E%3C/svg%3E") left .45em/4mm no-repeat;margin:.6mm 0}
 ${btmCss}${ttCss}
 body.flip .page:nth-of-type(odd){--pl:10mm;--pr:20mm}body.flip .page:nth-of-type(even){--pl:20mm;--pr:10mm}
-</style></head><body${TRANG_DAU % 2 === 0 ? ' class="flip"' : ''}>
+${MOC ? `
+h3 i{display:none}h3{font-size:3.9mm;margin:1.5mm 0 1mm}
+.tag{background:none;color:#9aa3ba;font-weight:400;padding:0;font-size:2.5mm}
+.card,.chb{border:0;border-left:.7mm solid var(--navy);border-radius:0}
+.card.soft{border-left-color:var(--grid)}` : ''}${CHU_TO ? `
+:root{--fs-h1:4.9mm;--fs-h3:4.1mm;--fs-body:3.7mm;--fs-sm:3.3mm}
+.ghi-nhan{margin-top:3mm;padding-top:1mm;border-top:.3mm dashed var(--hint);color:var(--hint);font-size:var(--fs-sm);background:#fff;display:inline-block;padding-right:2mm}
+${MOC ? 'h3{font-size:4.3mm}.tag{font-size:2.8mm}' : ''}` : ''}
+</style></head><body${(OFF + 1) % 2 === 0 ? ' class="flip"' : ''}>
 
 <!-- TRANG 1: mục tiêu, dự đoán, II.1 -->
 <section class="page">
@@ -286,15 +295,19 @@ ${foot(12)}</section>
 
 const out = process.argv[2] ?? resolve(HERE, 'out/ruot-tap-vl12-bai14.pdf');
 mkdirSync(dirname(out), { recursive: true });
-writeFileSync(out + '.html', html);
+let h = MOC ? html.replaceAll('border:.3mm solid var(--navy);border-radius:1.5mm', 'border:0;border-left:.7mm solid var(--navy)') : html;
+if (CHU_TO) h = h.replaceAll('font-size:2.95mm', 'font-size:var(--fs-sm)');
+writeFileSync(out + '.html', h);
 const b = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true, args: ['--no-sandbox', '--allow-file-access-from-files'] });
 const p = await b.newPage();
 await p.goto(pathToFileURL(out + '.html').href, { waitUntil: 'networkidle0' });
 await p.evaluate(chuanHoa);
 await p.evaluate('document.fonts.ready');
+if (CHU_TO) console.log(await p.evaluate(tachTrang, { start: OFF + 1, bai: 17, ghiSau: 5, nhom: [5, 7, 9, 10, 11, 12], catDong: [10, 11, 12] }));
 const diag = await p.evaluate(() => [...document.querySelectorAll('.page')].map((pg, i) => {
-  const lim = pg.getBoundingClientRect().bottom - 14 * 3.7795; // chừa chân trang
-  let max = 0; pg.querySelectorAll('.page>*:not(.foot)').forEach(e => { max = Math.max(max, e.getBoundingClientRect().bottom); });
+  const gt = pg.querySelector('.page>.gt');   // ô QR đặt tuyệt đối ở đáy → nội dung phải dừng trên mép ô ≥ 1 mm
+  const lim = gt ? gt.getBoundingClientRect().top - 3.7795 : pg.getBoundingClientRect().bottom - 14 * 3.7795;
+  let max = 0; pg.querySelectorAll('.page>*:not(.foot):not(.gt)').forEach(e => { max = Math.max(max, e.getBoundingClientRect().bottom); });
   return `trang ${i + 1}: dư ${Math.round((lim - max) / 3.7795)} mm; katexErr=${pg.querySelectorAll('.katex-error').length}`;
 }));
 console.log(diag.join('\n'));
