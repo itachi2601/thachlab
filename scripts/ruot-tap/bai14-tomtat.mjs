@@ -32,6 +32,7 @@ table.gon td,table.gon th{padding:.4mm 1.5mm;font-size:var(--fs-body);line-heigh
 .fxl{margin:.6mm 0 .4mm}.fxg{font-size:var(--fs-sm);color:var(--hint);border-top:.3mm dashed var(--hint);padding-top:.6mm;margin-top:.6mm}
 .vrk{display:block;margin:.4mm 0 .4mm 3mm}.vrk>span{display:block;white-space:nowrap}
 .ktn{background:#fff;border:.3mm solid var(--grid);border-radius:1.5mm;padding:.6mm 3mm 1mm;margin:1.2mm 0 1.6mm}.ktn .kc{display:flex;justify-content:space-between;align-items:center;line-height:6mm;margin-top:.4mm}
+.tth{display:grid;grid-template-columns:11mm 1fr;align-items:baseline;line-height:1.45;margin-top:1mm}.tth>b{color:var(--navy);letter-spacing:-.3mm}
 .nd2{font-size:var(--fs-body);margin:.3mm 0 .6mm}
 /* 17/12: chú giải kí hiệu dưới công thức là nội dung cần đọc → cùng cỡ thân với lời văn (một cỡ đọc, C3) */
 .fx ul.dn{font-size:var(--fs-body)}
@@ -159,7 +160,9 @@ ${wl('Ghi chú về đề:', 2)}
 <div style="margin-top:.8mm"><b>Điểm:</b> ……/…… &nbsp;· <b>Câu sai:</b> <span class="fill" style="min-width:34mm"></span></div>
 </div>
 <h3><i>2</i>Thử thách phân tầng</h3>
-<div class="fig-side" style="grid-template-columns:1fr 42mm">${box(`<div class="ln"><b>★ ${m('{}^{4}_{2}\\mathrm{He}')}:</b> số prôtôn <span class="fill" style="min-width:10mm"></span> · số nơtron <span class="fill" style="min-width:10mm"></span></div>` + wl('★★ Vì sao nơtron làm hạt nhân bền hơn?', 3) + wl('★★★ Hạt nhân vàng (Au-197) chiếm bao nhiêu phần thể tích nguyên tử? (nguyên tử cỡ 10⁻¹⁰ m)', 4))}${hinh.kichThuoc()}</div>
+<div class="fig-side" style="grid-template-columns:1fr 42mm">${box(`<div class="tth"><b>★</b><span>Hạt nhân ${m('{}^{4}_{2}\\mathrm{He}')}: <span class="nw">số prôtôn <span class="fill" style="min-width:10mm"></span>,</span> <span class="nw">số nơtron <span class="fill" style="min-width:10mm"></span></span></span></div>`
+  + `<div class="tth"><b>★★</b><span>Vì sao nơtron làm hạt nhân bền hơn?</span></div>` + lines(2)
+  + `<div class="tth"><b>★★★</b><span>Hạt nhân vàng ${m('{}^{197}_{79}\\mathrm{Au}')} chiếm bao nhiêu phần thể tích nguyên tử? <span class="nw">(Bán kính nguyên tử cỡ ${m('10^{-10}')} m.)</span></span></div>` + lines(3))}${hinh.kichThuoc()}</div>
 <h3><i>3</i>Mô phỏng PhET</h3>
 ${box(wl('Bắn hạt alpha (Rutherford) · Dự đoán:', 1) + wl('Thấy:', 2) + wl('Đồng vị neon · Dự đoán:', 1) + wl('Thấy / vì sao 20,18:', 2))}
 ${foot(6)}</section>
