@@ -83,7 +83,7 @@ class Canvas:
 ERR = []
 G = 9.8
 SYS = 0.002          # trễ hệ thống do từ dư (s)
-DS, DT_DC = 0.001, 0.001
+DS, DT_DC = 0.0005, 0.0005   # nửa ĐCNN: thước 1 mm, đồng hồ hiện số 0,001 s (SGK Bài 3, thầy chốt 17/12)
 
 def ok(cond, msg):
     if not cond:
@@ -103,12 +103,12 @@ GB1 = 2 * S1 / TB1 ** 2
 DEL1 = DS / S1 + 2 * DT1 / TB1
 DG1 = DEL1 * GB1
 ok(T1 == [0.319, 0.322, 0.321, 0.323, 0.320], T1)
-ok(TB1 == 0.321 and D1 == [0.002, 0.001, 0.0, 0.002, 0.001] and DTB1 == 0.0012 and DT1 == 0.0022, (TB1, D1, DTB1, DT1))
-ok(f"{GB1:.2f}" == "9.70" and f"{DEL1:.4f}" == "0.0157" and f"{DG1:.2f}" == "0.15", (GB1, DEL1, DG1))
+ok(TB1 == 0.321 and D1 == [0.002, 0.001, 0.0, 0.002, 0.001] and DTB1 == 0.0012 and DT1 == 0.0017, (TB1, D1, DTB1, DT1))
+ok(f"{GB1:.2f}" == "9.70" and f"{DEL1:.4f}" == "0.0116" and f"{DG1:.2f}" == "0.11", (GB1, DEL1, DG1))
 ok(abs(GB1 - 9.70) < 0.005, GB1)
-ok(f"{DS / S1 * 100:.1f}" == "0.2" and f"{2 * DT1 / TB1 * 100:.1f}" == "1.4", "phần đóng góp Δs/s, 2Δt/t")
+ok(f"{DS / S1 * 100:.1f}" == "0.1" and f"{2 * DT1 / TB1 * 100:.1f}" == "1.1" and f"{DT1 / TB1 * 100:.1f}" == "0.5", "phần đóng góp Δs/s, 2Δt/t")
 ok(GB1 - DG1 < 9.8 < GB1 + DG1, "9,8 phải nằm trong khoảng g ± Δg của TN1")
-ok(round(GB1 * DEL1, 2) == round(9.70 * 0.0157, 2), "Δg dùng 9,70 và 0,0157")
+ok(round(GB1 * DEL1, 2) == round(9.70 * 0.0116, 2), "Δg dùng 9,70 và 0,0116")
 
 # TN2: nhiều độ cao
 S2 = [0.200, 0.300, 0.400, 0.500, 0.600]
@@ -145,16 +145,16 @@ dtbm = sum(dm) / 4
 dtm = dtbm + DT_DC
 gm = 2 * 0.8 / tbm ** 2
 delm = DS / 0.8 + 2 * dtm / tbm
-ok(tbm == 0.404 and dm == [0.001, 0.0, 0.001, 0.0] and abs(dtbm - 0.0005) < 1e-12 and abs(dtm - 0.0015) < 1e-12, (tbm, dm, dtbm, dtm))
-ok(f"{gm:.2f}" == "9.80" and f"{delm:.4f}" == "0.0087" and f"{9.80 * 0.0087:.2f}" == "0.09" and 9.71 < 9.8 < 9.89, (gm, delm))
-# điền bước: s = 0,450; t = 0,303; Δt = 0,0022
+ok(tbm == 0.404 and dm == [0.001, 0.0, 0.001, 0.0] and abs(dtbm - 0.0005) < 1e-12 and abs(dtm - 0.0010) < 1e-12, (tbm, dm, dtbm, dtm))
+ok(f"{gm:.2f}" == "9.80" and f"{delm:.4f}" == "0.0056" and f"{9.80 * 0.0056:.2f}" == "0.05" and 9.75 < 9.8 < 9.85, (gm, delm))
+# điền bước: s = 0,450; t = 0,303; Δt = 0,0017 (= 0,0012 + 0,0005)
 g3 = 2 * 0.45 / 0.303 ** 2
-del3 = DS / 0.45 + 2 * 0.0022 / 0.303
-ok(f"{g3:.2f}" == "9.80" and f"{del3:.4f}" == "0.0167" and f"{9.80 * 0.0167:.2f}" == "0.16", (g3, del3))
+del3 = DS / 0.45 + 2 * 0.0017 / 0.303
+ok(f"{g3:.2f}" == "9.80" and f"{del3:.4f}" == "0.0123" and f"{9.80 * 0.0123:.2f}" == "0.12", (g3, del3))
 # thử sức: điện thoại 240 khung/s
 dtv = dtbm + 1 / 240
 delv = DS / 0.8 + 2 * round(dtv, 4) / tbm
-ok(f"{round(dtv, 4):.4f}" == "0.0047" and f"{0.00125 + 2 * 0.0047 / 0.404:.4f}" == "0.0245" and f"{9.80 * 0.0245:.2f}" == "0.24", (dtv, delv))
+ok(f"{round(dtv, 4):.4f}" == "0.0047" and f"{0.000625 + 2 * 0.0047 / 0.404:.4f}" == "0.0239" and f"{delv:.4f}" == "0.0239" and f"{9.80 * 0.0239:.2f}" == "0.23" and f"{0.0239 / 0.0056:.1f}" == "4.3", (dtv, delv))
 # thử thách
 ok(f"{2 * 1.0 / 0.452 ** 2:.2f}" == "9.79", "⭐")
 ok(f"{0.5 * 9.8 * 0.4 ** 2:.2f}" == "0.78", "⭐⭐⭐")
