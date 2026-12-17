@@ -51,7 +51,7 @@
 
 <ul>
 <li>$\omega$ cho biết dao động nhanh hay chậm (mục 2); $\varphi$ cho biết lúc $t = 0$ vật ở đâu, đi chiều nào (mục 3).</li>
-<li>$x$ lệch khỏi <span class="tl-term"><input type="checkbox" id="tl21-t1"><label for="tl21-t1">vị trí cân bằng</label><span class="tl-def">vị trí vật nằm yên nếu không dao động; hợp lực tại đó bằng 0.</span></span>, có dấu; $A$ là cực đại của li độ: vật luôn trong $[-A;A]$.</li>
+<li>$x$: độ dịch chuyển khỏi <span class="tl-term"><input type="checkbox" id="tl21-t1"><label for="tl21-t1">vị trí cân bằng</label><span class="tl-def">vị trí vật nằm yên nếu không dao động; hợp lực tại đó bằng 0.</span></span>, có dấu; $A$: độ dịch chuyển cực đại, vật luôn trong $[-A;A]$.</li>
 <li>$A$ phụ thuộc cách <span class="tl-term"><input type="checkbox" id="tl21-t2"><label for="tl21-t2">kích thích</label><span class="tl-def">kéo lệch hoặc đẩy vật để nó bắt đầu dao động.</span></span>: kéo xa thì lớn.</li>
 </ul>
 
@@ -120,7 +120,7 @@
 </ul>
 </div>
 
-<p>Mẹo: <strong>một vòng pha $2\pi$ kéo dài đúng $T$</strong>. $T$, $f$, $\omega$ do cấu tạo hệ, $A$ do cách kích thích; cả bốn không đổi theo lúc nhìn, còn $\varphi$ thì đổi.</p>
+<p>Mẹo: <strong>một vòng pha $2\pi$ kéo dài đúng $T$</strong>, tức $\omega T=2\pi$. $T$, $f$, $\omega$ do cấu tạo hệ, $A$ do cách kích thích; cả bốn không đổi theo lúc nhìn, còn $\varphi$ thì đổi.</p>
 
 <p>Ví dụ: đếm 20 dao động hết 16 s. Khi đó $T = 16/20 = 0{,}8$ s, $f = 1{,}25$ Hz, $\omega = 2{,}5\pi$ rad/s.</p>
 
@@ -199,7 +199,7 @@ $$x_2 = A\cos\left(\omega t-\dfrac{\pi}{2}\right)$$
 $$\Delta t = \dfrac{\Delta\varphi}{\omega} = \dfrac{\pi/2}{2\pi/T} = \dfrac{T}{4}$$
 
 <div class="tl-fx">
-<p class="tl-fx-name">Độ lệch pha và thời gian lệch</p>
+<p class="tl-fx-name">Độ lệch pha và thời gian lệch (mở rộng)</p>
 <p>$$\Delta\varphi=|\varphi_1-\varphi_2|$$</p>
 <p>$$\Delta t=\dfrac{\Delta\varphi}{\omega}$$</p>
 <ul class="tl-fx-def">
@@ -216,8 +216,8 @@ $$\Delta t = \dfrac{\Delta\varphi}{\omega} = \dfrac{\pi/2}{2\pi/T} = \dfrac{T}{4
 <li>$\varphi_1 = \varphi_2\pm\pi$: hai dao động ngược pha, không nói sớm hay trễ.</li>
 </ul>
 
-<details class="tl-details tl-more">
-<summary>Hiệu pha lớn hơn $\pi$ thì sao?</summary>
+<details class="tl-details tl-more tl-doc-them">
+<summary>📚 Mở rộng: hiệu pha lớn hơn $\pi$</summary>
 <p>Quy tắc trên dùng khi $|\varphi_1-\varphi_2| \le \pi$.<br>Nếu hiệu lớn hơn $\pi$, cộng hoặc trừ $2\pi$ để đưa hiệu về đoạn $[-\pi;\pi]$ rồi mới so.<br>Hiệu pha lấy trong đoạn kín $[-\pi;\pi]$ vì hiệu $\pm\pi$ đều là ngược pha.<br>Còn bản thân $\varphi$ thì lấy trong $(-\pi;\pi]$.<br>Ví dụ $\varphi_1 = 5\pi/6$, $\varphi_2 = -5\pi/6$: hiệu $5\pi/3$, trừ $2\pi$ còn $-\pi/3$, nên dao động 1 trễ pha $\pi/3$.<br>Dấu của hiệu $\varphi_1-\varphi_2$ cho biết ai sớm.<br>Trị tuyệt đối $|\varphi_1-\varphi_2|$ chỉ dùng để tính $\Delta t$.</p>
 </details>
 
