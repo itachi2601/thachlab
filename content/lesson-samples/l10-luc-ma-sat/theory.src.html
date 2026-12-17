@@ -2,7 +2,7 @@
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
 <li>Phân biệt <strong>ma sát nghỉ</strong>, <strong>ma sát trượt</strong>, <strong>ma sát lăn</strong>: khi nào xuất hiện, hướng ra sao, lớn bao nhiêu.</li>
-<li>Dùng $F_{\mathrm{mst}} = \mu N$ và tính đúng <strong>áp lực $N$</strong> trên mặt ngang, khi kéo xiên và trên mặt nghiêng.</li>
+<li>Dùng $F_{\mathrm{mst}} = \mu N$ và tính đúng <strong>phản lực $N$</strong> trên mặt ngang, khi kéo xiên và trên mặt nghiêng.</li>
 <li>Đọc bảng số liệu để tìm hệ số ma sát và nhận xét sai số.</li>
 <li>Giải bài toán động lực học có ma sát, kể cả vật trượt trên mặt phẳng nghiêng.</li>
 </ul>
@@ -80,14 +80,14 @@
 <li><span class="tl-sym">$F_{\mathrm{msn\,max}}$</span><span>ma sát nghỉ cực đại (N)</span></li>
 </ul>
 <p class="tl-fx-note">Ma sát nghỉ tự điều chỉnh theo ngoại lực, không tính bằng $\mu N$.</p>
-<p class="tl-fx-note">Chỉ mức cực đại mới tính được: $F_{\mathrm{msn\,max}} = \mu_n N$, với $\mu_n$ là hệ số ma sát nghỉ (không đơn vị, đo ở mục 3).</p>
+<p class="tl-fx-note">(Mở rộng) Chỉ mức cực đại mới tính được: $F_{\mathrm{msn\,max}} = \mu_n N$, với $\mu_n$ là hệ số ma sát nghỉ (không đơn vị, đo ở mục 3).</p>
 </div>
 
 <p>Thay số mở bài: An đẩy ngang $50$ N, thùng đứng yên nên $F_{\mathrm{msn}} = 50$ N (tự kiểm ở Câu 3).</p>
 
 <details class="tl-details tl-more">
 <summary>📌 Ví dụ: hai bạn đẩy tủ</summary>
-<p>Tủ cần lực ngang tối thiểu $300$ N mới dịch. Hai bạn đẩy $260$ N và kéo $35$ N cùng chiều: tổng $295$ N $\lt 300$ N, tủ vẫn đứng yên, ma sát nghỉ lúc đó là $295$ N.</p>
+<p>Muốn tủ dịch, cần lực ngang ít nhất $250$ N. Một bạn đẩy $180$ N, bạn kia kéo $50$ N cùng chiều: tổng $230$ N $\lt 250$ N nên tủ vẫn nằm yên, ma sát nghỉ khi đó bằng $230$ N.</p>
 </details>
 
 <!--FIG1-->
@@ -113,7 +113,7 @@
 <li>Xuất hiện khi vật <strong>trượt</strong> trên bề mặt; ngược chiều chuyển động tương đối.</li>
 <li><strong>Không phụ thuộc</strong> diện tích tiếp xúc và tốc độ (gần đúng).</li>
 <li><strong>Phụ thuộc</strong> vật liệu, tình trạng hai mặt (nhẵn, khô, ướt…).</li>
-<li><strong>Tỉ lệ</strong> với áp lực $N$ giữa hai mặt.</li>
+<li><strong>Tỉ lệ</strong> với phản lực $N$.</li>
 <li>Thường <strong>nhỏ hơn</strong> nghỉ cực đại: vì thế An thấy nhẹ tay.</li>
 </ul>
 
@@ -123,7 +123,7 @@
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$F_{\mathrm{mst}}$</span><span>lực ma sát trượt (N)</span></li>
 <li><span class="tl-sym">$\mu$</span><span>hệ số ma sát trượt, <strong>không có đơn vị</strong></span></li>
-<li><span class="tl-sym">$N$</span><span>độ lớn áp lực, bằng độ lớn phản lực của mặt lên vật (N)</span></li>
+<li><span class="tl-sym">$N$</span><span>phản lực của mặt lên vật, bằng áp lực vật ép lên mặt (N)</span></li>
 </ul>
 <p class="tl-fx-note"><strong>Điều kiện áp dụng:</strong> chỉ khi vật đang trượt trên mặt tiếp xúc; vật đứng yên thì dùng ma sát nghỉ.</p>
 </div>
@@ -170,7 +170,7 @@
 <summary>✍️ Tập ô 2·1-2 · đối chiếu 3 dòng</summary>
 <ul>
 <li>Vật trượt trên bề mặt; ngược chiều trượt tương đối.</li>
-<li>Phụ thuộc vật liệu, tình trạng mặt, áp lực $N$.</li>
+<li>Phụ thuộc vật liệu, tình trạng mặt, phản lực $N$.</li>
 <li>Không phụ thuộc diện tích tiếp xúc, tốc độ; ma sát lăn nhỏ hơn rất nhiều.</li>
 </ul>
 </details>
@@ -221,19 +221,37 @@
 <p>__NHANXET__</p>
 </details>
 
+<details class="tl-details tl-more">
+<summary>📋 Hệ số ma sát trượt gần đúng (theo SGK Bảng 18.3)</summary>
+<div class="table-scroll">
+<table class="tl-table">
+<thead>
+<tr><th>Hai mặt tiếp xúc</th><th>$\mu$</th></tr>
+</thead>
+<tbody>
+<tr><td>Gỗ – gỗ (khô)</td><td>0,20</td></tr>
+<tr><td>Thép – thép: khô / có dầu trơn</td><td>0,57 / 0,07</td></tr>
+<tr><td>Cao su – bê tông: khô / ướt</td><td>0,70 / 0,50</td></tr>
+<tr><td>Cao su – băng</td><td>0,10</td></tr>
+</tbody>
+</table>
+</div>
+<p>Cùng cặp vật liệu, mặt ướt hay có dầu thì $\mu$ giảm rõ.</p>
+</details>
+
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
 <p class="tl-chot-h">🎯 Viết công thức ma sát trượt, nói tên và đơn vị từng ký hiệu.</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 2·3 · đối chiếu 2 dòng</summary>
 <ul>
-<li>$F_{\mathrm{mst}} = \mu N$: $\mu$ không đơn vị, $N$ là áp lực (N).</li>
+<li>$F_{\mathrm{mst}} = \mu N$: $\mu$ không đơn vị, $N$ là phản lực của mặt (N).</li>
 <li>Đo: $\mu = F_{\mathrm{mst}}/N$ mỗi lần, lấy trung bình.</li>
 </ul>
 </details>
 </div>
 
-<h4 data-tap="2.4">4. Áp lực $N$: không phải lúc nào cũng bằng $mg$</h4>
+<h4 data-tap="2.4">4. Phản lực $N$ (áp lực): không phải lúc nào cũng bằng $mg$</h4>
 
 <p><strong>🔑 Chiếu lên phương vuông góc mặt tiếp xúc</strong></p>
 
@@ -244,7 +262,7 @@
 </ul>
 
 <div class="tl-fx">
-<p class="tl-fx-name">Áp lực N theo từng tình huống</p>
+<p class="tl-fx-name">Phản lực N theo từng tình huống</p>
 <p class="tl-fx-cond">Mặt ngang, kéo ngang</p>
 <p>$$N = mg$$</p>
 <p class="tl-fx-cond">Mặt ngang, kéo chếch lên góc $\alpha$</p>
@@ -252,7 +270,7 @@
 <p class="tl-fx-cond">Mặt nghiêng góc $\alpha$</p>
 <p>$$N = mg\cos\alpha$$</p>
 <ul class="tl-fx-def">
-<li><span class="tl-sym">$N$</span><span>áp lực lên mặt tiếp xúc (N)</span></li>
+<li><span class="tl-sym">$N$</span><span>phản lực của mặt tiếp xúc (N)</span></li>
 <li><span class="tl-sym">$F$</span><span>lực kéo chếch (N)</span></li>
 <li><span class="tl-sym">$\alpha$</span><span>góc kéo hoặc góc nghiêng (độ)</span></li>
 </ul>
@@ -284,7 +302,7 @@
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
-<p><strong>Câu 2.</strong> Kéo vật $3$ kg trên sàn ngang bằng lực $20$ N chếch lên $30^\circ$. Lấy $g = 9{,}8\ \text{m/s}^2$. Áp lực của vật lên sàn là:</p>
+<p><strong>Câu 2.</strong> Kéo vật $3$ kg trên sàn ngang bằng lực $20$ N chếch lên $30^\circ$. Lấy $g = 9{,}8\ \text{m/s}^2$. Phản lực $N$ của sàn lên vật là:</p>
 <div class="tl-quiz">
 <input type="radio" name="tl63-q3" id="tl63-q3a"><label for="tl63-q3a" class="tl-opt tl-no">A. $29{,}4$ N</label>
 <input type="radio" name="tl63-q3" id="tl63-q3b"><label for="tl63-q3b" class="tl-opt tl-no">B. $39{,}4$ N</label>
@@ -297,7 +315,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Áp lực $N$ trong ba trường hợp?</p>
+<p class="tl-chot-h">🎯 Phản lực $N$ trong ba trường hợp?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 2·4 · đối chiếu 2 dòng</summary>
 <ul>
@@ -375,7 +393,7 @@
 </div>
 
 <div class="tl-trap">
-<h4>Bẫy 2: áp lực luôn bằng $mg$</h4>
+<h4>Bẫy 2: phản lực $N$ luôn bằng $mg$</h4>
 <p><strong>🔑 $N = mg$ chỉ khi mặt ngang, kéo ngang</strong></p>
 </div>
 
@@ -429,7 +447,7 @@
 
 <div class="tl-box tl-note">
 <p class="tl-label">📝 Đề bài</p>
-<p>Ở công viên, một bạn nhỏ được thả không vận tốc đầu từ đỉnh cầu trượt dài $2{,}0$ m, nghiêng $30^\circ$ so với phương ngang. Hệ số ma sát trượt giữa bạn và mặt trượt là $0{,}20$. Lấy $g = 9{,}8\ \text{m/s}^2$. Tìm gia tốc của bạn và tốc độ ở chân cầu trượt.</p>
+<p>Ở công viên, một bạn nhỏ được thả không vận tốc đầu từ đỉnh cầu trượt dài $3{,}0$ m, nghiêng $30^\circ$ so với phương ngang. Hệ số ma sát trượt giữa bạn và mặt trượt là $0{,}25$. Lấy $g = 9{,}8\ \text{m/s}^2$. Tìm gia tốc của bạn và tốc độ ở chân cầu trượt.</p>
 </div>
 
 <div class="table-scroll">
@@ -439,9 +457,9 @@
 </thead>
 <tbody>
 <tr><td>"thả không vận tốc đầu"</td><td>$v_0 = 0$<br>dữ kiện ngầm</td></tr>
-<tr><td>"cầu trượt dài $2{,}0$ m"</td><td>$s = 2$ m<br>dọc dốc</td></tr>
+<tr><td>"cầu trượt dài $3{,}0$ m"</td><td>$s = 3$ m<br>dọc dốc</td></tr>
 <tr><td>"nghiêng $30^\circ$"</td><td>$\alpha = 30^\circ$<br>tách $P$ (Hình 3)</td></tr>
-<tr><td>"hệ số ma sát trượt $0{,}20$"</td><td>$\mu = 0{,}2$<br>ma sát trượt</td></tr>
+<tr><td>"hệ số ma sát trượt $0{,}25$"</td><td>$\mu = 0{,}25$<br>ma sát trượt</td></tr>
 <tr><td>"tìm gia tốc, tốc độ ở chân cầu trượt"</td><td>$a$, $v$<br>động học không cần $t$</td></tr>
 </tbody>
 </table>
@@ -452,18 +470,18 @@
 <p>Viết lời giải ra nháp theo bảng trên, mỗi câu một dòng công thức.</p>
 <details class="tl-details tl-more">
 <summary>💡 Gợi ý bước đầu</summary>
-<p>Vẽ ba lực tác dụng lên bạn nhỏ, chọn trục dọc mặt trượt hướng xuống, rồi tìm áp lực $N$ từ phương vuông góc mặt trượt trước khi viết định luật II Newton theo trục dọc.</p>
+<p>Vẽ ba lực tác dụng lên bạn nhỏ, chọn trục dọc mặt trượt hướng xuống, rồi tìm phản lực $N$ từ phương vuông góc mặt trượt trước khi viết định luật II Newton theo trục dọc.</p>
 </details>
 <details class="tl-details tl-more">
 <summary>Đáp số</summary>
 <ul>
-<li>$a \approx 3{,}2\ \text{m/s}^2$</li>
-<li>$v \approx 3{,}6$ m/s</li>
+<li>$a \approx 2{,}8\ \text{m/s}^2$</li>
+<li>$v \approx 4{,}1$ m/s</li>
 </ul>
 <p><strong>Tự kiểm:</strong></p>
 <ul>
 <li>$a$ phải nhỏ hơn $g\sin\alpha = 4{,}9\ \text{m/s}^2$ (cầu trượt không ma sát).</li>
-<li>$\tan 30^\circ \approx 0{,}58$ lớn hơn nhiều $\mu = 0{,}20$ nên bạn nhỏ chắc chắn trượt được.</li>
+<li>$\tan 30^\circ \approx 0{,}58$ lớn hơn nhiều $\mu = 0{,}25$ nên bạn nhỏ chắc chắn trượt được.</li>
 </ul>
 </details>
 <p>Sai hoặc bí ở câu nào → <a href="#muc=bai-tap-mau&amp;dang=4">xem giải từng bước cùng kiểu ở Bài mẫu · Dạng 4</a>.</p>
@@ -471,7 +489,7 @@
 
 <details class="tl-details tl-more">
 <summary>🔁 Thử sức đổi chiều: biết chuyển động, tìm hệ số ma sát</summary>
-<p>Xe đạp và người $86$ kg đang chạy $4$ m/s thì bóp phanh khoá bánh, xe trượt $2$ m rồi dừng; $g = 10\ \text{m/s}^2$. Lực gây ra gia tốc là <strong>ma sát trượt</strong> của đường lên lốp.<br>$v^2 - v_0^2 = 2as \Rightarrow a = \dfrac{0 - 4^2}{2 \cdot 2} = -4\ \text{m/s}^2$ (dấu trừ: xe chậm dần)<br>Độ lớn ma sát: $F_{\mathrm{mst}} = m|a| = 86 \cdot 4 = 344$ N<br>Coi đường nằm ngang, phương thẳng đứng chỉ có $P$ và $N$ nên $N = mg = 860$ N<br>$\mu = \dfrac{F_{\mathrm{mst}}}{N} = \dfrac{344}{860} = 0{,}4$.</p>
+<p>Người và xe đạp tổng $72$ kg đang chạy $5$ m/s thì bóp phanh khoá bánh, xe trượt $2{,}5$ m rồi dừng; $g = 10\ \text{m/s}^2$. Lực gây ra gia tốc là <strong>ma sát trượt</strong> của đường lên lốp.<br>$v^2 - v_0^2 = 2as \Rightarrow a = \dfrac{0 - 5^2}{2 \cdot 2{,}5} = -5\ \text{m/s}^2$ (dấu trừ: xe chậm dần)<br>Độ lớn ma sát: $F_{\mathrm{mst}} = m|a| = 72 \cdot 5 = 360$ N<br>Coi đường nằm ngang, phương thẳng đứng chỉ có $P$ và $N$ nên $N = mg = 720$ N<br>$\mu = \dfrac{F_{\mathrm{mst}}}{N} = \dfrac{360}{720} = 0{,}5$.</p>
 </details>
 
 <p class="tl-conf">Em chắc bao nhiêu?
@@ -479,14 +497,14 @@
 <label><input type="radio" name="tl63-q7-conf" value="khong"> Không chắc</label></p>
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
-<p><strong>Câu 6.</strong> Đẩy thùng $55$ kg <strong>đang trượt</strong> trên sàn ngang bằng lực ngang $220$ N; $\mu = 0{,}35$; $g = 9{,}8\ \text{m/s}^2$. Gia tốc của thùng khoảng:</p>
+<p><strong>Câu 6.</strong> Đẩy thùng $45$ kg <strong>đang trượt</strong> trên sàn ngang bằng lực ngang $200$ N; $\mu = 0{,}30$; $g = 9{,}8\ \text{m/s}^2$. Gia tốc của thùng khoảng:</p>
 <div class="tl-quiz">
-<input type="radio" name="tl63-q7" id="tl63-q7a"><label for="tl63-q7a" class="tl-opt tl-ok">A. $0{,}57\ \text{m/s}^2$</label>
-<input type="radio" name="tl63-q7" id="tl63-q7b"><label for="tl63-q7b" class="tl-opt tl-no">B. $4{,}0\ \text{m/s}^2$</label>
+<input type="radio" name="tl63-q7" id="tl63-q7a"><label for="tl63-q7a" class="tl-opt tl-ok">A. $1{,}5\ \text{m/s}^2$</label>
+<input type="radio" name="tl63-q7" id="tl63-q7b"><label for="tl63-q7b" class="tl-opt tl-no">B. $4{,}4\ \text{m/s}^2$</label>
 <input type="radio" name="tl63-q7" id="tl63-q7c"><label for="tl63-q7c" class="tl-opt tl-no">C. $7{,}4\ \text{m/s}^2$</label>
-<input type="radio" name="tl63-q7" id="tl63-q7d"><label for="tl63-q7d" class="tl-opt tl-no">D. $3{,}4\ \text{m/s}^2$</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $F_{\mathrm{mst}} = 0{,}35 \cdot 55 \cdot 9{,}8 \approx 188{,}7$ N; $a = (220 - 188{,}7)/55 \approx 0{,}57\ \text{m/s}^2$.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> $4{,}0$ là quên ma sát; $7{,}4$ là cộng lực đẩy với ma sát; $3{,}4$ là lấy riêng ma sát chia khối lượng. Tìm hợp lực $F - \mu mg$ trước. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, hãy làm lại bài toán mẫu.</p></div>
+<input type="radio" name="tl63-q7" id="tl63-q7d"><label for="tl63-q7d" class="tl-opt tl-no">D. $2{,}9\ \text{m/s}^2$</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $F_{\mathrm{mst}} = 0{,}30 \cdot 45 \cdot 9{,}8 \approx 132{,}3$ N; $a = (200 - 132{,}3)/45 \approx 1{,}5\ \text{m/s}^2$.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> $4{,}4$ là quên ma sát; $7{,}4$ là cộng lực đẩy với ma sát; $2{,}9$ là lấy riêng ma sát chia khối lượng. Tìm hợp lực $F - \mu mg$ trước. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, hãy làm lại bài toán mẫu.</p></div>
 </div>
 </div>
 
