@@ -93,7 +93,7 @@
 
 <p><strong>🔑 Hợp lực hướng vào tâm · F = m·v²/r</strong></p>
 
-<p>Lực hướng tâm là lực (hay hợp lực) tác dụng lên vật chuyển động tròn đều, <strong>hướng vào tâm</strong> quỹ đạo.</p>
+<p>Vật chuyển động tròn đều luôn chịu một lực, hoặc hợp lực, <strong>chỉ vào tâm</strong> quỹ đạo; lực đó được gọi là lực hướng tâm.</p>
 <ul>
 <li>Không phải loại lực mới: là một lực <strong>đã học</strong> hoặc hợp lực của chúng.</li>
 </ul>
@@ -182,9 +182,9 @@
 <details class="tl-details tl-more">
 <summary>Cách làm và câu hỏi rút ra</summary>
 <ol class="tl-steps">
-<li><strong>Làm:</strong> bấm giờ 10 vòng ($t_{10}$) của nút cao su quay tròn nằm ngang, $r = 0{,}50\ \text{m}$, lần lượt với quả nặng $M = 0{,}10$; $0{,}20$; $0{,}30\ \text{kg}$. Bố trí: nút $m = 0{,}050\ \text{kg}$ buộc đầu dây luồn qua ống nhựa, đầu dưới treo $M$, kẹp trên dây sát miệng ống.</li>
+<li><strong>Làm:</strong> bấm giờ 10 vòng ($t_{10}$) của nút cao su quay tròn, đoạn dây từ miệng ống tới nút dài $r = 0{,}50\ \text{m}$, lần lượt với quả nặng $M = 0{,}10$; $0{,}20$; $0{,}30\ \text{kg}$. Bố trí: nút $m = 0{,}050\ \text{kg}$ buộc đầu dây luồn qua ống nhựa, đầu dưới treo $M$, kẹp trên dây sát miệng ống.</li>
 <li><strong>Quan sát:</strong> so tốc độ quay cần có ở ba quả nặng để kẹp đứng yên sát miệng ống, tức $r$ giữ đúng $0{,}50\ \text{m}$ (video bên dưới).</li>
-<li><strong>Rút ra:</strong> quả nặng đứng yên thì lực căng dây bằng bao nhiêu? Lực căng ấy đóng vai lực gì với nút? So $Mg$ với $m v^2/r$, trong đó $v = 2\pi r/T$, $T = t_{10}/10$.</li>
+<li><strong>Rút ra:</strong> quả nặng đứng yên thì lực căng dây bằng bao nhiêu? Lực căng ấy đóng vai lực gì với nút? So $Mg\cos\varphi$ với $m v^2/R$, trong đó $R = r\cos\varphi$, $v = 2\pi R/T$, $T = t_{10}/10$.</li>
 </ol>
 </details>
 </div>
@@ -206,17 +206,17 @@
 
 <!--FIG3-->
 
-<p>Bảng số liệu minh hoạ ($g = 9{,}8\ \text{m/s}^2$, chưa phải số đo thật)<sup class="tl-fn"><a href="#tl-fn-1">1</a></sup>:</p>
+<p>Bảng số liệu minh hoạ ($g = 9{,}8\ \text{m/s}^2$, chưa phải số đo thật)<sup class="tl-fn"><a href="#tl-fn-1">1</a></sup>. Nút có trọng lượng nên dây chếch xuống góc $\varphi$ với $\sin\varphi = m/M$; bán kính quỹ đạo $R = r\cos\varphi$, lực hướng tâm là phần nằm ngang của lực căng, $Mg\cos\varphi$:</p>
 
 <div class="table-scroll">
 <table class="tl-table">
 <thead>
-<tr><th>$Mg$ (N)</th><th>$t_{10}$ (s)</th><th>$m v^2/r$ (N)</th></tr>
+<tr><th>$Mg$ (N)</th><th>$\varphi$</th><th>$t_{10}$ (s)</th><th>$Mg\cos\varphi$ (N)</th><th>$m v^2/R$ (N)</th></tr>
 </thead>
 <tbody>
-<tr><td>0,98</td><td>10,2</td><td>0,95</td></tr>
-<tr><td>1,96</td><td>7,0</td><td>2,01</td></tr>
-<tr><td>2,94</td><td>5,7</td><td>3,04</td></tr>
+<tr><td>0,98</td><td>30°</td><td>10,2</td><td>0,85</td><td>0,82</td></tr>
+<tr><td>1,96</td><td>14,5°</td><td>7,0</td><td>1,90</td><td>1,95</td></tr>
+<tr><td>2,94</td><td>9,6°</td><td>5,7</td><td>2,90</td><td>3,00</td></tr>
 </tbody>
 </table>
 </div>
@@ -228,9 +228,10 @@
 
 <details class="tl-details tl-more">
 <summary>📊 Bấm xem nhận xét</summary>
-<p>Cả ba hàng lệch nhau dưới $4\,\%$: $F_{\text{ht}} = m v^2/r$ được xác nhận trong phạm vi sai số.</p>
-<p>Cách tính hàng 1:<br>$T = 10{,}2/10 = 1{,}02\ \text{s}$<br>$v = 2\pi \cdot 0{,}50/1{,}02 \approx 3{,}08\ \text{m/s}$<br>$m v^2/r = 0{,}050 \cdot 3{,}08^2/0{,}50 \approx 0{,}95\ \text{N}$</p>
-<p>Sai số chính là <strong>bấm đồng hồ</strong> (phản xạ tay $\pm 0{,}2\ \text{s}$). $F$ tỉ lệ với $1/T^2$ (viết $F \sim 1/T^2$, dấu $\sim$ đọc là "tỉ lệ với"), mà $T^2 = T \cdot T$ và sai số tương đối của tích bằng tổng sai số tương đối các thừa số (quy tắc ở Bài 3), nên sai số tương đối của $F$ gấp đôi của $t$. Hàng quay nhanh nhất ($t_{10} = 5{,}7\ \text{s}$) chịu sai số tương đối lớn nhất: $2 \cdot 0{,}2/5{,}7 \approx 7\,\%$. Ngoài ra dây không nằm ngang hẳn và cọ vào miệng ống.</p>
+<p>Ba hàng lệch lần lượt $-3{,}2\,\%$; $+2{,}8\,\%$; $+3{,}3\,\%$, đều dưới $4\,\%$: $F_{\text{ht}} = m v^2/R$ được xác nhận trong phạm vi sai số.</p>
+<p>Cách tính hàng 1:<br>$\sin\varphi = 0{,}050/0{,}10 = 0{,}5 \Rightarrow \varphi = 30^\circ$<br>$R = 0{,}50\cos 30^\circ \approx 0{,}433\ \text{m}$; $T = 10{,}2/10 = 1{,}02\ \text{s}$<br>$v = 2\pi \cdot 0{,}433/1{,}02 \approx 2{,}67\ \text{m/s}$<br>$m v^2/R = 0{,}050 \cdot 2{,}67^2/0{,}433 \approx 0{,}82\ \text{N}$<br>$Mg\cos\varphi = 0{,}98 \cdot 0{,}866 \approx 0{,}85\ \text{N}$</p>
+<p>Vì $\cos\varphi$ có ở cả hai vế, so sánh này tương đương so $m\omega^2 r$ với $Mg$ (dùng độ dài dây $r$). Nút càng nhẹ so với $M$ thì dây càng gần nằm ngang.</p>
+<p>Sai số chính là <strong>bấm đồng hồ</strong> (phản xạ tay $\pm 0{,}2\ \text{s}$). $F$ tỉ lệ với $1/T^2$ (viết $F \sim 1/T^2$, dấu $\sim$ đọc là "tỉ lệ với"), mà $T^2 = T \cdot T$ và sai số tương đối của tích bằng tổng sai số tương đối các thừa số (quy tắc ở Bài 3), nên sai số tương đối của $F$ gấp đôi của $t$. Hàng quay nhanh nhất ($t_{10} = 5{,}7\ \text{s}$) chịu sai số tương đối lớn nhất: $2 \cdot 0{,}2/5{,}7 \approx 7\,\%$. Ngoài ra dây cọ vào miệng ống.</p>
 </details>
 
 <div class="tl-box tl-keep tl-chot">
@@ -239,8 +240,8 @@
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 3·1 · đối chiếu 2 dòng</summary>
 <ul>
-<li>Quả nặng đứng yên ⇒ lực căng dây bằng $Mg$; lực căng đóng vai lực hướng tâm.</li>
-<li>Chu kì $T = t_{10}/10$, $v = 2\pi r/T$; so $Mg$ với $mv^2/r$.</li>
+<li>Quả nặng đứng yên ⇒ lực căng dây bằng $Mg$; thành phần nằm ngang của lực căng đóng vai lực hướng tâm.</li>
+<li>Chu kì $T = t_{10}/10$; dây chếch góc $\varphi$ ($\sin\varphi = m/M$), $R = r\cos\varphi$, $v = 2\pi R/T$; so $Mg\cos\varphi$ với $mv^2/R$.</li>
 </ul>
 </details>
 </div>
@@ -355,6 +356,7 @@
 <ul>
 <li>Không vẽ thêm “lực hướng tâm”: nó là vai của một lực đã có.</li>
 <li>Không có lực li tâm đẩy ra; mất lực hướng tâm, vật bay theo tiếp tuyến.</li>
+<li>Lực hướng tâm không đủ, vật rời xa tâm: SGK gọi là <strong>chuyển động li tâm</strong>.</li>
 <li>Cùng $v$: $r$ lớn thì $a$ nhỏ; cùng $\omega$: $r$ lớn thì $a$ lớn.</li>
 </ul>
 </details>
@@ -466,12 +468,14 @@
 <h3 data-tap="5.2-4">VI. Đời sống và tổng kết</h3>
 
 <details class="tl-details tl-more">
-<summary>🏗️ Bấm xem: bốn nơi đang dùng bài này</summary>
+<summary>🏗️ Bấm xem: những nơi đang dùng bài này</summary>
 <ul>
 <li><strong>Đường đua, đường sắt ở khúc cua:</strong> mặt đường làm nghiêng nên phản lực nghiêng theo, có một thành phần hướng vào tâm cua góp vào lực hướng tâm, bớt dựa vào ma sát.</li>
 <li><strong>Máy giặt vắt:</strong> lồng quay nhanh, lực bám dính giữa nước và vải không đủ giữ giọt nước đi vòng, nước bay theo tiếp tuyến qua lỗ lồng.</li>
 <li><strong>Đạp xe vào cua:</strong> ma sát nghỉ của mặt đường lên lốp hướng vào tâm cua, đóng vai lực hướng tâm. Đường có cát hay ướt thì ma sát giảm, xe dễ trượt ra ngoài.</li>
 <li><strong>Đu quay công viên:</strong> quay càng nhanh thì lực cần để giữ người đi vòng tăng theo $\omega^2$, nên tốc độ quay của đu bị giới hạn.</li>
+<li><strong>Con lắc nón:</strong> vật treo dây dài $\ell$ quay tròn nằm ngang, dây lệch góc $\alpha$ so với phương thẳng đứng; hợp lực của trọng lực và lực căng là lực hướng tâm: $mg\tan\alpha = m\omega^2 \ell\sin\alpha$. Với $\ell = 0{,}40\ \text{m}$, $\alpha = 60^\circ$, $g = 9{,}8\ \text{m/s}^2$: $\omega^2 = g/(\ell\cos\alpha) = 49$, $\omega = 7\ \text{rad/s}$, $f = \omega/2\pi \approx 1{,}1$ vòng/s.</li>
+<li><strong>Vệ tinh địa tĩnh:</strong> bay trên mặt phẳng xích đạo, cùng chiều và cùng chu kì $24\ \text{h}$ với Trái Đất tự quay, nên đứng yên so với mặt đất; lực hấp dẫn đóng vai lực hướng tâm. Bán kính quỹ đạo $r \approx 42\,000\ \text{km}$: $v = 2\pi r/T \approx 3{,}1\ \text{km/s}$, $a_{\text{ht}} = v^2/r \approx 0{,}22\ \text{m/s}^2$.</li>
 </ul>
 </details>
 
