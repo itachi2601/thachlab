@@ -65,7 +65,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - `.htaccess` thêm `Cache-Control: no-cache` cho HTML — chờ thầy gật.
 
 ## Nội dung đang treo
-- **Lý thuyết khớp SGK KNTT (17/12)**: 81 bài sửa đã vào main; lịch đăng 22h05 17/12 (`dang-ly-thuyet-ra-soat-sgk-1712`, danh sách `docs/ra-soat-sgk-2026-12-17/dang-ly-thuyet.txt`). Treo: đề Kiểm tra nhanh/ruột tập/bản chiếu còn số cũ, 4 bài SGK L12 chưa có (B7, 13, 20, 25) — `project_thachlab_ra_soat_sgk_2026_12_17.md`.
+- **Lý thuyết khớp SGK KNTT (17/12)**: 81 bài + 23 câu Kiểm tra nhanh đã đăng DB 17/12 ~13h. Treo: đề Kiểm tra nhanh/ruột tập/bản chiếu còn số cũ, 4 bài SGK L12 chưa có (B7, 13, 20, 25) — `project_thachlab_ra_soat_sgk_2026_12_17.md`.
 - **Phong cách đề Bộ L12 (7/12)**: đã ghi 2.539 câu; 512 câu còn treo giao trợ giảng duyệt trên web `/tro-giang/duyet-cau` (bảng `bank_review_items`, migration `20261207100000` ĐÃ CHẠY 7/12 09:19, deploy 7/12, đã báo 9 trợ giảng). Lấy kết quả: `scripts/duyet-cau-tro-giang.mts lay _quyet-nhom-l12` → `quyet-nhom-tach-phan-hoi.mts --ghi` → ap-dung (22h–6h) → `xong`. Memory `project_thachlab_phong_cach_de_bo_gd`.
 - Phong cách đề Bộ L11 (7/12): 51 đợt rà + kiem-code xong; 1.526 câu chắc ghi 22h 7/12 bằng `_l11-ghi-chac.sh` (tab terminal, worktree sample-presentation-size-b511d7) → kiểm log, rồi quyết theo nhóm như L12.
 - **Dọn worktree 28/11** (phiên `cntt-website-learning-no-copy`): đã gộp vào main 6 nhánh sót + cứu 6 bản chiếu đợt 2. (đủ: STATE-archive 7/12)
