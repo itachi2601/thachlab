@@ -6,7 +6,7 @@
 // Ký tự khác không có trong cả hai bộ (☐ ∛ ⅓ ̊) thì sửa ở nguồn bài. Kiểm: pdffonts <pdf> | grep -iE 'helvetica|lucida|symbols'.
 import { createRequire } from 'node:module';
 import { dirname, resolve } from 'node:path';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const require = createRequire(import.meta.url);
 const K = resolve(dirname(require.resolve('katex/package.json')), 'dist/fonts') + '/KaTeX_';
@@ -14,9 +14,20 @@ const ff = (file, w, ur) =>
   `@font-face{font-family:BV;font-weight:${w};src:url("${pathToFileURL(K + file + '.woff2').href}");unicode-range:${ur}}`;
 const THUONG = 'U+03B1-03C9,U+03D1,U+03D5,U+03F5';
 const HOA = 'U+0391-03A9,U+2248';
+// Số trong công thức = số trong lời văn (thầy phàn nàn 17/12/2026 "số và chữ lúc to lúc nhỏ"): KaTeX mặc định phóng công thức 1,21em
+// và vẽ số bằng phông có chân (Computer Modern) → chữ số trong công thức cao hơn số trong câu ~27%, khác cả nét. Đo (canvas, 100px):
+// Source Sans 3 x-height 49, số 65; KaTeX_Main x 43, số 68; KaTeX_Math (biến nghiêng) x 44.
+// Sửa: .katex 1.1em (x-height chữ biến ≈ x-height lời văn: 1.1·44 ≈ 49) + khai báo thêm mặt KaTeX_Main cho riêng chữ số, dấu phẩy, chấm và chữ Latin đứng
+// trỏ về Source Sans 3 với size-adjust 1/1.1 → số trong công thức y hệt số trong câu (cùng phông, cùng chiều cao). Khai báo sau
+// katex.min.css nên thắng mặt KaTeX_Main gốc cho các ký tự đó. Chỉ số trên/dưới vẫn nhỏ theo tỉ lệ KaTeX.
+const SS = resolve(dirname(fileURLToPath(import.meta.url)), 'fonts') + '/source-sans-3-latin-';
+const SO = 'U+002C,U+002E,U+0030-0039,U+0041-005A,U+0061-007A';   // + chữ đứng (đơn vị kg, MeV, u; kí hiệu nguyên tố C, H) — biến nghiêng vẫn là KaTeX_Math
+const soDongCo = [400, 700].map((w) => `@font-face{font-family:KaTeX_Main;font-weight:${w};font-style:normal;size-adjust:90.9%;src:url("${pathToFileURL(SS + w + '-normal.woff2').href}");unicode-range:${SO}}`).join('')
+  + '.katex{font-size:1.1em}';
 export const fontsBu = ff('Math-Italic', 400, THUONG) + ff('Math-BoldItalic', 700, THUONG) + ff('Main-Regular', 400, HOA) + ff('Main-Bold', 700, HOA)
   // ℰ (U+2130, suất điện động) không có trong phông KaTeX nào → chuanHoa đổi thành chữ E phông BVCal (= \mathcal{E} của KaTeX)
-  + `@font-face{font-family:BVCal;src:url("${pathToFileURL(K + 'Caligraphic-Regular.woff2').href}")}`;
+  + `@font-face{font-family:BVCal;src:url("${pathToFileURL(K + 'Caligraphic-Regular.woff2').href}")}`
+  + soDongCo;
 
 export const chuanHoa = () => {
   const SUP = { '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9', '⁺': '+', '⁻': '−' };

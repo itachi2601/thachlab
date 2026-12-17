@@ -8,10 +8,10 @@
 // Bật: RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/bai14.mjs → out/ruot-tap-vl12-bai14-tomtat.pdf. Số liệu lấy từ theory.src.html và scripts/data/bai-tap-mau/15.json.
 export const tomTatCss = `
 .tt-ly p{margin:.5mm 0}.tt-ly ul{margin:.4mm 0 .8mm;padding-left:4.5mm}.tt-ly li{margin:.3mm 0}
-.vd{font-size:var(--fs-sm);color:var(--ink);background:var(--soft);border-radius:1mm;padding:.5mm 2mm;margin:.8mm 0}
-table.gon td,table.gon th{padding:.4mm 1.5mm;font-size:var(--fs-sm);line-height:1.35}
+.vd{font-size:var(--fs-body);color:var(--ink);background:var(--soft);border-radius:1mm;padding:.5mm 2mm;margin:.8mm 0}
+table.gon td,table.gon th{padding:.4mm 1.5mm;font-size:var(--fs-body);line-height:1.35}
 .co{display:grid;grid-template-columns:40mm 1fr;border:.3mm solid var(--navy);border-radius:1.5mm;background:#fff;margin-bottom:1.6mm}
-.co .q{border-right:.3mm solid var(--navy);padding:1mm 2mm;font-size:var(--fs-sm);line-height:1.35;color:var(--navy)}
+.co .q{border-right:.3mm solid var(--navy);padding:1mm 2mm;font-size:var(--fs-body);line-height:1.35;color:var(--navy)}
 .co .a{padding:0 2mm}
 .goi{background:#fff;border:.3mm solid var(--grid);border-radius:1.5mm;padding:.6mm 3mm;margin-bottom:1.6mm}
 .goi .gh{font-weight:700;color:var(--navy);font-size:var(--fs-sm);line-height:5mm}
@@ -20,20 +20,22 @@ table.gon td,table.gon th{padding:.4mm 1.5mm;font-size:var(--fs-sm);line-height:
 .tl{background:#fff;border:.3mm solid var(--navy)}
 .mh{display:flex;justify-content:space-between;gap:2mm;font-weight:700;color:var(--navy);font-size:var(--fs-sm);line-height:5mm}
 .mh span:last-child{font-weight:400;color:var(--ink);white-space:nowrap}
-.mau .de,.tl .de{font-size:var(--fs-sm);line-height:1.4;margin:.2mm 0 .8mm}
-.st{display:grid;grid-template-columns:5mm 1fr;gap:1mm;margin:.5mm 0;font-size:var(--fs-sm);line-height:1.45}
+.mau .de,.tl .de{font-size:var(--fs-body);line-height:1.4;margin:.2mm 0 .8mm}
+.st{display:grid;grid-template-columns:5mm 1fr;gap:1mm;margin:.5mm 0;font-size:var(--fs-body);line-height:1.45}
 .st>b{color:var(--navy)}
-.ds{font-size:var(--fs-sm);border-top:.3mm dashed var(--hint);margin-top:.8mm;padding-top:.5mm}
+.ds{font-size:var(--fs-body);border-top:.3mm dashed var(--hint);margin-top:.8mm;padding-top:.5mm}
 /* dòng kẻ có nhãn: chấm chỉ chạy sau chữ, không gạch dưới chữ (thầy góp ý 17/12) */
 .ln:has(>b){display:flex;border-bottom:0}.ln:has(>b)>b{white-space:nowrap}.ln:has(>b)::after{content:"";flex:1;min-width:8mm;border-bottom:.2mm dotted var(--hint);margin-left:1.5mm}
-.pa{display:grid;grid-template-columns:1fr 1fr;gap:.3mm 4mm;font-size:var(--fs-sm);margin:.6mm 0 .4mm}
-.pb{display:grid;grid-template-columns:1fr auto;gap:.6mm 3mm;align-items:center;font-size:var(--fs-sm);margin:.6mm 0 .4mm}.pb>span{white-space:nowrap}.pb .ck{width:3.8mm;height:3.8mm;vertical-align:-.8mm;margin:0 .6mm 0 1.5mm}
-.pc{display:flex;gap:1.2mm;align-items:center;justify-content:flex-end;font-size:var(--fs-sm);margin:.8mm 0 .4mm}.pc span{width:6.5mm;height:7.5mm;border:.3mm solid var(--navy);border-radius:.6mm;background:#fff}
-.chon{font-size:var(--fs-sm);margin:.6mm 0;text-align:right}.oc{display:inline-flex;width:5.5mm;height:5.5mm;border:.3mm solid var(--navy);border-radius:50%;align-items:center;justify-content:center;font-weight:700;color:var(--navy);margin-left:1.5mm}
+.pa{display:grid;grid-template-columns:1fr 1fr;gap:.3mm 4mm;font-size:var(--fs-body);margin:.6mm 0 .4mm}
+.pb{display:grid;grid-template-columns:1fr auto;gap:.6mm 3mm;align-items:center;font-size:var(--fs-body);margin:.6mm 0 .4mm}.pb>span{white-space:nowrap}.pb .ck{width:3.8mm;height:3.8mm;vertical-align:-.8mm;margin:0 .6mm 0 1.5mm}
+.pc{display:flex;gap:1.2mm;align-items:center;justify-content:flex-end;font-size:var(--fs-body);margin:.8mm 0 .4mm}.pc span{width:6.5mm;height:7.5mm;border:.3mm solid var(--navy);border-radius:.6mm;background:#fff}
+.chon{font-size:var(--fs-body);margin:.6mm 0;text-align:right}.oc{display:inline-flex;width:5.5mm;height:5.5mm;border:.3mm solid var(--navy);border-radius:50%;align-items:center;justify-content:center;font-weight:700;color:var(--navy);margin-left:1.5mm}
 .lg{height:5mm;border-bottom:.2mm dotted var(--hint);background:#fff}
 .fxl{margin:.6mm 0 .4mm}.fxg{font-size:var(--fs-sm);color:var(--hint);border-top:.3mm dashed var(--hint);padding-top:.6mm;margin-top:.6mm}
 .vrk{display:block;margin:.4mm 0 .4mm 3mm}.vrk>span{display:block;white-space:nowrap}
-.nd2{font-size:var(--fs-sm);margin:.3mm 0 .6mm}
+.nd2{font-size:var(--fs-body);margin:.3mm 0 .6mm}
+/* 17/12: chú giải kí hiệu dưới công thức là nội dung cần đọc → cùng cỡ thân với lời văn (một cỡ đọc, C3) */
+.fx ul.dn{font-size:var(--fs-body)}
 `;
 
 export const tomTatPages = ({ m, head, foot, tag, lines, wl, hinh, box, rkTable, rkRow, OFF }) => {
