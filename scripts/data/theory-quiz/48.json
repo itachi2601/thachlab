@@ -91,19 +91,19 @@
    "difficulty": "de",
    "difficultySource": "ai",
    "theorySection": 1,
-   "question": "Với dụng cụ đo hiện số như đồng hồ số, cân điện tử, sai số dụng cụ thường được lấy bằng",
+   "question": "Theo SGK, sai số dụng cụ của một đồng hồ hiện số có ĐCNN $0{,}01\\ \\text{s}$ thường được lấy bằng",
    "options": [
-    "một nửa độ chia nhỏ nhất",
-    "một độ chia nhỏ nhất",
-    "hai độ chia nhỏ nhất",
-    "một phần mười độ chia nhỏ nhất"
+    "$0{,}01\\ \\text{s}$",
+    "$0{,}005\\ \\text{s}$",
+    "$0{,}02\\ \\text{s}$",
+    "$0{,}001\\ \\text{s}$"
    ],
    "answer": 1,
-   "explanation": "Bài quy ước: dụng cụ có vạch chia lấy nửa ĐCNN, dụng cụ hiện số lấy một ĐCNN.",
+   "explanation": "Sai số dụng cụ thường lấy bằng nửa ĐCNN, kể cả với dụng cụ hiện số: $0{,}01 : 2 = 0{,}005\\ \\text{s}$ (hoặc theo số ghi trên dụng cụ).",
    "distractorNotes": {
-    "A": "Áp quy ước của dụng cụ có vạch chia sang dụng cụ hiện số; dụng cụ hiện số lấy trọn một ĐCNN.",
-    "C": "Tự đặt ra quy ước gấp đôi ĐCNN, bài không có quy ước nào như vậy cho sai số dụng cụ.",
-    "D": "Dụng cụ hiện số không cho đọc phần nhỏ hơn ĐCNN nên không thể lấy sai số nhỏ hơn ĐCNN."
+    "A": "Lấy trọn một ĐCNN; SGK quy ước sai số dụng cụ thường bằng nửa ĐCNN.",
+    "C": "Tự đặt ra quy ước gấp đôi ĐCNN, bài không có quy ước này.",
+    "D": "Chia ĐCNN cho 10 thay vì chia đôi."
    }
   },
   {
@@ -456,7 +456,7 @@
      "answer": false
     },
     {
-     "text": "Sai số dụng cụ của đồng hồ số này là $\\Delta t_{\\text{dc}} = 0{,}01\\ \\text{s}$.",
+     "text": "Sai số dụng cụ của đồng hồ số này là $\\Delta t_{\\text{dc}} = 0{,}005\\ \\text{s}$.",
      "answer": true
     },
     {
@@ -471,7 +471,7 @@
    "explanation": "$\\Delta t = \\overline{\\Delta t} + \\Delta t_{\\text{dc}}$ dùng trung bình các độ lệch, không lấy độ lệch lớn nhất; $\\delta t = \\Delta t/\\overline{t}$ nên $\\overline{t}$ gấp đôi thì $\\delta t$ giảm một nửa.",
    "distractorNotes": {
     "0": "Sai số của phép đo lấy trung bình các độ lệch cộng sai số dụng cụ, không lấy độ lệch lớn nhất.",
-    "1": "Đồng hồ hiện số lấy sai số dụng cụ bằng một ĐCNN, tức đúng $0{,}01\\ \\text{s}$.",
+    "1": "Sai số dụng cụ lấy bằng nửa ĐCNN: $0{,}01 : 2 = 0{,}005\\ \\text{s}$.",
     "2": "Đảo tỉ lệ: $\\overline{t}$ nằm ở mẫu của $\\delta t$, nên tăng gấp đôi thì $\\delta t$ giảm một nửa.",
     "3": "Giá trị trung bình đúng là tổng các lần đo chia cho số lần đo, như công thức đã nêu."
    }

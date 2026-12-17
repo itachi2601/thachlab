@@ -46,7 +46,7 @@ const V = (s) => nw(m(`${s}\\ \\mathrm V`)), A = (s) => nw(m(`${s}\\ \\mathrm A`
 const oC = (s) => nw(m(`${s}\\ ^\\circ\\mathrm C`));
 const R0 = m('R_0'), t0 = m('t_0'), al = m('\\alpha'), rho = m('\\rho');
 const aW = nw(m('\\alpha_{\\mathrm W}=4{,}5\\cdot10^{-3}\\ \\mathrm{K^{-1}}'));
-const aCu = nw(m('\\alpha_{\\mathrm{Cu}}=3{,}9\\cdot10^{-3}\\ \\mathrm{K^{-1}}'));
+const aCu = nw(m('\\alpha_{\\mathrm{Cu}}=4{,}3\\cdot10^{-3}\\ \\mathrm{K^{-1}}'));
 const o = (w = 12, h = 0) => `<span class="fill" style="min-width:${w}mm${h ? `;height:${h}mm` : ''}"></span>`;
 
 // Bài tương tự 1 cột, ô đáp số cuối dòng của ý (cùng cách l11-bai16).
@@ -139,7 +139,7 @@ ${h3(3, 'Công thức điện trở kim loại theo nhiệt độ', '3·3')}
 <div class="card" style="padding:1.2mm 3mm">
 <div class="fx" style="margin:2mm 0 .8mm;padding-top:.6mm;padding-bottom:.6mm;display:flex;align-items:flex-end;gap:2mm">${m('R=')} <span class="fill" style="min-width:42mm;height:9mm"></span> <span>${R0}: điện trở ở ${t0} (thường 20 °C)</span></div>
 <div>${al}: hệ số ${f(30)} (đơn vị ${f(10)}); kim loại có ${nw(`${al} ${f(8)} 0`)}</div>
-<div>Tra cứu (gần đúng, cho sẵn): đồng ${aCu} · vonfram ${aW}</div>
+<div>Bảng 23.3 SGK (cho sẵn): đồng ${aCu} · vonfram ${aW}</div>
 <div>${m('t-t_0')} tính bằng °C hay K đều ra ${f(20)}. Điện trở suất cũng vậy: ${m('\\rho=')} ${f(34)}</div>
 </div>
 ${h3(4, 'Điền bước còn thiếu', '3·4')}
@@ -249,7 +249,7 @@ const tuongTu = {
   ]],
   dap: [
     `D1·1: a) 300 Ω · b) 40 mA &nbsp;|&nbsp; D1·2: a) 6,0 mA · b) 3,0 V &nbsp;|&nbsp; D2·1: a<sub>X</sub>) 5,0; 6,5; 8,0 Ω · a<sub>Y</sub>) 4,0 Ω cả ba lần · b) Y · c) X, dây tóc nóng lên nên R tăng &nbsp;|&nbsp; D2·2: a<sub>X</sub>) 2,0; 1,6; 1,3 kΩ · a<sub>Y</sub>) 3,0 kΩ cả ba lần · b<sub>1</sub>) X · b<sub>2</sub>) giảm &nbsp;|&nbsp; D3·1: a<sub>1</sub>) 2,0 kΩ · a<sub>2</sub>) 8,0 kΩ · b) nhỏ hơn · c) 5,0 mA &nbsp;|&nbsp; D3·2: a<sub>1</sub>) 3,0 kΩ · a<sub>2</sub>) 1,5 kΩ · b) lớn hơn (trục đứng là U) · c) 3,0 mA`,
-    `D4·1: a) 139 Ω · b) 100 °C · c) giảm &nbsp;|&nbsp; D4·2: a) 20 Ω · b) ≈ 84 °C · c) nhỏ hơn &nbsp;|&nbsp; D5·1: a) 100 Ω · b) 2,2 A · c<sub>1</sub>) 22 A · c<sub>2</sub>) 10 lần · d) 5,5·10<sup>−7</sup> Ω·m &nbsp;|&nbsp; D5·2: a) 60,0 Ω · b) 3,7 A · c<sub>1</sub>) 4,4 A · c<sub>2</sub>) 1,2 lần · d) 1,32·10<sup>−6</sup> Ω·m`,
+    `D4·1: a) 139 Ω · b) 100 °C · c) giảm &nbsp;|&nbsp; D4·2: a) 20 Ω · b) ≈ 78 °C · c) nhỏ hơn &nbsp;|&nbsp; D5·1: a) 100 Ω · b) 2,2 A · c<sub>1</sub>) 22 A · c<sub>2</sub>) 10 lần · d) 5,5·10<sup>−7</sup> Ω·m &nbsp;|&nbsp; D5·2: a) 60,0 Ω · b) 3,7 A · c<sub>1</sub>) 4,4 A · c<sub>2</sub>) 1,2 lần · d) 1,32·10<sup>−6</sup> Ω·m`,
   ],
 };
 

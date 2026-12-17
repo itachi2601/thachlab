@@ -13,7 +13,7 @@
   },
   "removed": [
    {
-    "question": "Khi viết thế năng của vật dao động điều hoà dưới dạng $E_t=\\frac{1}{2}kx^2$, mốc thế năng được chọn tại",
+    "question": "Khi viết thế năng của vật dao động điều hoà dưới dạng $W_t=\\frac{1}{2}kx^2$, mốc thế năng được chọn tại",
     "reason": "nghi_ngo: Đáp án A (VTCB) đúng theo bài, nhưng bài nêu rõ với lò xo nằm ngang VTCB trùng chỗ lò xo chưa dãn. Đề lại không nói con lắc treo đứng, nên phương án C cũng đúng trong trường hợp nằm ngang; cần ghi rõ 'con lắc lò xo treo thẳng đứng' hoặc bỏ phương án C."
    }
   ]
@@ -35,10 +35,10 @@
     "ở li độ $x=\\pm A/2$"
    ],
    "answer": 1,
-   "explanation": "$E_d=\\frac{1}{2}m\\omega^2(A^2-x^2)$ lớn nhất khi $x=0$, tức tại VTCB, nơi $v=\\pm v_{max}$.",
+   "explanation": "$W_{\\text{đ}}=\\frac{1}{2}m\\omega^2(A^2-x^2)$ lớn nhất khi $x=0$, tức tại VTCB, nơi $v=\\pm v_{max}$.",
    "distractorNotes": {
     "A": "Lẫn với chỗ thế năng cực đại; ở biên vật dừng tức thời, $v=0$ nên động năng bằng không.",
-    "C": "Lẫn chỗ $E_d=E_t$ với chỗ cực đại; tại $x=\\pm A/\\sqrt{2}$ động năng chỉ bằng $W/2$.",
+    "C": "Lẫn chỗ $W_{\\text{đ}}=W_t$ với chỗ cực đại; tại $x=\\pm A/\\sqrt{2}$ động năng chỉ bằng $W/2$.",
     "D": "Tại $x=\\pm A/2$ vật chưa về VTCB, động năng mới bằng $3W/4$ nên chưa cực đại."
    }
   },
@@ -52,13 +52,13 @@
    "theorySection": 1,
    "question": "Con lắc lò xo có độ cứng $k$ dao động điều hoà, li độ $x$, mốc thế năng tại VTCB. Thế năng của con lắc là",
    "options": [
-    "$E_t=\\frac{1}{2}kx$",
-    "$E_t=\\frac{1}{2}m\\omega x^2$",
-    "$E_t=\\frac{1}{2}kx^2$",
-    "$E_t=kx^2$"
+    "$W_t=\\frac{1}{2}kx$",
+    "$W_t=\\frac{1}{2}m\\omega x^2$",
+    "$W_t=\\frac{1}{2}kx^2$",
+    "$W_t=kx^2$"
    ],
    "answer": 2,
-   "explanation": "Bài cho $E_t=\\frac{1}{2}kx^2=\\frac{1}{2}m\\omega^2x^2$.",
+   "explanation": "Bài cho $W_t=\\frac{1}{2}kx^2=\\frac{1}{2}m\\omega^2x^2$.",
    "distractorNotes": {
     "A": "Quên bình phương li độ; thế năng đàn hồi tỉ lệ với $x^2$, không tỉ lệ bậc nhất với $x$.",
     "B": "Thay $k$ bằng $m\\omega$ là sai, vì $k=m\\omega^2$ nên phải có $\\omega^2$.",
@@ -81,10 +81,10 @@
     "$W=\\frac{1}{2}m\\omega^2A^2$"
    ],
    "answer": 3,
-   "explanation": "Bài cho $W=\\frac{1}{2}kA^2=\\frac{1}{2}m\\omega^2A^2=E_{t\\,max}=E_{d\\,max}$.",
+   "explanation": "Bài cho $W=\\frac{1}{2}kA^2=\\frac{1}{2}m\\omega^2A^2=W_{t\\max}=W_{\\text{đ}\\max}$.",
    "distractorNotes": {
     "A": "Quên bình phương biên độ; cơ năng $\\frac{1}{2}kA^2$ tỉ lệ với $A^2$.",
-    "B": "Quên bình phương tần số góc; $E_{d\\,max}=\\frac{1}{2}mv_{max}^2$ với $v_{max}=\\omega A$ phải bình phương cả $\\omega$.",
+    "B": "Quên bình phương tần số góc; $W_{\\text{đ}\\max}=\\frac{1}{2}mv_{max}^2$ với $v_{max}=\\omega A$ phải bình phương cả $\\omega$.",
     "C": "Chỉ bình phương $\\omega$ mà quên bình phương $A$; cơ năng không tỉ lệ bậc nhất với biên độ."
    }
   },
@@ -104,7 +104,7 @@
     "giảm dần theo thời gian về không"
    ],
    "answer": 1,
-   "explanation": "Bỏ qua ma sát, $W=E_t+E_d=\\frac{1}{2}kA^2$ là hằng số; đồ thị $W(t)$ nằm ngang.",
+   "explanation": "Bỏ qua ma sát, $W=W_t+W_{\\text{đ}}=\\frac{1}{2}kA^2$ là hằng số; đồ thị $W(t)$ nằm ngang.",
    "distractorNotes": {
     "A": "Gán chu kì $T/2$ của động năng, thế năng cho tổng của chúng; hai phần đổi chỗ nên tổng không đổi.",
     "C": "Lẫn cơ năng với li độ; đồ thị $W(t)$ là đường nằm ngang, không dao động.",
@@ -173,11 +173,11 @@
     "$T/4$"
    ],
    "answer": 2,
-   "explanation": "$E_d$ chứa góc $2(\\omega t+\\varphi)$ nên tần số góc $2\\omega$, chu kì $T/2$.",
+   "explanation": "$W_{\\text{đ}}$ chứa góc $2(\\omega t+\\varphi)$ nên tần số góc $2\\omega$, chu kì $T/2$.",
    "distractorNotes": {
     "A": "Quên rằng trong một chu kì vật qua VTCB hai lần nên động năng đạt cực đại hai lần.",
     "B": "Đi ngược chiều: năng lượng biến thiên nhanh gấp đôi li độ, không chậm hơn.",
-    "D": "Lấy khoảng thời gian giữa hai lần liên tiếp $E_d=E_t$ làm chu kì của động năng."
+    "D": "Lấy khoảng thời gian giữa hai lần liên tiếp $W_{\\text{đ}}=W_t$ làm chu kì của động năng."
    }
   },
   {
@@ -196,9 +196,9 @@
     "$x=\\pm A\\sqrt{3}/2$"
    ],
    "answer": 2,
-   "explanation": "$E_d=E_t$ nghĩa là $A^2-x^2=x^2$, nên $x^2=A^2/2$, tức $x=\\pm A/\\sqrt{2}$.",
+   "explanation": "$W_{\\text{đ}}=W_t$ nghĩa là $A^2-x^2=x^2$, nên $x^2=A^2/2$, tức $x=\\pm A/\\sqrt{2}$.",
    "distractorNotes": {
-    "A": "Chia đôi biên độ thay vì chia căn hai; tại $x=\\pm A/2$ thì $E_d=3E_t$.",
+    "A": "Chia đôi biên độ thay vì chia căn hai; tại $x=\\pm A/2$ thì $W_{\\text{đ}}=3W_t$.",
     "B": "Ở biên $v=0$ nên động năng bằng không, còn thế năng bằng toàn bộ cơ năng.",
     "D": "Tại $x=\\pm A\\sqrt{3}/2$ thế năng gấp ba động năng, chưa bằng nhau."
    }
@@ -280,7 +280,7 @@
    "difficulty": "de",
    "difficultySource": "ai",
    "theorySection": 1,
-   "question": "Đồ thị thế năng $E_t$ của vật dao động điều hoà theo li độ $x$ là",
+   "question": "Đồ thị thế năng $W_t$ của vật dao động điều hoà theo li độ $x$ là",
    "options": [
     "đường thẳng đi qua gốc toạ độ",
     "parabol chữ U ngược, đỉnh ở VTCB",
@@ -288,9 +288,9 @@
     "parabol chữ U, đáy ở VTCB"
    ],
    "answer": 3,
-   "explanation": "$E_t=\\frac{1}{2}kx^2$ là parabol lõm lên, đáy tại $x=0$ (VTCB).",
+   "explanation": "$W_t=\\frac{1}{2}kx^2$ là parabol lõm lên, đáy tại $x=0$ (VTCB).",
    "distractorNotes": {
-    "A": "Coi thế năng tỉ lệ bậc nhất với $x$, trong khi $E_t=\\frac{1}{2}kx^2$ tỉ lệ với $x^2$.",
+    "A": "Coi thế năng tỉ lệ bậc nhất với $x$, trong khi $W_t=\\frac{1}{2}kx^2$ tỉ lệ với $x^2$.",
     "B": "Parabol chữ U ngược, đỉnh ở VTCB là đồ thị động năng theo li độ.",
     "C": "Đường nằm ngang là đồ thị cơ năng, đại lượng không đổi, không phải thế năng."
    }
@@ -311,9 +311,9 @@
     "$W/\\sqrt{2}$"
    ],
    "answer": 0,
-   "explanation": "$E_t/W=x^2/A^2=1/4$, nên $E_t=W/4$ và $E_d=3W/4$.",
+   "explanation": "$W_t/W=x^2/A^2=1/4$, nên $W_t=W/4$ và $W_{\\text{đ}}=3W/4$.",
    "distractorNotes": {
-    "B": "Coi li độ bằng nửa biên độ thì năng lượng chia đôi, quên $E_t$ tỉ lệ $x^2$.",
+    "B": "Coi li độ bằng nửa biên độ thì năng lượng chia đôi, quên $W_t$ tỉ lệ $x^2$.",
     "C": "Lẫn thế năng với động năng; tại $x=A/2$ động năng mới bằng $3W/4$.",
     "D": "Lấy căn tỉ số $x/A$ thay vì bình phương tỉ số đó."
    }
@@ -345,11 +345,11 @@
      "answer": true
     }
    ],
-   "explanation": "Từ VTCB ra biên, $|x|$ tăng nên $E_t$ tăng, $E_d$ giảm; tổng $W$ không đổi. Ở biên $v=0$ nên $E_d=0$.",
+   "explanation": "Từ VTCB ra biên, $|x|$ tăng nên $W_t$ tăng, $W_{\\text{đ}}$ giảm; tổng $W$ không đổi. Ở biên $v=0$ nên $W_{\\text{đ}}=0$.",
    "distractorNotes": {
     "0": "Vật chậm dần khi ra biên; động năng và thế năng không bao giờ cùng tăng.",
     "1": "Bỏ qua ma sát thì cơ năng không đổi; chỉ có động năng chuyển dần thành thế năng.",
-    "2": "$E_t=\\frac{1}{2}kx^2$ tăng khi $|x|$ tăng lúc ra biên, nên không thể coi là đang giảm.",
+    "2": "$W_t=\\frac{1}{2}kx^2$ tăng khi $|x|$ tăng lúc ra biên, nên không thể coi là đang giảm.",
     "3": "Ở biên vật đổi chiều, $v=0$ nên $\\frac{1}{2}mv^2=0$, không thể coi là sai."
    }
   },
@@ -361,22 +361,22 @@
    "difficulty": "de",
    "difficultySource": "ai",
    "theorySection": 2,
-   "question": "Một vật dao động điều hoà với tần số $f$, bỏ qua ma sát. Xét sự biến thiên theo thời gian của thế năng $E_t$ và động năng $E_d$.",
+   "question": "Một vật dao động điều hoà với tần số $f$, bỏ qua ma sát. Xét sự biến thiên theo thời gian của thế năng $W_t$ và động năng $W_{\\text{đ}}$.",
    "statements": [
     {
-     "text": "$E_t$ và $E_d$ biến thiên cùng pha với nhau.",
+     "text": "$W_t$ và $W_{\\text{đ}}$ biến thiên cùng pha với nhau.",
      "answer": false
     },
     {
-     "text": "$E_t$ và $E_d$ biến thiên tuần hoàn với tần số $2f$.",
+     "text": "$W_t$ và $W_{\\text{đ}}$ biến thiên tuần hoàn với tần số $2f$.",
      "answer": true
     },
     {
-     "text": "Tổng $E_t+E_d$ không đổi theo thời gian.",
+     "text": "Tổng $W_t+W_{\\text{đ}}$ không đổi theo thời gian.",
      "answer": true
     },
     {
-     "text": "Có những khoảng thời gian $E_t$ và $E_d$ cùng tăng.",
+     "text": "Có những khoảng thời gian $W_t$ và $W_{\\text{đ}}$ cùng tăng.",
      "answer": false
     }
    ],
@@ -399,7 +399,7 @@
    "question": "Vật khối lượng $m$ dao động điều hoà theo $x=A\\cos(\\omega t+\\varphi)$ trên con lắc lò xo độ cứng $k$. Xét các biểu thức của động năng.",
    "statements": [
     {
-     "text": "$E_d=\\frac{1}{2}mv^2$.",
+     "text": "$W_{\\text{đ}}=\\frac{1}{2}mv^2$.",
      "answer": true
     },
     {
@@ -407,18 +407,18 @@
      "answer": false
     },
     {
-     "text": "$E_d=\\frac{1}{2}k(A^2+x^2)$.",
+     "text": "$W_{\\text{đ}}=\\frac{1}{2}k(A^2+x^2)$.",
      "answer": false
     },
     {
-     "text": "$E_d=\\frac{1}{2}m\\omega^2A^2\\sin^2(\\omega t+\\varphi)$.",
+     "text": "$W_{\\text{đ}}=\\frac{1}{2}m\\omega^2A^2\\sin^2(\\omega t+\\varphi)$.",
      "answer": true
     }
    ],
-   "explanation": "$E_d=\\frac{1}{2}mv^2$ với $v=-\\omega A\\sin(\\omega t+\\varphi)$; đổi theo $x$ được $\\frac{1}{2}k(A^2-x^2)$; $E_{d\\,max}=\\frac{1}{2}m\\omega^2A^2$.",
+   "explanation": "$W_{\\text{đ}}=\\frac{1}{2}mv^2$ với $v=-\\omega A\\sin(\\omega t+\\varphi)$; đổi theo $x$ được $\\frac{1}{2}k(A^2-x^2)$; $W_{\\text{đ}\\max}=\\frac{1}{2}m\\omega^2A^2$.",
    "distractorNotes": {
     "0": "Đây chính là định nghĩa động năng của vật, không thể coi là sai.",
-    "1": "Thiếu bình phương của $\\omega$ và $A$, vì $E_{d\\,max}=\\frac{1}{2}mv_{max}^2$ với $v_{max}=\\omega A$.",
+    "1": "Thiếu bình phương của $\\omega$ và $A$, vì $W_{\\text{đ}\\max}=\\frac{1}{2}mv_{max}^2$ với $v_{max}=\\omega A$.",
     "2": "Sai dấu: động năng giảm khi $|x|$ tăng nên phải là $A^2-x^2$, không phải cộng.",
     "3": "Thay $v=-\\omega A\\sin(\\omega t+\\varphi)$ rồi bình phương làm mất dấu trừ, ra đúng biểu thức này."
    }
@@ -485,12 +485,12 @@
      "answer": true
     }
    ],
-   "explanation": "$E_d=E_t$ tại $\\pm A/\\sqrt{2}$, mỗi li độ qua 2 lần nên 4 lần; $E_d$ cực đại khi qua VTCB, 2 lần; tại $\\pm A/2$ thì $E_d=3E_t$.",
+   "explanation": "$W_{\\text{đ}}=W_t$ tại $\\pm A/\\sqrt{2}$, mỗi li độ qua 2 lần nên 4 lần; $W_{\\text{đ}}$ cực đại khi qua VTCB, 2 lần; tại $\\pm A/2$ thì $W_{\\text{đ}}=3W_t$.",
    "distractorNotes": {
     "0": "Mỗi chu kì vật qua VTCB hai lần, mỗi lần động năng cực đại, không thể coi là sai.",
-    "1": "Lẫn $A/2$ với $A/\\sqrt{2}$; tại $x=A/2$ thì $E_t=W/4$, chưa bằng nửa cơ năng.",
+    "1": "Lẫn $A/2$ với $A/\\sqrt{2}$; tại $x=A/2$ thì $W_t=W/4$, chưa bằng nửa cơ năng.",
     "2": "Có hai li độ $\\pm A/\\sqrt{2}$, mỗi li độ vật đi qua hai lần nên tổng là 4 lần.",
-    "3": "$E_t/W=(1/2)^2=1/4$ nên $E_d=3W/4=3E_t$, không thể coi là sai."
+    "3": "$W_t/W=(1/2)^2=1/4$ nên $W_{\\text{đ}}=3W/4=3W_t$, không thể coi là sai."
    }
   },
   {

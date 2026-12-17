@@ -73,7 +73,7 @@ ${h3(4, 'II.1 · Dao động tắt dần', '1·4')}
 <div class="card" style="padding:1.2mm 3mm">
 <div>Biên độ và ${f(25)} giảm dần theo thời gian.</div>
 <div>Nguyên nhân: ma sát, lực cản sinh công ${f(14)}; cơ năng chuyển thành ${f(25)}.</div>
-<div>${ck}Có &nbsp;${ck}không có chu kì xác định, vì dao động ${f(28)} lặp lại y hệt. Ma sát quá lớn: vật ${f(45)}</div>
+<div>Lực cản nhỏ: chu kì ${ck}gần như không đổi &nbsp;${ck}giảm dần; dao động ${f(28)} lặp lại y hệt. Ma sát quá lớn: vật ${f(45)}</div>
 <div>Có lợi: ${f(28)} · có hại (cần dao động lâu) thì khắc phục: ${f(25)}</div></div>
 ${h3(5, 'Thí nghiệm: cùng một con lắc, ba môi trường', '1·5')}
 <div class="card fig-side" style="${fs(46)};padding:1.2mm 3mm"><div>
@@ -137,14 +137,14 @@ ${h3(3, 'III · Ba cái bẫy hay sập', '3·3')}
 <div class="card" style="padding:1mm 3mm">
 <div class="trap">${ck}<span><b>“Có ngoại lực nên là cưỡng bức.”</b> Hỏi: lực đẩy suốt hay một phần nhịp; chu kì theo hệ hay theo lực? Nhún xích đu đúng nhịp là ${f(20)}.</span></div>
 <div class="trap">${ck}<span><b>“Lực mạnh là cộng hưởng.”</b> ${nw(`${m('f_0=10\\ \\mathrm{Hz}')},`)} lực rất mạnh, ${nw(`${m('f=25\\ \\mathrm{Hz}')}:`)} ${m('A')} ${ck}cực đại ${ck}không cực đại; vật dao động với ${nw(`${f(12)}&nbsp;Hz`)}.</span></div>
-<div class="trap">${ck}<span><b>“Tắt chậm vẫn là điều hoà.”</b> Biên độ đổi ⇒ không tuần hoàn ⇒ ${ck}có &nbsp;${ck}không có chu kì xác định.</span></div></div>
+<div class="trap">${ck}<span><b>“Tắt chậm vẫn là điều hoà.”</b> Chu kì gần như không đổi, nhưng biên độ đổi ⇒ ${ck}vẫn &nbsp;${ck}không còn điều hoà.</span></div></div>
 ${foot(3)}</section>`;
 
 const p4 = `<section class="page">
 ${head('TRẢ BÀI · TỰ KIỂM TRA · BÀI TOÁN MẪU')}
 ${h3(1, 'IV · Trả bài 7 câu', '4·1')}
 ${box(`${tb('1. Tắt dần là gì? Năng lượng mất vì đâu?')}${lines(1)}
-${tb('2. Vì sao tắt dần không có chu kì xác định? Ma sát quá lớn thì sao?')}${lines(1)}
+${tb('2. Tắt dần: chu kì và biên độ thay đổi thế nào? Ma sát quá lớn thì sao?')}${lines(1)}
 ${tb('3. Duy trì khác cưỡng bức chỗ nào? Chu kì, biên độ của duy trì?')}${lines(2)}
 ${tb('4. Viết dạng lực cưỡng bức. Khi ổn định, tần số vật bằng gì?')}${lines(1)}
 ${tb('5. Biên độ cưỡng bức phụ thuộc gì? Khi nào cộng hưởng?')}${lines(2)}
