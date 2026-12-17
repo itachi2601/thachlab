@@ -29,6 +29,9 @@ table.gon td,table.gon th{padding:.4mm 1.5mm;font-size:var(--fs-body);line-heigh
 .pc{display:flex;gap:1.2mm;align-items:center;justify-content:flex-end;font-size:var(--fs-body);margin:.8mm 0 .4mm}.pc span{width:6.5mm;height:7.5mm;border:.3mm solid var(--navy);border-radius:.6mm;background:#fff}
 .chon{font-size:var(--fs-body);margin:.6mm 0;text-align:right}.oc{display:inline-flex;width:5.5mm;height:5.5mm;border:.3mm solid var(--navy);border-radius:50%;align-items:center;justify-content:center;font-weight:700;color:var(--navy);margin-left:1.5mm}
 .lg{height:5mm;border-bottom:.2mm dotted var(--hint);background:#fff}
+/* Dòng viết tay (thầy góp ý 17/12): chữ viết HS 15–17 tuổi cao ~2,5–3,5 mm phần thân, cả nét trên/dưới và dấu chồng tiếng Việt (ế, ộ, ẫ) ~7 mm
+   → khoảng dòng 8 mm (gần vở kẻ ngang HS THPT dùng; giấy "college ruled" 7,1 mm là mức tối thiểu cho người lớn). Ô ly 5 mm chỉ hợp để vẽ/viết số. */
+.ln,.lg{height:8mm}.ln:has(>b){align-items:flex-end}.ln:has(>b)>b{margin-bottom:.6mm}
 .fxl{margin:.6mm 0 .4mm}.fxg{font-size:var(--fs-sm);color:var(--hint);border-top:.3mm dashed var(--hint);padding-top:.6mm;margin-top:.6mm}
 .vrk{display:block;margin:.4mm 0 .4mm 3mm}.vrk>span{display:block;white-space:nowrap}
 .ktn{background:#fff;border:.3mm solid var(--grid);border-radius:1.5mm;padding:.6mm 3mm 1mm;margin:1.2mm 0 1.6mm}.ktn .kq{margin-top:.8mm;line-height:1.45}.ktn .pa1{grid-template-columns:1fr}.ktn .pa{margin-left:4mm}
@@ -45,8 +48,9 @@ export const tomTatPages = ({ m, head, foot, tag, lines, wl, hinh, box, rkTable,
   const p2 = (ys) => `<div class="pb">${ys.map((x, i) => `<div><b>${'abcd'[i]})</b> ${x}</div><span><span class="ck"></span>Đúng <span class="ck"></span>Sai</span>`).join('')}</div>`;
   const p3 = () => `<div class="pc"><b>Đáp số:</b>${'<span></span>'.repeat(4)}</div>`;
   const o = (c) => `<span class="oc">${c}</span>`;
-  const vd = (phan, de, k) => `<div class="mau"><div class="mh"><span>Ví dụ · ${phan}</span><span></span></div><div class="de">${de}</div><div class="ln"><b>Lời giải:</b></div>${'<div class="lg"></div>'.repeat(k - 1)}</div>`;   // .lg: dòng để giáo viên giải mẫu — tachTrang (gon) không bớt
-  const cot = (q, k) => `<div class="co"><div class="q">${q}</div><div class="a">${lines(k)}</div></div>`;
+  const d8 = (k) => Math.max(1, Math.round(k * 0.65));   // số dòng 5 mm cũ → số dòng 8 mm, giữ gần nguyên chiều cao chỗ viết
+  const vd = (phan, de, k) => `<div class="mau"><div class="mh"><span>Ví dụ · ${phan}</span><span></span></div><div class="de">${de}</div><div class="ln"><b>Lời giải:</b></div>${'<div class="lg"></div>'.repeat(d8(k) - 1)}</div>`;   // .lg: dòng để giáo viên giải mẫu — tachTrang (gon) không bớt
+  const cot = (q, k) => `<div class="co"><div class="q">${q}</div><div class="a">${lines(d8(k))}</div></div>`;
   const P = (n) => n + OFF;
   // Kiểm tra nhanh: câu chiếu trên lớp (tl-quiz trong theory.src.html) nằm ngay sau mục lý thuyết như trên web — câu 1–2 sau Cấu tạo, 3 sau Đồng vị,
   // 4 sau Rutherford, 5 sau Kích thước và u, 6–7 sau Bẫy (thầy chốt 17/12). Mỗi câu: ô chọn A–D + 2 dòng làm.
@@ -156,8 +160,9 @@ ${cot('<b>3.</b> Đồng vị là gì? Ba đồng vị của hiđrô giống, kh
 ${cot('<b>4.</b> Thí nghiệm lá vàng thấy gì, rút ra gì? Mô hình Rutherford?', 5)}
 ${cot('<b>5.</b> Đơn vị u là gì? Công thức bán kính hạt nhân?', 4)}
 ${foot(4)}</section>
-<section class="page trong"><!-- trang ô ly trống để ghi chép tự do (thầy chốt 17/12) -->
+<section class="page trong"><!-- trang ghi chép tự do: dòng chấm 8 mm phủ kín trang (thầy chốt 17/12) -->
 ${head('GHI CHÚ SAU BUỔI HỌC (TIẾP)')}
+<div class="ghi-tu-do">${lines(24)}</div>
 ${foot(5)}</section>
 
 <!-- TRANG 6: BTVN, thử thách, PhET -->
@@ -202,22 +207,22 @@ ${foot(7)}</section>
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>3</i>Dạng 3 · Bán kính, thể tích theo số khối ★★</h3>${tag('8·1')}
 <div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần III', `Bán kính hạt nhân có số khối ${m('A')} được tính gần đúng bằng ${m('R=1{,}2\\cdot10^{-15}A^{1/3}')} m. Bán kính hạt nhân ${m('{}^{238}_{92}\\mathrm{U}')} gấp bao nhiêu lần bán kính hạt nhân ${m('{}^{64}_{30}\\mathrm{Zn}')}? <i>(Kết quả làm tròn đến chữ số hàng phần trăm.)</i>`, 6)}${hinh.banKinh('Số khối tăng 3,7 lần (64 → 238) nhưng bán kính chỉ tăng ≈ ? lần.')}</div>
-${tl('Phần III', `Coi hạt nhân là hình cầu, ${m('R=1{,}2\\cdot10^{-15}A^{1/3}')} m. Thể tích hạt nhân ${m('{}^{125}_{53}\\mathrm{I}')} (dùng trong y học) gấp bao nhiêu lần thể tích hạt nhân ${m('{}^{8}_{4}\\mathrm{Be}')}? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(3) + p3())}
+${tl('Phần III', `Coi hạt nhân là hình cầu, ${m('R=1{,}2\\cdot10^{-15}A^{1/3}')} m. Thể tích hạt nhân ${m('{}^{125}_{53}\\mathrm{I}')} (dùng trong y học) gấp bao nhiêu lần thể tích hạt nhân ${m('{}^{8}_{4}\\mathrm{Be}')}? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(d8(3)) + p3())}
 <h3><i>4</i>Dạng 4 · Đếm hạt trong một khối lượng chất ★★★</h3>${tag('8·2')}
 ${vd('Phần III', `Một mẫu sắt ${m('{}^{56}_{26}\\mathrm{Fe}')} có khối lượng 14 g. Lấy khối lượng mol của sắt là 56 g/mol, ${m('N_A=6{,}022\\cdot10^{23}\\ \\mathrm{mol}^{-1}')}. Số nơtron trong mẫu là ${m('x\\cdot10^{24}')}. Tìm ${m('x')} <i>(làm tròn kết quả đến chữ số hàng phần trăm)</i>.`, 7)}
 ${foot(8)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
-${tl('Phần III', `Một mẫu than chì nặng 6,0 g, coi như chỉ gồm ${m('{}^{12}_{6}\\mathrm{C}')}, khối lượng mol 12 g/mol. Lấy ${m('N_A=6{,}022\\cdot10^{23}\\ \\mathrm{mol}^{-1}')}, ${m('e=1{,}6\\cdot10^{-19}')} C. Tổng điện tích của các prôtôn trong mẫu là ${m('x\\cdot10^{5}')} C. Tìm ${m('x')} <i>(làm tròn kết quả đến chữ số hàng phần trăm)</i>.`, lines(4) + p3())}
+${tl('Phần III', `Một mẫu than chì nặng 6,0 g, coi như chỉ gồm ${m('{}^{12}_{6}\\mathrm{C}')}, khối lượng mol 12 g/mol. Lấy ${m('N_A=6{,}022\\cdot10^{23}\\ \\mathrm{mol}^{-1}')}, ${m('e=1{,}6\\cdot10^{-19}')} C. Tổng điện tích của các prôtôn trong mẫu là ${m('x\\cdot10^{5}')} C. Tìm ${m('x')} <i>(làm tròn kết quả đến chữ số hàng phần trăm)</i>.`, lines(d8(4)) + p3())}
 <h3><i>5</i>Dạng 5 · Khối lượng nguyên tử trung bình ★★★</h3>${tag('9·1')}
 <div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần III', `Bo trong tự nhiên gồm hai đồng vị ${m('{}^{10}_{5}\\mathrm{B}')} (10,013 u) và ${m('{}^{11}_{5}\\mathrm{B}')} (11,009 u); khối lượng nguyên tử trung bình của bo là 10,811 u. Phần trăm số nguyên tử ${m('{}^{10}_{5}\\mathrm{B}')} trong bo tự nhiên là bao nhiêu (%)? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, 7)}${hinh.canDongVi()}</div>
-${tl('Phần III', `Clo trong tự nhiên gồm hai đồng vị ${m('{}^{35}_{17}\\mathrm{Cl}')} (34,969 u) và ${m('{}^{37}_{17}\\mathrm{Cl}')} (36,966 u); khối lượng nguyên tử trung bình của clo là 35,453 u. Phần trăm số nguyên tử ${m('{}^{35}_{17}\\mathrm{Cl}')} trong clo tự nhiên là bao nhiêu (%)? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(4) + p3())}
+${tl('Phần III', `Clo trong tự nhiên gồm hai đồng vị ${m('{}^{35}_{17}\\mathrm{Cl}')} (34,969 u) và ${m('{}^{37}_{17}\\mathrm{Cl}')} (36,966 u); khối lượng nguyên tử trung bình của clo là 35,453 u. Phần trăm số nguyên tử ${m('{}^{35}_{17}\\mathrm{Cl}')} trong clo tự nhiên là bao nhiêu (%)? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(d8(4)) + p3())}
 <h3><i>6</i>Bài tổng hợp: đọc nhãn mẫu kim loại</h3>${tag('9·2')}
 ${tl('Phần II · gộp dạng 1–5', `<div class="fig-side" style="grid-template-columns:1fr 30mm"><div>Một mẫu kim loại trong phòng thí nghiệm có nhãn ghi ${m('{}^{27}_{13}\\mathrm{Al}')}, khối lượng mol 26,98 g/mol. Lấy ${m('N_A=6{,}022\\cdot10^{23}\\ \\mathrm{mol}^{-1}')}; bán kính hạt nhân ${m('R=1{,}2\\cdot10^{-15}A^{1/3}')} m.</div>${hinh.nhanKimLoai()}</div>`
   + p2([`Hạt nhân nhôm có 13 prôtôn và 14 nơtron.`,
         `Bán kính hạt nhân nhôm là ${m('3{,}6\\cdot10^{-15}')} m.`,
         `Khối lượng một nguyên tử nhôm xấp xỉ ${m('4{,}48\\cdot10^{-23}')} kg.`,
-        `Trong 2,698 g nhôm có khoảng ${m('8{,}43\\cdot10^{23}')} nơtron.`]), lines(3))}
+        `Trong 2,698 g nhôm có khoảng ${m('8{,}43\\cdot10^{23}')} nơtron.`]), lines(d8(3)))}
 <div class="dap"><b>Đáp án phần tự làm (in ngược; bài cùng dạng trên web, mã QR trang ${P(12)}):</b> D1: B &nbsp;|&nbsp; D2: a) Đúng · b) Sai · c) Đúng · d) Đúng &nbsp;|&nbsp; D3: 15,6 &nbsp;|&nbsp; D4: 2,89 &nbsp;|&nbsp; D5: 75,8 &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Đúng · c) Sai · d) Đúng</div>
 ${foot(9)}</section>`;
 };
