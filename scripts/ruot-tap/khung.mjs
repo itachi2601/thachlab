@@ -388,7 +388,7 @@ export function tachTrang({ start, bai, ghiSau, nhom, catDong, gon = false }) {
     const b = t.querySelector('b'); b.textContent = /^Bài|^[A-ZĐ][a-zà-ỹ]/.test(b.textContent) && /[a-zà-ỹ]/.test(b.textContent) ? 'Ghi chép' : 'GHI CHÉP';
     s.append(t, cuoiHoc.querySelector(':scope>.foot').cloneNode(true)); cuoiHoc.after(s); themTrang = true;
   }
-  pages().forEach((pg) => { if (pg.dataset.nhom !== 'ghi' && du(pg) >= 45) nhan(pg); });
+  pages().forEach((pg) => { if (pg.dataset.nhom !== 'ghi' && !pg.matches('.trong') && du(pg) >= 45) nhan(pg); });   // .trong: trang ghi chép tự do đã có tiêu đề
   const ps = pages(), dauCua = {}, cuoiCua = {}, tagMap = {};
   ps.forEach((pg, i) => {
     const so = start + i;

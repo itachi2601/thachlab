@@ -306,7 +306,7 @@ const p = await b.newPage();
 await p.goto(pathToFileURL(out + '.html').href, { waitUntil: 'networkidle0' });
 await p.evaluate(chuanHoa);
 await p.evaluate('document.fonts.ready');
-if (CHU_TO) console.log(await p.evaluate(tachTrang, { start: OFF + 1, bai: 17, gon: true, ghiSau: 5, ...(TOM_TAT ? { nhom: [0, 5, 6, 9, 10, 11, 12], catDong: [4, 5, 10, 11, 12] } : { nhom: [5, 7, 9, 10, 11, 12], catDong: [10, 11, 12] }) }));
+if (CHU_TO) console.log(await p.evaluate(tachTrang, { start: OFF + 1, bai: 17, gon: true, ghiSau: 5, ...(TOM_TAT ? { nhom: [0, 3, 4, 5, 6, 9, 10, 11, 12], catDong: [4, 5, 10, 11, 12] } : { nhom: [5, 7, 9, 10, 11, 12], catDong: [10, 11, 12] }) }));
 const diag = await p.evaluate(() => [...document.querySelectorAll('.page')].map((pg, i) => {
   const gt = pg.querySelector('.page>.gt');   // ô QR đặt tuyệt đối ở đáy → nội dung phải dừng trên mép ô ≥ 1 mm
   const lim = gt ? gt.getBoundingClientRect().top - 3.7795 : pg.getBoundingClientRect().bottom - 14 * 3.7795;
