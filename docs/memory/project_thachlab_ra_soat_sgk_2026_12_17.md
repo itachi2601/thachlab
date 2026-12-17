@@ -8,7 +8,9 @@ metadata:
 
 Thầy chốt: sai số dụng cụ thước + đồng hồ hiện số = nửa ĐCNN (SGK); ghi chú "đọc hai đầu thước = 1 ĐCNN"; clip tn-l10-sai-so-02, tn-l10-do-g-01 giữ số cũ, có ô gập giải thích.
 
-**Còn treo (ngoài lý thuyết):**
+Chiều 17/12: đề build_bundle, bản chiếu, ruột tập (L10 b1/18/31, L11 b6/23, b16) và theory-quiz 17/24/25/46/48/56 đã sửa, vào main. Lịch `dang-ly-thuyet-va-quiz-sgk-1712` 22h05 (chạy trong worktree ecstatic-mestorf-a02cc7 — đừng dọn worktree này trước khi chạy): đăng lý thuyết + `scripts/sua-quiz-ly-thuyet-sgk-1712.mts --apply` (18 câu). 6 câu bỏ qua vì DB có lời giải viết lại riêng: 17#4, 24#4, 24#7, 24#8, 24#12, 24#13 (đề 1193, 1200) — sửa tay.
+
+**Còn treo (cũ, một phần đã xử lý chiều 17/12):**
 - build_bundle.py đề Kiểm tra nhanh còn số cũ: l10-thuc-hanh-do-g (0,2 %/1,4 %), l10-luc-ma-sat (55 kg/220 N/0,35 trùng SGK), l10-lam-quen (câu 4 "lí thuyết" → "mô hình", theory_subtitle), l12-phan-hach (10^8–10^9 K), l12-phuong-trinh-trang-thai (Gay-Lussac).
 - tren-lop / ruột tập lệch: l10-luc-ma-sat (cầu trượt 2,0 m), l12-phan-hach (10^8–10^9), l12-hat-nhan (8 000), l10-lam-quen (ô 2·1, 2·2), l11-tat-dan (ô 4·1 "không có chu kì"), l10-nang-luong-cong-co-hoc.
 - Clip còn kí hiệu cũ: tn-l11-conangdddh-01/02 (Et/Ed), tn-l12-noinang-02 (c = 4 180).
