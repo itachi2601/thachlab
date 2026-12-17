@@ -87,18 +87,20 @@ A_, NE, S1, D_ = 0.60, 0.100, 0.500, 0.0200
 VE_T, VF_T = math.sqrt(2 * A_ * NE), math.sqrt(2 * A_ * (NE + S1))       # tốc độ thật tại E, F
 TEF_T = (VF_T - VE_T) / A_                                               # thời gian thật E -> F
 DS_MM, DD_MM = 0.5, 0.05                                                 # nửa ĐCNN: thước mm, thước kẹp 0,1 mm
+DTDC_MS = 0.5                                                            # nửa ĐCNN đồng hồ hiện số 0,001 s (SGK Bài 3, thầy chốt 17/12)
 
 def r_half(x, nd=0):
     return float(Decimal(repr(round(x, 9))).quantize(Decimal(1).scaleb(-nd), rounding=ROUND_HALF_UP))
 
 def bao_cao(L_m, dL_mm, t_ms):
-    """Xử lý như báo cáo thực hành: t̄ làm tròn tới 1 ms, độ lệch tính từ t̄ đã làm tròn, Δt = lệch TB + 1 ms (đồng hồ hiện số)."""
+    """Xử lý như báo cáo thực hành: t̄ làm tròn tới 1 ms, độ lệch tính từ t̄ đã làm tròn, Δt = lệch TB + 0,5 ms (nửa ĐCNN đồng hồ hiện số).
+    δs, δt làm tròn 2 chữ số thập phân (%) trước khi cộng để lời giải cộng khớp."""
     tb = int(r_half(sum(t_ms) / len(t_ms)))
     dev = [abs(t - tb) for t in t_ms]
     dtb = int(r_half(sum(dev) / len(dev)))
-    dt = dtb + 1
+    dt = dtb + DTDC_MS
     v = L_m / (tb / 1000)
-    dll, dlt = dL_mm / 1000 / L_m * 100, dt / tb * 100
+    dll, dlt = r_half(dL_mm / 1000 / L_m * 100, 2), r_half(dt / tb * 100, 2)
     return dict(tb=tb, dev=dev, dtb=dtb, dt=dt, v=v, dll=dll, dlt=dlt, dlv=dll + dlt, dv=v * (dll + dlt) / 100)
 
 T1 = [835, 838, 837]                       # MODE A<->B, đoạn EF
@@ -109,8 +111,8 @@ assert min(T2) <= D_ / VF_T * 1000 <= max(T2), D_ / VF_T           # 23,6 ms n�
 TE_MS = int(r_half(D_ / VE_T * 1000)); assert TE_MS == 58
 VE = D_ / (TE_MS / 1000)
 RM, RN = bao_cao(0.600, DS_MM, [776, 780, 778]), bao_cao(0.500, DS_MM, [612, 615, 618])
-assert (R1["tb"], R1["dtb"], R1["dt"]) == (837, 1, 2) and (R2["tb"], R2["dtb"], R2["dt"]) == (24, 0, 1)
-assert (RM["tb"], RM["dtb"], RM["dt"]) == (778, 1, 2) and (RN["tb"], RN["dtb"], RN["dt"]) == (615, 2, 3)
+assert (R1["tb"], R1["dtb"], R1["dt"]) == (837, 1, 1.5) and (R2["tb"], R2["dtb"], R2["dt"]) == (24, 0, 0.5)
+assert (RM["tb"], RM["dtb"], RM["dt"]) == (778, 1, 1.5) and (RN["tb"], RN["dtb"], RN["dt"]) == (615, 2, 2.5)
 assert RM["dev"] == [2, 2, 0] and RN["dev"] == [3, 0, 3]           # lời giải viết sẵn ba độ lệch
 assert R2["v"] > R1["v"] and R2["dt"] < R1["dt"] and R2["dlt"] > 10 * R1["dlt"]     # bẫy 1 và bẫy 3
 DAY = 2 * math.sqrt(10 ** 2 - 6 ** 2); LECH = (20 / DAY - 1) * 100
@@ -121,18 +123,19 @@ VLECH = abs(float(fmt(R1["v"], 3).replace(",", ".")) - VTBC)
 assert VLECH < r_half(R2["dv"], 2)
 C2V, C2D, C2T = 0.0160 / 0.020, 0.05 / 16.0 * 100, 0.001 / 0.020 * 100
 ms = lambda t: fmt(t / 1000, 3)
+ms4 = lambda t: fmt(t / 1000, 4)                                         # Δt có nửa ms
 TOK = {
-    "TB1": ms(R1["tb"]), "DTB1": ms(R1["dtb"]), "DT1": ms(R1["dt"]), "V1": fmt(R1["v"], 3), "DLT1": fmt(R1["dlt"], 2),
+    "TB1": ms(R1["tb"]), "DTB1": ms(R1["dtb"]), "DT1": ms4(R1["dt"]), "V1": fmt(R1["v"], 3), "DLT1": fmt(R1["dlt"], 2),
     "DLS1": fmt(R1["dll"], 2), "DLV1": fmt(R1["dlv"], 2), "DLV1F": fmt(R1["dlv"] / 100, 4), "DV1": fmt(R1["dv"], 3),
-    "TB2": ms(R2["tb"]), "DTB2": ms(R2["dtb"]), "DT2": ms(R2["dt"]), "V2": fmt(R2["v"], 2), "DLT2": fmt(R2["dlt"], 2),
+    "TB2": ms(R2["tb"]), "DTB2": ms(R2["dtb"]), "DT2": ms4(R2["dt"]), "V2": fmt(R2["v"], 2), "DLT2": fmt(R2["dlt"], 2),
     "DLD2": fmt(R2["dll"], 2), "DLV2": fmt(R2["dlv"], 1), "DV2": fmt(R2["dv"], 2),
     "DAY": fmt(DAY, 0), "LECH": fmt(LECH, 0),
-    "MT": ms(RM["tb"]), "MDTB": ms(RM["dtb"]), "MDT": ms(RM["dt"]), "MV": fmt(RM["v"], 3), "MDLS": fmt(RM["dll"], 2),
+    "MT": ms(RM["tb"]), "MDTB": ms(RM["dtb"]), "MDT": ms4(RM["dt"]), "MV": fmt(RM["v"], 3), "MDLS": fmt(RM["dll"], 2),
     "MDLT": fmt(RM["dlt"], 2), "MDLV": fmt(RM["dlv"], 2), "MDLVF": fmt(RM["dlv"] / 100, 4), "MDV": fmt(RM["dv"], 3),
     "MVLO": fmt(0.600 / 0.780, 3), "MVHI": fmt(0.600 / 0.776, 3),
-    "NT": ms(RN["tb"]), "NDTB": ms(RN["dtb"]), "NDT": ms(RN["dt"]), "NV": fmt(RN["v"], 3), "NDLS": fmt(RN["dll"], 2),
+    "NT": ms(RN["tb"]), "NDTB": ms(RN["dtb"]), "NDT": ms4(RN["dt"]), "NV": fmt(RN["v"], 3), "NDLS": fmt(RN["dll"], 2),
     "NDLT": fmt(RN["dlt"], 2), "NDLV": fmt(RN["dlv"], 2), "NDV": fmt(RN["dv"], 3),
-    "TE": ms(TE_MS), "VE": fmt(VE, 3), "DLTE": fmt(1 / TE_MS * 100, 1),
+    "TE": ms(TE_MS), "VE": fmt(VE, 3), "DLTE": fmt(DTDC_MS / TE_MS * 100, 1), "DLTF": fmt(DTDC_MS / R2["tb"] * 100, 1),
     "C1": fmt(0.400 / 0.500, 2), "C2V": fmt(C2V, 2), "C2D": fmt(C2D, 2), "C2T": fmt(C2T, 1), "C2S": fmt(C2D + C2T, 1),
     "VTBC": fmt(VTBC, 3), "VLECH": fmt(VLECH, 3),
 }
@@ -140,8 +143,8 @@ f2 = lambda s: float(s.replace(",", "."))
 # số hiển thị nhất quán: tổng hai số đã làm tròn = số làm tròn của tổng
 for a, b, s in (("DLS1", "DLT1", "DLV1"), ("MDLS", "MDLT", "MDLV"), ("NDLS", "NDLT", "NDLV")):
     assert abs(f2(TOK[a]) + f2(TOK[b]) - f2(TOK[s])) < 1e-9, (a, b, s)
-assert (TOK["V1"], TOK["DV1"], TOK["V2"], TOK["DV2"]) == ("0,597", "0,002", "0,83", "0,04"), TOK
-assert (TOK["MV"], TOK["MDV"], TOK["NV"], TOK["NDV"]) == ("0,771", "0,003", "0,813", "0,005"), TOK
+assert (TOK["V1"], TOK["DV1"], TOK["V2"], TOK["DV2"]) == ("0,597", "0,002", "0,83", "0,02"), TOK
+assert (TOK["MV"], TOK["MDV"], TOK["NV"], TOK["NDV"]) == ("0,771", "0,002", "0,813", "0,004"), TOK
 assert f2(TOK["MVLO"]) >= f2(TOK["MV"]) - f2(TOK["MDV"]) and f2(TOK["MVHI"]) <= f2(TOK["MV"]) + f2(TOK["MDV"])
 assert abs(f2(TOK["V2"]) - VF_T) < f2(TOK["DV2"]) and abs(f2(TOK["V1"]) - S1 / TEF_T) < f2(TOK["DV1"])    # giá trị thật nằm trong khoảng sai số
 
