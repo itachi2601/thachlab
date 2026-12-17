@@ -24,6 +24,8 @@ table.gon td,table.gon th{padding:.4mm 1.5mm;font-size:var(--fs-sm);line-height:
 .st{display:grid;grid-template-columns:5mm 1fr;gap:1mm;margin:.5mm 0;font-size:var(--fs-sm);line-height:1.45}
 .st>b{color:var(--navy)}
 .ds{font-size:var(--fs-sm);border-top:.3mm dashed var(--hint);margin-top:.8mm;padding-top:.5mm}
+/* dòng kẻ có nhãn: chấm chỉ chạy sau chữ, không gạch dưới chữ (thầy góp ý 17/12) */
+.ln:has(>b){display:flex;border-bottom:0}.ln:has(>b)>b{white-space:nowrap}.ln:has(>b)::after{content:"";flex:1;min-width:8mm;border-bottom:.2mm dotted var(--hint);margin-left:1.5mm}
 .nd2{font-size:var(--fs-sm);margin:.3mm 0 .6mm}
 `;
 
@@ -108,21 +110,12 @@ ${foot(2)}</section>
 
 <!-- TRANG 3: bẫy, bài toán mẫu giải đủ -->
 <section class="page">
-${head('BẪY · BÀI TOÁN MẪU')}
+${head('BA CÁI BẪY')}
 <h3><i>1</i>Ba cái bẫy hay sập</h3>${tag('3·1')}
 <div class="bay"><div class="nhan">Bẫy: đánh dấu bẫy em từng sập</div>
 <div class="trap"><span class="ck"></span><span><b>Lấy số khối làm khối lượng.</b> ${m('A')} là số đếm nuclôn, khối lượng (u) là số đo. Neon ghi ${m('20{,}18')} u vì là trung bình hai đồng vị: ${m('0{,}91\\cdot20+0{,}09\\cdot22\\approx20{,}18')}. Nhôm chỉ một đồng vị vẫn nặng ${m('26{,}98')} u (độ hụt khối, bài sau).</span></div>
 <div class="trap"><span class="ck"></span><span><b>“Đồng vị khác số prôtôn”.</b> Sai: đồng vị phải cùng ${m('Z')}. Cùng số khối hay cùng số nơtron mà khác ${m('Z')} thì vẫn là hai nguyên tố.</span></div>
 <div class="trap"><span class="ck"></span><span><b>“Hạt alpha lệch mạnh do êlectron”.</b> Sai: êlectron quá nhẹ; chỉ hạt nhân nặng, điện dương tập trung mới đẩy được hạt alpha quay ngược.</span></div></div>
-<h3><i>2</i>Bài toán mẫu: đọc nhãn mẫu kim loại</h3>${tag('3·2')}
-<div class="card soft fig-side" style="grid-template-columns:1fr 34mm;padding:1.2mm 3mm"><div>Mẫu kim loại ghi ${m('{}^{27}_{13}\\mathrm{Al}')}, khối lượng mol ${m('26{,}98\\ \\mathrm{g/mol}')}; ${m('N_A=6{,}022\\cdot10^{23}\\ \\mathrm{mol}^{-1}')}. Đồng tự nhiên gồm ${m('{}^{63}_{29}\\mathrm{Cu}')} và ${m('{}^{65}_{29}\\mathrm{Cu}')}.
-<div><b>a)</b> Số prôtôn, số nơtron của hạt nhân nhôm. <b>b)</b> Bán kính hạt nhân nhôm. <b>c)</b> Khối lượng một nguyên tử nhôm ra u và kg. <b>d)</b> Hai đồng vị của đồng khác nhau ở đại lượng nào?</div></div>${hinh.nhanKimLoai()}</div>
-<div class="mau"><div class="mh"><span>Lời giải</span><span></span></div>
-${st('a)', `Đọc kí hiệu: ${m('Z=13')} prôtôn, ${m('A=27')}; ${m('N=A-Z=27-13=14')} nơtron.`)}
-${st('b)', `${m('R=1{,}2\\cdot10^{-15}\\cdot27^{1/3}=1{,}2\\cdot10^{-15}\\cdot3=3{,}6\\cdot10^{-15}\\ \\mathrm{m}')}.`)}
-${st('c)', `${m('m=\\dfrac{M}{N_A}=\\dfrac{26{,}98}{6{,}022\\cdot10^{23}}\\approx4{,}48\\cdot10^{-23}\\ \\mathrm{g}=4{,}48\\cdot10^{-26}\\ \\mathrm{kg}')}; chia cho ${m('1{,}66054\\cdot10^{-27}')} kg được ${m('\\approx26{,}98\\ \\mathrm{u}')}.`)}
-${st('d)', `Cùng ${m('Z=29')}; số nơtron ${m('63-29=34')} và ${m('65-29=36')}: khác số nơtron nên khác số khối; tính chất hoá học như nhau.`)}
-<div class="ds"><b>Tự kiểm:</b> khối lượng một nguyên tử tính ra u cùng con số với khối lượng mol ra g/mol; ${m('27^{1/3}=3')} nên câu b không có sai số làm tròn.</div></div>
 ${foot(3)}</section>
 
 <!-- TRANG 4–5: ghi chú sau buổi học (Cornell) -->
@@ -182,7 +175,7 @@ ${mau(`${m('{}^{12}_{6}\\mathrm{C},\\ {}^{14}_{6}\\mathrm{C},\\ {}^{14}_{7}\\mat
   + st(4, `${m('{}^{14}_{6}\\mathrm{C}')} (${m('Z=6')}) và ${m('{}^{14}_{7}\\mathrm{N}')} (${m('Z=7')}) chỉ cùng số khối, khác ${m('Z')}: không phải đồng vị.`),
     'a) 6; 8; 7; 8; 8; 9 · b) 3 cặp · c) không', 'Bài mẫu · giải đủ')}
 ${tl(`${m('{}^{1}_{1}\\mathrm{H},\\ {}^{2}_{1}\\mathrm{H},\\ {}^{3}_{1}\\mathrm{H},\\ {}^{3}_{2}\\mathrm{He},\\ {}^{4}_{2}\\mathrm{He}')}: <b>a)</b> số nơtron từng hạt · <b>b)</b> bao nhiêu cặp đồng vị · <b>c)</b> ${m('{}^{3}_{1}\\mathrm{H}')} và ${m('{}^{3}_{2}\\mathrm{He}')} có phải đồng vị?`,
-    wl('1. Số nơtron từng hạt:', 1) + wl('2. Nhóm theo Z, đếm cặp:', 2) + wl('3. Câu c, vì sao:', 1))}
+    wl('1. Số nơtron từng hạt:', 1) + wl(`2. Nhóm theo ${m('Z')}, đếm cặp:`, 2) + wl('3. Câu c, vì sao:', 1))}
 ${foot(7)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
@@ -210,7 +203,11 @@ ${tl(`<b>Dạng 4.</b> ${m('6{,}0\\ \\mathrm{g}')} cacbon ${m('{}^{12}_{6}\\math
     `<div class="nd2"><b>Mấu chốt:</b> gọi ${m('x')} là tỉ lệ ${m('{}^{10}\\mathrm{B}')}, lập ${m('10{,}013x+11{,}009(1-x)=10{,}811')}. Đổi đơn vị: nhân với ${m('1{,}66054\\cdot10^{-27}')} kg hoặc ${m('931{,}5\\ \\mathrm{MeV}/c^2')}.</div>`,
     `a) 19,9%; 80,1% · b) ${m('1{,}83\\cdot10^{-26}')} kg · c) ${m('1{,}025\\cdot10^{4}\\ \\mathrm{MeV}/c^2')}`, 'Bài mẫu · chỉ mấu chốt')}${hinh.canDongVi()}</div>
 ${tl(`Clo: ${m('{}^{35}\\mathrm{Cl}')} (${m('34{,}969\\ \\mathrm{u}')}), ${m('{}^{37}\\mathrm{Cl}')} (${m('36{,}966\\ \\mathrm{u}')}), trung bình ${m('35{,}453\\ \\mathrm{u}')}: <b>a)</b> % mỗi đồng vị · <b>b)</b> một nguyên tử ${m('{}^{35}\\mathrm{Cl}')} ra kg.`, wl('Phân tích và giải:', 6))}
-<div class="card soft" style="padding:1.2mm 3mm">Tự làm đúng ……/5 dạng · dạng em thấy khó nhất: D…… · luyện thêm bài cùng dạng trên web (mã QR trang ${P(12)}).</div>
-<div class="dap"><b>Đáp số phần tự làm (lật ngược trang để đọc, làm xong mới xem):</b> D1: a) 20; 20; 20 · b) 235, ${m('{}^{235}_{92}\\mathrm{U}')} &nbsp;|&nbsp; D2: a) 0; 1; 2; 1; 2 · b) 4 · c) không &nbsp;|&nbsp; D3: a) ${m('2{,}4\\cdot10^{-15}')} m · b) ${m('6{,}0\\cdot10^{-15}')} m · c) 2,5 · d) 15,6 &nbsp;|&nbsp; D4: a) 0,5 mol · b) ${m('3{,}01\\cdot10^{23}')} · c) ${m('1{,}81\\cdot10^{24}')} · d) ${m('2{,}89\\cdot10^{5}')} C &nbsp;|&nbsp; D5: a) 75,8% Cl-35; 24,2% Cl-37 · b) ${m('5{,}81\\cdot10^{-26}')} kg</div>
+<h3><i>6</i>Bài tổng hợp: đọc nhãn mẫu kim loại</h3>${tag('9·2')}
+<div class="tl"><div class="mh"><span>Tự làm · gộp dạng 1–5, không nhìn bài mẫu</span>${ok}</div>
+<div class="fig-side" style="grid-template-columns:1fr 30mm"><div class="de">Mẫu kim loại ghi ${m('{}^{27}_{13}\\mathrm{Al}')}, khối lượng mol ${m('26{,}98\\ \\mathrm{g/mol}')}; ${m('N_A=6{,}022\\cdot10^{23}\\ \\mathrm{mol}^{-1}')}; ${m('1\\ \\mathrm{u}=1{,}66054\\cdot10^{-27}\\ \\mathrm{kg}')}. Đồng tự nhiên gồm ${m('{}^{63}_{29}\\mathrm{Cu}')} và ${m('{}^{65}_{29}\\mathrm{Cu}')}.<br><b>a)</b> Số prôtôn, số nơtron của hạt nhân nhôm. <b>b)</b> Bán kính hạt nhân nhôm. <b>c)</b> Khối lượng một nguyên tử nhôm ra kg và ra u. <b>d)</b> Hai đồng vị của đồng khác nhau ở đại lượng nào?</div>${hinh.nhanKimLoai()}</div>
+${wl('a)', 2)}${wl('b)', 2)}${wl('c)', 3)}${wl('d)', 2)}</div>
+<div class="card soft" style="padding:1.2mm 3mm">Tự làm đúng ……/6 bài · dạng em thấy khó nhất: D…… · luyện thêm bài cùng dạng trên web (mã QR trang ${P(12)}).</div>
+<div class="dap"><b>Đáp số phần tự làm (lật ngược trang để đọc, làm xong mới xem):</b> D1: a) 20; 20; 20 · b) 235, ${m('{}^{235}_{92}\\mathrm{U}')} &nbsp;|&nbsp; D2: a) 0; 1; 2; 1; 2 · b) 4 · c) không &nbsp;|&nbsp; D3: a) ${m('2{,}4\\cdot10^{-15}')} m · b) ${m('6{,}0\\cdot10^{-15}')} m · c) 2,5 · d) 15,6 &nbsp;|&nbsp; D4: a) 0,5 mol · b) ${m('3{,}01\\cdot10^{23}')} · c) ${m('1{,}81\\cdot10^{24}')} · d) ${m('2{,}89\\cdot10^{5}')} C &nbsp;|&nbsp; D5: a) 75,8% Cl-35; 24,2% Cl-37 · b) ${m('5{,}81\\cdot10^{-26}')} kg &nbsp;|&nbsp; Tổng hợp: a) 13; 14 · b) ${m('3{,}6\\cdot10^{-15}')} m · c) ${m('4{,}48\\cdot10^{-26}')} kg; 26,98 u · d) số nơtron (34; 36) nên số khối</div>
 ${foot(9)}</section>`;
 };
