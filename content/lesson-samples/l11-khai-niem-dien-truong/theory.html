@@ -122,8 +122,8 @@
 <li><span class="tl-sym">$E$</span><span>độ lớn cường độ điện trường (V/m)</span></li>
 <li><span class="tl-sym">$k$</span><span>$9\cdot10^{9}\ \text{N·m}^2/\text{C}^2$</span></li>
 <li><span class="tl-sym">$Q$</span><span>điện tích gây ra điện trường (C)</span></li>
-<li><span class="tl-sym">$r$</span><span>khoảng cách tới $Q$ (m)</span></li>
-<li><span class="tl-sym">$\varepsilon$</span><span><span class="tl-term"><input type="checkbox" id="tl36-t1"><label for="tl36-t1">hằng số điện môi</label><span class="tl-def">số lần môi trường làm điện trường yếu đi so với chân không.</span></span> (chân không, không khí: $\varepsilon\approx1$; dầu, nước: $\varepsilon\gt1$<sup class="tl-fn"><a href="#tl-fn-1">1</a></sup>)</span></li>
+<li><span class="tl-sym">$r$</span><span>khoảng cách tới $Q$ (m); với quả cầu tích điện đều, đo từ tâm</span></li>
+<li><span class="tl-sym">$\varepsilon$</span><span><span class="tl-term"><input type="checkbox" id="tl36-t1"><label for="tl36-t1">hằng số điện môi</label><span class="tl-def">số lần môi trường làm điện trường yếu đi so với chân không.</span></span> <small>(mở rộng)</small> (chân không, không khí: $\varepsilon\approx1$; dầu, nước: $\varepsilon\gt1$<sup class="tl-fn"><a href="#tl-fn-1">1</a></sup>)</span></li>
 </ul>
 </div>
 <p>Thay số: $Q=40$ nC trong không khí, $r=4$ cm: $E=9\cdot10^9\cdot\dfrac{40\cdot10^{-9}}{0{,}04^2}=2{,}25\cdot10^5$ V/m.<sup class="tl-fn"><a href="#tl-fn-h1">H1</a></sup></p>
@@ -165,7 +165,7 @@
 
 <details class="tl-details tl-more">
 <summary>🤏 Câu hỏi về sai số: lần 2 và lần 4 ra $2{,}3$ và $2{,}4\cdot10^5$ V/m. Vậy $E$ có phụ thuộc $q$ không?</summary>
-<p><strong>Không.</strong> Cân chia 0,01 g. Lần 2 ($\Delta m=0{,}23$ g) sai số đọc khoảng 4 %, lần 4 ($\Delta m=0{,}12$ g) khoảng 8 %. Hai giá trị lệch nhau 4 %, nằm trong sai số.<br>Lý thuyết cho cả hai ($Q=40$ nC, $r=0{,}04$ m): $E=9\cdot10^9\cdot\dfrac{40\cdot10^{-9}}{0{,}04^2}=2{,}25\cdot10^5$ V/m.</p>
+<p><strong>Không.</strong> Cân chia 0,01 g, sai số đọc lấy nửa vạch: 0,005 g (như bài Lực Coulomb). Lần 2 ($\Delta m=0{,}23$ g) sai số khoảng 2 %, lần 4 ($\Delta m=0{,}12$ g) khoảng 4 %. Hai giá trị lệch nhau 4 %, nằm trong tổng hai sai số (khoảng 6 %).<br>Lý thuyết cho cả hai ($Q=40$ nC, $r=0{,}04$ m): $E=9\cdot10^9\cdot\dfrac{40\cdot10^{-9}}{0{,}04^2}=2{,}25\cdot10^5$ V/m.</p>
 <p><strong>Nguồn sai số khác:</strong> điện tích rò qua không khí ẩm; đo $r$ phải tính từ <em>tâm</em> hai quả cầu. Đáng tin nhất là <em>xu hướng</em>: lần 1 và lần 3 lệch nhau khoảng 4 lần.</p>
 </details>
 </details>
@@ -498,6 +498,8 @@ $\vec E$ là đường chéo hình chữ nhật (Hình 4), lệch khỏi $\vec E
 <li><strong>Tóc dựng khi cọ lược nhựa:</strong> sợi tóc nhiễm điện cùng dấu, đẩy nhau.</li>
 <li><strong>Lọc bụi tĩnh điện:</strong> điện trường hút bụi tích điện vào tấm thu.</li>
 <li><strong>Máy in laser, photocopy:</strong> mực bột bám vào chỗ trống tích điện.</li>
+<li><strong>Điện trường Trái Đất:</strong> gần mặt đất, lúc trời quang, cỡ $100$–$200$ V/m, hướng xuống. Hạt bụi mịn mang 2 electron thừa ở nơi $E=150$ V/m chịu lực $F=|q|E=2\cdot1{,}6\cdot10^{-19}\cdot150=4{,}8\cdot10^{-17}$ N.</li>
+<li><strong>Sét:</strong> giữa hai đám mây (hoặc mây và đất) tích điện trái dấu, điện trường đủ mạnh làm không khí dẫn điện, phóng thành tia lửa.</li>
 </ul>
 </details>
 
@@ -512,6 +514,12 @@ $\vec E$ là đường chéo hình chữ nhật (Hình 4), lệch khỏi $\vec E
 <details class="tl-details tl-more">
 <summary>⭐⭐ $q_1=+4$ nC tại A, $q_2=+1$ nC tại B, $AB=9$ cm. Tìm điểm có điện trường tổng hợp bằng 0.</summary>
 <p>Hai điện tích cùng dấu: điểm đó nằm <strong>giữa</strong> A và B, nơi $\vec E_1$, $\vec E_2$ ngược chiều. Trên đường AB nhưng ngoài đoạn AB, hai vectơ cùng chiều; ngoài đường AB, chúng không cùng phương, nên ở cả hai chỗ đó không triệt tiêu được. Cần thêm $E_1=E_2$, tức $k\dfrac{q_1}{r_1^2}=k\dfrac{q_2}{r_2^2}$ (giản ước $k$), nên $\left(\dfrac{r_1}{r_2}\right)^2=\dfrac{q_1}{q_2}=4$, suy ra $\dfrac{r_1}{r_2}=2$; với $r_1+r_2=9$ cm được $r_1=6$ cm, $r_2=3$ cm.</p>
+</details>
+
+<details class="tl-details tl-more">
+<summary>⭐⭐ Hai điện tích trái dấu: điểm nào có $E=0$?</summary>
+<p>$q_1=+9$ nC tại A, $q_2=-1$ nC tại B, $AB=8$ cm. Tìm điểm có điện trường tổng hợp bằng 0.</p>
+<p>Trái dấu: giữa A và B hai vectơ cùng chiều, nên điểm đó ở <strong>ngoài</strong> đoạn AB, phía điện tích nhỏ hơn (phía B). $\dfrac{r_1}{r_2}=\sqrt{\dfrac{9}{1}}=3$ và $r_1-r_2=8$ cm, nên $r_2=4$ cm, $r_1=12$ cm. Kiểm: $\dfrac{9}{12^2}=\dfrac{1}{4^2}$.</p>
 </details>
 
 <details class="tl-details tl-more">
