@@ -10,6 +10,9 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { chuanHoa, fontsBu } from './ky-tu-in.mjs';
 import { btmCss, btmPages } from './bai14-btm.mjs';
 import { ttCss, ttPages } from './bai14-tuongtu.mjs';
+import { tomTatCss, tomTatPages } from './bai14-tomtat.mjs';
+// RUOT_TAP_BO_CUC=tom-tat (bản thử 17/12/2026): trang 1–9 thay bằng lý thuyết viết đủ + ghi chú Cornell + bài tập mẫu cặp mẫu/tự làm (bai14-tomtat.mjs)
+const TOM_TAT = process.env.RUOT_TAP_BO_CUC === 'tom-tat';
 import { hinh } from './hinh.mjs';
 import { TRANG_DAU, CHU_TO, MOC, tachTrang, tieuDeThuong } from './khung.mjs';
 const TRANG_BAI = process.env.RUOT_TAP_TRANG_BAI ? Number(process.env.RUOT_TAP_TRANG_BAI) : null;
@@ -55,7 +58,7 @@ const rkTable = (rows) => `<table class="rk"><tr><th style="width:9mm">Câu</th>
 // Trang "Sửa bài" (thầy chốt 25/10, góc nhìn HS trung bình theo kịp 30′ chữa bài): đề làm trên web nên KHÔNG chép lại lưới đáp án
 // (web đã hiện em–đúng từng câu; thầy chốt 25/10 bỏ lưới) — chỉ ghi số câu sai ở dòng đầu, rồi 5 ô "Thầy chữa" rộng, mỗi ô một câu,
 // 4 tick lí do + ☐ làm lại; hai dòng ghi nhớ; dưới cùng dòng tra ô Tập để xem lại.
-const traNhanh = `<div class="tra"><b>Xem lại ở Tập:</b> ${ABS('kí hiệu, lực hạt nhân 1·4 · đồng vị 2·1 · mô hình 2·2 · R, u, khối lượng 2·3 · bẫy 3·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1')}</div>`;
+const traNhanh = `<div class="tra"><b>Xem lại ở Tập:</b> ${TOM_TAT ? ABS('kí hiệu, đồng vị 1·1 · Rutherford, R, u 2·1 · bẫy 3·1 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1') : ABS('kí hiệu, lực hạt nhân 1·4 · đồng vị 2·1 · mô hình 2·2 · R, u, khối lượng 2·3 · bẫy 3·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1')}</div>`;
 const chua = (k) => `<div class="chb"><div class="chh"><b>Câu ……</b> <span>sai vì: <span class="ck"></span>đọc đề <span class="ck"></span>công thức <span class="ck"></span>tính <span class="ck"></span>đơn vị</span><span><span class="ck"></span>làm lại (tr.${12 + OFF})</span></div>${lines(k - 1)}<div class="ln"><b>Mẹo nhớ:</b></div></div>`;
 const fixPage = (n, { title, sub = '', lap = false, ks = [5, 5, 5, 4, 4] }) => `<section class="page">
 ${head(title, sub)}
@@ -65,7 +68,7 @@ ${head(title, sub)}
 ${ks.map(chua).join('')}
 <h3><i>2</i>Ghi nhớ sau buổi sửa</h3>
 ${box(lines(2))}
-${lap ? '<div class="card soft" style="padding:1mm 3mm;margin-top:1.5mm"><b>Kế hoạch ôn chương:</b> dạng em còn yếu D…… · ôn bằng <span class="ck"></span>bài tương tự tr.8–9 &nbsp;<span class="ck"></span>web &nbsp;<span class="ck"></span>hỏi thầy</div>' : ''}
+${lap ? '<div class="card soft" style="padding:1mm 3mm;margin-top:1.5mm"><b>Kế hoạch ôn chương:</b> dạng em còn yếu D…… · ôn bằng <span class="ck"></span>' + (TOM_TAT ? `phần tự làm tr.${7 + OFF}–${9 + OFF}` : 'bài tương tự tr.8–9') + ' &nbsp;<span class="ck"></span>web &nbsp;<span class="ck"></span>hỏi thầy</div>' : ''}
 ${traNhanh}
 ${foot(n)}</section>`;
 
@@ -137,7 +140,7 @@ th{background:var(--soft);font-weight:700;text-align:left}
 .fx ul.dn{list-style:none;margin:.8mm 0 0;padding:.8mm 0 0;border-top:.3mm dashed var(--hint);display:grid;grid-template-columns:max-content 1fr;gap:.2mm 2mm;font-size:var(--fs-sm)}
 .fx ul.dn>li{display:contents}.fx ul.dn .ky{text-align:right;white-space:nowrap}.fx ul.dn .ky::after{content:" :"}
 .kw{font-weight:700;padding-left:5.2mm;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg fill='none' stroke='%231c2540' stroke-width='2'%3E%3Ccircle cx='6' cy='10' r='4'/%3E%3Cpath d='M10 10h9M16 10v4M19 10v3'/%3E%3C/g%3E%3C/svg%3E") left .45em/4mm no-repeat;margin:.6mm 0}
-${btmCss}${ttCss}
+${btmCss}${ttCss}${tomTatCss}
 body.flip .page:nth-of-type(odd){--pl:10mm;--pr:20mm}body.flip .page:nth-of-type(even){--pl:20mm;--pr:10mm}
 ${MOC ? `
 h3 i{display:none}h3{font-size:3.9mm;margin:1.5mm 0 1mm}
@@ -149,7 +152,7 @@ h3 i{display:none}h3{font-size:3.9mm;margin:1.5mm 0 1mm}
 ${MOC ? 'h3{font-size:4.3mm}.tag{font-size:2.8mm}' : ''}` : ''}
 </style></head><body${(OFF + 1) % 2 === 0 ? ' class="flip"' : ''}>
 
-<!-- TRANG 1: mục tiêu, dự đoán, II.1 -->
+${TOM_TAT ? tomTatPages({ m, head, foot, tag, lines, wl, hinh, box, rkTable, rkRow, OFF }) : `<!-- TRANG 1: mục tiêu, dự đoán, II.1 -->
 <section class="page">
 ${head('BÀI 17 · HẠT NHÂN VÀ NGUYÊN TỬ', 'Vật lí 12 · Chương 4: Vật lí hạt nhân')}
 <h3><i>1</i>Mục tiêu</h3>${tag('1·1')}
@@ -279,7 +282,7 @@ ${box(wl('1.', 2) + wl('2.', 2) + wl('3.', 2))}
 ${foot(5)}</section>
 
 ${btmPages(6, { m, head, foot, tag, lines, wl, hinh })}
-${ttPages(8, { m, head, foot, lines })}
+${ttPages(8, { m, head, foot, lines })}`}
 ${fixPage(10, { title: 'SỬA BÀI TRÊN LỚP' })}
 ${fixPage(11, { title: 'SỬA BÀI KIỂM TRA CHƯƠNG', lap: true, ks: [5, 5, 5, 5] })}
 <!-- TRANG 10: làm lại câu sai sau 1 tuần (retrieval cách quãng) -->
@@ -293,7 +296,7 @@ ${foot(12)}</section>
 
 </body></html>`;
 
-const out = process.argv[2] ?? resolve(HERE, 'out/ruot-tap-vl12-bai14.pdf');
+const out = process.argv[2] ?? resolve(HERE, TOM_TAT ? 'out/ruot-tap-vl12-bai14-tomtat.pdf' : 'out/ruot-tap-vl12-bai14.pdf');
 mkdirSync(dirname(out), { recursive: true });
 let h = MOC ? html.replaceAll('border:.3mm solid var(--navy);border-radius:1.5mm', 'border:0;border-left:.7mm solid var(--navy)') : html;
 if (CHU_TO) h = h.replaceAll('font-size:2.95mm', 'font-size:var(--fs-sm)');
@@ -303,7 +306,7 @@ const p = await b.newPage();
 await p.goto(pathToFileURL(out + '.html').href, { waitUntil: 'networkidle0' });
 await p.evaluate(chuanHoa);
 await p.evaluate('document.fonts.ready');
-if (CHU_TO) console.log(await p.evaluate(tachTrang, { start: OFF + 1, bai: 17, gon: true, ghiSau: 5, nhom: [5, 7, 9, 10, 11, 12], catDong: [10, 11, 12] }));
+if (CHU_TO) console.log(await p.evaluate(tachTrang, { start: OFF + 1, bai: 17, gon: true, ghiSau: 5, ...(TOM_TAT ? { nhom: [0, 5, 6, 9, 10, 11, 12], catDong: [4, 5, 10, 11, 12] } : { nhom: [5, 7, 9, 10, 11, 12], catDong: [10, 11, 12] }) }));
 const diag = await p.evaluate(() => [...document.querySelectorAll('.page')].map((pg, i) => {
   const gt = pg.querySelector('.page>.gt');   // ô QR đặt tuyệt đối ở đáy → nội dung phải dừng trên mép ô ≥ 1 mm
   const lim = gt ? gt.getBoundingClientRect().top - 3.7795 : pg.getBoundingClientRect().bottom - 14 * 3.7795;
