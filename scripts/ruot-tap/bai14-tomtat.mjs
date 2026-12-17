@@ -31,7 +31,7 @@ table.gon td,table.gon th{padding:.4mm 1.5mm;font-size:var(--fs-body);line-heigh
 .lg{height:5mm;border-bottom:.2mm dotted var(--hint);background:#fff}
 .fxl{margin:.6mm 0 .4mm}.fxg{font-size:var(--fs-sm);color:var(--hint);border-top:.3mm dashed var(--hint);padding-top:.6mm;margin-top:.6mm}
 .vrk{display:block;margin:.4mm 0 .4mm 3mm}.vrk>span{display:block;white-space:nowrap}
-.ktn{background:#fff;border:.3mm solid var(--grid);border-radius:1.5mm;padding:.6mm 3mm 1mm;margin:1.2mm 0 1.6mm}.ktn .kc{display:flex;justify-content:space-between;align-items:center;line-height:6mm;margin-top:.4mm}
+.ktn{background:#fff;border:.3mm solid var(--grid);border-radius:1.5mm;padding:.6mm 3mm 1mm;margin:1.2mm 0 1.6mm}.ktn .kq{margin-top:.8mm;line-height:1.45}.ktn .pa1{grid-template-columns:1fr}.ktn .pa{margin-left:4mm}
 .tth{display:grid;grid-template-columns:11mm 1fr;align-items:baseline;line-height:1.45;margin-top:1mm}.tth>b{color:var(--navy);letter-spacing:-.3mm}
 .nd2{font-size:var(--fs-body);margin:.3mm 0 .6mm}
 /* 17/12: chú giải kí hiệu dưới công thức là nội dung cần đọc → cùng cỡ thân với lời văn (một cỡ đọc, C3) */
@@ -50,7 +50,18 @@ export const tomTatPages = ({ m, head, foot, tag, lines, wl, hinh, box, rkTable,
   const P = (n) => n + OFF;
   // Kiểm tra nhanh: câu chiếu trên lớp (tl-quiz trong theory.src.html) nằm ngay sau mục lý thuyết như trên web — câu 1–2 sau Cấu tạo, 3 sau Đồng vị,
   // 4 sau Rutherford, 5 sau Kích thước và u, 6–7 sau Bẫy (thầy chốt 17/12). Mỗi câu: ô chọn A–D + 2 dòng làm.
-  const ktn = (ds) => `<div class="ktn"><div class="mh"><span>Kiểm tra nhanh</span><span></span></div>${ds.map((c) => `<div class="kc"><b>Câu ${c}.</b><span>${o('A')} ${o('B')} ${o('C')} ${o('D')}</span></div>${lines(2)}`).join('')}</div>`;
+  const KTN = {
+    1: { de: `Hạt nhân ${m('{}^{65}_{29}\\mathrm{Cu}')} có`, ops: ['65 prôtôn và 29 nơtron.', '29 nuclôn và 36 nơtron.', '29 prôtôn và 36 nơtron.', '29 prôtôn và 65 nơtron.'], k: 2 },
+    2: { de: 'Ra xa hơn kích thước hạt nhân, lực hạt nhân', ops: ['yếu đi rất nhanh, coi như không còn tác dụng.', 'vẫn mạnh như trong hạt nhân.', 'đổi thành lực đẩy.'], k: 1, doc: true },
+    3: { de: 'Hai hạt nhân nào sau đây là đồng vị của nhau?', ops: [`${m('{}^{16}_{8}\\mathrm{O}')} và ${m('{}^{17}_{8}\\mathrm{O}')}.`, `${m('{}^{14}_{6}\\mathrm{C}')} và ${m('{}^{14}_{7}\\mathrm{N}')}.`, `${m('{}^{3}_{1}\\mathrm{H}')} và ${m('{}^{3}_{2}\\mathrm{He}')}.`, `${m('{}^{13}_{6}\\mathrm{C}')} và ${m('{}^{14}_{7}\\mathrm{N}')}.`], k: 1 },
+    4: { de: 'Về thí nghiệm tán xạ hạt alpha, phát biểu nào sau đây <b>sai</b>?', ops: ['Phần lớn hạt alpha đi thẳng qua lá vàng, số ít bị lệch với các góc khác nhau.', 'Kết quả cho thấy nguyên tử không có cấu tạo như mô hình Thomson.', 'Hạt alpha tán xạ góc lớn là do tương tác điện với các êlectron.', 'Thí nghiệm không chứng minh êlectron chuyển động trên quỹ đạo dừng.'], k: 1, doc: true },
+    5: { de: `Một mol có ${m('N_A=6{,}022\\cdot10^{23}')} nguyên tử; khối lượng mol ${m('M')} (g/mol) là khối lượng của ${m('N_A')} nguyên tử ấy. Muốn tính khối lượng một nguyên tử thì`, ops: [`lấy ${m('M')} nhân với ${m('N_A')}.`, `lấy ${m('M')} chia cho ${m('N_A')}.`, `lấy số khối ${m('A')} làm khối lượng (tính bằng u).`, `lấy ${m('M')} chia cho số khối ${m('A')}.`], k: 1 },
+    6: { de: 'Theo mô hình Rutherford, phát biểu nào sau đây đúng?', ops: ['Điện tích dương rải đều khắp nguyên tử, êlectron nằm rải rác bên trong.', 'Nguyên tử gần như trống; hạt nhân rất nhỏ ở tâm mang toàn bộ điện tích dương và gần hết khối lượng.', 'Êlectron nằm trong hạt nhân, nơtron chuyển động quanh hạt nhân.'], k: 1, doc: true },
+    7: { de: `Hạt nhân urani ${m('{}^{238}_{92}\\mathrm{U}')} có`, ops: ['238 nuclôn, 238 prôtôn, 92 nơtron.', '238 nuclôn, 92 prôtôn, 92 nơtron.', '238 nuclôn, 92 prôtôn, 146 nơtron.', '330 nuclôn, 92 prôtôn, 238 nơtron.'], k: 2, doc: true },
+  };
+  // câu chép từ tl-quiz của theory.src.html (giữ thứ tự câu, đổi chính tả theo tập: prôtôn, nơtron, êlectron); không in đáp án; doc: phương án dài → một cột
+  const ktn = (ds) => `<div class="ktn"><div class="mh"><span>Kiểm tra nhanh</span><span></span></div>${ds.map((c) => { const q = KTN[c];
+    return `<div class="kq"><b>Câu ${c}.</b> ${q.de}</div><div class="${q.doc ? 'pa pa1' : 'pa'}">${q.ops.map((x, i) => `<div><b>${'ABCD'[i]}.</b> ${x}</div>`).join('')}</div>${lines(q.k)}`; }).join('')}</div>`;
 
   return `
 <!-- TRANG 1: mục tiêu, dự đoán, cấu tạo hạt nhân, đồng vị -->
