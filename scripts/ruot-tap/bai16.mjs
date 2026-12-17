@@ -1,7 +1,7 @@
 // Ruột tập VL12 – Bài 16 · Phản ứng phân hạch, phản ứng nhiệt hạch và ứng dụng (lesson id 17). Khung: khung.mjs; hình: hinh-ch4.mjs.
 // Chạy: node scripts/ruot-tap/bai16.mjs [file.pdf] → scripts/ruot-tap/out/ruot-tap-vl12-bai16.pdf
 import { khoiTao, m, lines, wl, fill as f, nw, exp, ck, box, opt, chon, rkHai, hinh } from './khung.mjs';
-const K = khoiTao({ bai: 19, baiDau: 17, lid: 17, ten: 'PHÂN HẠCH · NHIỆT HẠCH' });
+const K = khoiTao({ bai: 19, baiDau: 17, lid: 17, gon: true, ten: 'PHÂN HẠCH · NHIỆT HẠCH' });
 const { head, h3, foot } = K;
 const fs = (w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
 const tb = (s) => `<div><b>${s}</b><span class="ck" style="float:right;margin:0"></span></div>`;

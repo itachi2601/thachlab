@@ -20,7 +20,10 @@ import fitz, json, re, sys
 d = fitz.open(sys.argv[1]); r = []; td = []
 for i, pg in enumerate(d):
     L = [s.strip() for s in pg.get_text().split('\\n') if s.strip()]
-    td.append(L[0] if L else '')
+    # tiêu đề trang = dòng cỡ chữ lớn nhất (khối nhỏ dồn từ trang trước có thể đứng trên tiêu đề, 16/12/2026)
+    big = [(max(sp['size'] for sp in ln['spans']), ''.join(sp['text'] for sp in ln['spans']).strip()) for b in pg.get_text('dict')['blocks'] for ln in b.get('lines', []) if ln['spans']]
+    big = [x for x in big if x[1]]
+    td.append(max(big, key=lambda x: x[0])[1] if big else '')
     if len(L) > 1 and re.match(r'(BÀI|Bài) \\d+( · |\\. )', L[0]) and L[1].startswith('Vật lí'):
         r.append({'p': i + 1, 'bai': L[0], 'ch': L[1]})
 print(json.dumps({'n': len(d), 'r': r, 'td': td}, ensure_ascii=False))`;

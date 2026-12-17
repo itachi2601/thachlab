@@ -85,7 +85,7 @@ export const TRANG_DAU = Number(process.env.BOOK_PAGE_START ?? 1);
 export const CHU_TO = process.env.RUOT_TAP_CHU === 'to';
 const TRANG_BAI = process.env.RUOT_TAP_TRANG_BAI ? Number(process.env.RUOT_TAP_TRANG_BAI) : null;
 // lop/baiDau cho chương khác (vd L10 Ch.4: lop 10, baiDau 23 → bài 23 = tr.1–12). fig trong btm.dang: khoá của `hinh` hoặc chuỗi SVG/HTML sẵn.
-export function khoiTao({ bai, lid, ten, sub = 'Vật lí 12 · Chương 4: Vật lí hạt nhân', lop = 12, baiDau = BAI_DAU }) {
+export function khoiTao({ bai, lid, ten, sub = 'Vật lí 12 · Chương 4: Vật lí hạt nhân', lop = 12, baiDau = BAI_DAU, gon = false }) {
   const off = TRANG_BAI ? TRANG_BAI - 1 : (bai - baiDau) * TRANG_MOI_BAI + TRANG_DAU - 1;
   let TT = false;   // true khi dung() có tuongTu → bố cục bài 14: 8–9 Bài tương tự, 10–11 sửa bài, 12 làm lại + QR   // + off = số trang trong quyển
   const abs = (t) => String(t).replace(/^(\d+)/, (_, a) => Number(a) + off);
@@ -275,7 +275,7 @@ ${foot(n)}</section>`).join('')}`}
     await p.goto(pathToFileURL(out + '.html').href, { waitUntil: 'networkidle0' });
     await p.evaluate(chuanHoa);
     await p.evaluate('document.fonts.ready');
-    if (CHU_TO) console.log(await p.evaluate(tachTrang, { start: off + 1, bai, ghiSau: 5, nhom: TT ? [5, 7, 9, 10, 11, 12] : [5, 7, 8, 9, 10, 12], catDong: TT ? [10, 11, 12] : [8, 9, 10, 11, 12] }));
+    if (CHU_TO) console.log(await p.evaluate(tachTrang, { start: off + 1, bai, gon, ghiSau: 5, nhom: TT ? [5, 7, 9, 10, 11, 12] : [5, 7, 8, 9, 10, 12], catDong: TT ? [10, 11, 12] : [8, 9, 10, 11, 12] }));
     const diag = await p.evaluate(() => [...document.querySelectorAll('.page')].map((pg, i) => {
       // ô QR (.gt) đặt tuyệt đối ở đáy 13 mm → không tính vào dòng chảy; nội dung phải dừng trên mép ô đó ≥ 1 mm
       const gt = pg.querySelector('.page>.gt');
@@ -294,7 +294,9 @@ ${foot(n)}</section>`).join('')}`}
 // Chạy trong trang (puppeteer) khi RUOT_TAP_CHU=to. `nhom`: số trang gốc CUỐI mỗi nhóm (trang trong cùng nhóm chảy nối nhau: phần tràn
 // dồn lên đầu trang sau, trước tiêu đề trang đó; hết nhóm mới thêm trang "(tiếp)"). `catDong`: trang gốc chỉ có dòng kẻ để viết
 // (sửa bài, làm lại) — tràn thì bớt dòng kẻ ở khối nhiều dòng nhất trước. Trang GHI CHÉP chèn sau trang gốc `ghiSau`. Rồi đánh số lại.
-export function tachTrang({ start, bai, ghiSau, nhom, catDong }) {
+// gon (VL12 Ch.4, 16/12/2026): tràn ≤ 40 mm thì bớt dòng kẻ (giữ ≥ 3 mỗi khối) trước khi đẩy sang trang sau — tránh trang "(tiếp)" chỉ có
+// một mục; và không để tiêu đề + một dòng mồ côi ở đáy trang.
+export function tachTrang({ start, bai, ghiSau, nhom, catDong, gon = false }) {
   const MM = 3.7795;
   const pages = () => [...document.querySelectorAll('body>section.page')];
   const limitOf = (pg) => { const gt = pg.querySelector(':scope>.gt'); return gt ? gt.getBoundingClientRect().top - MM : pg.getBoundingClientRect().bottom - 14 * MM; };
@@ -329,6 +331,13 @@ export function tachTrang({ start, bai, ghiSau, nhom, catDong }) {
   for (let i = 0, guard = 0; i < pages().length && guard < 300; i++, guard++) {
     const pg = pages()[i];
     if (!tran(pg)) continue;
+    const lnBlocks = (min) => [...pg.querySelectorAll('.ln')].map((l) => l.parentElement).filter((v, j, a) => a.indexOf(v) === j)
+      .map((b) => [b, [...b.children].filter((c) => c.matches('.ln') && !c.querySelector('b'))]).filter(([, l]) => l.length > min).sort((a, b) => b[1].length - a[1].length);
+    if (gon && !pg.dataset.cat && (bottomOf(pg) - limitOf(pg)) / MM <= 40) {
+      const giu = pg.innerHTML;
+      for (let n = 0; n < 60 && tran(pg); n++) { const ks = lnBlocks(3); if (!ks.length) break; ks[0][1].at(-1).remove(); }
+      if (tran(pg)) pg.innerHTML = giu; else continue;   // bớt hết mà vẫn tràn thì trả lại dòng kẻ, đẩy sang trang sau như cũ
+    }
     if (pg.dataset.cat) {   // bớt dòng kẻ ở khối nhiều dòng nhất (giữ ≥ 2 dòng mỗi khối)
       for (let n = 0; n < 60 && tran(pg); n++) {
         const ks = [...pg.querySelectorAll('.ln')].map((l) => l.parentElement).filter((v, j, a) => a.indexOf(v) === j)
@@ -351,6 +360,15 @@ export function tachTrang({ start, bai, ghiSau, nhom, catDong }) {
     truoc = chuyen(pg, pg, dich, truoc);
     // không để tiêu đề / nhãn ô mồ côi ở đáy trang
     for (let k = movable(pg).at(-1); k && movable(pg).length > 1 && k.matches('h3,h4,.tag,.top'); k = movable(pg).at(-1)) { dich.insertBefore(k, truoc); truoc = k; }
+    // gon: tiêu đề mục + một khối thấp (< 15 mm) ở đáy trang → chuyển cả hai
+    for (let g = 0; gon && g < 4; g++) {
+      const mv = movable(pg); if (mv.length < 3) break;
+      const [a, b] = mv.slice(-2), ha = mv.at(-3);
+      const tieu = (e) => e.matches('h3,h4');
+      const cap = tieu(a) ? [a, b] : (a.matches('.tag') && tieu(ha)) ? [ha, a, b] : null;
+      if (!cap || b.getBoundingClientRect().height > 15 * MM) break;
+      for (const e of cap.reverse()) { dich.insertBefore(e, truoc); truoc = e; }
+    }
     // trang mới: nếu phần chuyển sang không mở bằng tiêu đề trang thì thêm tiêu đề "(tiếp)" của mục đang dở (tiêu đề trang cuối còn lại ở trang cũ)
     if (moi && !dich.firstElementChild.matches('.top')) {
       const top = [...pg.querySelectorAll(':scope>.top')].at(-1);
