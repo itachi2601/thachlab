@@ -95,8 +95,8 @@ MEAN_C = sum(TC) // 5                                  # 2007
 DEV_C = [abs(MEAN_C - x) for x in TC]                  # [12, 22, 7, 13, 16]
 assert MEAN_C == 2007 and DEV_C == [12, 22, 7, 13, 16] and sum(DEV_C) == 70
 assert sum(DEV_C) % 5 == 0 and sum(DEV_C) // 5 == 14   # trung bình lệch 0,14 s
-DC_C = 1                                               # sai số dụng cụ 0,01 s
-DT_C = sum(DEV_C) // 5 + DC_C                          # 15 -> 0,15 s
+DC_C = 0.5                                             # sai số dụng cụ = nửa ĐCNN 0,01 s = 0,005 s (SGK Bài 3, thầy chốt 17/12)
+DT_C = int(sum(DEV_C) // 5 + DC_C + 0.5)               # 14 + 0,5 = 14,5 -> làm tròn 5 lên = 15 -> 0,15 s (viết tới hàng ĐCNN)
 assert DT_C == 15
 assert max(DEV_C) == 22 and DEV_C.index(22) == 1       # "lệch lớn nhất là lần 2" (so số nguyên, không float)
 TBAR, DT = MEAN_C / 100, DT_C / 100
@@ -107,31 +107,35 @@ assert (round(LO, 2), round(HI, 2)) == (19.92, 20.22)
 OUT = [i + 1 for i, x in enumerate(TC) if not (round(LO * 100) <= x <= round(HI * 100))]
 assert OUT == [2, 5], OUT                              # lần 2 và lần 5 nằm ngoài khoảng (caption Hình 2)
 
-# Bài toán mẫu: g = 4π² l / T²; Δl = 0,001 m (một ĐCNN); T = t/10; bỏ qua sai số π
+# Bài toán mẫu: g = 4π² l / T²; Δl = 0,0005 m (nửa ĐCNN); T = t/10; bỏ qua sai số π
 T_BAR = TBAR / 10
 G_BAR = 4 * math.pi ** 2 * L_DAY / T_BAR ** 2
 assert f"{T_BAR:.3f}" == "2.007" and f"{G_BAR:.2f}" == "9.80", (T_BAR, G_BAR)
-dl = 0.001 / L_DAY * 100
-assert abs(dl - 0.1) < 1e-9
+dl = 0.0005 / L_DAY * 100
+assert abs(dl - 0.05) < 1e-9
 dg = dl + 2 * dTrel
-assert f"{dg:.1f}" == "1.6" and f"{2 * dTrel:.3f}" == "1.495", dg           # lời giải ghi 2·0,747 ≈ 1,6 %
+assert f"{0.05 + 2 * 0.747:.2f}" == "1.54" and f"{dg:.2f}" == "1.54" and f"{2 * dTrel:.3f}" == "1.495", dg   # lời giải ghi 0,05 + 2·0,747 ≈ 1,54 %
 Dg = G_BAR * dg / 100
-assert f"{Dg:.2f}" == "0.16" and round(9.80 * 0.016, 2) == 0.16               # ghi Δg = 9,80·0,016 ≈ 0,16
-assert round(9.80 - 0.16, 2) == 9.64 and round(9.80 + 0.16, 2) == 9.96 and 9.64 < G_CHUAN < 9.96
+assert f"{Dg:.2f}" == "0.15" and round(9.80 * 0.0154, 2) == 0.15             # ghi Δg = 9,80·0,0154 ≈ 0,15
+assert round(9.80 - 0.15, 2) == 9.65 and round(9.80 + 0.15, 2) == 9.95 and 9.65 < G_CHUAN < 9.95
 # bước điền: Δl = 0,003 m
 dg2 = 0.3 + 2 * dTrel
 assert f"{dg2:.1f}" == "1.8" and f"{2 * dTrel:.3f}" == "1.495"
 assert f"{G_BAR * dg2 / 100:.2f}" == "0.18" and round(9.80 * 0.018, 2) == 0.18
 # biến thể 20 dao động (giả định Δt giữ 0,15 s, t̄ = 40,14 s)
 dT20 = DT / (2 * TBAR) * 100
-assert f"{dT20:.3f}" == "0.374" and f"{0.1 + 2 * dT20:.2f}" == "0.85" and f"{G_BAR * (0.1 + 2 * dT20) / 100:.2f}" == "0.08"
+assert f"{dT20:.3f}" == "0.374" and f"{0.05 + 2 * dT20:.2f}" == "0.80" and f"{G_BAR * (0.05 + 2 * dT20) / 100:.2f}" == "0.08"
+assert abs(0.003 / 0.0005 - 6) < 1e-9                  # "sai số của l tăng 6 lần"
 assert 2 * TBAR == 40.14 or abs(2 * TBAR - 40.14) < 1e-9
-# TN2: thước kẻ 1 mm, đọc hai đầu → ΔA = một ĐCNN = 1 mm (thầy chốt 22/11/2026)
-D_TAM, D_CHOT, DA = 250.0, 12.0, 1.0
-assert f"{DA / D_TAM * 100:.1f}" == "0.4" and f"{DA / D_CHOT * 100:.1f}" == "8.3"
+# TN2: thước kẻ 1 mm, vạch 0 trùng một đầu → ΔA = nửa ĐCNN = 0,5 mm (SGK Bài 3, thầy chốt 17/12; clip tn-l10-sai-so-02 đọc hai đầu = 1 mm, có ghi chú 1 dòng)
+D_TAM, D_CHOT, DA = 250.0, 12.0, 0.5
+assert f"{DA / D_TAM * 100:.1f}" == "0.2" and f"{DA / D_CHOT * 100:.1f}" == "4.2"
 assert abs(0.005 * 12 - 0.06) < 1e-12
 # thử thách
-assert f"{1 / 143 * 100:.2f}" == "0.70"
+assert f"{0.5 / 143 * 100:.2f}" == "0.35"
+# xe đồ chơi (hoạt động SGK): s = 0,600 m, t = 2,46; 2,52; 2,49; 2,51; 2,47 s
+_xt = [246, 252, 249, 251, 247]; assert sum(_xt) == 1245 and [abs(249 - x) for x in _xt] == [3, 3, 0, 2, 2] and sum([3, 3, 0, 2, 2]) == 10
+assert f"{0.0005 / 0.6 * 100:.2f}" == "0.08" and f"{0.03 / 2.49 * 100:.2f}" == "1.20" and f"{0.6 / 2.49:.3f}" == "0.241" and f"{0.241 * 0.0128:.3f}" == "0.003"
 assert abs(0.2 / 20.0 * 100 - 1) < 1e-9 and abs(2 * 1 - 2) < 1e-9 and 20.0 ** 2 == 400 and abs(0.02 * 400 - 8) < 1e-9
 dm, da = 5 / 1000 * 100, 0.05 / 5.00 * 100
 assert abs(dm - 0.5) < 1e-9 and abs(da - 1) < 1e-9 and abs(dm + 3 * da - 3.5) < 1e-9
@@ -175,7 +179,7 @@ ERR += [] if all(abs((X1(v + 1) - X1(v)) - 55) < 1e-9 for v in range(9, 15)) els
 ERR += [] if abs((X1(12) - b1) - (b2 - X1(12))) < 1e-9 and abs((b2 - b1) - 55) < 1e-9 else ["f1: khoảng ±0,5 mm lệch tâm"]
 ERR += [] if (c.arrows["l"][2] > X1(13) and c.arrows["r"][2] < X1(14)) else ["f1: mũi tên ĐCNN ra ngoài hai vạch"]
 fig1 = c.svg("Thước kẻ vạch chia 1 milimét; mép cục tẩy nằm đúng vạch 12; dưới thước là khoảng ± 0,5 mm quanh vạch 12 cho đầu này",
-             "Hình 1. Thước vạch 1 mm. Mỗi đầu cục tẩy sai tối đa nửa ĐCNN (đoạn xanh), nên ghi (12 ± 1) mm.",
+             "Hình 1. Thước vạch 1 mm. Mép cục tẩy đọc ở vạch 12 sai tối đa nửa ĐCNN (đoạn xanh), nên ghi (12,0 ± 0,5) mm.",
              exp="tn-l10-sai-so-02")
 ERR += c.check()
 
@@ -256,7 +260,7 @@ h = h.replace("__BANG_TN1__", bang)
 assert "__" not in h.replace("__PHUT__", "")
 # các số nêu trong lời văn phải có đúng trong bản đã dựng
 for s in ("$\\overline{t} = 20{,}07\\ \\text{s}$", "0{,}12 + 0{,}22 + 0{,}07 + 0{,}13 + 0{,}16", "$t = (20{,}07 \\pm 0{,}15)\\ \\text{s}$",
-          "\\approx 0{,}747\\,\\%", "\\approx 9{,}80\\ \\text{m/s}^2", "(9{,}80 \\pm 0{,}16)", "(9{,}80 \\pm 0{,}18)", "2{,}007"):
+          "\\approx 0{,}747\\,\\%", "\\approx 9{,}80\\ \\text{m/s}^2", "(9{,}80 \\pm 0{,}15)", "(9{,}80 \\pm 0{,}18)", "2{,}007"):
     assert s in h, s
 # số phút: điền từ lint_do_dai (đo trên chính bản đã chèn hình)
 tmp = HERE / ".theory.tmp.html"

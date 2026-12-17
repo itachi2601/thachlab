@@ -45,8 +45,8 @@ ${head('BÀI 1 · LÀM QUEN VỚI VẬT LÍ', K.sub)}
 ${h3(1, 'Mục tiêu', '1·1')}
 <div class="card soft">
 ${dong(`${ck}Nêu <b>đối tượng</b> nghiên cứu của vật lí; phân biệt <b>vi mô</b> và <b>vĩ mô</b>`)}
-${dong(`${ck}Kể được <b>mục tiêu</b> môn Vật lí và ảnh hưởng của nó tới <b>năm lĩnh vực</b>`)}
-${dong(`${ck}Phân biệt <b>thực nghiệm</b> với <b>lí thuyết</b>; nhớ quy trình <b>5 bước</b>`)}
+${dong(`${ck}Kể được <b>mục tiêu</b> môn Vật lí và <b>vai trò</b> của vật lí với khoa học, công nghệ, đời sống`)}
+${dong(`${ck}Phân biệt phương pháp <b>thực nghiệm</b> với <b>mô hình</b>; nhớ quy trình <b>5 bước</b>`)}
 ${dong(`${ck}So <b>chênh lệch với sai số</b> trước khi nói hai số là khác nhau`)}
 </div>
 ${h3(2, 'Dự đoán trước khi học', '1·2')}
@@ -78,34 +78,32 @@ ${H.giotMuc('Hai cốc, nhìn cùng một lúc sau khi nhỏ mực.')}</div>
 ${foot(1)}</section>`;
 
 const p2 = `<section class="page">
-${head('MỤC TIÊU · ẢNH HƯỞNG · HAI PHƯƠNG PHÁP')}
+${head('MỤC TIÊU · VAI TRÒ · HAI PHƯƠNG PHÁP')}
 ${h3(1, 'II.2 · Mục tiêu của môn Vật lí', '2·1')}
-<div class="kw">Quy luật ${f(18)} · ${f(18)} · cơ sở khoa học ${f(18)}</div>
+<div class="kw">Kiến thức, ${f(18)} · ${f(18)} · định hướng ${f(18)}</div>
 <div class="card fig-side" style="${fs(40)};padding:1.2mm 3mm"><div>
-<div>Khám phá quy luật ${f(25)} nhất của vận động và tương tác của vật chất, năng lượng, ở cả vi mô lẫn vĩ mô.</div>
-<div>Ở phổ thông: nắm kiến thức, kĩ năng và ${f(25)} vào học tập, đời sống.</div>
-<div>Vật lí là cơ sở của khoa học ${f(25)}.</div>
+<div>Học Vật lí để hình thành năng lực vật lí, thể hiện ở ba điểm:</div>
+<div>Nắm kiến thức, ${f(25)} cơ bản về vật lí.</div>
+<div>${f(25)} điều đã học để tìm hiểu, giải quyết vấn đề trong học tập và đời sống.</div>
+<div>Hiểu sở trường của mình để định hướng ${f(25)}.</div>
 <div style="margin-top:.6mm"><b>Ví dụ “tổng quát”:</b> một định luật bảo toàn năng lượng cho cả hai cảnh: xe đạp xuống dốc, thế năng thành ${f(25)} năng; pin hết dần, hoá năng thành ${f(25)} năng.</div></div>
 ${H.thang('Năm đối tượng từ nhỏ đến lớn (không theo tỉ lệ).')}</div>
-${h3(2, 'II.3 · Vật lí ảnh hưởng tới năm lĩnh vực', '2·2')}
-<div class="kw">Liên lạc · y tế · công nghiệp · nông nghiệp · nghiên cứu</div>
-<div class="hint" style="margin-bottom:.6mm">Ngân hàng ví dụ: internet · chụp MRI · robot tự động hoá · đèn LED trồng cây · kính hiển vi điện tử</div>
-<table><tr><th style="width:42mm">Lĩnh vực</th><th>Ví dụ từ vật lí (chọn trong ngân hàng, hoặc tự thêm)</th></tr>
-<tr><td style="height:5.4mm">Thông tin liên lạc</td><td></td></tr>
-<tr><td style="height:5.4mm">Y tế</td><td></td></tr>
-<tr><td style="height:5.4mm">Công nghiệp</td><td></td></tr>
-<tr><td style="height:5.4mm">Nông nghiệp</td><td></td></tr>
-<tr><td style="height:5.4mm">Nghiên cứu</td><td></td></tr></table>
+${h3(2, 'II.3 · Vai trò và ảnh hưởng của vật lí', '2·2')}
+<div class="kw">Cơ sở khoa học ${f(18)} · cơ sở ${f(18)} · ${f(18)} mặt</div>
+<div class="card" style="padding:1.2mm 3mm">
+<div>Định luật vật lí dùng ở mọi ngành khoa học tự nhiên: vật lí là cơ sở của ${f(25)}.</div>
+<div>Không có thành tựu vật lí thì không có công nghệ, như ${f(22)}, ${f(22)}.</div>
+<div>Dùng sai mục đích, ứng dụng vật lí cũng gây hại: ${f(25)}, ${f(25)}.</div></div>
 ${h3(3, 'II.4 · Hai phương pháp nghiên cứu', '2·3')}
-<div class="kw">Thực nghiệm ${f(20)} · lí thuyết ${f(20)} · ${f(22)}</div>
-<table><tr><th style="width:24mm"></th><th>Thực nghiệm</th><th>Lí thuyết</th></tr>
+<div class="kw">Thực nghiệm ${f(20)} · mô hình ${f(20)} · ${f(22)}</div>
+<table><tr><th style="width:24mm"></th><th>Thực nghiệm</th><th>Mô hình</th></tr>
 <tr><td><b>Làm gì</b></td><td style="height:8.5mm"></td><td></td></tr>
-<tr><td><b>Kết quả cần</b></td><td style="height:8.5mm"></td><td></td></tr></table>
+<tr><td><b>Kiểm tra</b></td><td style="height:8.5mm"></td><td></td></tr></table>
 <div class="card soft" style="margin-top:.5mm;padding:.8mm 3mm">
 <div><b>Ví dụ:</b> thả sách rơi từ độ cao ${nw(m('h'))} (m); ${nw(m('g\\approx 9{,}8\\ \\mathrm{m/s^2}'))} là gia tốc rơi tự do (học kĩ ở bài Sự rơi tự do).</div>
 <div>Đo thời gian rơi bằng video: phương pháp ${f(25)}. Tính trước ${nw(m('t=\\sqrt{\\dfrac{2h}{g}}'))}: phương pháp ${f(25)}.</div></div>
 ${h3(4, 'Làm nhanh (tiếp)', '2·4')}
-${box(cau(`<b>Câu 2.</b> Máy chụp MRI, đèn LED chiếu cây, kính hiển vi điện tử: mỗi thiết bị thuộc lĩnh vực nào?`, 1))}
+${box(cau(`<b>Câu 2.</b> Vật lí là cơ sở của những gì? Ứng dụng vật lí có luôn có lợi không?`, 1))}
 ${foot(2)}</section>`;
 
 const p3 = `<section class="page">
@@ -140,14 +138,14 @@ const p4 = `<section class="page">
 ${head('BA CÁI BẪY · TRẢ BÀI · TỰ KIỂM TRA')}
 ${h3(1, 'III · Ba cái bẫy hay sập', '4·1')}
 <div class="fig-side" style="${fs(34)}"><div>
-<div class="bay" style="margin:1.6mm 0 .5mm;padding:.8mm 7mm .6mm 2.5mm"><div class="nhan">${ck}Bẫy 1: “Đã có lí thuyết thì khỏi cần đo.”</div>Robot đi ${nw('6 m')} với ${nw('0,2 m/s')}: lí thuyết ${nw(`${m('6:0{,}2=')} ${f(12)} s`)}, đo được ${nw('33 s')}. Lệch ⇒ tìm ${f(25)}, không bỏ bên nào.</div>
+<div class="bay" style="margin:1.6mm 0 .5mm;padding:.8mm 7mm .6mm 2.5mm"><div class="nhan">${ck}Bẫy 1: “Đã có mô hình tính trước thì khỏi cần đo.”</div>Robot đi ${nw('6 m')} với ${nw('0,2 m/s')}: mô hình ${nw(`${m('6:0{,}2=')} ${f(12)} s`)}, đo được ${nw('33 s')}. Lệch ⇒ tìm ${f(25)}, không bỏ bên nào.</div>
 <div class="bay" style="margin:1.6mm 0 .5mm;padding:.8mm 7mm .6mm 2.5mm"><div class="nhan">${ck}Bẫy 2: “Giả thuyết bị bác bỏ là thí nghiệm thất bại.”</div>Bác bỏ cũng là kết quả: loại một hướng ${f(14)}, cho biết điều ${f(14)}.</div>
 <div class="bay" style="margin:1.6mm 0 .5mm;padding:.8mm 7mm .6mm 2.5mm"><div class="nhan">${ck}Bẫy 3: “Hai số khác nhau là khác thật.”</div>Chênh lệch ${f(25)} sai số thì chưa kết luận được.</div></div>
 ${H.robot('Robot hút bụi đi dọc bốn cạnh ô vuông cạnh 1,5 m.')}</div>
 ${h3(2, 'IV · Trả bài 6 câu', '4·2')}
 ${box(`${tb('1. Vật lí nghiên cứu gì? Vi mô và vĩ mô khác nhau thế nào?')}${lines(2)}
 ${tb('2. Mục tiêu của môn Vật lí là gì?')}${lines(2)}
-${tb('3. Kể năm lĩnh vực chịu ảnh hưởng của vật lí, mỗi lĩnh vực một ví dụ.')}${lines(2)}
+${tb('3. Vật lí có vai trò gì với khoa học, công nghệ và đời sống?')}${lines(2)}
 ${tb('4. Hai phương pháp nghiên cứu là gì, quan hệ với nhau thế nào?')}${lines(2)}
 ${tb('5. Năm bước của quy trình (chữ Đoán là bước nào)? Không khớp thì làm gì?')}${lines(2)}
 ${tb('6. Vì sao giả thuyết bị bác bỏ vẫn có giá trị?')}${lines(2)}`)}
@@ -178,7 +176,7 @@ const dang = [
   { t: 'Dạng 1 · Dễ · Phân loại vi mô – vĩ mô và lĩnh vực ứng dụng',
     de: `Bốn đối tượng: <b>(1)</b> một nguyên tử đồng trong dây điện; <b>(2)</b> máy tính bảng trên bàn; <b>(3)</b> Mặt Trăng; <b>(4)</b> một phân tử nước trong cốc. Ba ứng dụng: <b>(I)</b> máy siêu âm khám thai; <b>(II)</b> đèn LED chiếu cho rau trong nhà kính; <b>(III)</b> kính hiển vi điện tử nghiên cứu tế bào.<br><b>a)</b> đối tượng nào vi mô, đối tượng nào vĩ mô<br><b>b)</b> lĩnh vực của (I), (II), (III) trong năm lĩnh vực: thông tin liên lạc, y tế, công nghiệp, nông nghiệp, nghiên cứu`,
     nd: `Vi mô: mắt thường ${f(25)} thấy; thiết bị phục vụ việc gì thì thuộc lĩnh vực ${f(25)}`, a: ['a', 'b'], gi: 3, cot: 1 },
-  { t: 'Dạng 2 · Trung bình · So kết quả lí thuyết với số đo',
+  { t: 'Dạng 2 · Trung bình · So kết quả tính theo mô hình với số đo',
     de: `Nam và Hà muốn biết xe đồ chơi chạy hết đường dài ${m('2{,}4\\ \\mathrm m')} mất bao lâu. Nam coi xe chạy đều với tốc độ ${m('0{,}30\\ \\mathrm{m/s}')} và tính ${m('t=\\dfrac{s}{v}')}. Hà bấm đồng hồ ba lần: ${m('8{,}6\\ \\mathrm s')}; ${m('8{,}7\\ \\mathrm s')}; ${m('8{,}5\\ \\mathrm s')}; sai số mỗi lần ${pm('0{,}2\\ \\mathrm s')}.<br><b>a)</b> cách làm của Nam, của Hà thuộc phương pháp nào<br><b>b)</b> trung bình của Hà lệch bao nhiêu so với Nam tính<br><b>c)</b> độ lệch có vượt sai số không; nhóm nên làm gì tiếp`,
     nd: `Dự đoán bằng công thức: ${f(25)}; đo bằng đồng hồ: ${f(25)}; so độ lệch với ${f(25)}`, a: ['a', 'b', 'c'], gi: 4, fig: H.xeDuong('', '2,4 m'), cot: 1 },
   { t: 'Dạng 3 · Khó · Quy trình 5 bước: giả thuyết, số liệu, kết luận',
@@ -220,6 +218,6 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [2, 1], kq: [[1, 2], [3]], khoNhat: true },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'đối tượng 1·4 · giọt mực 1·5 · lĩnh vực 2·2 · hai phương pháp 2·3 · năm bước 3·1 · sách–giấy rơi 3·3 · ba bẫy 4·1 · bài toán mẫu 5·1 · dạng 1–2 → 6·1 · dạng 3 → 7·1',
+  tra: 'đối tượng 1·4 · giọt mực 1·5 · vai trò 2·2 · hai phương pháp 2·3 · năm bước 3·1 · sách–giấy rơi 3·3 · ba bẫy 4·1 · bài toán mẫu 5·1 · dạng 1–2 → 6·1 · dạng 3 → 7·1',
   out: process.argv[2],
 });

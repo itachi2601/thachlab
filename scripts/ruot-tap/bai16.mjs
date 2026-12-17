@@ -120,7 +120,7 @@ ${box(wl('1.', 2) + wl('2.', 2) + wl('3.', 2))}
 ${h3(3, 'Thử thách phân tầng')}
 ${box(wl('★ Bốn bộ phận chính của nhà máy điện hạt nhân và vai trò thanh điều khiển:', 3)
  + wl('★★ Vì sao trong lò phải giữ k = 1 mà không để k lớn hơn một chút?', 3)
- + wl('★★★ (HS giỏi) Mặt trời chỉ 1,5·10⁷ K, thấp hơn 10⁸ K; vì sao vẫn cháy?', 3)
+ + wl('★★★ (HS giỏi) Lõi Mặt trời chỉ 1,5·10⁷ K, kém xa 10⁹ K tính lí thuyết; vì sao vẫn cháy?', 3)
  + wl('Câu 7 (đã chọn ở ô 27·3): 200 MeV/phân hạch; số phân hạch để toả 1 J = …', 1))}
 ${h3(4, 'Xem hình: Mặt trời là lò nhiệt hạch')}
 <div class="fig-side" style="grid-template-columns:90mm 1fr">${hinh.anh('chu-trinh-proton-proton.png', 'Chu trình p–p: 4 prôtôn → He-4 + 2 nơtrinô + 6γ, toả 26,7 MeV. e⁺ pôzitron, ν nơtrinô, γ phôtôn, Q năng lượng toả ra của từng bước. (Halliday 43.5.1)')}<div class="hint">Lõi Mặt trời chỉ cỡ 1,5·10⁷ K; vì sao vẫn cháy? (thử thách ★★★)</div></div>

@@ -154,14 +154,14 @@ ${bay('Bẫy 3: ma sát luôn cản chuyển động', '<span class="kw" style="
 ${h3(2, 'Tự kiểm tra Câu 1–6 · Đề 1239: ……/20 · sai câu ………', '4·2')}
 ${rkHai([1, 2, 3], [4, 5, 6])}
 ${h3(3, 'V · Bài toán mẫu: cầu trượt ở công viên', '4·3')}
-<div class="card soft" style="padding:1.2mm 3mm">Một bạn nhỏ được thả không vận tốc đầu từ đỉnh cầu trượt dài ${m('2{,}0\\ \\mathrm m')}, nghiêng ${m('30^\\circ')} so với phương ngang. Hệ số ma sát trượt giữa bạn và mặt trượt là ${m('0{,}20')}. Lấy ${g98}.
+<div class="card soft" style="padding:1.2mm 3mm">Một bạn nhỏ được thả không vận tốc đầu từ đỉnh cầu trượt dài ${m('3{,}0\\ \\mathrm m')}, nghiêng ${m('30^\\circ')} so với phương ngang. Hệ số ma sát trượt giữa bạn và mặt trượt là ${m('0{,}25')}. Lấy ${g98}.
 <div>Tìm gia tốc của bạn và tốc độ ở chân cầu trượt.</div></div>
 ${h3(4, 'Phân tích đề')}
 <table><tr><th style="width:56mm">Câu trong đề</th><th>Dữ liệu → kiến thức</th></tr>
 <tr><td>“thả không vận tốc đầu”</td><td>${m('v_0=0')} (dữ kiện ngầm)</td></tr>
-<tr><td style="height:6.5mm">“cầu trượt dài 2,0 m”</td><td></td></tr>
+<tr><td style="height:6.5mm">“cầu trượt dài 3,0 m”</td><td></td></tr>
 <tr><td style="height:6.5mm">“nghiêng 30°”</td><td></td></tr>
-<tr><td style="height:6.5mm">“hệ số ma sát trượt 0,20”</td><td></td></tr>
+<tr><td style="height:6.5mm">“hệ số ma sát trượt 0,25”</td><td></td></tr>
 <tr><td style="height:6.5mm">“gia tốc, tốc độ ở chân cầu trượt”</td><td></td></tr></table>
 ${h3(5, 'Giải')}
 <div class="fig-side" style="${fs(52)};margin-top:1mm"><div style="background:#fff;border:.3mm solid var(--navy);border-radius:1.5mm;padding:0 3mm">

@@ -41,7 +41,7 @@ EXAM = {
                 "p₁T₁ = p₂T₂.",
             ],
             "answer": 0,
-            "explanation": "V không đổi nên V triệt tiêu ở hai vế của phương trình trạng thái, chỉ còn p₁/T₁ = p₂/T₂ — đúng là quá trình đẳng tích (định luật Gay-Lussac). V₁/T₁ = V₂/T₂ ứng với p không đổi (Charles), còn p₁V₁ = p₂V₂ ứng với T không đổi (Boyle).",
+            "explanation": "V không đổi nên V triệt tiêu ở hai vế của phương trình trạng thái, chỉ còn p₁/T₁ = p₂/T₂ — đúng là quá trình đẳng tích (còn gọi định luật Gay-Lussac). V₁/T₁ = V₂/T₂ ứng với p không đổi (Charles), còn p₁V₁ = p₂V₂ ứng với T không đổi (Boyle).",
         },
         {
             "type": "multiple_choice",

@@ -181,7 +181,7 @@
 </details>
 </div>
 
-<h4 data-tap="3.1">3. Công và công suất của nguồn điện</h4>
+<h4 data-tap="3.1">3. Công và công suất của nguồn điện (mở rộng)</h4>
 <p><strong>🔑 Nguồn: $\mathcal{E}$ nhân I · Mạch ngoài: U nhân I</strong></p>
 
 <ul>
@@ -222,7 +222,7 @@
 </details>
 </div>
 
-<h4 data-tap="3.2">4. Hiệu suất của nguồn điện</h4>
+<h4 data-tap="3.2">4. Hiệu suất của nguồn điện (mở rộng)</h4>
 <p><strong>🔑 Có ích chia toàn phần · U chia $\mathcal{E}$</strong></p>
 
 <div class="tl-fx">
@@ -306,7 +306,7 @@
 </details>
 </div>
 
-<h4 data-tap="3.3">5. An toàn điện: đoản mạch và cầu chì</h4>
+<h4 data-tap="3.3">5. An toàn điện: đoản mạch và cầu chì (mở rộng)</h4>
 <p><strong>🔑 Đoản mạch · I = $\mathcal{E}$/r rất lớn · cầu chì đứt trước</strong></p>
 
 <ul>
@@ -324,10 +324,9 @@
 </ul>
 </div>
 
-<p>Ví dụ: ắc quy xe máy $\mathcal{E} = 12$ V, $r = 0{,}02\ \Omega$<sup class="tl-fn"><a href="#tl-fn-2">2</a></sup> bị chiếc chìa khoá chạm hai cực: $I \approx 600$ A, nhiệt trong ắc quy $600^2 \cdot 0{,}02 = 7200$ W. Chìa đỏ rực, ắc quy có thể nổ.</p>
-
 <details class="tl-details tl-more">
-<summary>👀 Xem thêm: chọn cầu chì thế nào?</summary>
+<summary>👀 Xem thêm: đoản mạch ắc quy, chọn cầu chì</summary>
+<p>Ví dụ: ắc quy xe máy $\mathcal{E} = 12$ V, $r = 0{,}02\ \Omega$<sup class="tl-fn"><a href="#tl-fn-2">2</a></sup> bị chiếc chìa khoá chạm hai cực: $I \approx 600$ A, nhiệt trong ắc quy $600^2 \cdot 0{,}02 = 7200$ W. Chìa đỏ rực, ắc quy có thể nổ.</p>
 <p>Dòng định mức của cầu chì lấy hơi lớn hơn dòng làm việc của mạch. Ấm 220 V – 1800 W có $I = 1800/220 \approx 8{,}2$ A: dùng cầu chì $10$ A. Chọn $30$ A thì dây đã cháy mà cầu chì chưa đứt; chọn $5$ A thì vừa bật ấm đã đứt.</p>
 <p>Aptomat làm cùng việc: tự ngắt khi dòng quá lớn, gạt lên là dùng lại, không phải thay như cầu chì.</p>
 </details>
@@ -481,6 +480,14 @@
 <li><strong>Lò nướng điện</strong> $2{,}2$ kW, bật $8$ giờ: $17{,}6$ kWh, khoảng $44\,000$ đồng.</li>
 </ul>
 
+<details class="tl-details tl-more">
+<summary>💡 Giá điện bậc thang · đèn LED tiết kiệm điện</summary>
+<ul>
+<li><strong>Giá bậc thang (luỹ tiến):</strong> hoá đơn thật chia số điện thành nhiều bậc, bậc sau đắt hơn bậc trước. Nhà dùng càng nhiều thì mỗi kWh thêm càng đắt: khuyến khích tiết kiệm, bớt quá tải lưới điện.</li>
+<li><strong>Đèn LED và đèn sợi đốt cùng độ sáng:</strong> sợi đốt biến phần lớn điện năng thành nhiệt; LED biến phần lớn thành ánh sáng nên công suất nhỏ hơn vài lần, lại bền hơn nhiều lần.</li>
+</ul>
+</details>
+
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Thử thách phân tầng</p>
 
@@ -495,6 +502,12 @@
 <p>Ấm 220 V – 1800 W đun $1{,}0$ kg nước từ $25\ °\text{C}$ lên $100\ °\text{C}$ hết $200$ s. Hiệu suất của ấm? ($c = 4200$ J/kg·K)</p>
 <p>Hiệu suất thiết bị = năng lượng có ích chia điện năng tiêu thụ, khác $H = U/\mathcal{E}$ của nguồn.</p>
 <p>Nhiệt có ích: $Q = mc\Delta T = 1{,}0 \cdot 4200 \cdot 75 = 315\,000$ J. Điện năng: $A = Pt = 1800 \cdot 200 = 360\,000$ J. $H = 315\,000/360\,000 = 87{,}5\ \%$. Phần còn lại làm nóng vỏ ấm và bay ra không khí.</p>
+</details>
+
+<details class="tl-details tl-more">
+<summary>⭐⭐ Ấm dùng ở hiệu điện thế thấp hơn định mức</summary>
+<p>Ấm 220 V – 1100 W dùng ở 198 V, đun $1{,}5$ kg nước từ $25\ °\text{C}$ tới sôi. Hiệu suất ấm $85\ \%$, $c = 4200$ J/kg·K, coi điện trở ấm không đổi. Tính thời gian đun.</p>
+<p>$R = \dfrac{220^2}{1100} = 44\ \Omega$; $P = \dfrac{198^2}{44} = 891$ W (bằng $1100\cdot0{,}9^2$). $Q = 1{,}5\cdot4200\cdot75 = 472\,500$ J; $A = \dfrac{Q}{H} = \dfrac{472\,500}{0{,}85} \approx 555\,900$ J; $t = \dfrac{A}{P} \approx 624$ s, khoảng $10{,}4$ phút.</p>
 </details>
 
 <details class="tl-details tl-more">

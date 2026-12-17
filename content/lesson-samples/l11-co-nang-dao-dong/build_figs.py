@@ -201,8 +201,8 @@ b += T(X(-1), OY + 24, "−A", "currentColor", FS, "middle")
 b += T(OX, OY + 24, "0", "currentColor", FS, "middle")
 b += T(X(1), OY + 24, "+A", "currentColor", FS, "middle")
 b += T(X(1) + 10, yW + 5, "W", GRN, FS, "start")
-b += T(X(0.22), yW + 36, "Ed", BLUE, FS, "middle")
-b += T(X(0.86) + 16, Yet(0.86) + 6, "Et", ORG, FS, "start")
+b += T(X(0.22), yW + 36, "Wđ", BLUE, FS, "middle")
+b += T(X(0.86) + 16, Yet(0.86) + 6, "Wt", ORG, FS, "start")
 b += T(X(-xi), OY + 24, "−A/√2", RED, FS, "middle")
 b += T(X(xi), OY + 24, "A/√2", RED, FS, "middle")
 # nhãn Ed nằm dưới đỉnh Ed và trên đáy Et: cách cả hai đường ≥ 10 px
@@ -210,7 +210,7 @@ assert Yed(0.22) + 10 < yW + 36 - FS and yW + 36 + 10 < Yet(0.22)
 VB2 = "0 0 440 256"
 fig2 = wrap(VB2,
             "Đồ thị thế năng lõm lên và động năng lõm xuống theo li độ, cắt nhau tại cộng trừ A trên căn hai",
-            b, "Hình 3. $E_t$ lõm lên (đáy ở VTCB), $E_d$ lõm xuống (đỉnh ở VTCB).")
+            b, "Hình 3. $W_t$ lõm lên (đáy ở VTCB), $W_{\\text{đ}}$ lõm xuống (đỉnh ở VTCB).")
 kiem_nhan(VB2, "hình 2")
 
 # ---------- Hình 3 (Hình 4 trong bài): Et(t), Ed(t), W ----------
@@ -256,9 +256,9 @@ b += T(x1, yW - 8, "W", GRN, FS, "end")
 b += T(Xt(1), y0 + 24, "T", "currentColor", FS, "middle")
 b += T((Xt(0) + Xt(0.5)) / 2, yb + 20, "T/2", GRN, FS, "middle")
 # Et: phía trên nhánh Et đi xuống ngay sau t = 0; Ed: phía trên nhánh Ed đi xuống sau đỉnh T/4
-b += T(Xt(0.085), Ye(0.84), "Et", ORG, FS, "start")
-b += T(Xt(0.33), Ye(0.84), "Ed", BLUE, FS, "start")
-b += T(Xt(0.125) + 12, Ye(0.5) + 5, "Et = Ed", RED, FS, "start")
+b += T(Xt(0.085), Ye(0.84), "Wt", ORG, FS, "start")
+b += T(Xt(0.33), Ye(0.84), "Wđ", BLUE, FS, "start")
+b += T(Xt(0.125) + 12, Ye(0.5) + 5, "Wt = Wđ", RED, FS, "start")
 for tn in (0.085, 0.085 + 18 / (x1 - x0)):     # nhãn Et cao hơn đường Et ≥ 8 px
     assert Ye(math.cos(2 * math.pi * tn) ** 2) > Ye(0.84) + 8, tn
 for tn in (0.33, 0.33 + 18 / (x1 - x0)):       # nhãn Ed cao hơn đường Ed ≥ 8 px
@@ -266,7 +266,7 @@ for tn in (0.33, 0.33 + 18 / (x1 - x0)):       # nhãn Ed cao hơn đường Ed 
 VB3 = "0 0 440 256"
 fig3 = wrap(VB3,
             "Thế năng và động năng ngược pha, chu kì bằng nửa chu kì li độ; cơ năng là đường nằm ngang",
-            b, "Hình 4. $E_t$ và $E_d$ ngược pha, chu kì $T/2$. $W$ là đường nằm ngang.")
+            b, "Hình 4. $W_t$ và $W_{\\text{đ}}$ ngược pha, chu kì $T/2$. $W$ là đường nằm ngang.")
 kiem_nhan(VB3, "hình 3")
 
 # Ảnh OpenStax College Physics 2e (28/10/2026): THÊM Hình 16.14 trước hai đồ thị, xem nguon.md

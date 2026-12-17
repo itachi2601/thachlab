@@ -109,6 +109,7 @@
 </tbody>
 </table></div>
 <p><small>Số liệu minh hoạ tính từ mô hình $p = 800/V$ rồi cộng sai số đọc.</small></p>
+<p>Vẽ $p$ theo $\dfrac{1}{V}$ (thay vì theo $V$) thì các điểm gần như thẳng hàng trên một đường qua gốc, vì $p = \dfrac{\mathrm{const}}{V}$.</p>
 <p>Ô cuối có gần các ô trên không? Bốn ô đầu trong khoảng $800$–$860$, lệch tối đa $8\%$: <strong>đọc vạch chia</strong> sai $\pm 0{,}2$ ml (ở $3{,}0$ ml đã là $7\%$); <strong>ma sát pittông</strong> làm áp suất khí khác số chỉ áp kế; <strong>hơi nóng từ tay</strong> làm nhiệt độ khí tăng. Nên chỉ ghi $pV = 8{,}3 \cdot 10^2$ kPa·ml với sai số $5\%$.</p>
 </details>
 
@@ -126,10 +127,13 @@
 <li><span class="tl-sym">$V$</span><span>thể tích khí</span></li>
 <li><span class="tl-sym">$1,\,2$</span><span>trạng thái đầu, trạng thái sau</span></li>
 </ul>
-<p class="tl-fx-note"><strong>Điều kiện áp dụng:</strong> khí lí tưởng; khí thực ở áp suất không quá cao, nhiệt độ không quá thấp.</p>
+<p class="tl-fx-note"><strong>Điều kiện áp dụng:</strong> định luật gần đúng, khí thực chỉ tuân theo khi áp suất không quá cao, nhiệt độ không quá thấp. Khí tuân theo đúng Boyle và Charles là <strong>khí lí tưởng</strong>.</p>
 </div>
 
-<p>Thay số mở bài: khí trong bơm $1{,}0$ atm, $2{,}0$ lít, ấn chậm còn $1{,}0$ lít thì $p_2 = \dfrac{1{,}0\cdot2{,}0}{1{,}0} = 2{,}0$ atm.</p>
+<details class="tl-details tl-more">
+<summary>🧮 Thay số mở bài</summary>
+<p>Khí trong bơm $1{,}0$ atm, $2{,}0$ lít, ấn chậm còn $1{,}0$ lít thì $p_2 = \dfrac{1{,}0\cdot2{,}0}{1{,}0} = 2{,}0$ atm.</p>
+</details>
 
 <!--FIG2-->
 <!--video:tn-l12-boylecharles-03-->
@@ -256,6 +260,13 @@
 </div>
 
 <p>Thay số thí nghiệm: $10{,}0$ cm ở $273$ K, đun tới $323$ K thì $\ell_2 = 10{,}0\cdot\dfrac{323}{273} = 11{,}8$ cm (đo được $11{,}9$ cm).</p>
+
+<details class="tl-details tl-more">
+<summary>👀 Bấm xem: vì sao đồ thị $V$ theo $t$ (°C) không qua gốc?</summary>
+<p>Charles đo được: cứ nóng thêm $1\ ^\circ\text{C}$ (áp suất giữ nguyên), thể tích khí tăng thêm $\dfrac{1}{273}$ thể tích $V_0$ của nó ở $0\ ^\circ\text{C}$, khí nào cũng vậy. Do đó $V = V_0(1 + \alpha t)$ với $\alpha = \dfrac{1}{273}\ ^\circ\text{C}^{-1}$.</p>
+<p>Ở $t = 0$ thì $V = V_0 \neq 0$, nên đường $V$–$t$ là đường thẳng cắt trục $V$ phía trên gốc: $V$ không tỉ lệ thuận với $t$. Kéo dài, đường này chạm trục $t$ ở $-273\ ^\circ\text{C}$ — nhiệt độ không thể đạt tới, chọn làm $0$ K (độ không tuyệt đối).</p>
+<p>Thay $t = T - 273$: $V = V_0\left(1 + \dfrac{T - 273}{273}\right) = \dfrac{V_0}{273}\,T$, tức $\dfrac{V}{T}$ không đổi.</p>
+</details>
 
 <!--FIG3-->
 

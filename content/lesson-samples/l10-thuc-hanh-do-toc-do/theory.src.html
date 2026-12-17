@@ -35,7 +35,7 @@
 
 <ul>
 <li><strong>Cổng quang điện:</strong> một bên phát tia hồng ngoại, một bên thu. Vật chắn tia thì cổng báo cho đồng hồ, như một công tắc không cần tay.</li>
-<li><strong>Đồng hồ đo thời gian hiện số:</strong> hai ổ cắm A, B cho hai cổng quang; thang $9{,}999\ \text{s}$ chia tới $0{,}001\ \text{s}$.</li>
+<li><strong>Đồng hồ đo thời gian hiện số:</strong> hai ổ cắm A, B cho hai cổng quang; thang đo chọn ĐCNN $0{,}001\ \text{s}$ hoặc $0{,}01\ \text{s}$.</li>
 <li><strong>Nút RESET:</strong> đưa số chỉ về $0{,}000$ trước mỗi lần đo.</li>
 </ul>
 
@@ -48,6 +48,7 @@
 <tr><td><strong>A ↔ B</strong></td><td>Từ lúc vật chắn cổng A tới lúc vật chắn cổng B</td></tr>
 <tr><td><strong>A</strong> hoặc <strong>B</strong></td><td>Trong lúc vật đang chắn cổng nối với ổ đó</td></tr>
 <tr><td><strong>A + B</strong></td><td>Tổng thời gian vật chắn cổng A và chắn cổng B</td></tr>
+<tr><td><strong>T</strong></td><td>Từng chu kì dao động</td></tr>
 
 </tbody>
 </table>
@@ -84,6 +85,24 @@
 </ul>
 </details>
 </div>
+
+<details class="tl-details tl-more">
+<summary>⚖️ Cách đo khác: ưu, nhược</summary>
+<div class="table-scroll">
+<table class="tl-table">
+<thead>
+<tr><th>Cách đo</th><th>Ưu</th><th>Nhược</th></tr>
+</thead>
+<tbody>
+<tr><td>Đồng hồ bấm tay</td><td>Rẻ, đo được chuyển động dài</td><td>Phản xạ tay trễ cỡ $0{,}1$–$0{,}2\ \text{s}$</td></tr>
+<tr><td>Cổng quang + đồng hồ hiện số</td><td>Tới $0{,}001\ \text{s}$, không phụ thuộc tay</td><td>Phải lắp cổng đúng vị trí, chỉ đo ở chỗ đặt cổng</td></tr>
+<tr><td>Đồng hồ cần rung: kim gõ khoảng 50 lần/s, cứ $0{,}02\ \text{s}$ để một chấm trên băng giấy kéo theo xe</td><td>Thấy được quãng đường sau từng $0{,}02\ \text{s}$</td><td>Băng giấy ma sát cản xe; đo khoảng chấm mất công</td></tr>
+<tr><td>Cảm biến siêu âm nối máy tính</td><td>Máy tự vẽ đồ thị, cho tốc độ từng lúc</td><td>Thiết bị đắt, cần tấm chắn sóng trên xe</td></tr>
+<tr><td>Quay video điện thoại, phân tích từng khung (cỡ 30 khung/s)</td><td>Sẵn có, xem lại được</td><td>Mỗi khung cách nhau cỡ $0{,}03\ \text{s}$, cần vật mốc đã biết độ dài</td></tr>
+</tbody>
+</table>
+</div>
+</details>
 
 <h4 data-tap="2.1-2">2. Phương án 1: đo tốc độ trung bình</h4>
 
@@ -213,7 +232,7 @@ __BANG_TN2__
 <p><strong>🔑 $\Delta t$ = lệch trung bình + dụng cụ; chia thì cộng phần trăm</strong></p>
 
 <ul>
-<li><strong>Sai số dụng cụ:</strong> đồng hồ hiện số lấy một độ chia ($0{,}001\ \text{s}$); thước có vạch lấy nửa độ chia. Đo một lần ($s$, $d$) thì sai số tuyệt đối bằng sai số dụng cụ.</li>
+<li><strong>Sai số dụng cụ:</strong> nửa độ chia nhỏ nhất (ĐCNN): đồng hồ $0{,}001\ \text{s}$ có $\Delta t_{\text{dc}} = 0{,}0005\ \text{s}$; thước mm có $0{,}5\ \text{mm}$. Đo một lần ($s$, $d$) thì sai số tuyệt đối bằng sai số dụng cụ.</li>
 </ul>
 
 <div class="tl-fx">
@@ -236,7 +255,7 @@ __BANG_TN2__
 <details class="tl-details tl-more">
 <summary>🧮 Từng bước thay số Thí nghiệm 1</summary>
 <ul>
-<li>$\bar t = @@TB1:m@@\ \text{s}$; $\Delta t = @@DTB1:m@@ + 0{,}001 = @@DT1:m@@\ \text{s}$, nên $\delta t = \dfrac{@@DT1:m@@}{@@TB1:m@@} \approx @@DLT1:m@@\ \%$.</li>
+<li>$\bar t = @@TB1:m@@\ \text{s}$; $\Delta t = @@DTB1:m@@ + 0{,}0005 = @@DT1:m@@\ \text{s}$, nên $\delta t = \dfrac{@@DT1:m@@}{@@TB1:m@@} \approx @@DLT1:m@@\ \%$.</li>
 <li>Thước mm: $\delta s = \dfrac{0{,}0005}{0{,}500} = @@DLS1:m@@\ \%$.</li>
 <li>$\delta v = @@DLS1:m@@ + @@DLT1:m@@ = @@DLV1:m@@\ \%$, nên $\Delta v = @@V1:m@@ \cdot @@DLV1F:m@@ \approx @@DV1:m@@\ \text{m/s}$.</li>
 <li><strong>Kết quả:</strong> $v_{\text{tb}} = @@V1:m@@ \pm @@DV1:m@@\ \text{m/s}$.</li>
@@ -246,11 +265,11 @@ __BANG_TN2__
 <details class="tl-details tl-more">
 <summary>📊 Vì sao tốc độ tức thời kém chính xác hơn?</summary>
 <ul>
-<li>$\bar t = @@TB2:m@@\ \text{s}$; $\Delta t = @@DTB2:m@@ + 0{,}001 = @@DT2:m@@\ \text{s}$, nên $\delta t = \dfrac{@@DT2:m@@}{@@TB2:m@@} \approx @@DLT2:m@@\ \%$.</li>
+<li>$\bar t = @@TB2:m@@\ \text{s}$; $\Delta t = @@DTB2:m@@ + 0{,}0005 = @@DT2:m@@\ \text{s}$, nên $\delta t = \dfrac{@@DT2:m@@}{@@TB2:m@@} \approx @@DLT2:m@@\ \%$.</li>
 <li>Thước kẹp chia $0{,}1\ \text{mm}$: $\delta d = \dfrac{0{,}05}{20{,}0} = @@DLD2:m@@\ \%$.</li>
 <li>$\delta v \approx @@DLV2:m@@\ \%$, $\Delta v \approx @@DV2:m@@\ \text{m/s}$. <strong>Kết quả:</strong> $v_F = @@V2:m@@ \pm @@DV2:m@@\ \text{m/s}$.</li>
 </ul>
-<p>Thời gian chắn tia chỉ dài bằng khoảng 24 độ chia của đồng hồ, nên riêng một độ chia đã là hơn $4\ \%$. Bi lăn càng nhanh thì $t$ càng ngắn, sai số tỉ đối càng lớn.</p>
+<p>Thời gian chắn tia chỉ cỡ 24 độ chia, nên riêng sai số dụng cụ đã cỡ $@@DLTF:m@@\ \%$. Bi lăn càng nhanh thì $t$ càng ngắn, sai số tỉ đối càng lớn.</p>
 </details>
 
 <div class="tl-box tl-keep tl-chot">
@@ -259,9 +278,9 @@ __BANG_TN2__
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 4·1 · đối chiếu 3 dòng</summary>
 <ul>
-<li>Sai số dụng cụ: đồng hồ hiện số lấy một độ chia ($0{,}001$ s); thước có vạch lấy nửa độ chia.</li>
+<li>Sai số dụng cụ = nửa ĐCNN: đồng hồ $0{,}0005$ s, thước mm $0{,}5$ mm.</li>
 <li>$\Delta t$ = lệch trung bình + dụng cụ · chia thì cộng phần trăm: $\delta v = \delta s + \delta t$.</li>
-<li>Ghi $v = \bar v \pm \Delta v$, $\Delta v$ giữ một chữ số khác 0.</li>
+<li>Ghi $v = \bar v \pm \Delta v$, $\Delta v$ làm tròn tới một chữ số khác 0 (cùng hàng với chữ số cuối của $\bar v$).</li>
 </ul>
 </details>
 </div>
@@ -368,7 +387,7 @@ __BANG_TN2__
 <tr><td>"thước chia mm"</td><td>$\Delta s$ = nửa độ chia = $0{,}0005\ \text{m}$</td></tr>
 <tr><td>"MODE A ↔ B"</td><td>Số chỉ là thời gian đi hết $s$ → tốc độ trung bình $s/t$</td></tr>
 <tr><td>"ba lần… $0{,}776$; $0{,}780$; $0{,}778$"</td><td>Lấy $\bar t$, rồi trung bình các độ lệch</td></tr>
-<tr><td>"đồng hồ hiện"</td><td>Đồng hồ hiện số: sai số dụng cụ $0{,}001\ \text{s}$</td></tr>
+<tr><td>"đồng hồ hiện"</td><td>Đồng hồ hiện số chia $0{,}001\ \text{s}$: $\Delta t_{\text{dc}} = 0{,}0005\ \text{s}$</td></tr>
 </tbody>
 </table>
 </div>
@@ -377,7 +396,7 @@ __BANG_TN2__
 <summary>🧮 Bấm xem lời giải</summary>
 <ol class="tl-steps">
 <li><strong>Trung bình:</strong> $\bar t = \dfrac{0{,}776 + 0{,}780 + 0{,}778}{3} = @@MT:m@@\ \text{s}$.</li>
-<li><strong>Sai số của $t$:</strong> các độ lệch là $0{,}002$; $0{,}002$; $0{,}000$, trung bình $\approx @@MDTB:m@@\ \text{s}$. Cộng sai số dụng cụ: $\Delta t = @@MDTB:m@@ + 0{,}001 = @@MDT:m@@\ \text{s}$.</li>
+<li><strong>Sai số của $t$:</strong> các độ lệch là $0{,}002$; $0{,}002$; $0{,}000$, trung bình $\approx @@MDTB:m@@\ \text{s}$. Cộng sai số dụng cụ: $\Delta t = @@MDTB:m@@ + 0{,}0005 = @@MDT:m@@\ \text{s}$.</li>
 <li><strong>Tốc độ:</strong> $\bar v = \dfrac{0{,}600}{@@MT:m@@} \approx @@MV:m@@\ \text{m/s}$.</li>
 <li><strong>Chia thì cộng phần trăm:</strong> $\delta s = \dfrac{0{,}0005}{0{,}600} \approx @@MDLS:m@@\ \%$; $\delta t = \dfrac{@@MDT:m@@}{@@MT:m@@} \approx @@MDLT:m@@\ \%$; $\delta v = @@MDLV:m@@\ \%$.</li>
 <li><strong>Kết quả:</strong> $\Delta v = @@MV:m@@ \cdot @@MDLVF:m@@ \approx @@MDV:m@@\ \text{m/s}$, nên $v_{\text{tb}} = @@MV:m@@ \pm @@MDV:m@@\ \text{m/s}$.</li>

@@ -97,7 +97,7 @@
 
 <ul>
 <li><strong>Nguồn âm đơn:</strong> âm thoa $440\ \text{Hz}$ có hộp <span class="tl-term"><input type="checkbox" id="tl29-t3"><label for="tl29-t3">cộng hưởng</label><span class="tl-def">không khí trong hộp dao động mạnh khi tần số trùng tần số riêng, làm âm to hơn.</span></span>, hoặc loa nối máy phát tần số.</li>
-<li><strong>Micro:</strong> đổi dao động của âm thành điện áp biến thiên, nối vào CH1 (lối vào kênh 1) của dao động kí.</li>
+<li><strong>Micro:</strong> sóng âm qua không khí làm màng micro dao động cùng nhịp với âm thoa; micro đổi dao động đó thành điện áp biến thiên <strong>cùng tần số</strong>, nối vào CH1 (lối vào kênh 1) của dao động kí. Vì thế tần số tín hiệu trên màn bằng tần số âm.</li>
 <li><strong>Dao động kí:</strong> vẽ điện áp theo thời gian. Ba núm cần dùng:
 <ul>
 <li><strong>TIME/DIV</strong>: số ms ứng với một ô ngang (trục thời gian), dùng để tính $f$.</li>
@@ -265,13 +265,16 @@
 </details>
 </div>
 
-<h4 data-tap="2.3">4. Phương án 2: điện thoại hoặc bộ dụng cụ thực hành</h4>
+<h4 data-tap="2.3">4. Phương án 2: điện thoại hoặc bộ dụng cụ thực hành (mở rộng)</h4>
 <p><strong>🔑 Không có dao động kí vẫn đo được</strong></p>
 
+<details class="tl-details tl-more tl-doc-them">
+<summary>📚 Mở rộng (ngoài SGK): đọc phổ hoặc ghi âm bằng điện thoại</summary>
 <ul>
 <li><strong>Ứng dụng phân tích phổ:</strong> đặt điện thoại gần nguồn âm đơn, đọc tần số ở đỉnh cao nhất của phổ (đồ thị độ mạnh của âm theo tần số, không phải dạng sóng).</li>
 <li><strong>Ghi âm, hoặc cảm biến âm nối máy tính:</strong> đọc $N$ chu kì (cảm biến 4–8, ghi âm phóng to được $N = 10$) trong thời gian $t$, tính $f = \dfrac{N}{t}$.</li>
 </ul>
+</details>
 
 <details class="tl-details" data-exp="tn-l11-dotansoam-02">
 <summary>🔬 Đo bằng ghi âm điện thoại</summary>
@@ -473,6 +476,23 @@
 <li><strong>Lên dây đàn:</strong> ứng dụng so tần số đo được với tần số chuẩn của dây.</li>
 <li><strong>Điện lưới nhà em:</strong> $T = 20\ \text{ms}$, tức $50\ \text{Hz}$.</li>
 </ul>
+
+<details class="tl-details tl-more">
+<summary>🎵 Tần số các nốt nhạc cơ bản — so với số em vừa đo</summary>
+<div class="table-scroll"><table class="tl-table">
+<thead><tr><th>Nốt (kí hiệu)</th><th>Tần số (Hz)</th></tr></thead>
+<tbody>
+<tr><td>Đô (C)</td><td>$262$</td></tr>
+<tr><td>Rê (D)</td><td>$294$</td></tr>
+<tr><td>Mi (E)</td><td>$330$</td></tr>
+<tr><td>Pha (F)</td><td>$349$</td></tr>
+<tr><td>Son (G)</td><td>$392$</td></tr>
+<tr><td>La (A)</td><td>$440$</td></tr>
+<tr><td>Si (B)</td><td>$494$</td></tr>
+</tbody>
+</table></div>
+<p>Âm thoa $440\ \text{Hz}$ phát đúng nốt La. Lên hay xuống một quãng tám thì tần số mỗi nốt gấp đôi hoặc còn một nửa.</p>
+</details>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Thử thách phân tầng</p>

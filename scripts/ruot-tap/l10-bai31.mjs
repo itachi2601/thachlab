@@ -167,7 +167,7 @@ ${K.btvn()}
 ${h3(2, 'Thử thách phân tầng', '5·2')}
 <div class="fig-side" style="${fs(44)}">${box(wl(`${m('\\bigstar')} Động cơ quay ${nw(`3000 ${vph}`)}. Tính ${w}.`, 3)
  + wl(`${m('\\bigstar\\bigstar')} Kim phút dài ${u('10\\ \\mathrm{cm}')}, kim giờ dài ${u('6\\ \\mathrm{cm}')}. Tốc độ đầu kim phút gấp mấy lần đầu kim giờ?`, 4)
- + wl(`${m('\\bigstar\\bigstar\\bigstar')} Hà Nội ở vĩ độ ${m('21^\\circ')}; ${u('R=6370\\ \\mathrm{km}')}, Trái Đất tự quay ${u('T=24\\ \\mathrm h=86\\,400\\ \\mathrm s')}, ${u('\\cos21^\\circ\\approx0{,}934')}. Tốc độ của người đứng yên ở Hà Nội? Vì sao không dùng thẳng ${m('R')}?`, 5))}${H.traiDat()}</div>
+ + wl(`${m('\\bigstar\\bigstar\\bigstar')} Hà Nội ở vĩ độ ${m('21^\\circ')}; ${u('R=6400\\ \\mathrm{km}')}, Trái Đất tự quay ${u('T=24\\ \\mathrm h=86\\,400\\ \\mathrm s')}, ${u('\\cos21^\\circ\\approx0{,}934')}. Tốc độ của người đứng yên ở Hà Nội? Vì sao không dùng thẳng ${m('R')}?`, 5))}${H.traiDat()}</div>
 ${h3(3, 'Câu đổi chiều (bài toán mẫu)', '5·3')}
 ${box(wl(`Bánh xe nhỏ đường kính ${u('40\\ \\mathrm{cm}')}. Muốn điểm trên vành có đúng tốc độ như bài mẫu (${u('3{,}77\\ \\mathrm{m/s}')}), bánh phải quay bao nhiêu ${vph}? Viết ${m('v=\\omega r')} trước khi đoán tăng hay giảm.`, 5))}
 ${h3(4, 'VI · Mang về: điều em dễ quên nhất', '5·4')}
