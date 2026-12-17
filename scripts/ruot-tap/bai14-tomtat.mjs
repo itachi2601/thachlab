@@ -31,6 +31,8 @@ table.gon td,table.gon th{padding:.4mm 1.5mm;font-size:var(--fs-sm);line-height:
 .pc{display:flex;gap:1.2mm;align-items:center;justify-content:flex-end;font-size:var(--fs-sm);margin:.8mm 0 .4mm}.pc span{width:6.5mm;height:7.5mm;border:.3mm solid var(--navy);border-radius:.6mm;background:#fff}
 .chon{font-size:var(--fs-sm);margin:.6mm 0;text-align:right}.oc{display:inline-flex;width:5.5mm;height:5.5mm;border:.3mm solid var(--navy);border-radius:50%;align-items:center;justify-content:center;font-weight:700;color:var(--navy);margin-left:1.5mm}
 .lg{height:5mm;border-bottom:.2mm dotted var(--hint);background:#fff}
+.fxl{margin:.6mm 0 .4mm}.fxg{font-size:var(--fs-sm);color:var(--hint);border-top:.3mm dashed var(--hint);padding-top:.6mm;margin-top:.6mm}
+.vrk{display:block;margin:.4mm 0 .4mm 3mm}.vrk>span{display:block;white-space:nowrap}
 .nd2{font-size:var(--fs-sm);margin:.3mm 0 .6mm}
 `;
 
@@ -108,11 +110,10 @@ ${head('MÔ HÌNH RUTHERFORD · KÍCH THƯỚC HẠT NHÂN')}
 <div class="fx"><div class="ten">Bán kính hạt nhân</div>${m('R=1{,}2\\cdot10^{-15}\\,A^{1/3}\\ \\ (\\mathrm{m})')} &nbsp;<span class="hint">${m('A')}: số khối</span></div>
 <ul>
 <li>Nuclôn xếp sát nhau nên thể tích ${m('V\\sim A')}; mà ${m('V=\\tfrac43\\pi R^3')} nên ${m('R\\sim A^{1/3}')}. Vì vậy mọi hạt nhân có khối lượng riêng gần như nhau.</li>
-<li>Nhôm (${m('A=27')}): ${m('3{,}6\\cdot10^{-15}')} m · đồng (63): ${m('4{,}8\\cdot10^{-15}')} m · vàng (197): ${m('7{,}0\\cdot10^{-15}')} m. ${m('A')} tăng 7,3 lần nhưng ${m('R')} chỉ tăng khoảng 2 lần.</li>
+<li>Bán kính tính theo công thức trên:<span class="vrk"><span>nhôm (${m('A=27')}): ${m('R\\approx3{,}6\\cdot10^{-15}\\ \\mathrm{m}')}</span><span>đồng (${m('A=63')}): ${m('R\\approx4{,}8\\cdot10^{-15}\\ \\mathrm{m}')}</span><span>vàng (${m('A=197')}): ${m('R\\approx7{,}0\\cdot10^{-15}\\ \\mathrm{m}')}</span></span>${m('A')} tăng 7,3 lần nhưng ${m('R')} chỉ tăng khoảng 2 lần.</li>
 <li>Nguyên tử cỡ ${m('10^{-10}')} m, hạt nhân cỡ ${m('10^{-15}')}–${m('10^{-14}')} m: hạt nhân nhỏ hơn nguyên tử khoảng chục nghìn đến trăm nghìn lần.</li>
 </ul>
-<div class="fx"><div class="ten">Đơn vị khối lượng nguyên tử</div>${m('1\\ \\mathrm{u}=\\tfrac{1}{12}')} khối lượng nguyên tử ${m('{}^{12}_{6}\\mathrm{C}')} ${m('\\approx1{,}66054\\cdot10^{-27}\\ \\mathrm{kg}\\approx931{,}5\\ \\mathrm{MeV}/c^2')}
-<div>${m('1\\ \\mathrm{MeV}=1{,}6\\cdot10^{-13}\\ \\mathrm{J}')}</div></div>
+<div class="fx"><div class="ten">Đơn vị khối lượng nguyên tử</div><div class="fxl">${m('\\begin{aligned}1\\ \\mathrm{u}&=\\tfrac{1}{12}\\,m\\big({}^{12}_{6}\\mathrm{C}\\big)\\\\&\\approx1{,}66054\\cdot10^{-27}\\ \\mathrm{kg}\\\\&\\approx931{,}5\\ \\mathrm{MeV}/c^{2}\\\\[.4em]1\\ \\mathrm{MeV}&=1{,}6\\cdot10^{-13}\\ \\mathrm{J}\\end{aligned}')}</div><div class="fxg">${m('m\\big({}^{12}_{6}\\mathrm{C}\\big)')}: khối lượng một nguyên tử cacbon 12</div></div>
 <ul><li>Khối lượng một nguyên tử ${m('=M/N_A')}; tính ra u thì cùng con số với khối lượng mol tính ra g/mol (nhôm: ${m('26{,}98')} u).</li></ul>
 </div>
 ${foot(2)}</section>
