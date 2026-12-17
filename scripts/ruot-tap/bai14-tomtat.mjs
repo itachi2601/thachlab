@@ -2,9 +2,9 @@
 // 1) Lý thuyết viết ĐẦY ĐỦ dạng tóm tắt, không điền khuyết (HS chép từ màn chiếu nên điền khuyết không tạo hiệu ứng tự sinh; bản đủ = chỗ tra đáng tin ở nhà).
 // 2) Trang ghi chú sau buổi học kiểu Cornell: cột trái là câu Trả bài (gấp phần tóm tắt lại, tự trả lời rồi mới mở ra đối chiếu), cột phải dòng kẻ;
 //    trang hai có gợi ý đầu mục (điều thầy nhấn mạnh, chỗ chưa hiểu, bẫy suýt mắc) — trang trắng trơn thì HS 14–18 tuổi thường bỏ không.
-// 3) Bài tập mẫu theo cặp "bài mẫu → tự làm ngay bài cùng dạng" (example–problem pairs, van Gog 2011), lời giải mờ dần qua các dạng
-//    (Renkl & Atkinson 2003; Kalyuga 2003 expertise reversal): D1–D2 mẫu giải đủ, D3–D4 mẫu gọn, D5 chỉ mấu chốt; khung tự làm D1 có sẵn bước,
-//    D2–D3 chỉ tên bước, D4–D5 ô trống. Đáp số tự làm in ngược ở cuối phần (Dunlosky 2013: phản hồi sau khi tự làm).
+// 3) Bài tập mẫu (thầy chốt 17/12): mỗi dạng một VÍ DỤ đề theo cấu trúc đề TN THPT của Bộ (Phần I A–D / Phần II Đúng–Sai / Phần III trả lời ngắn;
+//    B3–B11 skill cap-nhat-ngan-hang-phong-cach-bo, E1) để trống dòng "Giải cùng thầy" — giáo viên giải mẫu trên lớp; rồi một bài TỰ LÀM cùng dạng,
+//    cùng kiểu đề, có ô trả lời như phiếu thi. Cuối phần: bài tổng hợp Phần II gộp 5 dạng; đáp án tự làm in ngược (ví dụ không in đáp án).
 // Bật: RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/bai14.mjs → out/ruot-tap-vl12-bai14-tomtat.pdf. Số liệu lấy từ theory.src.html và scripts/data/bai-tap-mau/15.json.
 export const tomTatCss = `
 .tt-ly p{margin:.5mm 0}.tt-ly ul{margin:.4mm 0 .8mm;padding-left:4.5mm}.tt-ly li{margin:.3mm 0}
@@ -26,14 +26,23 @@ table.gon td,table.gon th{padding:.4mm 1.5mm;font-size:var(--fs-sm);line-height:
 .ds{font-size:var(--fs-sm);border-top:.3mm dashed var(--hint);margin-top:.8mm;padding-top:.5mm}
 /* dòng kẻ có nhãn: chấm chỉ chạy sau chữ, không gạch dưới chữ (thầy góp ý 17/12) */
 .ln:has(>b){display:flex;border-bottom:0}.ln:has(>b)>b{white-space:nowrap}.ln:has(>b)::after{content:"";flex:1;min-width:8mm;border-bottom:.2mm dotted var(--hint);margin-left:1.5mm}
+.pa{display:grid;grid-template-columns:1fr 1fr;gap:.3mm 4mm;font-size:var(--fs-sm);margin:.6mm 0 .4mm}
+.pb{display:grid;grid-template-columns:1fr auto;gap:.6mm 3mm;align-items:center;font-size:var(--fs-sm);margin:.6mm 0 .4mm}.pb>span{white-space:nowrap}.pb .ck{width:3.8mm;height:3.8mm;vertical-align:-.8mm;margin:0 .6mm 0 1.5mm}
+.pc{display:flex;gap:1.2mm;align-items:center;justify-content:flex-end;font-size:var(--fs-sm);margin:.8mm 0 .4mm}.pc span{width:6.5mm;height:7.5mm;border:.3mm solid var(--navy);border-radius:.6mm;background:#fff}
+.chon{font-size:var(--fs-sm);margin:.6mm 0;text-align:right}.oc{display:inline-flex;width:5.5mm;height:5.5mm;border:.3mm solid var(--navy);border-radius:50%;align-items:center;justify-content:center;font-weight:700;color:var(--navy);margin-left:1.5mm}
+.lg{height:5mm;border-bottom:.2mm dotted var(--hint);background:#fff}
 .nd2{font-size:var(--fs-sm);margin:.3mm 0 .6mm}
 `;
 
 export const tomTatPages = ({ m, head, foot, tag, lines, wl, hinh, box, rkTable, rkRow, OFF }) => {
-  const st = (i, s) => `<div class="st"><b>${i}</b><div>${s}</div></div>`;
   const ok = '<span><span class="ck"></span>đúng &nbsp;<span class="ck"></span>sai, đã sửa</span>';
-  const mau = (de, buoc, ds, nhan = 'Bài mẫu') => `<div class="mau"><div class="mh"><span>${nhan}</span><span></span></div><div class="de">${de}</div>${buoc}<div class="ds"><b>Đáp số:</b> ${ds}</div></div>`;
-  const tl = (de, khung) => `<div class="tl"><div class="mh"><span>Tự làm ngay · không nhìn bài mẫu</span>${ok}</div><div class="de">${de}</div>${khung}</div>`;
+  const tl = (phan, de, khung) => `<div class="tl"><div class="mh"><span>Tự làm · ${phan}</span>${ok}</div><div class="de">${de}</div>${khung}</div>`;
+  // Đề theo cấu trúc đề Bộ (E1): Phần I A. B. C. D.; Phần II a) b) c) d) + Đúng/Sai; Phần III ô đáp số 4 kí tự (B10).
+  const p1 = (ops) => `<div class="pa">${ops.map((x, i) => `<div><b>${'ABCD'[i]}.</b> ${x}</div>`).join('')}</div>`;
+  const p2 = (ys) => `<div class="pb">${ys.map((x, i) => `<div><b>${'abcd'[i]})</b> ${x}</div><span><span class="ck"></span>Đúng <span class="ck"></span>Sai</span>`).join('')}</div>`;
+  const p3 = () => `<div class="pc"><b>Đáp số:</b>${'<span></span>'.repeat(4)}</div>`;
+  const o = (c) => `<span class="oc">${c}</span>`;
+  const vd = (phan, de, k) => `<div class="mau"><div class="mh"><span>Ví dụ · ${phan}</span><span></span></div><div class="de">${de}</div><div class="ln"><b>Giải cùng thầy:</b></div>${'<div class="lg"></div>'.repeat(k - 1)}</div>`;   // .lg: dòng để giáo viên giải mẫu — tachTrang (gon) không bớt
   const cot = (q, k) => `<div class="co"><div class="q">${q}</div><div class="a">${lines(k)}</div></div>`;
   const goi = (g, k) => `<div class="goi"><div class="gh">${g}</div>${lines(k)}</div>`;
   const P = (n) => n + OFF;
@@ -154,60 +163,46 @@ ${wl('Ghi chú của thầy về đề:', 2)}
 ${box(wl('Bắn hạt alpha (Rutherford) · Dự đoán:', 1) + wl('Thấy:', 2) + wl('Đồng vị neon · Dự đoán:', 1) + wl('Thấy / vì sao 20,18:', 2))}
 ${foot(6)}</section>
 
-<!-- TRANG 7–10: bài tập mẫu theo cặp mẫu → tự làm, lời giải mờ dần -->
+<!-- TRANG 7–9: bài tập mẫu viết theo cấu trúc đề TN THPT của Bộ (B3–B11, E1); ví dụ để trống cho giáo viên giải mẫu trên lớp -->
 <section class="page">
-${head('BÀI TẬP MẪU · XEM MẪU RỒI TỰ LÀM', 'Mỗi dạng: đọc bài mẫu, rồi làm ngay bài bên dưới không nhìn mẫu. Càng về sau mẫu càng gọn.')}
+${head('BÀI TẬP MẪU · GIẢI CÙNG THẦY RỒI TỰ LÀM', 'Đề theo cấu trúc đề thi tốt nghiệp THPT: Phần I chọn A–D, Phần II Đúng/Sai, Phần III trả lời ngắn')}
 <h3><i>1</i>Dạng 1 · Đọc kí hiệu hạt nhân ★</h3>${tag('7·1')}
-${mau(`${m('{}^{63}_{29}\\mathrm{Cu}')}: <b>a)</b> số prôtôn, nuclôn · <b>b)</b> số nơtron · <b>c)</b> số êlectron của nguyên tử trung hoà, điện tích hạt nhân · <b>d)</b> hạt nhân có 82 prôtôn, 124 nơtron (chì, Pb): số khối, kí hiệu.`,
-    st(1, `Đọc hai chỉ số: dưới ${m('Z=29')} prôtôn, trên ${m('A=63')} nuclôn.`)
-  + st(2, `${m('N=A-Z=63-29=34')} nơtron.`)
-  + st(3, `Nguyên tử trung hoà: số êlectron ${m('=Z=29')}. Chỉ prôtôn mang điện: ${m('q=+Ze=+29e')}.`)
-  + st(4, `${m('A=Z+N=82+124=206')}, kí hiệu ${m('{}^{206}_{82}\\mathrm{Pb}')}.`)
-  + st('✓', `${m('29+34=63=A')}. Lấy ${m('A')} làm điện tích (ra ${m('63e')}) là sai vì nơtron không mang điện.`),
-    `a) 29; 63 · b) 34 · c) 29; ${m('+29e')} · d) 206, ${m('{}^{206}_{82}\\mathrm{Pb}')}`, 'Bài mẫu · giải đủ')}
-${tl(`${m('{}^{40}_{20}\\mathrm{Ca}')}: <b>a)</b> số prôtôn, nơtron, êlectron của nguyên tử Ca trung hoà · <b>b)</b> hạt nhân có 92 prôtôn và 143 nơtron (urani, U): số khối, kí hiệu.`,
-    wl('1. Đọc chỉ số: Z = ……… , A = ………', 1) + wl('2. N = A − Z = ……………… = ………', 1) + wl('3. Số êlectron = ……… vì ………………………………', 1) + wl('4. A = Z + N = ……………… = ……… ; kí hiệu ………', 1))}
+${vd('Phần I', `Đồng vị bền phổ biến nhất của đồng có kí hiệu ${m('{}^{63}_{29}\\mathrm{Cu}')}. Số nơtron trong hạt nhân này là`
+  + p1(['29.', '34.', '63.', '92.']), 4)}
+${tl('Phần I', `Nhiên liệu của nhà máy điện hạt nhân chứa đồng vị ${m('{}^{235}_{92}\\mathrm{U}')}. Hạt nhân này có`
+  + p1(['92 prôtôn và 235 nơtron.', '92 prôtôn và 143 nơtron.', '143 prôtôn và 92 nơtron.', '235 prôtôn và 92 nơtron.']), `<div class="chon">Chọn: ${o('A')} ${o('B')} ${o('C')} ${o('D')}</div>`)}
 <h3><i>2</i>Dạng 2 · Nhận ra đồng vị ★★</h3>${tag('7·2')}
-${mau(`${m('{}^{12}_{6}\\mathrm{C},\\ {}^{14}_{6}\\mathrm{C},\\ {}^{14}_{7}\\mathrm{N},\\ {}^{15}_{7}\\mathrm{N},\\ {}^{16}_{8}\\mathrm{O},\\ {}^{17}_{8}\\mathrm{O}')}: <b>a)</b> số nơtron từng hạt · <b>b)</b> bao nhiêu cặp đồng vị · <b>c)</b> ${m('{}^{14}_{6}\\mathrm{C}')} và ${m('{}^{14}_{7}\\mathrm{N}')} có phải đồng vị?`,
-    st(1, `${m('N=A-Z')}: 6; 8; 7; 8; 8; 9.`)
-  + st(2, `Đồng vị phải cùng ${m('Z')}, khác ${m('N')}. Nhóm theo chỉ số dưới: ${m('Z=6')}: C-12, C-14 · ${m('Z=7')}: N-14, N-15 · ${m('Z=8')}: O-16, O-17.`)
-  + st(3, `Mỗi nhóm hai hạt khác ${m('N')} → 3 cặp đồng vị.`)
-  + st(4, `${m('{}^{14}_{6}\\mathrm{C}')} (${m('Z=6')}) và ${m('{}^{14}_{7}\\mathrm{N}')} (${m('Z=7')}) chỉ cùng số khối, khác ${m('Z')}: không phải đồng vị.`),
-    'a) 6; 8; 7; 8; 8; 9 · b) 3 cặp · c) không', 'Bài mẫu · giải đủ')}
-${tl(`${m('{}^{1}_{1}\\mathrm{H},\\ {}^{2}_{1}\\mathrm{H},\\ {}^{3}_{1}\\mathrm{H},\\ {}^{3}_{2}\\mathrm{He},\\ {}^{4}_{2}\\mathrm{He}')}: <b>a)</b> số nơtron từng hạt · <b>b)</b> bao nhiêu cặp đồng vị · <b>c)</b> ${m('{}^{3}_{1}\\mathrm{H}')} và ${m('{}^{3}_{2}\\mathrm{He}')} có phải đồng vị?`,
-    wl('1. Số nơtron từng hạt:', 1) + wl(`2. Nhóm theo ${m('Z')}, đếm cặp:`, 2) + wl('3. Câu c, vì sao:', 1))}
+${vd('Phần II', `Cacbon trong khí quyển có hai đồng vị ${m('{}^{12}_{6}\\mathrm{C}')} và ${m('{}^{14}_{6}\\mathrm{C}')} (đồng vị phóng xạ, dùng để xác định tuổi cổ vật); nitơ trong khí quyển chủ yếu là ${m('{}^{14}_{7}\\mathrm{N}')}.`
+  + p2([`Hai hạt nhân ${m('{}^{12}_{6}\\mathrm{C}')} và ${m('{}^{14}_{6}\\mathrm{C}')} có cùng số prôtôn.`,
+        `Hạt nhân ${m('{}^{14}_{6}\\mathrm{C}')} có 8 nơtron.`,
+        `Hạt nhân ${m('{}^{14}_{6}\\mathrm{C}')} và ${m('{}^{14}_{7}\\mathrm{N}')} là hai đồng vị vì có cùng số khối.`,
+        `Nguyên tử ${m('{}^{14}_{6}\\mathrm{C}')} có tính chất hoá học khác nguyên tử ${m('{}^{12}_{6}\\mathrm{C}')} vì khác số nơtron.`]), 5)}
+${tl('Phần II', `Hiđrô có ba đồng vị ${m('{}^{1}_{1}\\mathrm{H}')}, ${m('{}^{2}_{1}\\mathrm{H}')} (đơteri), ${m('{}^{3}_{1}\\mathrm{H}')} (triti); heli có đồng vị ${m('{}^{3}_{2}\\mathrm{He}')}.`
+  + p2([`Ba đồng vị của hiđrô đều có 1 prôtôn.`,
+        `Hạt nhân triti có 3 nơtron.`,
+        `Hạt nhân ${m('{}^{3}_{1}\\mathrm{H}')} và ${m('{}^{3}_{2}\\mathrm{He}')} có cùng số khối nhưng không phải đồng vị.`,
+        `Hạt nhân đơteri và hạt nhân ${m('{}^{3}_{2}\\mathrm{He}')} có cùng số nơtron.`]), lines(1))}
 ${foot(7)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>3</i>Dạng 3 · Bán kính, thể tích theo số khối ★★</h3>${tag('8·1')}
-<div class="fig-side" style="grid-template-columns:1fr 44mm">${mau(`${m('{}^{64}_{30}\\mathrm{Zn}')} và ${m('{}^{238}_{92}\\mathrm{U}')}: <b>a)</b> ${m('R_{\\mathrm{Zn}}')} · <b>b)</b> ${m('R_{\\mathrm{U}}')} · <b>c)</b> ${m('R_{\\mathrm{U}}/R_{\\mathrm{Zn}}')} · <b>d)</b> ${m('V_{\\mathrm{U}}/V_{\\mathrm{Zn}}')}`,
-    st(1, `${m('R_{\\mathrm{Zn}}=1{,}2\\cdot10^{-15}\\cdot64^{1/3}=4{,}8\\cdot10^{-15}')} m`)
-  + st(2, `${m('R_{\\mathrm{U}}=1{,}2\\cdot10^{-15}\\cdot238^{1/3}\\approx7{,}44\\cdot10^{-15}')} m`)
-  + st(3, `Lập tỉ số từ số khối: ${m('\\left(\\tfrac{238}{64}\\right)^{1/3}\\approx1{,}55')}`)
-  + st(4, `${m('V\\propto R^3\\propto A')}: ${m('\\tfrac{238}{64}\\approx3{,}72')}`),
-    `a) ${m('4{,}8\\cdot10^{-15}')} m · b) ${m('7{,}44\\cdot10^{-15}')} m · c) 1,55 · d) 3,72`, 'Bài mẫu · giải gọn')}${hinh.banKinh()}</div>
-${tl(`${m('{}^{8}_{4}\\mathrm{Be}')} và ${m('{}^{125}_{53}\\mathrm{I}')}: <b>a)</b> ${m('R_{\\mathrm{Be}}')} · <b>b)</b> ${m('R_{\\mathrm{I}}')} · <b>c)</b> ${m('R_{\\mathrm{I}}/R_{\\mathrm{Be}}')} · <b>d)</b> ${m('V_{\\mathrm{I}}/V_{\\mathrm{Be}}')}.`,
-    wl('1. R của Be:', 1) + wl('2. R của I:', 1) + wl('3. Tỉ số bán kính (lập từ số khối):', 1) + wl('4. Tỉ số thể tích:', 1))}
+<div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần III', `Bán kính hạt nhân có số khối ${m('A')} được tính gần đúng bằng ${m('R=1{,}2\\cdot10^{-15}A^{1/3}')} m. Bán kính hạt nhân ${m('{}^{238}_{92}\\mathrm{U}')} gấp bao nhiêu lần bán kính hạt nhân ${m('{}^{64}_{30}\\mathrm{Zn}')}? <i>(Kết quả làm tròn đến chữ số hàng phần trăm.)</i>`, 6)}${hinh.banKinh('Số khối tăng 3,7 lần (64 → 238) nhưng bán kính chỉ tăng ≈ ? lần.')}</div>
+${tl('Phần III', `Coi hạt nhân là hình cầu, ${m('R=1{,}2\\cdot10^{-15}A^{1/3}')} m. Thể tích hạt nhân ${m('{}^{125}_{53}\\mathrm{I}')} (dùng trong y học) gấp bao nhiêu lần thể tích hạt nhân ${m('{}^{8}_{4}\\mathrm{Be}')}? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(3) + p3())}
 <h3><i>4</i>Dạng 4 · Đếm hạt trong một khối lượng chất ★★★</h3>${tag('8·2')}
-${mau(`${m('14\\ \\mathrm{g}')} sắt ${m('{}^{56}_{26}\\mathrm{Fe}')}, ${m('M\\approx56\\ \\mathrm{g/mol}')}, ${m('N_A=6{,}022\\cdot10^{23}\\ \\mathrm{mol}^{-1}')}, ${m('e=1{,}6\\cdot10^{-19}\\ \\mathrm{C}')}: <b>a)</b> số mol · <b>b)</b> số hạt nhân · <b>c)</b> số nơtron · <b>d)</b> tổng điện tích các prôtôn.`,
-    st(1, `${m('n=m/M=14/56=0{,}25')} mol → ${m('N_{\\mathrm{hn}}=nN_A\\approx1{,}51\\cdot10^{23}')}`)
-  + st(2, `Mỗi hạt nhân ${m('56-26=30')} nơtron → ${m('30N_{\\mathrm{hn}}\\approx4{,}52\\cdot10^{24}')}`)
-  + st(3, `${m('Q=N_{\\mathrm{hn}}\\cdot Z\\cdot e\\approx6{,}26\\cdot10^{5}')} C`),
-    `a) 0,25 mol · b) ${m('1{,}51\\cdot10^{23}')} · c) ${m('4{,}52\\cdot10^{24}')} · d) ${m('6{,}26\\cdot10^{5}')} C`, 'Bài mẫu · giải gọn')}
+${vd('Phần III', `Một mẫu sắt ${m('{}^{56}_{26}\\mathrm{Fe}')} có khối lượng 14 g. Lấy khối lượng mol của sắt là 56 g/mol, ${m('N_A=6{,}022\\cdot10^{23}\\ \\mathrm{mol}^{-1}')}. Số nơtron trong mẫu là ${m('x\\cdot10^{24}')}. Tìm ${m('x')} <i>(làm tròn kết quả đến chữ số hàng phần trăm)</i>.`, 7)}
 ${foot(8)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
-${tl(`<b>Dạng 4.</b> ${m('6{,}0\\ \\mathrm{g}')} cacbon ${m('{}^{12}_{6}\\mathrm{C}')}, ${m('M=12\\ \\mathrm{g/mol}')}: <b>a)</b> số mol · <b>b)</b> số hạt nhân · <b>c)</b> số nơtron · <b>d)</b> tổng điện tích các prôtôn (C).`, wl('Phân tích và giải:', 7))}
+${tl('Phần III', `Một mẫu than chì nặng 6,0 g, coi như chỉ gồm ${m('{}^{12}_{6}\\mathrm{C}')}, khối lượng mol 12 g/mol. Lấy ${m('N_A=6{,}022\\cdot10^{23}\\ \\mathrm{mol}^{-1}')}, ${m('e=1{,}6\\cdot10^{-19}')} C. Tổng điện tích của các prôtôn trong mẫu là ${m('x\\cdot10^{5}')} C. Tìm ${m('x')} <i>(làm tròn kết quả đến chữ số hàng phần trăm)</i>.`, lines(4) + p3())}
 <h3><i>5</i>Dạng 5 · Khối lượng nguyên tử trung bình ★★★</h3>${tag('9·1')}
-<div class="fig-side" style="grid-template-columns:1fr 44mm">${mau(`Bo: ${m('{}^{10}_{5}\\mathrm{B}')} (${m('10{,}013\\ \\mathrm{u}')}), ${m('{}^{11}_{5}\\mathrm{B}')} (${m('11{,}009\\ \\mathrm{u}')}), trung bình ${m('10{,}811\\ \\mathrm{u}')}: <b>a)</b> % mỗi đồng vị · <b>b)</b> một nguyên tử ${m('{}^{11}_{5}\\mathrm{B}')} ra kg · <b>c)</b> ra ${m('\\mathrm{MeV}/c^2')}.`,
-    `<div class="nd2"><b>Mấu chốt:</b> gọi ${m('x')} là tỉ lệ ${m('{}^{10}\\mathrm{B}')}, lập ${m('10{,}013x+11{,}009(1-x)=10{,}811')}. Đổi đơn vị: nhân với ${m('1{,}66054\\cdot10^{-27}')} kg hoặc ${m('931{,}5\\ \\mathrm{MeV}/c^2')}.</div>`,
-    `a) 19,9%; 80,1% · b) ${m('1{,}83\\cdot10^{-26}')} kg · c) ${m('1{,}025\\cdot10^{4}\\ \\mathrm{MeV}/c^2')}`, 'Bài mẫu · chỉ mấu chốt')}${hinh.canDongVi()}</div>
-${tl(`Clo: ${m('{}^{35}\\mathrm{Cl}')} (${m('34{,}969\\ \\mathrm{u}')}), ${m('{}^{37}\\mathrm{Cl}')} (${m('36{,}966\\ \\mathrm{u}')}), trung bình ${m('35{,}453\\ \\mathrm{u}')}: <b>a)</b> % mỗi đồng vị · <b>b)</b> một nguyên tử ${m('{}^{35}\\mathrm{Cl}')} ra kg.`, wl('Phân tích và giải:', 6))}
+<div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần III', `Bo trong tự nhiên gồm hai đồng vị ${m('{}^{10}_{5}\\mathrm{B}')} (10,013 u) và ${m('{}^{11}_{5}\\mathrm{B}')} (11,009 u); khối lượng nguyên tử trung bình của bo là 10,811 u. Phần trăm số nguyên tử ${m('{}^{10}_{5}\\mathrm{B}')} trong bo tự nhiên là bao nhiêu (%)? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, 7)}${hinh.canDongVi()}</div>
+${tl('Phần III', `Clo trong tự nhiên gồm hai đồng vị ${m('{}^{35}_{17}\\mathrm{Cl}')} (34,969 u) và ${m('{}^{37}_{17}\\mathrm{Cl}')} (36,966 u); khối lượng nguyên tử trung bình của clo là 35,453 u. Phần trăm số nguyên tử ${m('{}^{35}_{17}\\mathrm{Cl}')} trong clo tự nhiên là bao nhiêu (%)? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(4) + p3())}
 <h3><i>6</i>Bài tổng hợp: đọc nhãn mẫu kim loại</h3>${tag('9·2')}
-<div class="tl"><div class="mh"><span>Tự làm · gộp dạng 1–5, không nhìn bài mẫu</span>${ok}</div>
-<div class="fig-side" style="grid-template-columns:1fr 30mm"><div class="de">Mẫu kim loại ghi ${m('{}^{27}_{13}\\mathrm{Al}')}, khối lượng mol ${m('26{,}98\\ \\mathrm{g/mol}')}; ${m('N_A=6{,}022\\cdot10^{23}\\ \\mathrm{mol}^{-1}')}; ${m('1\\ \\mathrm{u}=1{,}66054\\cdot10^{-27}\\ \\mathrm{kg}')}. Đồng tự nhiên gồm ${m('{}^{63}_{29}\\mathrm{Cu}')} và ${m('{}^{65}_{29}\\mathrm{Cu}')}.<br><b>a)</b> Số prôtôn, số nơtron của hạt nhân nhôm. <b>b)</b> Bán kính hạt nhân nhôm. <b>c)</b> Khối lượng một nguyên tử nhôm ra kg và ra u. <b>d)</b> Hai đồng vị của đồng khác nhau ở đại lượng nào?</div>${hinh.nhanKimLoai()}</div>
-${wl('a)', 2)}${wl('b)', 2)}${wl('c)', 3)}${wl('d)', 2)}</div>
-<div class="card soft" style="padding:1.2mm 3mm">Tự làm đúng ……/6 bài · dạng em thấy khó nhất: D…… · luyện thêm bài cùng dạng trên web (mã QR trang ${P(12)}).</div>
-<div class="dap"><b>Đáp số phần tự làm (lật ngược trang để đọc, làm xong mới xem):</b> D1: a) 20; 20; 20 · b) 235, ${m('{}^{235}_{92}\\mathrm{U}')} &nbsp;|&nbsp; D2: a) 0; 1; 2; 1; 2 · b) 4 · c) không &nbsp;|&nbsp; D3: a) ${m('2{,}4\\cdot10^{-15}')} m · b) ${m('6{,}0\\cdot10^{-15}')} m · c) 2,5 · d) 15,6 &nbsp;|&nbsp; D4: a) 0,5 mol · b) ${m('3{,}01\\cdot10^{23}')} · c) ${m('1{,}81\\cdot10^{24}')} · d) ${m('2{,}89\\cdot10^{5}')} C &nbsp;|&nbsp; D5: a) 75,8% Cl-35; 24,2% Cl-37 · b) ${m('5{,}81\\cdot10^{-26}')} kg &nbsp;|&nbsp; Tổng hợp: a) 13; 14 · b) ${m('3{,}6\\cdot10^{-15}')} m · c) ${m('4{,}48\\cdot10^{-26}')} kg; 26,98 u · d) số nơtron (34; 36) nên số khối</div>
+${tl('Phần II · gộp dạng 1–5', `<div class="fig-side" style="grid-template-columns:1fr 30mm"><div>Một mẫu kim loại trong phòng thí nghiệm có nhãn ghi ${m('{}^{27}_{13}\\mathrm{Al}')}, khối lượng mol 26,98 g/mol. Lấy ${m('N_A=6{,}022\\cdot10^{23}\\ \\mathrm{mol}^{-1}')}; bán kính hạt nhân ${m('R=1{,}2\\cdot10^{-15}A^{1/3}')} m.</div>${hinh.nhanKimLoai()}</div>`
+  + p2([`Hạt nhân nhôm có 13 prôtôn và 14 nơtron.`,
+        `Bán kính hạt nhân nhôm là ${m('3{,}6\\cdot10^{-15}')} m.`,
+        `Khối lượng một nguyên tử nhôm xấp xỉ ${m('4{,}48\\cdot10^{-23}')} kg.`,
+        `Trong 2,698 g nhôm có khoảng ${m('8{,}43\\cdot10^{23}')} nơtron.`]), lines(3))}
+<div class="dap"><b>Đáp án phần tự làm (lật ngược trang để đọc, làm xong mới xem; luyện thêm bài cùng dạng trên web, mã QR trang ${P(12)}):</b> D1: B &nbsp;|&nbsp; D2: a) Đúng · b) Sai · c) Đúng · d) Đúng &nbsp;|&nbsp; D3: 15,6 &nbsp;|&nbsp; D4: 2,89 &nbsp;|&nbsp; D5: 75,8 &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Đúng · c) Sai · d) Đúng</div>
 ${foot(9)}</section>`;
 };
