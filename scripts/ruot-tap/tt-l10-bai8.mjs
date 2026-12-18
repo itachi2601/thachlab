@@ -9,6 +9,8 @@ import { hinhL10b8 as H, vongH as V } from './hinh-l10-bai8.mjs';
 export const traTT = 'chuyển động biến đổi 1·1 · vết bi 1·2 · gia tốc 2·1 · xe lăn 2·2 · nhanh/chậm dần 2·3 · đồ thị v–t 3·1 · bẫy 3·2 · bài toán mẫu 3·3 · dạng 1 7·1 · dạng 2 7·2 · dạng 3 8·1 · dạng 4 8·2 · dạng 5 9·1';
 
 export const tomTat = (K, T) => {
+  // số trong vòng tròn tự vẽ (số khoanh tròn Unicode không có trong phông BV → rơi về HiraginoSans)
+  const so = (n) => `<span style="display:inline-block;width:3.6mm;height:3.6mm;border:.25mm solid currentColor;border-radius:50%;text-align:center;line-height:3.3mm;font-size:.78em;font-weight:700;vertical-align:.05em;margin:0 .3mm">${n}</span>`;
   const { m, head, foot, tag } = K;
   const { tl, p1, p2, p3, chon, cot, ktnTu, phet, thuThach, wl, lines } = T;
   // Ví dụ: dòng lấp đáy trang tối đa +1 so với bài giải mẫu (câu Phần I k = 0: không thêm)
@@ -200,10 +202,10 @@ ${foot(7)}</section>
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>3</i>Dạng 3 · Đọc đồ thị ${m('v')}–${m('t')}: gia tốc từng giai đoạn ★★</h3>${tag('8·1')}
 ${vd('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 44mm"><div>Đồ thị vận tốc – thời gian của một đoàn tàu điện chạy trên đường thẳng gồm ba đoạn thẳng ${V(1)}, ${V(2)}, ${V(3)} như hình. Chọn chiều dương là chiều chuyển động của tàu.</div>${sm(H.tauDien(), 44)}</div>`
-  + p2(['Trong giai đoạn ①, tàu chuyển động nhanh dần đều.',
-        `Gia tốc của tàu trong giai đoạn ① là ${ms2(2)}.`,
+  + p2([`Trong giai đoạn ${so(1)}, tàu chuyển động nhanh dần đều.`,
+        `Gia tốc của tàu trong giai đoạn ${so(1)} là ${ms2(2)}.`,
         `Lúc ${m('t=18\\ \\mathrm s')}, tàu chuyển động nhanh dần.`,
-        'Độ lớn gia tốc trong giai đoạn ③ lớn hơn trong giai đoạn ①.']), 5)}
+        `Độ lớn gia tốc trong giai đoạn ${so(3)} lớn hơn trong giai đoạn ${so(1)}.`]), 5)}
 ${tl('Phần III', `<div class="fig-side" style="grid-template-columns:1fr 40mm"><div>Đồ thị ${m('v')}–${m('t')} của một thang máy đi lên gồm ba giai đoạn như hình. Độ lớn gia tốc của thang máy trong giai đoạn ${V(1)} bằng bao nhiêu ${m('\\mathrm{m/s^2}')}?</div>${sm(H.thangMay(), 40)}</div>`, lines(3) + p3())}
 <h3><i>4</i>Dạng 4 · Quãng đường từ diện tích dưới đồ thị ${m('v')}–${m('t')} ★★</h3>${tag('8·2')}
 ${vd('Phần III', `<div class="fig-side" style="grid-template-columns:1fr 44mm"><div>Vận tốc của một xe máy trên đường thẳng được ghi tại các mốc: ${u('t=0')}: ${u('v=0')}; ${u('t=8\\ \\mathrm s')}: ${u('v=12\\ \\mathrm{m/s}')}; ${u('t=20\\ \\mathrm s')}: ${u('v=12\\ \\mathrm{m/s}')}; ${u('t=30\\ \\mathrm s')}: ${u('v=0')}. Giữa hai mốc liên tiếp, vận tốc thay đổi đều theo thời gian. Quãng đường xe đi được trong ${sec(30)} là bao nhiêu mét?</div>${sm(H.luoiTrong(), 44)}</div>`, 4)}

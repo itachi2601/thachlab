@@ -18,7 +18,7 @@ export const tomTat = (K, T) => {
   // Kiểm tra nhanh: chép tl-quiz của theory.src.html (Câu 1–7), không in đáp án
   const ktn = ktnTu({
     1: { de: 'Trường hợp nào vật được coi là chất điểm?', ops: ['Ô tô đang lùi vào chỗ đỗ trong gara', 'Người ngồi trên ghế xoay đang quay tròn tại chỗ', 'Xe khách chạy từ Hà Nội vào Huế', 'Trái Đất khi xét chuyển động tự quay quanh trục'], doc: true },
-    2: { de: `Cùng thước như hình trên. Xe đi từ ${nw(m('x_1=70\\ \\mathrm{cm}'))} tới ${nw('90 cm')} rồi lùi về ${nw(m('x_2=40\\ \\mathrm{cm}'))}. Độ dịch chuyển là`, ops: [m('30\\ \\mathrm{cm}'), m('70\\ \\mathrm{cm}'), m('-50\\ \\mathrm{cm}'), m('-30\\ \\mathrm{cm}')] },
+    2: { de: `Cùng thước như hình xe tới rồi lùi. Xe đi từ ${nw(m('x_1=70\\ \\mathrm{cm}'))} tới ${nw('90 cm')} rồi lùi về ${nw(m('x_2=40\\ \\mathrm{cm}'))}. Độ dịch chuyển là`, ops: [m('30\\ \\mathrm{cm}'), m('70\\ \\mathrm{cm}'), m('-50\\ \\mathrm{cm}'), m('-30\\ \\mathrm{cm}')] },
     3: { de: `Xe chạy từ vạch ${nw('20 cm')} tới ${nw('80 cm')} rồi lùi về ${nw('50 cm')}, hết ${nw('6 s')}. Tốc độ trung bình là`, ops: [m('5\\ \\mathrm{cm/s}'), m('8{,}3\\ \\mathrm{cm/s}'), m('10\\ \\mathrm{cm/s}'), m('15\\ \\mathrm{cm/s}')] },
     4: { de: 'Trường hợp nào độ lớn độ dịch chuyển bằng quãng đường đi được?', ops: ['Thang máy đi thẳng từ tầng 1 lên tầng 8, không quay xuống', `Vận động viên chạy đúng một vòng sân vận động ${nw('400 m')}`, 'Xe đi thẳng từ A đến B rồi quay về A trên cùng con đường', 'Ô tô chạy theo đường đèo uốn lượn từ chân lên đỉnh dốc'], doc: true },
     5: { de: `Chọn trục ${m('Ox')} hướng từ Tây sang Đông. Một xe đi thẳng ${nw('5 km')} về phía Tây, không đổi chiều. Nhận xét đúng là`, ops: [m('d=5\\ \\mathrm{km};\\ s=-5\\ \\mathrm{km}'), m('d=-5\\ \\mathrm{km};\\ s=5\\ \\mathrm{km}'), m('d=-5\\ \\mathrm{km};\\ s=-5\\ \\mathrm{km}'), `${m('d=5\\ \\mathrm{km};\\ s=5\\ \\mathrm{km}')}, vì độ dài không âm`], doc: true },
@@ -40,10 +40,10 @@ ${head('BÀI 4 · ĐỘ DỊCH CHUYỂN VÀ QUÃNG ĐƯỜNG ĐI ĐƯỢC', K.su
 <div class="card fig-side" style="grid-template-columns:1fr 46mm"><div>
 <p style="margin:0 0 1mm">Chạy đúng một vòng sân trường rồi dừng ngay vạch xuất phát. Đồng hồ thể thao báo “đã đi ${nw('60 m')}”, người bạn đứng ở vạch nói “không dịch chuyển tí nào”. Ai đúng?</p>
 <div class="opt"><span class="b">A</span><span>Chỉ đồng hồ đúng: đi 60 m tức là dịch chuyển 60 m</span></div>
-<div class="opt"><span class="b">B</span><span>Cả hai đúng: đồng hồ đo độ dài đường đi, người bạn nói về sự thay đổi vị trí</span></div>
+<div class="opt"><span class="b">B</span><span>Cả hai đúng: mỗi người nói về một đại lượng khác</span></div>
 <div class="opt"><span class="b">C</span><span>Chỉ người bạn đúng: về chỗ cũ nên đồng hồ đo sai</span></div>
 <div class="opt"><span class="b">D</span><span>Cả hai sai: dịch chuyển phải là nửa vòng, 30 m</span></div>
-<div class="ln"><b>Dự đoán:</b></div><div class="ln"><b>Vì:</b></div></div>
+<div class="ln"><b>Dự đoán:</b></div><div class="ln"><b>Vì:</b></div><div class="ln"></div></div>
 ${H.sanTruong()}</div>
 <h3><i>3</i>Chuyển động, chất điểm, quỹ đạo</h3>${tag('1·1')}
 <div class="tt-ly"><ul style="margin-top:0">

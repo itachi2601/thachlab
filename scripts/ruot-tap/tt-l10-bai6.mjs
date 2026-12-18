@@ -44,7 +44,7 @@ ${head('BÀI 6 · THỰC HÀNH: ĐO TỐC ĐỘ CỦA VẬT CHUYỂN ĐỘNG', K
 <h3><i>2</i>Dự đoán trước khi học</h3>
 <div class="card fig-side" style="grid-template-columns:1fr 46mm"><div>
 <p style="margin:0 0 1mm">Bi thép lăn qua đoạn ${u('0{,}500', 'm')} hết chưa đầy ${u('1', 's')}. Một người bấm đồng hồ cầm tay lúc bi vào đoạn đo và lúc bi ra; tay người bấm thường lệch cỡ ${nw('0,1 đến 0,2 s')} mỗi lần. Kết quả đo tin được tới đâu?</p>
-<div class="opt"><span class="b">A</span><span>Tin được tới phần trăm giây, vì đồng hồ hiện tới 0,01 s</span></div>
+<div class="opt"><span class="b">A</span><span>Tin được tới phần trăm giây, vì đồng hồ hiện tới ${nw('0,01 s')}</span></div>
 <div class="opt"><span class="b">B</span><span>Tin được nếu bấm thật tập trung, quen tay thì hết lệch</span></div>
 <div class="opt"><span class="b">C</span><span>Khó tin: lệch 0,2 s trên chưa đầy 1 s là sai số lớn</span></div>
 <div class="opt"><span class="b">D</span><span>Không đo được: bi lăn nhanh dần nên không có tốc độ</span></div>
@@ -116,7 +116,7 @@ ${head('TỪ BẢNG SỐ TỚI BÁO CÁO · BA CÁI BẪY')}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
 <div class="trap"><span><b>“${m('s/t')} và ${m('d/t')} như nhau.”</b> ${m('s/t')} là tốc độ trung bình trên cả đoạn EF; ${m('d/t')} là tốc độ tức thời tại một cổng. Bi lăn nhanh dần nên hai số khác nhau thật.</span></div>
 <div class="trap"><span><b>“Tia sáng qua chỗ nào của bi cũng được.”</b> Tia lệch tâm cắt bi theo một dây cung ngắn hơn ${m('d')}: ${m('t')} nhỏ đi, ${m('d/t')} lớn hơn tốc độ thật, lần nào cũng lệch về một phía nên lấy trung bình không sửa được.</span></div>
-<div class="trap"><span><b>“Sai số tuyệt đối nhỏ hơn là đo tốt hơn.”</b> Phải so sai số với chính giá trị đo (sai số tỉ đối): Thí nghiệm 2 có ${Dt} nhỏ hơn nhưng ${m('\\delta t')} lớn hơn hơn mười lần.</span></div></div>
+<div class="trap"><span><b>“Sai số tuyệt đối nhỏ hơn là đo tốt hơn.”</b> Phải so sai số với chính giá trị đo (sai số tỉ đối): Thí nghiệm 2 có ${Dt} nhỏ hơn nhưng ${m('\\delta t')} lớn gấp hơn mười lần.</span></div></div>
 ${ktn([4, 5])}
 <h3><i>3</i>Bài toán mẫu: viết kết quả đo tốc độ trung bình</h3>${tag('3·3')}
 <div class="tt-ly">
@@ -162,15 +162,15 @@ ${foot(6)}</section>
 ${head('BÀI TẬP MẪU', 'Đề theo cấu trúc đề thi tốt nghiệp THPT: Phần I chọn A–D, Phần II Đúng/Sai, Phần III trả lời ngắn')}
 <h3><i>1</i>Dạng 1 · Chọn MODE và tính tốc độ từ số hiển thị ★</h3>${tag('7·1')}
 ${vd('Phần I', `Viên bi lăn trên máng nghiêng qua hai cổng quang E, F nối đồng hồ hiện số. ${u('EF=0{,}400', 'm')}; đường kính bi ${u('d=20{,}0', 'mm')}; tia của cổng F qua tâm bi. Lần 1, MODE ${AB} hiện ${u('0{,}712', 's')}; lần 2, MODE B (cổng F) hiện ${u('0{,}022', 's')}. Tốc độ trung bình trên EF và tốc độ tức thời tại F lần lượt xấp xỉ`
-  + p1([`${u('0{,}562', 'm/s')} và ${u('0{,}909', 'm/s')}.`, `${u('0{,}562', 'm/s')} và ${u('18{,}2', 'm/s')}.`, `${u('0{,}028', 'm/s')} và ${u('0{,}909', 'm/s')}.`, `${u('0{,}909', 'm/s')} và ${u('0{,}562', 'm/s')}.`], true), 0)}
+  + p1([`${u('0{,}562', 'm/s')}; ${u('0{,}909', 'm/s')}`, `${u('0{,}562', 'm/s')}; ${u('18{,}2', 'm/s')}`, `${u('0{,}028', 'm/s')}; ${u('0{,}909', 'm/s')}`, `${u('0{,}909', 'm/s')}; ${u('0{,}562', 'm/s')}`]), 0)}
 ${tl('Phần I', `Hai cổng E, F cách nhau ${u('0{,}500', 'm')}; đường kính bi ${u('d=16{,}0', 'mm')}, tia qua tâm. MODE ${AB} hiện ${u('0{,}640', 's')}; MODE B (cổng F) hiện ${u('0{,}018', 's')}. Tốc độ tức thời của bi tại F xấp xỉ`
   + p1([u('0{,}781', 'm/s'), u('0{,}889', 'm/s'), u('27{,}8', 'm/s'), u('0{,}025', 'm/s')]), chon())}
 <h3><i>2</i>Dạng 2 · Bảng số liệu tốc độ trung bình, kết quả có sai số ★★</h3>${tag('7·2')}
-${vd('Phần II', `Đo tốc độ trung bình của bi trên đoạn EF. Thước máng chia ${u('1', 'mm')}, ${u('s=0{,}650', 'm')}. Đồng hồ hiện số ĐCNN ${u('0{,}001', 's')}, ${dc}; MODE ${AB}, ba lần thả bi hiện ${u('0{,}899', 's')}; ${u('0{,}903', 's')}; ${u('0{,}904', 's')}.`
+${vd('Phần II', `Đo tốc độ trung bình trên đoạn EF: thước máng chia ${u('1', 'mm')}, ${u('s=0{,}650', 'm')}; ${dc}; MODE ${AB}, ba lần thả bi hiện ${u('0{,}899', 's')}; ${u('0{,}903', 's')}; ${u('0{,}904', 's')}.`
   + p2([`Thời gian trung bình ${u('\\bar t=0{,}902', 's')}.`,
         `Sai số tuyệt đối ${u('\\Delta t=0{,}002', 's')}.`,
         `Tốc độ trung bình ${u('\\bar v\\approx0{,}721', 'm/s')}.`,
-        `Kết quả ghi vào báo cáo: ${u('v=0{,}721\\pm0{,}003', 'm/s')}.`]), 3)}
+        `Kết quả ghi vào báo cáo: ${u('v=0{,}721\\pm0{,}003', 'm/s')}.`]), 5)}
 ${tl('Phần III', `Thước máng chia ${u('1', 'mm')}, ${u('s=0{,}800', 'm')}; đồng hồ hiện số ĐCNN ${u('0{,}001', 's')}, ${dc}; MODE ${AB}, ba lần đo ${u('1{,}052', 's')}; ${u('1{,}056', 's')}; ${u('1{,}057', 's')}. Sai số tỉ đối ${m('\\delta v')} của tốc độ trung bình bằng bao nhiêu phần trăm? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(4) + p3())}
 ${foot(7)}</section>
 <section class="page">
@@ -184,7 +184,7 @@ ${vd('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 40mm">
   + p2([`Trong lúc chắn tia, bi đi được ${u('12{,}0', 'mm')}.`,
         `Tốc độ đúng của bi tại F bằng ${u('0{,}80', 'm/s')}.`,
         `Kết quả ${m('d/t')} của nhóm lớn hơn tốc độ đúng khoảng ${nw('25 %')}.`,
-        'Thả bi nhiều lần rồi lấy trung bình thì hết độ lệch này.']), 3)}
+        'Thả bi nhiều lần rồi lấy trung bình thì hết độ lệch này.']), 4)}
 ${tl('Phần III', `Bi đường kính ${u('26{,}0', 'mm')}; tia cắt bi theo dây cung cách tâm ${u('5{,}0', 'mm')}; MODE B hiện ${u('0{,}030', 's')}; nhóm vẫn tính ${m('d/t')}. Kết quả ${m('d/t')} lớn hơn tốc độ đúng bao nhiêu phần trăm? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(4) + p3())}
 ${foot(8)}</section>
 <section class="page">

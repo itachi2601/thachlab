@@ -10,6 +10,8 @@ import { hinhL10b7 as H } from './hinh-l10-bai7.mjs';
 export const traTT = 'd và s 1·1 · phương trình 1·2 · vẽ đồ thị 2·1 · độ dốc 2·2 · đọc đồ thị 3·1 · bẫy 3·2 · bài mẫu 3·3 · dạng 1 7·1 · dạng 2 8·1 · dạng 3 9·1 · dạng 4 9·2';
 
 export const tomTat = (K, T) => {
+  // số trong vòng tròn tự vẽ (số khoanh tròn Unicode không có trong phông BV → rơi về HiraginoSans)
+  const so = (n) => `<span style="display:inline-block;width:3.6mm;height:3.6mm;border:.25mm solid currentColor;border-radius:50%;text-align:center;line-height:3.3mm;font-size:.78em;font-weight:700;vertical-align:.05em;margin:0 .3mm">${n}</span>`;
   const { m, head, foot, tag } = K;
   const { tl, vd, p1, p2, p3, chon, cot, ktnTu, phet, thuThach, wl, lines } = T;
   const nw = (s) => `<span class="nw">${s}</span>`;
@@ -19,12 +21,12 @@ export const tomTat = (K, T) => {
   // Kiểm tra nhanh: chép tl-quiz của theory.src.html (Câu 1–7), không in đáp án
   const ktn = ktnTu({
     1: { de: `Một người trượt thẳng ${u(25, 'm')} theo chiều dương rồi quay lại ${u(15, 'm')} trên cùng đường. Quãng đường ${m('s')} và độ dịch chuyển ${m('d')} là`, ops: [`${m('s=40\\ \\mathrm m')}; ${m('d=10\\ \\mathrm m')}`, `${m('s=10\\ \\mathrm m')}; ${m('d=40\\ \\mathrm m')}`, `${m('s=40\\ \\mathrm m')}; ${m('d=40\\ \\mathrm m')}`, `${m('s=10\\ \\mathrm m')}; ${m('d=10\\ \\mathrm m')}`] },
-    2: { de: 'Theo hình trên, vận tốc của xe ④ là', ops: [u(3, 'm/s'), u('-3{,}5', 'm/s'), u('0{,}5', 'm/s'), u(-3, 'm/s')] },
+    2: { de: `Theo hình trên, vận tốc của xe ${so(4)} là`, ops: [u(3, 'm/s'), u('-3{,}5', 'm/s'), u('0{,}5', 'm/s'), u(-3, 'm/s')] },
     3: { de: 'Đồ thị d–t của một người gồm: đoạn 1 xiên lên, dốc ít; đoạn 2 nằm ngang; đoạn 3 xiên xuống, dốc hơn đoạn 1. Mô tả đúng là', ops: ['đi lên dốc, đi trên đường bằng, rồi xuống dốc.', 'đi chậm ra xa, đứng lại, rồi quay về nhanh hơn.', 'đi chậm, đều, rồi nhanh, cùng một chiều.', 'đi nhanh ra xa, đứng lại, rồi quay về chậm hơn.'], doc: true },
     4: { de: 'Xe chạy trên đường thẳng nằm ngang; đồ thị d–t của xe là một đường thẳng xiên lên. Câu nào đúng?', ops: ['Xe đang leo dốc.', 'Xe đi theo chiều dương, vận tốc không đổi.', 'Xe đang tăng tốc, vì đồ thị đi lên.', 'Xe đi ngược chiều dương.'], doc: true },
-    5: { de: `Ở hình bốn xe (mục Độ dốc là vận tốc), đường ① và đường ④ cắt nhau tại ${u(2, 's')}. Câu nào đúng?`, ops: [`Lúc ${u(2, 's')}, hai xe có cùng vận tốc.`, `Xe ④ nhanh hơn xe ①, vì lúc ${m('t=0')} đường ④ nằm cao hơn.`, `Lúc ${u(2, 's')}, cả hai xe đều đứng yên.`, `Lúc ${u(2, 's')}, hai xe ở cùng chỗ ${m('d=8\\ \\mathrm m')} nhưng chạy ngược chiều.`], doc: true },
+    5: { de: `Ở hình bốn xe (mục Độ dốc là vận tốc), đường ${so(1)} và đường ${so(4)} cắt nhau tại ${u(2, 's')}. Câu nào đúng?`, ops: [`Lúc ${u(2, 's')}, hai xe có cùng vận tốc.`, `Xe ${so(4)} nhanh hơn xe ${so(1)}, vì lúc ${m('t=0')} đường ${so(4)} nằm cao hơn.`, `Lúc ${u(2, 's')}, cả hai xe đều đứng yên.`, `Lúc ${u(2, 's')}, hai xe ở cùng chỗ ${m('d=8\\ \\mathrm m')} nhưng chạy ngược chiều.`], doc: true },
     6: { de: `Người trong thí nghiệm đi bộ đi ra ${u(5, 'm')}, đứng ${u(3, 's')}, rồi về đúng vạch 0. Tính cho cả lượt:`, ops: [`${m('d=0')}; ${m('s=10\\ \\mathrm m')}`, `${m('d=10\\ \\mathrm m')}; ${m('s=10\\ \\mathrm m')}`, `${m('d=0')}; ${m('s=0')}`, `${m('d=5\\ \\mathrm m')}; ${m('s=10\\ \\mathrm m')}`] },
-    7: { de: `Đề bài toán mẫu, nhưng chọn chiều dương từ cọc cờ về vạch mốc (gốc vẫn ở vạch mốc). Vận tốc đoạn ${m('BC')} và độ dịch chuyển lúc ${u(4, 's')} là`, ops: [`${m('v_{BC}=-2\\ \\mathrm{m/s}')}; ${m('d=8\\ \\mathrm m')}`, `${m('v_{BC}=2\\ \\mathrm{m/s}')}; ${m('d=8\\ \\mathrm m')}`, `${m('v_{BC}=2\\ \\mathrm{m/s}')}; ${m('d=-8\\ \\mathrm m')}`, `${m('v_{BC}=-2\\ \\mathrm{m/s}')}; ${m('d=-8\\ \\mathrm m')}`] },
+    7: { de: `Đề bài toán mẫu, nhưng chọn chiều dương từ cọc cờ về vạch mốc (gốc vẫn ở vạch mốc). Vận tốc đoạn ${m('BC')} và độ dịch chuyển lúc ${u(4, 's')} là`, ops: [`${m('v_{BC}=-2\\ \\mathrm{m/s}')}; ${m('d=8\\ \\mathrm m')}`, `${m('v_{BC}=2\\ \\mathrm{m/s}')}; ${m('d=8\\ \\mathrm m')}`, `${m('v_{BC}=2\\ \\mathrm{m/s}')}; ${m('d=-8\\ \\mathrm m')}`, `${m('v_{BC}=-2\\ \\mathrm{m/s}')}; ${m('d=-8\\ \\mathrm m')}`], doc: true },
   });
 
   return `
@@ -39,7 +41,7 @@ ${head('BÀI 7 · ĐỒ THỊ ĐỘ DỊCH CHUYỂN – THỜI GIAN', K.sub)}
 </div>
 <h3><i>2</i>Dự đoán trước khi học</h3>
 <div class="card fig-side" style="grid-template-columns:1fr 46mm"><div>
-<p style="margin:0 0 1mm">Ứng dụng bản đồ vẽ toạ độ ${m('x')} của một người đi xe đạp qua lại trên con đường thẳng; gốc toạ độ ở nhà, cũng là chỗ xuất phát. Màn hình vẽ ba đoạn thẳng ①, ②, ③. Trong đoạn ② (nằm ngang), người đi xe đạp đang làm gì?</p>
+<p style="margin:0 0 1mm">Ứng dụng bản đồ vẽ toạ độ ${m('x')} của một người đi xe đạp qua lại trên con đường thẳng; gốc toạ độ ở nhà, cũng là chỗ xuất phát. Màn hình vẽ ba đoạn thẳng ${so(1)}, ${so(2)}, ${so(3)}. Trong đoạn ${so(2)} (nằm ngang), người đi xe đạp đang làm gì?</p>
 <div class="opt"><span class="b">A</span><span>Đi trên một đoạn đường nằm ngang, bằng phẳng</span></div>
 <div class="opt"><span class="b">B</span><span>Chạy đều, tốc độ không đổi</span></div>
 <div class="opt"><span class="b">C</span><span>Đứng yên một lúc</span></div>
@@ -163,7 +165,7 @@ ${K.btvn()}
 <h3><i>2</i>Thử thách phân tầng</h3>
 ${thuThach([
     ['★', `Một xe máy chạy trên đoạn đường thẳng có đồ thị d–t là đường thẳng qua ${m('(0;\\,0)')} và ${m('(8\\ \\mathrm s;\\ 96\\ \\mathrm m)')}. Tính vận tốc của xe.`, 1],
-    ['★★', `Xe ① có ${m('x=4t')}, xe ④ có ${m('x=14-3t')} (${m('x')} tính bằng m, ${m('t')} tính bằng s), chính là hai đường ở hình bốn xe (mục Độ dốc là vận tốc). Tính thời điểm và vị trí hai xe gặp nhau, rồi so với hình.`, 3],
+    ['★★', `Xe ${so(1)} có ${m('x=4t')}, xe ${so(4)} có ${m('x=14-3t')} (${m('x')} tính bằng m, ${m('t')} tính bằng s), chính là hai đường ở hình bốn xe (mục Độ dốc là vận tốc). Tính thời điểm và vị trí hai xe gặp nhau, rồi so với hình.`, 3],
   ])}
 <div class="fig-side" style="grid-template-columns:1fr 62mm"><div>${thuThach([
     ['★★★', `Một xe đồ chơi chạy ra ${u(120, 'cm')} trong ${u(4, 's')}, dừng ${u(2, 's')}, rồi chạy về ${u(60, 'cm')} trong ${u(3, 's')}. Vẽ đồ thị d–t vào hệ trục bên; tính tốc độ trung bình và vận tốc trung bình trong ${u(9, 's')}.`, 4],

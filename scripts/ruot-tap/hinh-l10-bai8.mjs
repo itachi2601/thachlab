@@ -57,11 +57,11 @@ export const hinhL10b8 = {
     // xe máy
     b += `<circle cx="72" cy="78" r="9" fill="#fff" stroke="${INK}" stroke-width="${SW}"/><circle cx="116" cy="78" r="9" fill="#fff" stroke="${INK}" stroke-width="${SW}"/>`
       + `<path d="M72,78 L90,60 L110,60 L116,78" fill="none" stroke="${INK}" stroke-width="${SW}"/>` + ln(46, 92, 320, 92);
-    b += T(136, 64, 'Xe máy', { w: 700 }) + T(136, 86, 'từ 0 lên 10 m/s trong 5 s');
+    b += T(136, 64, 'Xe máy', { w: 700 }) + T(136, 86, '0 → 10 m/s trong 5 s');
     // ô tô trên cầu
     b += ln(10, 132, 320, 132, INK, 4) + ln(30, 132, 30, 186, GREY, 3) + ln(300, 132, 300, 186, GREY, 3);
     b += xe(56, 96, 66, 26);
-    b += T(136, 160, 'Ô tô', { w: 700 }) + T(136, 182, 'từ 10 lên 20 m/s trong 10 s');
+    b += T(136, 160, 'Ô tô', { w: 700 }) + T(136, 182, '10 → 20 m/s trong 10 s');
     return wrap('0 0 330 194', b, cap, 'Xe máy và ô tô lúc đèn xanh');
   },
   // Trang 1 · thí nghiệm: vị trí bi sau mỗi 0,2 s ở ba đoạn
