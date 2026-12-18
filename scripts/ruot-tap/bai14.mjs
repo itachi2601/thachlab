@@ -140,7 +140,7 @@ th{background:var(--soft);font-weight:700;text-align:left}
 .fx ul.dn{list-style:none;margin:.8mm 0 0;padding:.8mm 0 0;border-top:.3mm dashed var(--hint);display:grid;grid-template-columns:max-content 1fr;gap:.2mm 2mm;font-size:var(--fs-sm)}
 .fx ul.dn>li{display:contents}.fx ul.dn .ky{text-align:right;white-space:nowrap}.fx ul.dn .ky::after{content:" :"}
 .kw{font-weight:700;padding-left:5.2mm;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg fill='none' stroke='%231c2540' stroke-width='2'%3E%3Ccircle cx='6' cy='10' r='4'/%3E%3Cpath d='M10 10h9M16 10v4M19 10v3'/%3E%3C/g%3E%3C/svg%3E") left .45em/4mm no-repeat;margin:.6mm 0}
-${btmCss}${ttCss}${tomTatCss}
+${btmCss}${ttCss}${TOM_TAT ? tomTatCss : ''}
 body.flip .page:nth-of-type(odd){--pl:10mm;--pr:20mm}body.flip .page:nth-of-type(even){--pl:20mm;--pr:10mm}
 ${MOC ? `
 h3 i{display:none}h3{font-size:3.9mm;margin:1.5mm 0 1mm}
@@ -283,8 +283,8 @@ ${foot(5)}</section>
 
 ${btmPages(6, { m, head, foot, tag, lines, wl, hinh })}
 ${ttPages(8, { m, head, foot, lines })}`}
-${fixPage(10, { title: 'SỬA BÀI TRÊN LỚP' })}
-${fixPage(11, { title: 'SỬA BÀI KIỂM TRA CHƯƠNG', lap: true, ks: [5, 5, 5, 5] })}
+${fixPage(10, { title: 'SỬA BÀI TRÊN LỚP', ...(TOM_TAT ? { ks: [3, 3, 3, 2, 2] } : {}) })}
+${fixPage(11, { title: 'SỬA BÀI KIỂM TRA CHƯƠNG', lap: true, ks: TOM_TAT ? [3, 3, 3, 3] : [5, 5, 5, 5] })}
 <!-- TRANG 10: làm lại câu sai sau 1 tuần (retrieval cách quãng) -->
 <section class="page">
 ${head('LÀM LẠI CÂU SAI · SAU 1 TUẦN')}
@@ -306,7 +306,7 @@ const p = await b.newPage();
 await p.goto(pathToFileURL(out + '.html').href, { waitUntil: 'networkidle0' });
 await p.evaluate(chuanHoa);
 await p.evaluate('document.fonts.ready');
-if (CHU_TO) console.log(await p.evaluate(tachTrang, { start: OFF + 1, bai: 17, gon: true, ghiSau: 5, ...(TOM_TAT ? { nhom: [0, 5, 6, 9, 10, 11, 12], catDong: [4, 5, 10, 11, 12] } : { nhom: [5, 7, 9, 10, 11, 12], catDong: [10, 11, 12] }) }));
+if (CHU_TO) console.log(await p.evaluate(tachTrang, { start: OFF + 1, bai: 17, gon: true, ghiSau: 5, ...(TOM_TAT ? { nhom: [0, 4, 5, 6, 9, 10, 11, 12], catDong: [5, 10, 11, 12], noi: [1, 4] } : { nhom: [5, 7, 9, 10, 11, 12], catDong: [10, 11, 12] }) }));
 const diag = await p.evaluate(() => [...document.querySelectorAll('.page')].map((pg, i) => {
   const gt = pg.querySelector('.page>.gt');   // ô QR đặt tuyệt đối ở đáy → nội dung phải dừng trên mép ô ≥ 1 mm
   const lim = gt ? gt.getBoundingClientRect().top - 3.7795 : pg.getBoundingClientRect().bottom - 14 * 3.7795;
