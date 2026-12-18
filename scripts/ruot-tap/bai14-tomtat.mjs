@@ -59,20 +59,21 @@ export const tomTatPages = ({ m, head, foot, tag, lines, wl, hinh, rkTable, rkRo
   const p2 = (ys) => `<div class="pb">${ys.map((x, i) => `<div><b>${'abcd'[i]})</b> ${x}</div><span><span class="ck"></span>Đúng <span class="ck"></span>Sai</span>`).join('')}</div>`;
   const p3 = () => `<div class="pc"><b>Đáp số:</b>${'<span></span>'.repeat(4)}</div>`;
   const o = (c) => `<span class="oc">${c}</span>`;
-  const d8 = (k) => Math.max(1, Math.round(k * 0.65));   // số dòng 5 mm cũ → số dòng 8 mm, giữ gần nguyên chiều cao chỗ viết
-  const vd = (phan, de, k) => `<div class="mau gian"><div class="mh"><span>Ví dụ · ${phan}</span><span></span></div><div class="de">${de}</div><div class="ln"><b>Lời giải:</b></div>${'<div class="lg"></div>'.repeat(d8(k) - 1)}</div>`;   // .lg: dòng để giáo viên giải mẫu — tachTrang (gon) không bớt
-  const cot = (q, k) => `<div class="co"><div class="q">${q}</div><div class="a gian">${lines(d8(k))}</div></div>`;
+  // 18/12 (rà chỗ viết bằng HS ảo, scripts/ruot-tap/ra-soat-cho-viet-bai17.md): k là số dòng 8 mm thật, tính theo bài làm mẫu của HS (≈ 52 kí tự/dòng toàn khổ,
+  // 35 kí tự/dòng cột Cornell hay cạnh hình, phân số chồng tầng +½ dòng) — không quy đổi từ dòng 5 mm nữa. .gian vẫn lấp thêm chỗ trống đáy trang.
+  const vd = (phan, de, k) => `<div class="mau gian"><div class="mh"><span>Ví dụ · ${phan}</span><span></span></div><div class="de">${de}</div><div class="ln"><b>Lời giải:</b></div>${'<div class="lg"></div>'.repeat(k - 1)}</div>`;   // .lg: dòng để giáo viên giải mẫu — tachTrang (gon) không bớt
+  const cot = (q, k) => `<div class="co"><div class="q">${q}</div><div class="a gian">${lines(k)}</div></div>`;
   const P = (n) => n + OFF;
   // Kiểm tra nhanh: câu chiếu trên lớp (tl-quiz trong theory.src.html) nằm ngay sau mục lý thuyết như trên web — câu 1–2 sau Cấu tạo, 3 sau Đồng vị,
   // 4 sau Rutherford, 5 sau Kích thước và u, 6–7 sau Bẫy (thầy chốt 17/12). Mỗi câu: ô chọn A–D + 2 dòng làm.
   const KTN = {
-    1: { de: `Hạt nhân ${m('{}^{65}_{29}\\mathrm{Cu}')} có`, ops: ['65 prôtôn và 29 nơtron.', '29 nuclôn và 36 nơtron.', '29 prôtôn và 36 nơtron.', '29 prôtôn và 65 nơtron.'], k: 2 },
+    1: { de: `Hạt nhân ${m('{}^{65}_{29}\\mathrm{Cu}')} có`, ops: ['65 prôtôn và 29 nơtron.', '29 nuclôn và 36 nơtron.', '29 prôtôn và 36 nơtron.', '29 prôtôn và 65 nơtron.'], k: 1 },
     2: { de: 'Ra xa hơn kích thước hạt nhân, lực hạt nhân', ops: ['yếu đi rất nhanh, coi như không còn tác dụng.', 'vẫn mạnh như trong hạt nhân.', 'đổi thành lực đẩy.'], k: 1, doc: true },
     3: { de: 'Hai hạt nhân nào sau đây là đồng vị của nhau?', ops: [`${m('{}^{16}_{8}\\mathrm{O}')} và ${m('{}^{17}_{8}\\mathrm{O}')}.`, `${m('{}^{14}_{6}\\mathrm{C}')} và ${m('{}^{14}_{7}\\mathrm{N}')}.`, `${m('{}^{3}_{1}\\mathrm{H}')} và ${m('{}^{3}_{2}\\mathrm{He}')}.`, `${m('{}^{13}_{6}\\mathrm{C}')} và ${m('{}^{14}_{7}\\mathrm{N}')}.`], k: 1 },
     4: { de: 'Về thí nghiệm tán xạ hạt alpha, phát biểu nào sau đây <b>sai</b>?', ops: ['Phần lớn hạt alpha đi thẳng qua lá vàng, số ít bị lệch với các góc khác nhau.', 'Kết quả cho thấy nguyên tử không có cấu tạo như mô hình Thomson.', 'Hạt alpha tán xạ góc lớn là do tương tác điện với các êlectron.', 'Thí nghiệm không chứng minh êlectron chuyển động trên quỹ đạo dừng.'], k: 1, doc: true },
-    5: { de: `Một mol có ${m('N_A=6{,}022\\cdot10^{23}')} nguyên tử; khối lượng mol ${m('M')} (g/mol) là khối lượng của ${m('N_A')} nguyên tử ấy. Muốn tính khối lượng một nguyên tử thì`, ops: [`lấy ${m('M')} nhân với ${m('N_A')}.`, `lấy ${m('M')} chia cho ${m('N_A')}.`, `lấy số khối ${m('A')} làm khối lượng (tính bằng u).`, `lấy ${m('M')} chia cho số khối ${m('A')}.`], k: 1 },
+    5: { de: `Một mol có ${m('N_A=6{,}022\\cdot10^{23}')} nguyên tử; khối lượng mol ${m('M')} (g/mol) là khối lượng của ${m('N_A')} nguyên tử ấy. Muốn tính khối lượng một nguyên tử thì`, ops: [`lấy ${m('M')} nhân với ${m('N_A')}.`, `lấy ${m('M')} chia cho ${m('N_A')}.`, `lấy số khối ${m('A')} làm khối lượng (tính bằng u).`, `lấy ${m('M')} chia cho số khối ${m('A')}.`], k: 2 },
     6: { de: 'Theo mô hình Rutherford, phát biểu nào sau đây đúng?', ops: ['Điện tích dương rải đều khắp nguyên tử, êlectron nằm rải rác bên trong.', 'Nguyên tử gần như trống; hạt nhân rất nhỏ ở tâm mang toàn bộ điện tích dương và gần hết khối lượng.', 'Êlectron nằm trong hạt nhân, nơtron chuyển động quanh hạt nhân.'], k: 1, doc: true },
-    7: { de: `Hạt nhân urani ${m('{}^{238}_{92}\\mathrm{U}')} có`, ops: ['238 nuclôn, 238 prôtôn, 92 nơtron.', '238 nuclôn, 92 prôtôn, 92 nơtron.', '238 nuclôn, 92 prôtôn, 146 nơtron.', '330 nuclôn, 92 prôtôn, 238 nơtron.'], k: 2, doc: true },
+    7: { de: `Hạt nhân urani ${m('{}^{238}_{92}\\mathrm{U}')} có`, ops: ['238 nuclôn, 238 prôtôn, 92 nơtron.', '238 nuclôn, 92 prôtôn, 92 nơtron.', '238 nuclôn, 92 prôtôn, 146 nơtron.', '330 nuclôn, 92 prôtôn, 238 nơtron.'], k: 1, doc: true },
   };
   // câu chép từ tl-quiz của theory.src.html (giữ thứ tự câu, đổi chính tả theo tập: prôtôn, nơtron, êlectron); không in đáp án; doc: phương án dài → một cột
   const ktn = (ds) => `<div class="ktn gian"><div class="mh"><span>Kiểm tra nhanh</span><span></span></div>${ds.map((c) => { const q = KTN[c];
@@ -165,11 +166,11 @@ ${foot(3)}</section>
 <!-- TRANG 4–5: ghi chú sau buổi học (Cornell) -->
 <section class="page">
 ${head('GHI CHÚ SAU BUỔI HỌC', 'Che phần tóm tắt, trả lời các câu ở cột trái, sau đó đối chiếu')}
-${cot('<b>1.</b> Hạt nhân gồm những hạt nào? Vì sao không vỡ ra?', 4)}
-${cot('<b>2.</b> Viết kí hiệu hạt nhân, nói rõ từng chữ.', 4)}
+${cot('<b>1.</b> Hạt nhân gồm những hạt nào? Vì sao không vỡ ra?', 5)}
+${cot('<b>2.</b> Viết kí hiệu hạt nhân, nói rõ từng chữ.', 6)}
 ${cot('<b>3.</b> Đồng vị là gì? Ba đồng vị của hiđrô giống, khác nhau ở đâu?', 5)}
-${cot('<b>4.</b> Thí nghiệm lá vàng thấy gì, rút ra gì? Mô hình Rutherford?', 5)}
-${cot('<b>5.</b> Đơn vị u là gì? Công thức bán kính hạt nhân?', 4)}
+${cot('<b>4.</b> Thí nghiệm lá vàng thấy gì, rút ra gì? Mô hình Rutherford?', 6)}
+${cot('<b>5.</b> Đơn vị u là gì? Công thức bán kính hạt nhân?', 5)}
 ${foot(4)}</section>
 <section class="page trong"><!-- trang ghi chép tự do: dòng chấm 8 mm phủ kín trang (thầy chốt 17/12) -->
 ${head('GHI CHÚ SAU BUỔI HỌC (TIẾP)')}
@@ -188,8 +189,8 @@ ${wl('Ghi chú về đề:', 2)}
 </div>
 <h3><i>2</i>Thử thách phân tầng</h3>
 <div class="fig-side" style="grid-template-columns:1fr 42mm">${box(`<div class="tth"><b>★</b><span>Hạt nhân ${m('{}^{4}_{2}\\mathrm{He}')}: <span class="nw">số prôtôn <span class="fill" style="min-width:10mm"></span>,</span> <span class="nw">số nơtron <span class="fill" style="min-width:10mm"></span></span></span></div>`
-  + `<div class="tth"><b>★★</b><span>Vì sao nơtron làm hạt nhân bền hơn?</span></div>` + lines(2)
-  + `<div class="tth"><b>★★★</b><span>Hạt nhân vàng ${m('{}^{197}_{79}\\mathrm{Au}')} chiếm bao nhiêu phần thể tích nguyên tử? <span class="nw">(Bán kính nguyên tử cỡ ${m('10^{-10}')} m.)</span></span></div>` + lines(3))}${hinh.kichThuoc()}</div>
+  + `<div class="tth"><b>★★</b><span>Vì sao nơtron làm hạt nhân bền hơn?</span></div>` + lines(3)
+  + `<div class="tth"><b>★★★</b><span>Hạt nhân vàng ${m('{}^{197}_{79}\\mathrm{Au}')} chiếm bao nhiêu phần thể tích nguyên tử? <span class="nw">(Bán kính nguyên tử cỡ ${m('10^{-10}')} m.)</span></span></div>` + lines(5))}${hinh.kichThuoc()}</div>
 <h3><i>3</i>Mô phỏng PhET</h3>
 ${box(wl('Bắn hạt alpha (Rutherford) · Dự đoán:', 1) + wl('Thấy:', 2) + wl('Đồng vị neon · Dự đoán:', 1) + wl('Thấy / vì sao 20,18:', 2))}
 ${foot(6)}</section>
@@ -199,41 +200,41 @@ ${foot(6)}</section>
 ${head('BÀI TẬP MẪU', 'Đề theo cấu trúc đề thi tốt nghiệp THPT: Phần I chọn A–D, Phần II Đúng/Sai, Phần III trả lời ngắn')}
 <h3><i>1</i>Dạng 1 · Đọc kí hiệu hạt nhân ★</h3>${tag('7·1')}
 ${vd('Phần I', `Đồng vị bền phổ biến nhất của đồng có kí hiệu ${m('{}^{63}_{29}\\mathrm{Cu}')}. Số nơtron trong hạt nhân này là`
-  + p1(['29.', '34.', '63.', '92.']), 4)}
+  + p1(['29.', '34.', '63.', '92.']), 2)}
 ${tl('Phần I', `Nhiên liệu của nhà máy điện hạt nhân chứa đồng vị ${m('{}^{235}_{92}\\mathrm{U}')}. Hạt nhân này có`
-  + p1(['92 prôtôn và 235 nơtron.', '92 prôtôn và 143 nơtron.', '143 prôtôn và 92 nơtron.', '235 prôtôn và 92 nơtron.']), `<div class="chon">Chọn: ${o('A')} ${o('B')} ${o('C')} ${o('D')}</div>`)}
+  + p1(['92 prôtôn và 235 nơtron.', '92 prôtôn và 143 nơtron.', '143 prôtôn và 92 nơtron.', '235 prôtôn và 92 nơtron.']), lines(1) + `<div class="chon">Chọn: ${o('A')} ${o('B')} ${o('C')} ${o('D')}</div>`)}
 <h3><i>2</i>Dạng 2 · Nhận ra đồng vị ★★</h3>${tag('7·2')}
 ${vd('Phần II', `Cacbon trong khí quyển có hai đồng vị ${m('{}^{12}_{6}\\mathrm{C}')} và ${m('{}^{14}_{6}\\mathrm{C}')} (đồng vị phóng xạ, dùng để xác định tuổi cổ vật); nitơ trong khí quyển chủ yếu là ${m('{}^{14}_{7}\\mathrm{N}')}.`
   + p2([`Hai hạt nhân ${m('{}^{12}_{6}\\mathrm{C}')} và ${m('{}^{14}_{6}\\mathrm{C}')} có cùng số prôtôn.`,
         `Hạt nhân ${m('{}^{14}_{6}\\mathrm{C}')} có 8 nơtron.`,
         `Hạt nhân ${m('{}^{14}_{6}\\mathrm{C}')} và ${m('{}^{14}_{7}\\mathrm{N}')} là hai đồng vị vì có cùng số khối.`,
-        `Nguyên tử ${m('{}^{14}_{6}\\mathrm{C}')} có tính chất hoá học khác nguyên tử ${m('{}^{12}_{6}\\mathrm{C}')} vì khác số nơtron.`]), 5)}
+        `Nguyên tử ${m('{}^{14}_{6}\\mathrm{C}')} có tính chất hoá học khác nguyên tử ${m('{}^{12}_{6}\\mathrm{C}')} vì khác số nơtron.`]), 4)}
 ${tl('Phần II', `Hiđrô có ba đồng vị ${m('{}^{1}_{1}\\mathrm{H}')}, ${m('{}^{2}_{1}\\mathrm{H}')} (đơteri), ${m('{}^{3}_{1}\\mathrm{H}')} (triti); heli có đồng vị ${m('{}^{3}_{2}\\mathrm{He}')}.`
   + p2([`Ba đồng vị của hiđrô đều có 1 prôtôn.`,
         `Hạt nhân triti có 3 nơtron.`,
         `Hạt nhân ${m('{}^{3}_{1}\\mathrm{H}')} và ${m('{}^{3}_{2}\\mathrm{He}')} có cùng số khối nhưng không phải đồng vị.`,
-        `Hạt nhân đơteri và hạt nhân ${m('{}^{3}_{2}\\mathrm{He}')} có cùng số nơtron.`]), lines(1))}
+        `Hạt nhân đơteri và hạt nhân ${m('{}^{3}_{2}\\mathrm{He}')} có cùng số nơtron.`]), lines(2))}
 ${foot(7)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>3</i>Dạng 3 · Bán kính, thể tích theo số khối ★★</h3>${tag('8·1')}
 <div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần III', `Bán kính hạt nhân có số khối ${m('A')} được tính gần đúng bằng ${m('R=1{,}2\\cdot10^{-15}A^{1/3}')} m. Bán kính hạt nhân ${m('{}^{238}_{92}\\mathrm{U}')} gấp bao nhiêu lần bán kính hạt nhân ${m('{}^{64}_{30}\\mathrm{Zn}')}? <i>(Kết quả làm tròn đến chữ số hàng phần trăm.)</i>`, 6)}${hinh.banKinh('Số khối tăng 3,7 lần (64 → 238) nhưng bán kính chỉ tăng ≈ ? lần.')}</div>
-${tl('Phần III', `Coi hạt nhân là hình cầu, ${m('R=1{,}2\\cdot10^{-15}A^{1/3}')} m. Thể tích hạt nhân ${m('{}^{125}_{53}\\mathrm{I}')} (dùng trong y học) gấp bao nhiêu lần thể tích hạt nhân ${m('{}^{8}_{4}\\mathrm{Be}')}? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(d8(3)) + p3())}
+${tl('Phần III', `Coi hạt nhân là hình cầu, ${m('R=1{,}2\\cdot10^{-15}A^{1/3}')} m. Thể tích hạt nhân ${m('{}^{125}_{53}\\mathrm{I}')} (dùng trong y học) gấp bao nhiêu lần thể tích hạt nhân ${m('{}^{8}_{4}\\mathrm{Be}')}? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(3) + p3())}
 <h3><i>4</i>Dạng 4 · Đếm hạt trong một khối lượng chất ★★★</h3>${tag('8·2')}
-${vd('Phần III', `Một mẫu sắt ${m('{}^{56}_{26}\\mathrm{Fe}')} có khối lượng 14 g. Lấy khối lượng mol của sắt là 56 g/mol, ${m('N_A=6{,}022\\cdot10^{23}\\ \\mathrm{mol}^{-1}')}. Số nơtron trong mẫu là ${m('x\\cdot10^{24}')}. Tìm ${m('x')} <i>(làm tròn kết quả đến chữ số hàng phần trăm)</i>.`, 7)}
+${vd('Phần III', `Một mẫu sắt ${m('{}^{56}_{26}\\mathrm{Fe}')} có khối lượng 14 g. Lấy khối lượng mol của sắt là 56 g/mol, ${m('N_A=6{,}022\\cdot10^{23}\\ \\mathrm{mol}^{-1}')}. Số nơtron trong mẫu là ${m('x\\cdot10^{24}')}. Tìm ${m('x')} <i>(làm tròn kết quả đến chữ số hàng phần trăm)</i>.`, 6)}
 ${foot(8)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
-${tl('Phần III', `Một mẫu than chì nặng 6,0 g, coi như chỉ gồm ${m('{}^{12}_{6}\\mathrm{C}')}, khối lượng mol 12 g/mol. Lấy ${m('N_A=6{,}022\\cdot10^{23}\\ \\mathrm{mol}^{-1}')}, ${m('e=1{,}6\\cdot10^{-19}')} C. Tổng điện tích của các prôtôn trong mẫu là ${m('x\\cdot10^{5}')} C. Tìm ${m('x')} <i>(làm tròn kết quả đến chữ số hàng phần trăm)</i>.`, lines(d8(4)) + p3())}
+${tl('Phần III', `Một mẫu than chì nặng 6,0 g, coi như chỉ gồm ${m('{}^{12}_{6}\\mathrm{C}')}, khối lượng mol 12 g/mol. Lấy ${m('N_A=6{,}022\\cdot10^{23}\\ \\mathrm{mol}^{-1}')}, ${m('e=1{,}6\\cdot10^{-19}')} C. Tổng điện tích của các prôtôn trong mẫu là ${m('x\\cdot10^{5}')} C. Tìm ${m('x')} <i>(làm tròn kết quả đến chữ số hàng phần trăm)</i>.`, lines(5) + p3())}
 <h3><i>5</i>Dạng 5 · Khối lượng nguyên tử trung bình ★★★</h3>${tag('9·1')}
-<div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần III', `Bo trong tự nhiên gồm hai đồng vị ${m('{}^{10}_{5}\\mathrm{B}')} (10,013 u) và ${m('{}^{11}_{5}\\mathrm{B}')} (11,009 u); khối lượng nguyên tử trung bình của bo là 10,811 u. Phần trăm số nguyên tử ${m('{}^{10}_{5}\\mathrm{B}')} trong bo tự nhiên là bao nhiêu (%)? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, 7)}${hinh.canDongVi()}</div>
-${tl('Phần III', `Clo trong tự nhiên gồm hai đồng vị ${m('{}^{35}_{17}\\mathrm{Cl}')} (34,969 u) và ${m('{}^{37}_{17}\\mathrm{Cl}')} (36,966 u); khối lượng nguyên tử trung bình của clo là 35,453 u. Phần trăm số nguyên tử ${m('{}^{35}_{17}\\mathrm{Cl}')} trong clo tự nhiên là bao nhiêu (%)? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(d8(4)) + p3())}
+<div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần III', `Bo trong tự nhiên gồm hai đồng vị ${m('{}^{10}_{5}\\mathrm{B}')} (10,013 u) và ${m('{}^{11}_{5}\\mathrm{B}')} (11,009 u); khối lượng nguyên tử trung bình của bo là 10,811 u. Phần trăm số nguyên tử ${m('{}^{10}_{5}\\mathrm{B}')} trong bo tự nhiên là bao nhiêu (%)? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, 8)}${hinh.canDongVi()}</div>
+${tl('Phần III', `Clo trong tự nhiên gồm hai đồng vị ${m('{}^{35}_{17}\\mathrm{Cl}')} (34,969 u) và ${m('{}^{37}_{17}\\mathrm{Cl}')} (36,966 u); khối lượng nguyên tử trung bình của clo là 35,453 u. Phần trăm số nguyên tử ${m('{}^{35}_{17}\\mathrm{Cl}')} trong clo tự nhiên là bao nhiêu (%)? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(5) + p3())}
 <h3><i>6</i>Bài tổng hợp: đọc nhãn mẫu kim loại</h3>${tag('9·2')}
 ${tl('Phần II · gộp dạng 1–5', `<div class="fig-side" style="grid-template-columns:1fr 30mm"><div>Một mẫu kim loại trong phòng thí nghiệm có nhãn ghi ${m('{}^{27}_{13}\\mathrm{Al}')}, khối lượng mol 26,98 g/mol. Lấy ${m('N_A=6{,}022\\cdot10^{23}\\ \\mathrm{mol}^{-1}')}; bán kính hạt nhân ${m('R=1{,}2\\cdot10^{-15}A^{1/3}')} m.</div>${hinh.nhanKimLoai()}</div>`
   + p2([`Hạt nhân nhôm có 13 prôtôn và 14 nơtron.`,
         `Bán kính hạt nhân nhôm là ${m('3{,}6\\cdot10^{-15}')} m.`,
         `Khối lượng một nguyên tử nhôm xấp xỉ ${m('4{,}48\\cdot10^{-23}')} kg.`,
-        `Trong 2,698 g nhôm có khoảng ${m('8{,}43\\cdot10^{23}')} nơtron.`]), lines(d8(3)))}
+        `Trong 2,698 g nhôm có khoảng ${m('8{,}43\\cdot10^{23}')} nơtron.`]), lines(9))}
 <div class="dap"><b>Đáp án phần tự làm (in ngược; bài cùng dạng trên web, mã QR trang ${P(12)}):</b> D1: B &nbsp;|&nbsp; D2: a) Đúng · b) Sai · c) Đúng · d) Đúng &nbsp;|&nbsp; D3: 15,6 &nbsp;|&nbsp; D4: 2,89 &nbsp;|&nbsp; D5: 75,8 &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Đúng · c) Sai · d) Đúng</div>
 ${foot(9)}</section>`;
 };

@@ -283,8 +283,8 @@ ${foot(5)}</section>
 
 ${btmPages(6, { m, head, foot, tag, lines, wl, hinh })}
 ${ttPages(8, { m, head, foot, lines })}`}
-${fixPage(10, { title: 'SỬA BÀI TRÊN LỚP', ...(TOM_TAT ? { ks: [3, 3, 3, 2, 2] } : {}) })}
-${fixPage(11, { title: 'SỬA BÀI KIỂM TRA CHƯƠNG', lap: true, ks: TOM_TAT ? [3, 3, 3, 3] : [5, 5, 5, 5] })}
+${fixPage(10, { title: 'SỬA BÀI TRÊN LỚP', ...(TOM_TAT ? { ks: [4, 3, 3, 2, 2] } : {}) })}
+${fixPage(11, { title: 'SỬA BÀI KIỂM TRA CHƯƠNG', lap: true, ks: TOM_TAT ? [4, 3, 3, 3] : [5, 5, 5, 5] })}
 <!-- TRANG 10: làm lại câu sai sau 1 tuần (retrieval cách quãng) -->
 <section class="page">
 ${head('LÀM LẠI CÂU SAI · SAU 1 TUẦN')}
