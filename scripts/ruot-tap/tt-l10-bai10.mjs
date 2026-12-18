@@ -58,7 +58,7 @@ ${H.giayBi('Thả cùng lúc từ cùng độ cao 1,5 m.')}</div>
 <li><b>Làm:</b> (1) thả cùng lúc tờ giấy phẳng và quyển sách; (2) đặt tờ giấy (nhỏ hơn bìa sách) nằm phẳng trên quyển sách rồi thả; (3) vo tròn tờ giấy, thả cùng hòn bi; (4) thả hai bi cùng cỡ, một bằng sắt, một bằng thuỷ tinh.</li>
 </ul></div>
 <div class="tt-ly"><ul style="margin-top:0">
-<li><b>Quan sát:</b> (1) sách chạm sàn trước; (2) tờ giấy rơi sát theo sách, không tách ra; (3) và (4) hai vật chạm sàn gần như cùng lúc.</li>
+<li><b>Quan sát:</b> (1) sách chạm sàn trước; (2) tờ giấy rơi sát theo sách, không tách ra; (3) và (4): tự thả thử ở nhà, so với ô Dự đoán.</li>
 </ul></div>
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 44mm"><div><ul style="margin-top:0">
 <li><b>Rút ra:</b> nhanh hay chậm do lực cản so với trọng lượng. Ở (2), quyển sách “che gió” nên tờ giấy nhẹ vẫn rơi nhanh như sách.</li>
@@ -202,15 +202,15 @@ ${vd('Phần II', `Một vật được thả rơi tự do từ đỉnh một c�
   + p2([`Vật chạm đất sau ${sec(5)}.`,
         `Quãng đường vật rơi trong ${sec(3)} đầu tiên là ${mm(25)}.`,
         `Quãng đường vật rơi trong giây thứ 3 là ${mm(25)}.`,
-        `Quãng đường vật rơi trong giây cuối cùng là ${mm(40)}.`]), 6)}
+        `Quãng đường vật rơi trong giây cuối cùng là ${mm(40)}.`]), 5)}
 ${tl('Phần I', `Vật rơi tự do tại nơi có ${u('g=9{,}8\\ \\mathrm{m/s^2}')}. Quãng đường vật rơi trong giây thứ 4 là`
   + p1([mm('78{,}4'), mm('44{,}1'), mm('39{,}2'), mm('34{,}3')]), wl('Lời giải ngắn:', 2) + chon())}
 ${foot(7)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>3</i>Dạng 3 · Biết quãng đường giây cuối: tìm thời gian rơi và độ cao ★★</h3>${tag('8·1')}
-${vd('Phần III', `<div class="fig-side" style="grid-template-columns:1fr 40mm"><div>Một viên sỏi được thả rơi tự do từ cửa sổ một toà nhà xuống sân. Trong giây cuối cùng trước khi chạm sân, viên sỏi rơi được ${mm('24{,}5')}. ${kc}, ${g98}. Cửa sổ cao bao nhiêu mét so với mặt sân?</div>${sm(H.toaNha('Quãng rơi trong giây cuối.'), 40)}</div>`, 5)}
-${tl('Phần III', `Một vật rơi tự do; trong giây cuối cùng trước khi chạm đất, vật rơi được ${mm(35)}. ${g10}. Vật được thả từ độ cao bao nhiêu mét?`, lines(4) + p3())}
+${vd('Phần III', `<div class="fig-side" style="grid-template-columns:1fr 40mm"><div>Một viên sỏi được thả rơi tự do từ cửa sổ một toà nhà xuống sân. Trong giây cuối cùng trước khi chạm sân, viên sỏi rơi được ${mm('24{,}5')}. ${kc}, ${g98}. Cửa sổ cao bao nhiêu mét so với mặt sân?</div>${sm(H.toaNha('Quãng rơi trong giây cuối.'), 40)}</div>`, 4)}
+${tl('Phần III', `Một vật rơi tự do; trong giây cuối cùng trước khi chạm đất, vật rơi được ${mm(35)}. ${kc}, ${g10}. Vật được thả từ độ cao bao nhiêu mét?`, lines(4) + p3())}
 <h3><i>4</i>Dạng 4 · Rơi tự do kết hợp truyền âm: độ sâu của hang ★★★</h3>${tag('8·2')}
 ${vd('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 40mm"><div>Một người thả hòn đá rơi tự do vào một cái hang sâu. Sau ${sec('4{,}25')} kể từ lúc thả thì người đó nghe thấy tiếng hòn đá chạm đáy hang. Tốc độ truyền âm trong không khí là ${ms(320)}. ${kc}, ${g10}.</div>${sm(H.hang('Đá rơi xuống, tiếng động đi lên.'), 40)}</div>`
   + p2([`Thời gian hòn đá rơi tới đáy hang nhỏ hơn ${sec('4{,}25')}.`,
@@ -226,7 +226,7 @@ ${vd('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 40mm">
   + p2([`Khi bi A đã rơi được ${sec(3)} thì bi B đã rơi được ${sec(2)}.`,
         `Khi bi A đã rơi được ${sec(3)}, hai bi cách nhau ${mm(25)}.`,
         `Hiệu vận tốc ${m('v_A-v_B')} luôn bằng ${ms(10)}.`,
-        'Khoảng cách giữa hai bi không đổi trong khi rơi.']), 6)}
+        'Khoảng cách giữa hai bi không đổi trong khi rơi.']), 5)}
 ${tl('Phần I', `Từ mái nhà cao ${mm(20)}, hai giọt nước lần lượt rơi tự do cách nhau ${sec('0{,}5')}, ${g10}. Khi giọt thứ nhất đã rơi được ${sec('1{,}5')}, hai giọt cách nhau`
   + p1([mm('11{,}25'), mm('5{,}00'), mm('6{,}25'), mm('1{,}25')]), wl('Lời giải ngắn:', 3) + chon())}
 <h3><i>6</i>Bài tổng hợp: quả bóng rơi từ tầng thượng</h3>${tag('9·2')}

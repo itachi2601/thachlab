@@ -59,9 +59,8 @@ ${ul(`<li><b>Ví dụ:</b> ${u('v_0=10\\ \\mathrm{m/s}')}, ${g10}, sau ${sec(1)}
 <h3><i>4</i>Thí nghiệm: một bi thả rơi, một bi bắn ngang</h3>${tag('1·2')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 46mm"><div><ul style="margin-top:0">
 <li><b>Làm:</b> gạt viên bi 1 bay ngang khỏi máng ở mép bàn; đồng thời thả rơi viên bi 2 từ đúng độ cao mép bàn. Quay chậm, đánh dấu vị trí sau những khoảng thời gian bằng nhau.</li>
-<li><b>Quan sát:</b> bi 1 đi xa dần, bi 2 rơi thẳng đứng; ở mỗi nhịp, hai viên luôn nằm trên cùng một đường ngang.</li>
-</ul></div>${H.haiBi()}</div>
-${ul('<li><b>Rút ra:</b> phần rơi của hai viên giống hệt nhau.</li>')}
+<li><b>Quan sát:</b> bi 1 đi xa dần, bi 2 rơi thẳng đứng; ở mỗi nhịp, hai viên cao thấp ra sao?</li>
+</ul><div class="ln"><b>Rút ra:</b></div></div>${H.haiBi()}</div>
 ${foot(1)}</section>
 
 <!-- TRANG 2: quỹ đạo, thời gian bay – tầm xa, thí nghiệm ba độ cao, vận tốc tại một điểm -->
@@ -216,7 +215,7 @@ ${tl('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 44mm">
         `Thời gian từ lúc ném đến lúc chạm đất là ${sec(2)}.`,
         `Tốc độ của bóng lúc chạm đất là ${ms(30)}.`]), lines(5))}
 <h3><i>6</i>Dạng 6 · Ném xiên, bài ngược: tìm góc ném ★★★</h3>${tag('9·2')}
-${vd('Phần III', `<div class="fig-side" style="grid-template-columns:1fr 44mm"><div>Một khẩu pháo bắn đạn với tốc độ ${ms(14)}, nòng nghiêng góc ${m('\\alpha')} so với phương ngang; đạn rơi xuống mặt phẳng ngang cùng độ cao nòng pháo. Bỏ qua lực cản, lấy ${g98}. Để đạn rơi cách pháo ${mm(15)}, góc ${m('\\alpha')} nhỏ nhất bằng bao nhiêu độ (làm tròn kết quả đến chữ số hàng phần mười)?</div>${sm(H.phao(''), 44)}</div>`, 5)}
+${vd('Phần III', `<div class="fig-side" style="grid-template-columns:1fr 44mm"><div>Một khẩu pháo bắn đạn với tốc độ ${ms(14)}, nòng nghiêng góc ${m('\\alpha')} so với phương ngang; đạn rơi xuống mặt phẳng ngang cùng độ cao nòng pháo. Bỏ qua lực cản, lấy ${g98}. Để đạn rơi cách pháo ${mm(15)}, góc ${m('\\alpha')} nhỏ nhất bằng bao nhiêu độ (làm tròn kết quả đến chữ số hàng phần mười)?</div>${sm(H.phao(''), 44)}</div>`, 4)}
 ${tl('Phần I', `Một vòi nước đặt trên mặt đất phun nước với tốc độ ${ms(20)}; nước rơi xuống mặt đất cùng độ cao miệng vòi. Bỏ qua lực cản, lấy ${g10}. Để nước rơi cách vòi ${mm(20)}, góc nghiêng của vòi so với phương ngang là`
   + p1([`${deg(30)} hoặc ${deg(60)}`, `${deg(15)} hoặc ${deg(75)}`, `chỉ ${deg(15)}`, `chỉ ${deg(45)}`]), wl('Lời giải ngắn:', 3) + chon())}
 <h3><i>7</i>Bài tổng hợp: ném ngang và ném xiên</h3>${tag('9·3')}

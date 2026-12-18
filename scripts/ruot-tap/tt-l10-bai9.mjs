@@ -25,7 +25,7 @@ export const tomTat = (K, T) => {
     3: { de: `Xe đang chạy ${kmh(36)} thì tăng tốc đều với ${u('a=0{,}5\\ \\mathrm{m/s^2}')} trên quãng đường thẳng dài ${mm(300)}. Cuối quãng đó, tốc độ của xe là`, ops: [ms('\\approx17{,}3'), ms(400), ms(20), ms('\\approx40')] },
     4: { de: `Một xe chạy theo chiều âm của trục ${m('Ox')} với ${u('v=-10\\ \\mathrm{m/s}')}, gia tốc ${u('a=-2\\ \\mathrm{m/s^2}')}. Xe đang`, ops: [`chậm dần đều, vì ${m('a<0')}.`, 'chậm dần đều, vì xe đi ngược chiều dương.', `chuyển động thẳng đều, vì ${m('a')} không đổi.`, `nhanh dần đều, vì ${m('a')} cùng dấu ${m('v')}.`] },
     5: { de: `Ô tô đang chạy ${ms(10)} thì phanh, chậm dần đều với gia tốc có độ lớn ${ms2(2)}. Quãng đường xe đi được trong ${sec(8)} kể từ lúc phanh là`, ops: [mm(16), mm(25), mm(80), mm(144)] },
-    6: { de: `Ở hình ba xe A, B, C (mục Công thức vận tốc), hai đường A và B cắt nhau tại ${u('t=3\\ \\mathrm s')}. Nhận xét đúng là`, ops: ['lúc đó hai xe có cùng gia tốc.', 'lúc đó chắc chắn hai xe gặp nhau.', `lúc đó hai xe cùng vận tốc ${ms(4)}, gia tốc trái dấu.`, 'lúc đó xe B dừng lại rồi đổi chiều.'], doc: true },
+    6: { de: `Ở hình ba xe A, B, C (mục Công thức vận tốc), hai đường A và B cắt nhau tại ${u('t=3\\ \\mathrm s')}. Nhận xét đúng là`, ops: ['lúc đó hai xe có cùng gia tốc.', 'lúc đó chắc chắn hai xe gặp nhau.', 'lúc đó hai xe có cùng vận tốc.', 'lúc đó xe B dừng lại rồi đổi chiều.'], doc: true },
     7: { de: 'Trong bài toán mẫu, trước khi ô tô đuổi kịp, khoảng cách giữa hai xe lớn nhất vào lúc nào?', ops: [`Lúc ${u('t=0')}, khi vừa đèn xanh.`, `Lúc ${u('t=10\\ \\mathrm s')}, ngay trước khi gặp.`, 'Khoảng cách tăng đều, không có lúc nào lớn nhất.', `Lúc ${u('t=5\\ \\mathrm s')}, khi hai xe cùng vận tốc.`], doc: true },
   });
 
