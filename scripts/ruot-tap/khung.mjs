@@ -107,7 +107,7 @@ export function khoiTao({ bai, lid, ten, sub = 'Vật lí 12 · Chương 4: Vậ
   const chuaTT = (k) => `<div class="chb"><div class="chh"><b>Câu ……</b> <span>sai vì: <span class="ck"></span>đọc đề <span class="ck"></span>công thức <span class="ck"></span>tính <span class="ck"></span>đơn vị</span><span><span class="ck"></span>làm lại (tr.${12 + off})</span></div>${lines(k - 1)}<div class="ln"><b>Mẹo nhớ:</b></div></div>`;
   const chua = (k) => MOC ? `<div class="chb"><div class="chh"><b>Câu ……</b> <span>sai vì (khoanh): đọc đề &nbsp;/&nbsp; công thức &nbsp;/&nbsp; tính &nbsp;/&nbsp; đơn vị</span><span>làm lại ở tr.${(TT ? 12 : 10) + off}</span></div>${lines(k)}</div>`
     : `<div class="chb"><div class="chh"><b>Câu ……</b> <span>sai vì: <span class="ck"></span>đọc đề <span class="ck"></span>công thức <span class="ck"></span>tính <span class="ck"></span>đơn vị</span><span><span class="ck"></span>làm lại (tr.${(TT ? 12 : 10) + off})</span></div>${lines(k)}</div>`;
-  const fixPage = (n, tra, { title, lap = false, ks = [5, 5, 5, 4, 4] }) => `<section class="page">
+  const fixPage = (n, tra, { title, lap = false, ks = [5, 5, 5, 4, 4], tuLam = [7, 9] }) => `<section class="page">
 ${head(title)}
 <div class="card soft" style="padding:1mm 3mm"><div style="display:flex;gap:4mm;flex-wrap:wrap"><span>Đề: ……………………………</span><span>Điểm: ……/……</span>${lap ? '<span>Lần trước: ……/……</span>' : MOC ? '' : '<span>Làm trên: <span class="ck"></span>thachlab <span class="ck"></span>Azota</span>'}</div>
 <div style="margin-top:.6mm"><b>Câu sai:</b> P.I <span class="fill" style="min-width:24mm"></span> · P.II <span class="fill" style="min-width:20mm"></span> · P.III <span class="fill" style="min-width:12mm"></span></div></div>
@@ -115,7 +115,7 @@ ${head(title)}
 ${ks.map(TT === 'tt' ? chuaTT : chua).join('')}
 <h3><i>2</i>Ghi nhớ sau buổi sửa</h3>
 ${box(lines(2))}
-${lap && TT === 'tt' ? `<div class="card soft" style="padding:1mm 3mm;margin-top:1.5mm"><b>Kế hoạch ôn chương:</b> dạng còn yếu D…… · ôn bằng <span class="ck"></span>phần tự làm tr.${7 + off}–${9 + off} &nbsp;<span class="ck"></span>web &nbsp;<span class="ck"></span>hỏi thầy</div>` : ''}
+${lap && TT === 'tt' ? `<div class="card soft" style="padding:1mm 3mm;margin-top:1.5mm"><b>Kế hoạch ôn chương:</b> dạng còn yếu D…… · ôn bằng <span class="ck"></span>phần tự làm tr.${tuLam[0] + off}${tuLam[1] > tuLam[0] ? '–' + (tuLam[1] + off) : ''} &nbsp;<span class="ck"></span>web &nbsp;<span class="ck"></span>hỏi giáo viên</div>` : ''}
 <div class="tra"><b>Xem lại ở Tập:</b> ${absAll(tra)}</div>
 ${foot(n)}</section>`;
 
@@ -244,18 +244,18 @@ ${foot(n + i)}</section>`).join('\n');
 ${head('LÀM LẠI CÂU SAI · SAU 1 TUẦN')}
 <div class="card soft" style="padding:1mm 3mm"><b>Câu lấy từ:</b> trang ${n - 2 + off} (câu ……………) · trang ${n - 1 + off} (câu ……………)</div>
 ${Array.from({ length: k[0] }, (_, i) => `<h3><i>${i + 1}</i>Câu …… <span class="hint">(từ trang ……)</span>${MOC ? '' : ' &nbsp;<span class="ck"></span>lần này đúng'}</h3>${box(lines(k[1]))}`).join('')}
-<div class="card soft" style="margin-top:1.5mm;padding:1mm 3mm"><b>Kết quả:</b> đúng ……/……${MOC ? ' · câu còn sai, mang hỏi thầy: ……………' : ' &nbsp;<span class="ck"></span>đã hỏi thầy câu còn sai'}</div>
+<div class="card soft" style="margin-top:1.5mm;padding:1mm 3mm"><b>Kết quả:</b> đúng ……/……${MOC ? ' · câu còn sai, mang hỏi giáo viên: ……………' : ' &nbsp;<span class="ck"></span>đã hỏi giáo viên câu còn sai'}</div>
 ${TT ? gioiThieu : ''}
 ${foot(n)}</section>`;
   const T = tomTatBo({ m, lines, wl, qrOf: qrSvgOf });
 
-  async function dung({ trang1to5, btm, tra, tuongTu, tomTat, out, fix2 = {} }) {
+  async function dung({ trang1to5, btm, tra, tuongTu, tomTat, out, fix2 = {}, tuLam }) {
     // tomTat: (K, T) => HTML 9 trang gốc của bố cục tóm tắt; chỉ dùng khi RUOT_TAP_BO_CUC=tom-tat (không bật thì dựng bản cũ y nguyên)
     const TTAT = TOM_TAT && !!tomTat;
     out ??= resolve(HERE, `out/ruot-tap-vl${lop}-bai${bai}${TTAT ? '-tomtat' : ''}.pdf`);
     TT = TTAT ? 'tt' : !!tuongTu;
     const sau = TTAT ? `${fixPage(10, tra, { title: 'SỬA BÀI TRÊN LỚP', ks: [5, 3, 3, 3] })}
-${fixPage(11, tra, { title: 'SỬA BÀI KIỂM TRA CHƯƠNG', lap: true, ks: [5, 3, 3, 2] })}
+${fixPage(11, tra, { title: 'SỬA BÀI KIỂM TRA CHƯƠNG', lap: true, ks: [5, 3, 3, 2], ...(tuLam ? { tuLam } : {}) })}
 ${lamLai(12, [4, 4])}` : TT ? `${ttTrang(8, tuongTu)}
 ${fixPage(10, tra, { title: 'SỬA BÀI TRÊN LỚP' })}
 ${fixPage(11, tra, { title: 'SỬA BÀI KIỂM TRA CHƯƠNG', lap: true, ks: [5, 5, 4, 4, 4], ...fix2 })}
@@ -271,7 +271,7 @@ ${fixPage(9, tra, { title: 'SỬA BÀI KIỂM TRA CHƯƠNG', lap: true, ks: [5, 
 ${head('LÀM LẠI CÂU SAI · SAU 1 TUẦN')}
 <div class="card soft" style="padding:1mm 3mm"><b>Câu lấy từ:</b> trang ${8 + off} (câu ……………) · trang ${9 + off} (câu ……………)</div>
 ${[1, 2, 3, 4].map((i) => `<h3><i>${i}</i>Câu …… <span class="hint">(từ trang ……)</span> &nbsp;<span class="ck"></span>lần này đúng</h3>${box(lines(6))}`).join('')}
-<div class="card soft" style="margin-top:1.5mm;padding:1mm 3mm"><b>Kết quả:</b> đúng ……/…… &nbsp;<span class="ck"></span>đã hỏi thầy câu còn sai</div>
+<div class="card soft" style="margin-top:1.5mm;padding:1mm 3mm"><b>Kết quả:</b> đúng ……/…… &nbsp;<span class="ck"></span>đã hỏi giáo viên câu còn sai</div>
 ${foot(10)}</section>
 ${[11, 12].map((n) => `<section class="page dots">
 ${head('GHI CHÚ')}

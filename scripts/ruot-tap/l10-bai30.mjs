@@ -231,7 +231,7 @@ const tuongTu = {
   ],
 };
 
-await K.dung({
+await K.dung({ tuLam: [9, 9],
   trang1to5: [ttHaiCot, p1, p2, p3, p4, p5].join('\n'),
   tomTat,
   btm: { dang, tach: [2, 2], kq: [[1, 2], [3, 4]], khoNhat: false },
