@@ -95,12 +95,13 @@ export const hinhBai27 = {
     return wrap('0 0 290 186', b, cap, 'Xe kéo lên ván nghiêng và các lực');
   },
   // Trang 2 · II.3: hai khâu nối tiếp 100 kJ → 30 kJ → ?
-  noiTiep: (cap = 'Hai khâu nối tiếp (số minh hoạ). Khâu sau nhận phần ra của khâu trước.') => {
+  // ra/hp2/wra (bản tóm tắt 18/12): số liệu theory.src.html (động cơ 30 %, truyền động 90 % → 27 kJ); mặc định giữ hình bản cũ (80 % → 24 kJ)
+  noiTiep: (cap = 'Hai khâu nối tiếp (số minh hoạ). Khâu sau nhận phần ra của khâu trước.', ra = '24 kJ', hp2 = '6 kJ', wra = 9.6) => {
     let b = bandH(4, 46, 60, 40, { tip: false }) + box(46, 26, 74, 68) + T(83, 56, 'động', { a: 'middle' }) + T(83, 78, 'cơ', { a: 'middle' });
     b += bandH(120, 190, 49, 12, { tip: false }) + box(190, 26, 76, 68) + T(228, 56, 'truyền', { a: 'middle' }) + T(228, 78, 'động', { a: 'middle' });
-    b += bandH(266, 316, 49, 9.6) + bandV(90, 94, 160, 28) + bandV(236, 94, 150, 3);
-    b += T(4, 20, '100 kJ') + T(150, 34, '30 kJ', { a: 'middle' }) + T(316, 24, '24 kJ', { a: 'end' });
-    b += T(108, 146, '70 kJ', { c: RED }) + T(254, 140, '6 kJ', { c: RED });
+    b += bandH(266, 316, 49, wra) + bandV(90, 94, 160, 28) + bandV(236, 94, 150, 3);
+    b += T(4, 20, '100 kJ') + T(150, 34, '30 kJ', { a: 'middle' }) + T(316, 24, ra, { a: 'end' });
+    b += T(108, 146, '70 kJ', { c: RED }) + T(254, 140, hp2, { c: RED });
     return wrap('0 0 320 166', b, cap, 'Hai khâu nối tiếp');
   },
   // Trang 3 · Bẫy 1: hiệu suất khác công suất

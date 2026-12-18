@@ -3,7 +3,8 @@
 // Nguồn nội dung: bài web lesson 72 (book/cache/72.json của worktree sach-in-tu-web-chuong-3): lý thuyết I–VI + 5 dạng bài tập mẫu.
 // Đáp số bài tương tự tính bằng Python (xem báo cáo phiên 10/11/2026); số liệu bài toán mẫu, thí nghiệm, thử thách lấy đúng bài web.
 // Chạy: node scripts/ruot-tap/l10-bai27.mjs [file.pdf] → scripts/ruot-tap/out/ruot-tap-vl10-bai27.pdf
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, dapSo, TRANG_DAU } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, dapSo, TRANG_DAU, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai27.mjs';
 import { hinhBai27 as H } from './hinh-l10-bai27.mjs';
 const K = khoiTao({ bai: 27, lid: 72, ten: 'HIỆU SUẤT', lop: 10, baiDau: 23, sub: 'Vật lí 10 · Chương 4: Năng lượng, công, công suất' });
 const { head, h3, foot } = K;
@@ -219,6 +220,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]] },
   tuongTu,
-  tra: 'có ích – hao phí 1·4 · thí nghiệm quạt 1·5 · hiệu suất 2·1 · ván nghiêng 2·2 · nối tiếp 2·3 · bẫy 3·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'có ích – hao phí 1·4 · thí nghiệm quạt 1·5 · hiệu suất 2·1 · ván nghiêng 2·2 · nối tiếp 2·3 · bẫy 3·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });
