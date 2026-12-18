@@ -5,7 +5,8 @@
 // 5 dạng bài tập mẫu. Đáp số Bài tương tự (tuongTu.dap) và các ô "em tự tính" tính bằng Python 12/11/2026.
 // Chạy: node scripts/ruot-tap/l12-bai3.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl12-bai3.pdf
 //       node scripts/ruot-tap/l12-bai3.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l12-bai3/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, MOC } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, MOC, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l12-bai3.mjs';
 // Kiểu mộc (RUOT_TAP_KIEU=moc): bỏ ô tick tự đánh giá (ô tick là lựa chọn trả lời thì giữ), nhãn viết như lời nói thường
 const ckM = MOC ? '' : ck;
 import { hinhL12b3 as H } from './hinh-l12-bai3.mjs';
@@ -35,7 +36,7 @@ if (process.argv[2] === '--hinh') {
   process.exit(0);
 }
 
-const K = khoiTao({ bai: 3, lid: 4, ten: 'NỘI NĂNG · ĐỊNH LUẬT 1 NHIỆT ĐỘNG LỰC HỌC', lop: 12, baiDau: 1, sub: 'Vật lí 12 · Chương 1: Vật lí nhiệt' });
+const K = khoiTao({ bai: TOM_TAT ? 2 : 3, lid: 4, ten: 'NỘI NĂNG · ĐỊNH LUẬT 1 NHIỆT ĐỘNG LỰC HỌC', lop: 12, baiDau: 1, sub: 'Vật lí 12 · Chương 1: Vật lí nhiệt' });
 const { head, h3, foot } = K;
 const fs = (w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
 const tb = (s) => `<div><b>${s}</b>${MOC ? '' : '<span class="ck" style="float:right;margin:0"></span>'}</div>`;
@@ -249,6 +250,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'nội năng 1·4 · hai cách 2·1 · bơm xe 2·2 · Joule 2·3 · nhiệt lượng 3·1 · định luật 1 3·2 · bếp điện 3·4 · bẫy 4·1 · bài toán mẫu 5·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'nội năng 1·4 · hai cách 2·1 · bơm xe 2·2 · Joule 2·3 · nhiệt lượng 3·1 · định luật 1 3·2 · bếp điện 3·4 · bẫy 4·1 · bài toán mẫu 5·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });

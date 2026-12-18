@@ -194,7 +194,7 @@ ${foot(7)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>3</i>Dạng 3 · Điện trường trong điện môi, tỉ lệ theo khoảng cách ★★</h3>${tag('8·1')}
-${vd('Phần III', `<div class="fig-side" style="grid-template-columns:1fr 46mm"><div>Một điện tích điểm ${m('Q=+8\\ \\mathrm{nC}')} đặt cố định trong dầu có hằng số điện môi ${m('\\varepsilon=2')}. Điểm M, N nằm trên một tia đi ra từ ${m('Q')}, cách ${m('Q')} lần lượt ${cm(4)} và ${cm(12)}. Điểm P trên tia đó có cường độ điện trường ${Vm('900')}. Khoảng cách từ P đến ${m('Q')} bằng bao nhiêu cm?</div>${H.d3('')}</div>`, 5)}
+${vd('Phần III', `<div class="fig-side" style="grid-template-columns:1fr 46mm"><div>Một điện tích điểm ${m('Q=+8\\ \\mathrm{nC}')} đặt cố định trong dầu có hằng số điện môi ${m('\\varepsilon=2')}. Điểm P trong dầu có cường độ điện trường ${Vm('900')}. Khoảng cách từ P đến ${m('Q')} bằng bao nhiêu cm?</div>${H.d3P('')}</div>`, 5)}
 ${tl('Phần III', `Một điện tích điểm ${m('Q=+5\\ \\mathrm{nC}')} đặt trong dầu có ${m('\\varepsilon=2{,}5')}. Điểm P có cường độ điện trường ${Vm('500')}. Khoảng cách từ P đến ${m('Q')} bằng bao nhiêu cm? <i>(Kết quả làm tròn đến hàng đơn vị.)</i>`, lines(3) + p3())}
 <h3><i>4</i>Dạng 4 · Hai vectơ cùng phương ★★</h3>${tag('8·2')}
 ${vd('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 50mm"><div>Trong không khí, đặt ${m('q_1=+9\\ \\mathrm{nC}')} tại A và ${m('q_2=-4\\ \\mathrm{nC}')} tại B, ${m('AB=4\\ \\mathrm{cm}')}. I là trung điểm AB; M nằm trên đường thẳng AB, ngoài đoạn AB, về phía B, cách B ${cm(2)}.</div>${H.d4('')}</div>`

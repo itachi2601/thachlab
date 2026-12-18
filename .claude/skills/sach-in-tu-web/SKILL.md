@@ -257,6 +257,13 @@ Thầy nói "làm ruột sách chương X lớp Y" → phiên chính KHÔNG so�
 - 2026-12-18 · Cân trang cuối không đếm dòng `.dap` → chừa ~10 mm; chạy `RUOT_TAP_DO=1` ngay lần dựng đầu để thấy khối chặn; mỗi ý một `<ul>` riêng để tách được, không đặt hình nổi ở đầu mục.
 - 2026-12-18 · Cấm tách `.fx/.bay/.chot` làm 5 bài hở 40–93 mm → giữ cho tách; đổi CSS dùng chung (pa1 một cột) phải dựng lại MỌI quyển, bài 34 hở 93 mm vì vậy.
 - 2026-12-18 · `.pdf.html` giữ nhãn Tập/trang gốc, chỉ PDF được đánh số lại → soát "Xem lại ở Tập" bằng `pdftotext`; nhãn đứng trước dấu phẩy ("7·1, 7·2") từng không đánh số lại (đã sửa regex `(?!\d|,\d)`); trang 2 QR → cắt nửa trang rồi giải mã từng mã.
+- 2026-12-18 · VL12 Ch.1–3: số bài file ≠ số bài SGK KNTT (bai2=SGK 3, bai3=SGK 2, bai5=SGK 8…) → `khoiTao({ bai: TOM_TAT ? <SGK> : <cũ> })`, xếp quyển theo thứ tự SGK (tra `docs/ra-soat-sgk-2026-12-17/L12-*.md`).
+- 2026-12-18 · Lỗi B nhiều nhất khi HS ảo rà (17 ở ch2) là số + đơn vị / ngoặc bị tách dòng → viết `&nbsp;`/nowrap ngay khi soạn (4 200 J/(kg·K), 100 °C, (M = …)).
+- 2026-12-18 · `vd(...)` lồng trong `fig-side` làm dòng lấp đáy mất chấm → chỉ đề + hình trong fig-side, Lời giải toàn khổ. Cornell 6 câu không vừa thì khung tự bớt dòng mà không báo dư âm → soi `div.co` (RUOT_TAP_DO=1), giảm còn 5 câu.
+- 2026-12-18 · 4 phiên × 6 agent Opus song song cạn hạn mức 5 giờ hai lần → mỗi phiên ≤2 agent; agent bị cắt để lại `tt-*.mjs` dở → SendMessage cho chính agent đó làm tiếp, không viết lại.
+- 2026-12-18 · File bài ghi cứng `out:` → dựng bản tóm tắt không truyền đường dẫn ra sẽ đè PDF bản cũ → luôn truyền đường dẫn ra (hoặc dùng `dung-tom-tat.sh`). Tiêu đề "(tiếp)" bị khung viết thường → tránh tên riêng (Foucault) trong tiêu đề mục.
+- 2026-12-18 · Phân trang chỉ dời nguyên khối: hộp Kiểm tra nhanh mồ côi để hở 30–40 mm, bớt dòng không ăn thua → tách nội dung thành hộp nhỏ riêng + thêm ý ngắn lấp trang. KTN đặt theo bố cục có thể in lệch số câu (1→3→2) → grep thứ tự "Câu N" khi rà.
+- 2026-12-18 · Câu hỏi "đạt giá trị cực đại" với đại lượng đổi dấu (B, e, i) có hai đáp án → ghi rõ "cực đại dương" hoặc "độ lớn cực đại".
 - 2026-12-18 · VL11 b1–15 tóm tắt: 6 agent Opus song song × 4 phiên đốt cạn hạn mức 5 giờ giữa chừng (file dở bỏ lại) → mỗi phiên tối đa 2 agent; agent bị cắt thì `SendMessage` làm tiếp, không viết lại.
 - 2026-12-18 · Bản đầu ra 18–19 trang vì 7 câu Kiểm tra nhanh một cột (36–46 mm/câu) và hình trong mọi Ví dụ → đặt hạn ≤16 trang trong prompt; phương án ngắn xếp hai cột; chỉ giữ hình Ví dụ khi dạng là đọc hình.
 - 2026-12-18 · Hình xếp cạnh câu Kiểm tra nhanh thành khối 53 mm không tách → trang hở 50 mm; tiêu đề mục + khối <15 mm bị `gon` đẩy sang trang sau → hở 50–58 mm → hình nổi trong lý thuyết, bớt vài mm khối trên (`\tfrac`).
