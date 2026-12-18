@@ -129,7 +129,7 @@ ${ktn([4])}
 <div class="trap"><span><b>“Ghi thêm số 0 cho đẹp.”</b> Số 0 cuối phần thập phân có nghĩa: ${nw('1,5 m')} là đo tới dm, ${nw('1,50 m')} là đo tới cm.</span></div></div>
 ${ktn([5, 6, 7])}
 <h3><i>4</i>Bài toán mẫu: đo g bằng con lắc đơn</h3>${tag('3·4')}
-<div class="tt-ly"><p style="margin-top:0">${m('g=\\dfrac{4\\pi^2 l}{T^2}')}. Dây ${m('l=1{,}000\\ \\mathrm m')} đo bằng thước ĐCNN ${nw('1 mm')}; ${m('t')} của 10 dao động lấy từ bảng thí nghiệm con lắc ở trên. Bỏ qua sai số của ${m('\\pi')}. Tính ${m('g')} và ghi kết quả.</p>
+<div class="tt-ly"><p style="margin-top:0">${m('g=\\dfrac{4\\pi^2 l}{T^2}')}. Dây ${m('l=1{,}000\\ \\mathrm m')} đo bằng thước ĐCNN ${nw('1 mm')}; ${m('t')} của 10 dao động lấy từ bảng thí nghiệm con lắc (mục ${2 + K.off}·2). Bỏ qua sai số của ${m('\\pi')}. Tính ${m('g')} và ghi kết quả.</p>
 <ul>
 <li>${m('\\overline{t}=20{,}07\\ \\mathrm s')}, ${m('\\Delta t\\approx0{,}15\\ \\mathrm s')} nên ${m('T=2{,}007\\ \\mathrm s')}, ${m('\\delta T=\\dfrac{0{,}15}{20{,}07}\\approx0{,}747\\,\\%')}.</li>
 <li>${m('\\Delta l=0{,}0005\\ \\mathrm m')}, ${m('\\delta l=0{,}05\\,\\%')}; ${m('\\overline{g}=\\dfrac{4\\pi^2\\cdot1{,}000}{2{,}007^2}\\approx9{,}80\\ \\mathrm{m/s^2}')}.</li>
@@ -167,7 +167,7 @@ ${K.btvn()}
 ${thuThach([
     ['★', `Thước ĐCNN ${nw('1 mm')} đo một lần chiếc bút được ${nw('143,0 mm')} (vạch 0 trùng một đầu bút). Tính sai số tỉ đối của phép đo.`, 2],
     ['★★', `Cạnh hình vuông ${nw(m('a=(20{,}0\\pm0{,}2)\\ \\mathrm{cm}'))}. Ghi kết quả diện tích ${m('S')} dạng ${m('\\overline{S}\\pm\\Delta S')}.`, 3],
-    ['★★★', `Khối lập phương cạnh ${nw(m('a=(5{,}00\\pm0{,}05)\\ \\mathrm{cm}'))}, khối lượng ${nw(m('m=(1000\\pm5)\\ \\mathrm g'))}. Ghi kết quả khối lượng riêng ${m('\\rho=m/a^3')}.`, 4],
+    ['★★★', `Khối lập phương cạnh ${nw(m('a=(5{,}00\\pm0{,}05)\\ \\mathrm{cm}'))}, khối lượng ${nw(m('m=(1000\\pm5)\\ \\mathrm g'))}. Ghi kết quả khối lượng riêng ${m('\\rho=m/a^3')}.`, 5],
   ])}
 <h3><i>3</i>Mô phỏng: đo chu kì con lắc</h3>
 ${phet([['pendulum-lab', 'Con lắc (PhET)', `<div class="hint">Màn Giới thiệu, tích Đồng hồ; đo thời gian 10 dao động 5 lần, thả lại từ cùng vị trí.</div>${wl('5 lần đo:', 1)}${wl('Trung bình, sai số:', 2)}`]])}
@@ -197,15 +197,15 @@ ${vd('Phần II', `Vật trượt không vận tốc đầu trên mặt phẳng 
         `Sai số tỉ đối ${m('\\delta a=\\delta s+2\\,\\delta t\\approx4{,}8\\,\\%')}.`,
         `Phép đo quãng đường ${m('s')} đóng góp vào ${m('\\delta a')} nhiều hơn phép đo thời gian ${m('t')}.`]), 4)}
 ${tl('Phần III', `Đo gia tốc rơi tự do bằng con lắc đơn: ${nw(m('l=(0{,}800\\pm0{,}001)\\ \\mathrm m'))}, chu kì ${nw(m('T=(1{,}80\\pm0{,}02)\\ \\mathrm s'))}; ${m('g=\\dfrac{4\\pi^2 l}{T^2}')}, bỏ qua sai số của ${m('\\pi')}. Sai số tỉ đối ${m('\\delta g')} bằng bao nhiêu phần trăm? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(4) + p3())}
-<h3><i>4</i>Bài tổng hợp: thể tích viên bi</h3>${tag('8·2')}
+${foot(8)}</section>
+<section class="page">
+${head('BÀI TẬP MẪU (TIẾP)')}
+<h3><i>4</i>Bài tổng hợp: thể tích viên bi</h3>${tag('9·1')}
 ${tl('Phần II · gộp dạng 1–3', `Đo đường kính một viên bi bốn lần bằng thước kẹp có sai số dụng cụ ${nw('0,02 mm')}: ${nw('20,02')}; ${nw('19,98')}; ${nw('20,00')}; ${nw('20,04 mm')}. Thể tích viên bi tính theo ${m('V=\\dfrac{\\pi d^{3}}{6}')}, bỏ qua sai số của ${m('\\pi')}.`
   + p2([`Giá trị trung bình ${m('\\overline{d}=20{,}01\\ \\mathrm{mm}')}.`,
         `Sai số tuyệt đối của phép đo đường kính ${m('\\Delta d=0{,}02\\ \\mathrm{mm}')}.`,
         `Sai số tỉ đối của thể tích ${m('\\delta V\\approx0{,}2\\,\\%')}.`,
         `Kết quả đo đường kính ghi đúng là ${m('d=(20{,}01\\pm0{,}04)\\ \\mathrm{mm}')}.`]), lines(6))}
 <div class="dap"><b>Đáp án phần tự làm (in ngược; bài cùng dạng trên web, mã QR trang ${12 + K.off}):</b> D1: 0,03 &nbsp;|&nbsp; D2: 0,4 &nbsp;|&nbsp; D3: 2,3 &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Sai · c) Sai · d) Đúng</div>
-${foot(8)}</section>
-<section class="page">
-${head('BÀI TẬP MẪU (TIẾP)')}
 ${foot(9)}</section>`;
 };

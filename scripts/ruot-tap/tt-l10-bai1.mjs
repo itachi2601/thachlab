@@ -137,9 +137,9 @@ ${K.btvn()}
 <h3><i>2</i>Thử thách phân tầng</h3>
 <div class="fig-side" style="grid-template-columns:1fr 38mm"><div>${thuThach([
     ['★', 'Xếp vào vi mô hay vĩ mô: nguyên tử, ngôi sao, quả bóng, phân tử oxi.', 2],
-    ['★★', `Mô hình dự đoán robot chạy hết đường ${nw('9 m')} với tốc độ ${nw('0,25 m/s')}; đo thật hết ${nw('39 s')}. Nếu mỗi góc robot mất thêm ${nw('0,75 s')} khi rẽ, đường đi có bao nhiêu góc?`, 3],
+    ['★★', `Robot hút bụi chạy một vòng dọc bốn cạnh phòng (hình bên), đường dài ${nw('9 m')}. Mô hình coi robot chạy đều ${nw('0,25 m/s')}; đo thật hết ${nw('39 s')}. Mô hình bỏ sót thời gian rẽ ở bốn góc. Mỗi góc robot mất thêm bao nhiêu giây?`, 3],
     ['★★★', 'Nêu cách kiểm tra giả thuyết “xe đạp bơm lốp căng thì thả trôi đi xa hơn lốp non”: điều cần giữ nguyên, điều thay đổi, dự đoán, và cách so kết quả với sai số.', 5],
-  ])}</div>${H.robot('Robot hút bụi chạy dọc các cạnh căn phòng.')}</div>
+  ])}</div>${H.robotPhong('Robot xuất phát ở R, chạy một vòng dọc bốn cạnh phòng.')}</div>
 <h3><i>3</i>Video thí nghiệm</h3>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:4mm">${phet([
     ['https://youtu.be/50YUhXAaSqA', 'Giọt mực trong nước nóng và lạnh', wl('Dự đoán:', 1) + wl('Thấy:', 2)],
@@ -157,7 +157,7 @@ ${vd('Phần II', `Bốn đối tượng: (1) nguyên tử đồng trong dây đ
         'Ứng dụng (I) thuộc lĩnh vực y tế.',
         'Ứng dụng (II) thuộc lĩnh vực công nghiệp.']), 2)}
 ${tl('Phần I', 'Ứng dụng nào sau đây của vật lí thuộc lĩnh vực nông nghiệp?'
-  + p1(['máy chụp cộng hưởng từ.', 'cáp quang truyền internet.', 'đèn LED trồng rau nhà kính.', 'robot hàn trong nhà máy.']), chon())}
+  + p1(['máy chụp cộng hưởng từ.', 'cáp quang truyền internet.', 'đèn LED trồng rau nhà kính.', 'robot hàn trong nhà máy.'], true), chon())}
 <h3><i>2</i>Dạng 2 · So kết quả tính theo mô hình với số đo ★★</h3>${tag('7·2')}
 ${vd('Phần II', `Nam và Hà muốn biết xe đồ chơi chạy hết đường dài ${nw('2,4 m')} mất bao lâu. Nam coi xe chạy đều với tốc độ ${nw('0,30 m/s')} và tính ${m('t=s/v')}. Hà bấm đồng hồ ba lần: ${nw('8,6 s')}; ${nw('8,7 s')}; ${nw('8,5 s')}; sai số mỗi lần đo ${pm('0{,}2\\ \\mathrm s')}.`
   + p2(['Cách làm của Nam là phương pháp thực nghiệm.',

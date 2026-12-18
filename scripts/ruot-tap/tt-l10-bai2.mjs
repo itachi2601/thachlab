@@ -21,9 +21,9 @@ export const tomTat = (K, T) => {
     2: { de: 'Lọ cồn có hai kí hiệu: chất dễ cháy và cấm lửa. Trên bàn đang đốt đèn cồn và có bộ nguồn, nên đặt lọ cồn ở đâu?',
       ops: ['Đậy kín nắp, để xa đèn cồn đang cháy và xa thiết bị điện', 'Sát đèn cồn, để rót thêm cho tiện', 'Cạnh ổ cắm, để nếu đổ thì chảy xuống sàn', 'Trên bộ nguồn cho đỡ chật bàn'], doc: true },
     3: { de: 'Thí nghiệm có tia laser. Cách làm đúng là',
-      ops: ['nhìn thẳng vào đầu tia từ xa để canh cho chính xác.', 'đặt gương cho tia phản xạ ngang tầm mắt để cả lớp cùng xem.', 'hướng tia vào màn chắn thấp hơn tầm mắt, giữ khoảng cách, không nhìn vào tia hoặc tia phản xạ.', 'chiếu thử vào bạn bên cạnh để xem tia có đi thẳng không.'], doc: true },
+      ops: ['nhìn thẳng vào đầu tia từ xa để canh cho chính xác.', 'đặt gương cho tia phản xạ ngang tầm mắt để cả lớp cùng xem.', 'hướng tia vào màn chắn thấp hơn tầm mắt, không nhìn vào tia.', 'chiếu thử vào bạn bên cạnh để xem tia có đi thẳng không.'], doc: true },
     4: { de: `Một thiết bị ghi Input ${nw('110 V ~')}, phích cắm vừa khít ổ ${nw('220 V')} của phòng thực hành. Nhận định đúng là`,
-      ops: ['an toàn, vì phích cắm vừa khít.', 'chỉ hỏng nếu để cắm lâu.', 'an toàn nếu bật công tắc thật nhanh rồi tắt.', `không được cắm: ${nw('220 V')} gấp đôi định mức ${nw('110 V')}, dễ cháy hỏng; phải hỏi giáo viên.`], doc: true },
+      ops: ['an toàn, vì phích cắm vừa khít.', 'chỉ hỏng nếu để cắm lâu.', 'an toàn nếu bật công tắc thật nhanh rồi tắt.', `không được cắm, vì ${nw('220 V')} gấp đôi định mức.`], doc: true },
     5: { de: 'Đèn cồn đã tắt được một phút, cốc nước vừa đun sôi không còn bốc khói. Muốn nhấc cốc ra, cần',
       ops: ['dùng kẹp hoặc găng chịu nhiệt, vì cốc vẫn còn rất nóng.', 'chạm nhanh đầu ngón tay thử xem còn nóng không.', 'dội nước lạnh lên cốc thuỷ tinh cho nguội ngay.', 'cầm bình thường vì không còn lửa, không còn khói.'], doc: true },
     6: { de: 'Nhóm đã lắp xong mạch và kiểm tra đủ dụng cụ. Giáo viên đang hướng dẫn nhóm khác. Việc đúng là',
@@ -87,7 +87,7 @@ ${ktn([2])}
 <tr><td><b>Trước khi làm</b></td><td>Đọc hướng dẫn và kí hiệu trên thiết bị · kiểm tra thiết bị, dụng cụ còn tốt mới dùng · chỉ làm khi giáo viên cho phép</td></tr>
 <tr><td><b>Với điện</b></td><td>Tắt công tắc nguồn trước khi cắm hay tháo · chỉ cắm khi số vôn của nguồn khớp với dụng cụ · dây dọc mép bàn, không vắt ngang lối đi · nước, dung dịch dẫn điện, chất dễ cháy để xa thiết bị điện</td></tr>
 <tr><td><b>Với nhiệt và tia</b></td><td>Vật nóng cầm bằng kẹp, găng chịu nhiệt · đứng xa chỗ đang nung, chỗ có thể văng vật ra, đường đi của tia laser</td></tr>
-<tr><td><b>Sau khi làm</b></td><td>Lau dọn, xếp dụng cụ về chỗ · chất thải đổ đúng chỗ quy định</td></tr></table>
+<tr><td><b>Sau khi làm</b></td><td>Lau dọn, xếp dụng cụ về chỗ; chất thải đổ đúng chỗ quy định</td></tr></table>
 <div class="tt-ly"><ul style="margin-top:.6mm"><li><b>Bốn thao tác nguy hiểm nhất:</b> cắm, rút phích điện (tắt công tắc trước, đúng số vôn) · dây điện bị hở (không dùng) · chiếu tia laser (không nhìn vào tia) · đun nước trên đèn cồn (dùng kẹp, cồn xa thiết bị điện).</li></ul>
 <ul><li><b>Giữ cho dụng cụ đo không hỏng:</b> chọn đúng chức năng, thang đo, cắm que đo đúng lỗ · dòng cần đo không vượt giới hạn đo của ampe kế · máy biến áp vặn núm về mức thấp nhất, bật rồi mới tăng dần.</li></ul></div>
 <h3><i>3</i>Thí nghiệm: xa lửa thì bớt nóng</h3>${tag('2·3')}
@@ -156,7 +156,7 @@ ${K.btvn()}
 <div class="fig-side" style="grid-template-columns:1fr 44mm"><div>${thuThach([
     ['★', 'Kí hiệu “cấm lửa” có hình dạng, màu thế nào, thuộc nhóm nào và có ý nghĩa gì?', 2],
     ['★★', `Dụng cụ ghi ${nw('9 V, DC')}. Bộ nguồn đo được: vạch 3; 6; 9; 12 V cho 3,1; 6,2; 9,3; 12,4 V. Đặt núm ở vạch nào? Vôn kế dự kiến chỉ bao nhiêu, cao hơn định mức bao nhiêu phần trăm?`, 3],
-    ['★★★', 'Cần đun nước bằng đèn cồn trên bàn đang có bộ nguồn đang dùng (hình bên). Nêu ba điều chỉnh cách bố trí để an toàn.', 4],
+    ['★★★', 'Cần đun nước bằng đèn cồn trên bàn có bộ nguồn đang dùng (hình bên). Nêu ba điều chỉnh cách bố trí để an toàn.', 4],
   ])}</div>${H.banDen('Bàn đang đun nước bằng đèn cồn và dùng bộ nguồn.')}</div>
 <h3><i>3</i>Video thí nghiệm</h3>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:4mm">${phet([
