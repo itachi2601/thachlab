@@ -111,7 +111,7 @@ export function khoiTao({ bai, lid, ten, sub = 'Vật lí 12 · Chương 4: Vậ
 ${head(title)}
 <div class="card soft" style="padding:1mm 3mm"><div style="display:flex;gap:4mm;flex-wrap:wrap"><span>Đề: ……………………………</span><span>Điểm: ……/……</span>${lap ? '<span>Lần trước: ……/……</span>' : MOC ? '' : '<span>Làm trên: <span class="ck"></span>thachlab <span class="ck"></span>Azota</span>'}</div>
 <div style="margin-top:.6mm"><b>Câu sai:</b> P.I <span class="fill" style="min-width:24mm"></span> · P.II <span class="fill" style="min-width:20mm"></span> · P.III <span class="fill" style="min-width:12mm"></span></div></div>
-<h3><i>1</i>${MOC ? 'Ghi lại lúc thầy chữa' : 'Thầy chữa'}</h3>
+<h3><i>1</i>${TT === 'tt' ? 'Chữa bài' : MOC ? 'Ghi lại lúc thầy chữa' : 'Thầy chữa'}</h3>
 ${ks.map(TT === 'tt' ? chuaTT : chua).join('')}
 <h3><i>2</i>Ghi nhớ sau buổi sửa</h3>
 ${box(lines(2))}
@@ -124,7 +124,7 @@ ${foot(n)}</section>`;
 <div>
 <div><b>Đề:</b> <span class="fill" style="min-width:52mm"></span> &nbsp;<b>Số câu:</b> <span class="fill" style="min-width:10mm"></span></div>
 <div style="margin-top:.8mm">${MOC ? '<b>Làm ở:</b> <span class="fill" style="min-width:30mm"></span>' : '<b>Làm ở:</b> <span class="ck"></span>thachlab &nbsp;<span class="ck"></span>Azota &nbsp;<span class="ck"></span>giấy'} &nbsp;· <b>Hạn:</b> ……/……</div>
-${wl('Ghi chú của thầy về đề:', MOC ? 1 : 2)}
+${wl(TT === 'tt' ? 'Ghi chú về đề:' : 'Ghi chú của thầy về đề:', MOC ? 1 : 2)}
 <div style="margin-top:.8mm">${MOC ? '' : '<span class="ck"></span><b>Đã nộp</b> &nbsp;· '}<b>Điểm:</b> ……/…… &nbsp;· <b>Câu sai:</b> <span class="fill" style="min-width:34mm"></span></div>
 </div>
 </div>`;
