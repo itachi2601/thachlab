@@ -6,6 +6,8 @@
 // Chạy: node scripts/ruot-tap/l10-bai25.mjs [file.pdf] → scripts/ruot-tap/out/ruot-tap-vl10-bai25.pdf
 import { khoiTao, dapSo, m as m0, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
 import { hinhB25 as H } from './hinh-l10-bai25.mjs';
+import { TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai25.mjs';
 const m = (s) => nw(m0(s)); // số + đơn vị, "g = 10 m/s²" không gãy dòng
 const ft = (w) => `<span class="fill" style="min-width:${w}mm;height:9mm"></span>`; // ô viết phân số
 const K = khoiTao({ bai: 25, lid: 70, ten: 'ĐỘNG NĂNG · THẾ NĂNG', lop: 10, baiDau: 23, sub: 'Vật lí 10 · Chương 4: Năng lượng, công, công suất' });
@@ -191,6 +193,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]] },
   tuongTu,
-  tra: 'động năng 1·4 · định lí động năng 1·5 · gỗ trượt 2·1 · thế năng 2·2 · công trọng lực 2·3 · con lắc 3·1 · bẫy 3·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'động năng 1·4 · định lí động năng 1·5 · gỗ trượt 2·1 · thế năng 2·2 · công trọng lực 2·3 · con lắc 3·1 · bẫy 3·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });
