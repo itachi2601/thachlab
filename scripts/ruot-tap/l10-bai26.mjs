@@ -3,8 +3,9 @@
 // Nguồn nội dung: bài web lesson 71 (book/cache/71.json: theory + 5 dạng bài tập mẫu). Không dùng ảnh Halliday (toàn bộ hình SVG tự vẽ).
 // Đáp số Bài tương tự tính lại bằng Python (10/11/2026), g = 10 m/s².
 // Chạy: node scripts/ruot-tap/l10-bai26.mjs [file.pdf] → scripts/ruot-tap/out/ruot-tap-vl10-bai26.pdf
-import { khoiTao, dapSo, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { TOM_TAT, khoiTao, dapSo, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
 import { hinh26 as H } from './hinh-l10-bai26.mjs';
+import { tomTat, traTT } from './tt-l10-bai26.mjs';
 const K = khoiTao({ bai: 26, lid: 71, ten: 'CƠ NĂNG · BẢO TOÀN CƠ NĂNG', lop: 10, baiDau: 23, sub: 'Vật lí 10 · Chương 4: Năng lượng, công, công suất' });
 const { head, h3, foot } = K;
 const fs = (w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
@@ -209,6 +210,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu,
-  tra: 'cơ năng 1·4 · bảo toàn 2·1 · con lắc 2·2 · bi trên máng 2·3 · ma sát, bóng nảy 3·1 · bẫy 3·2 · trả bài 3·3 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'cơ năng 1·4 · bảo toàn 2·1 · con lắc 2·2 · bi trên máng 2·3 · ma sát, bóng nảy 3·1 · bẫy 3·2 · trả bài 3·3 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });
