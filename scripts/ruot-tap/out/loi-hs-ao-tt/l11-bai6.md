@@ -1,0 +1,6 @@
+A 0 · B 1 · C 2
+tr.92 · Dạng 4 Tự làm (Phần I) · chỉ có ô Chọn, không có dòng để tính v = L/T₀ rồi đổi km/h (ví dụ cùng dạng cần 4 dòng) → thêm 1 dòng.
+C · tr.82–83 Thí nghiệm ba môi trường: bản chữ to tách bảng kết quả sang đầu tr.83, xa hình đồ thị và lời dẫn ở tr.82 — HS phải lật trang để ghép bảng với hình; do bộ dựng chia trang, không sửa trong bài (dời sẽ đổi số trang).
+C · KTN câu 7 (f₀ = 12 Hz, động cơ 18 Hz) có trong nguồn nhưng không in; tập chỉ có câu 1–6, đánh số liên tục nên không lỗi — để thầy quyết có chen vào không (dễ làm bài thành 16 trang).
+Đã tính lại bằng Python: f₀ = 0,5 Hz, ω₀ = π; bảng quét (chênh 1,8 cm > 0,4 cm); KTN 1–6 (A, D, B, C, A, D); thử thách ★★ tàu T₀ = 1,269 s → 34,0 km/h; D1 ví dụ Đ-S-Đ-Đ (T₃ = 0,667 s), tự làm B (0,333 s); D2 ví dụ Đ-S-Đ-S, tự làm 1/6 = 0,167 → 0,17 s; D3 ví dụ ln2/0,2 = 3,47 → 3,5 s, tự làm e⁻² = 13,5 % → 14; D4 ví dụ 7,5 m/s = 27 km/h, tự làm 10 m/s = 36 km/h (D); D5 ví dụ S-Đ-Đ-S (X ổn định 0,200 cm, khởi động 7,5 cm > 3,0), tự làm 1,5/√0,5 = 2,12 → 2,1 cm; tổng hợp Đ-S-Đ-S (e⁻² = 13,5 % ≠ 37 %): khớp đáp án in ngược. Mã trang, "trang 96", "tr.89–93" đúng.
+Dựng lại (TRANG_BAI=82): 15 trang như cũ, dư 1–13 mm, katexErr=0, pdffonts sạch.

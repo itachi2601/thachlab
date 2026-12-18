@@ -24,7 +24,7 @@ export const tomTat = (K, T) => {
   const ktn = ktnTu({
     1: { de: `Lò xo ${u('k=100\\ \\mathrm{N/m}')}, biên độ ${nw('5 cm')}. Động năng của vật tại li độ ${u('x=3\\ \\mathrm{cm}')} là`, ops: [m('0{,}045\\ \\mathrm J'), m('0{,}125\\ \\mathrm J'), m('0{,}080\\ \\mathrm J'), m('800\\ \\mathrm J')] },
     2: { de: `Vật dao động với biên độ ${nw('9 cm')}. Động năng bằng 8 lần thế năng tại li độ`, ops: [m('\\pm3\\ \\mathrm{cm}'), m('\\pm1\\ \\mathrm{cm}'), m('\\pm3{,}18\\ \\mathrm{cm}'), m('\\pm1{,}125\\ \\mathrm{cm}')] },
-    3: { de: 'Nhìn hình năng lượng theo thời gian ở trên: hai lần liên tiếp động năng bằng thế năng cách nhau bao lâu?', ops: [m('T/2'), m('T/8'), m('T'), m('T/4')] },
+    3: { de: 'Nhìn hình năng lượng theo thời gian ở mục Họ 3: hai lần liên tiếp động năng bằng thế năng cách nhau bao lâu?', ops: [m('T/2'), m('T/8'), m('T'), m('T/4')] },
     4: { de: `Con lắc đơn dài ${nw('0,8 m')}, thả từ góc ${m('45^\\circ')}, ${u('g=10\\ \\mathrm{m/s^2}')}. Tốc độ khi qua VTCB là`, ops: [m('2{,}16\\ \\mathrm{m/s}'), m('3{,}36\\ \\mathrm{m/s}'), m('4{,}69\\ \\mathrm{m/s}'), m('2{,}22\\ \\mathrm{m/s}')] },
     5: { de: `Đồ thị thế năng theo thời gian lặp lại sau mỗi ${nw('0,25 s')}. Chu kì dao động của vật là`, ops: [m('0{,}25\\ \\mathrm s'), m('0{,}125\\ \\mathrm s'), m('1{,}0\\ \\mathrm s'), m('0{,}5\\ \\mathrm s')] },
     6: { de: `Con lắc đơn ${u('m=200\\ \\mathrm g')}, ${u('l=1{,}0\\ \\mathrm m')}, biên độ góc ${m('6^\\circ')}, ${u('g=9{,}8\\ \\mathrm{m/s^2}')}. Dùng công thức góc nhỏ, cơ năng xấp xỉ`, ops: [m('35{,}3\\ \\mathrm J'), m('103\\ \\mathrm{mJ}'), m('10{,}7\\ \\mathrm{mJ}'), m('21{,}5\\ \\mathrm{mJ}')] },
@@ -192,7 +192,7 @@ ${vd('Phần II', `Một con lắc lò xo nằm ngang gồm vật nhỏ khối l
 ${tl('Phần III', `Con lắc lò xo nằm ngang, ${u('k=100\\ \\mathrm{N/m}')}, vật ${u('m=250\\ \\mathrm g')}, dao động với biên độ ${nw('6,0 cm')}, bỏ qua ma sát. Tốc độ của vật khi qua li độ ${u('x=3{,}0\\ \\mathrm{cm}')} bằng bao nhiêu m/s? <i>(Kết quả làm tròn đến chữ số hàng phần trăm.)</i>`, lines(3) + p3())}
 <h3><i>2</i>Dạng 2 · Động năng bằng n lần thế năng ★★</h3>${tag('7·2')}
 ${vd('Phần I', `Một con lắc lò xo nằm ngang gồm vật nhỏ khối lượng ${u('500\\ \\mathrm g')} gắn vào lò xo nhẹ có độ cứng ${u('100\\ \\mathrm{N/m}')}, dao động điều hoà với biên độ ${nw('10 cm')}, bỏ qua ma sát. Khi động năng của vật bằng 24 lần thế năng, vật cách vị trí cân bằng một đoạn`
-  + p1([nw('2,0 cm.'), nw('0,42 cm.'), nw('2,04 cm.'), nw('0,40 cm.')]), 0)}
+  + p1([nw('2,0 cm.'), nw('0,42 cm.'), nw('2,04 cm.'), nw('0,40 cm.')]), 1)}
 ${tl('Phần I', `Con lắc lò xo nằm ngang, vật ${u('m=100\\ \\mathrm g')}, lò xo ${u('k=40\\ \\mathrm{N/m}')}, biên độ ${nw('8,0 cm')}, bỏ qua ma sát. Khi thế năng bằng 3 lần động năng, tốc độ của vật là`
   + p1([nw('40 cm/s.'), nw('80 cm/s.'), nw('139 cm/s.'), nw('160 cm/s.')]), chon())}
 ${foot(7)}</section>

@@ -181,7 +181,7 @@ ${tl('Phần III', `Con lắc trong nước: ${nw(m('A_0=4{,}0\\ \\mathrm{cm}'))
 <h3><i>4</i>Dạng 4 · Xe qua gờ giảm tốc: vận tốc gây cộng hưởng ★★★</h3>${tag('8·2')}
 ${vd('Phần III', `Xe con chạy trên đường có các gờ giảm tốc cách đều ${nw(m('L=6{,}0\\ \\mathrm m'))}. Thân xe và lò xo treo dao động thẳng đứng với chu kì riêng ${nw(m('T_0=0{,}80\\ \\mathrm s'))}; mỗi lần qua một gờ, xe bị đẩy một lần; ${nw('1 m/s = 3,6 km/h')}. Xe phải chạy với vận tốc bao nhiêu km/h để thân xe rung mạnh nhất?`, 4)}
 ${tl('Phần I', `Gờ giảm tốc cách đều ${u('5,0', 'm')}; thân xe có chu kì riêng ${u('0,50', 's')}; ${nw('1 m/s = 3,6 km/h')}. Thân xe rung mạnh nhất khi xe chạy với vận tốc`
-  + p1([u('2,8', 'km/h'), u('9,0', 'km/h'), u('10', 'km/h'), u('36', 'km/h')]), chon())}
+  + p1([u('2,8', 'km/h'), u('9,0', 'km/h'), u('10', 'km/h'), u('36', 'km/h')]), lines(1) + chon())}
 ${foot(8)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}

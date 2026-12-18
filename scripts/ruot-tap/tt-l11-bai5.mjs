@@ -135,7 +135,7 @@ ${ktn([6])}
 <li>Thả nhẹ nên ${u('A=0{,}080\\ \\mathrm m')}: ${m('W=\\tfrac12\\cdot40\\cdot0{,}080^2=0{,}128\\ \\mathrm J')}.</li>
 <li>${m('W_\\mathrm{t}=\\tfrac12\\cdot40\\cdot0{,}040^2=0{,}032\\ \\mathrm J')}; ${m('W_\\mathrm{d}=W-W_\\mathrm{t}=0{,}096\\ \\mathrm J')}.</li>
 <li>${m('W_\\mathrm{d}=W_\\mathrm{t}\\Rightarrow x=\\pm A/\\sqrt2\\approx\\pm5{,}66\\ \\mathrm{cm}')}, không phải ${m('A/2')}.</li>
-</ul></div>
+</ul></div></div>
 ${ktn([7])}
 ${foot(3)}</section>
 
@@ -180,9 +180,9 @@ ${vd('Phần II', `Một con lắc lò xo nằm ngang gồm lò xo nhẹ có đ�
 ${tl('Phần III', `Con lắc lò xo nằm ngang, ${u('k=100\\ \\mathrm{N/m}')}, vật ${u('m=1{,}0\\ \\mathrm{kg}')}, kéo vật lệch ${nw('4,0 cm')} rồi thả nhẹ, bỏ qua ma sát. Tốc độ của vật khi qua li độ ${u('x=-2{,}0\\ \\mathrm{cm}')} bằng bao nhiêu cm/s? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(2) + p3())}
 <h3><i>2</i>Dạng 2 · Động năng bằng n lần thế năng ★★</h3>${tag('7·2')}
 ${vd('Phần I', `Một con lắc lò xo nằm ngang gồm vật nhỏ khối lượng ${u('m=250\\ \\mathrm g')} gắn với lò xo nhẹ có độ cứng ${u('k=25\\ \\mathrm{N/m}')}, dao động điều hoà với biên độ ${u('A=12\\ \\mathrm{cm}')}, bỏ qua ma sát. Khi động năng của vật gấp 8 lần thế năng, vật cách vị trí cân bằng một đoạn`
-  + p1([nw('1,5 cm.'), nw('4,0 cm.'), nw('4,2 cm.'), nw('11,3 cm.')]), 0)}
+  + p1([nw('1,5 cm.'), nw('4,0 cm.'), nw('4,2 cm.'), nw('11,3 cm.')]), 2)}
 ${tl('Phần I', `Con lắc lò xo nằm ngang, ${u('k=100\\ \\mathrm{N/m}')}, ${u('m=400\\ \\mathrm g')}, biên độ ${nw('10 cm')}, bỏ qua ma sát. Khi động năng bằng 3 lần thế năng, vật cách vị trí cân bằng một đoạn`
-  + p1([nw('2,5 cm.'), nw('5,0 cm.'), nw('5,8 cm.'), nw('8,7 cm.')]), chon())}
+  + p1([nw('2,5 cm.'), nw('5,0 cm.'), nw('5,8 cm.'), nw('8,7 cm.')]), lines(1) + chon())}
 ${foot(7)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}

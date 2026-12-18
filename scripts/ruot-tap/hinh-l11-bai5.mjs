@@ -138,5 +138,5 @@ export const hinhL11b5 = {
   t5b: (cap = '') => doThiE({ loai: 't', W: 0.125, A: 5, xr: 6, buoc: 0.025, cap, id: 'g7' }),
   // ===== Bố cục tóm tắt (18/12/2026): kí hiệu W_t, W_d như lời văn tt-l11-bai5.mjs =====
   d5tt: (cap = '') => doThiE({ loai: 'd', W: 0.04, A: 4, xr: 5, buoc: 0.01, cap, ten: `W${sb('d')} (J)`, id: 'g8' }),
-  t5att: (cap = '') => doThiE({ loai: 'd', W: 0.09, A: 6, xr: 7, buoc: 0.02, cap, ten: `W${sb('d')} (J)`, id: 'g9' }),
+  t5att: (cap = '') => doThiE({ loai: 'd', W: 0.09, A: 6, xr: 7, buoc: 0.03, cap, ten: `W${sb('d')} (J)`, id: 'g9' }),
 };
