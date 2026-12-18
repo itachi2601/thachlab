@@ -7,7 +7,8 @@
 // Đáp số Bài tập mẫu + Bài tương tự tính bằng Python 13/11/2026.
 // Chạy: node scripts/ruot-tap/l11-bai9.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl11-bai9.pdf
 //       node scripts/ruot-tap/l11-bai9.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l11-bai9/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l11-bai9.mjs';
 import { hinhL11b9 as H } from './hinh-l11-bai9.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -243,6 +244,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 3], kq: [[1, 2, 3], [4, 5, 6]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'sóng ngang 1·4 · sóng dọc 2·1 · đo xung 2·3 · môi trường, âm, bước sóng 3·1 · năng lượng, cường độ 3·2 · bẫy 3·3 · bài mẫu 4·3 · dạng 1–3 ở 6·1 · dạng 4–6 ở 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'sóng ngang 1·4 · sóng dọc 2·1 · đo xung 2·3 · môi trường, âm, bước sóng 3·1 · năng lượng, cường độ 3·2 · bẫy 3·3 · bài mẫu 4·3 · dạng 1–3 ở 6·1 · dạng 4–6 ở 7·1',
   out: process.argv[2],
 });

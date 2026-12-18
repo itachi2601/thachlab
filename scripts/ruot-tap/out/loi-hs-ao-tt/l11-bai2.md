@@ -1,0 +1,5 @@
+A 0 · B 1 · C 1
+tr.29 · Dạng 5 Ví dụ · "Hai bạn cùng quan sát…" rồi dùng tên An, Bình chưa giới thiệu; chữ "bạn" trong nội dung → "Hai học sinh An và Bình cùng quan sát…"
+C · tr.21–23 Cornell 6 câu kéo sang trang 23 toàn dòng kẻ trống, tr.31–32 hai trang Sửa bài giống hệt: trông như biểu mẫu in sẵn — khung chung, không sửa ở bài.
+Đã tính lại bằng Python: KTN 1–7 (D, A, C, B, D, A, C); thí nghiệm 5cos(2πt): 4,045 / 1,545 / −1,545 / −4,045; bài toán mẫu T = 2 s, f = 0,5 Hz, x0 = 3 cm đi chiều âm, φ′ = −π/6; thử thách 0,5 Hz, π rad/s · 2,6 cm chiều âm · 1 sớm π/2, Δt = 0,5 s; D1 ví dụ Đ-S-Đ-Đ (6,93), tự làm −8,66 → −8,7; D2 ví dụ B (−2π/3), tự làm 1/3 s → 0,33; D3 ví dụ Đ-S-Đ-Đ, tự làm B (hiệu 3π/2 → −π/2); D4 ví dụ (A 4, T 1,5, φ π/3) Đ-Đ-Đ-S, tự làm T = 1,2 s → 5,24; D5 ví dụ A (−π/3), tự làm −5,196 → −5,2; tổng hợp Đ-S-Đ-Đ (x0 = 3,46 cm; −5π/6): khớp đáp án in ngược. Mã trang 16·1…29·1, "tr.33", "tr.25–30" đúng.
+Tổng hợp 4 dòng cho 4 ý Đúng/Sai (mỗi ý một phép tính một dòng): đủ; trang 30 chỉ dư 5 mm nên không thêm.

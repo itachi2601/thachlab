@@ -5,7 +5,8 @@
 // ba bẫy, Trả bài 6 câu, bài toán mẫu nhà Minh, thử thách phân tầng, 4 dạng bài tập mẫu. Đáp số tính bằng Python 13/11/2026.
 // Chạy: node scripts/ruot-tap/l11-bai11.mjs [file.pdf]     → scripts/ruot-tap/out/ruot-tap-vl11-bai11.pdf
 //       node scripts/ruot-tap/l11-bai11.mjs --hinh         → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l11-bai11/
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l11-bai11.mjs';
 import { hinhL11b11 as H } from './hinh-l11-bai11.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -237,6 +238,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [2, 2], kq: [[1, 2], [3, 4]], khoNhat: true },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'định nghĩa 1·4 · E, B 2·1 · c, bước sóng 2·2 · lò vi sóng 3·1 · thang 3·2 · ra-đa 4·1 · bẫy 4·2 · bài mẫu 5·1 · dạng 1–2 6·1 · dạng 3–4 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'định nghĩa 1·4 · E, B 2·1 · c, bước sóng 2·2 · lò vi sóng 3·1 · thang 3·2 · ra-đa 4·1 · bẫy 4·2 · bài mẫu 5·1 · dạng 1–2 6·1 · dạng 3–4 7·1',
   out: process.argv[2],
 });
