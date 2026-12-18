@@ -283,13 +283,13 @@ ${foot(5)}</section>
 
 ${btmPages(6, { m, head, foot, tag, lines, wl, hinh })}
 ${ttPages(8, { m, head, foot, lines })}`}
-${fixPage(10, { title: 'SỬA BÀI TRÊN LỚP', ...(TOM_TAT ? { ks: [4, 3, 3, 2, 2] } : {}) })}
-${fixPage(11, { title: 'SỬA BÀI KIỂM TRA CHƯƠNG', lap: true, ks: TOM_TAT ? [4, 3, 3, 3] : [5, 5, 5, 5] })}
+${fixPage(10, { title: 'SỬA BÀI TRÊN LỚP', ...(TOM_TAT ? { ks: [5, 3, 3, 3] } : {}) })}
+${fixPage(11, { title: 'SỬA BÀI KIỂM TRA CHƯƠNG', lap: true, ks: TOM_TAT ? [5, 3, 3, 2] : [5, 5, 5, 5] })}
 <!-- TRANG 10: làm lại câu sai sau 1 tuần (retrieval cách quãng) -->
 <section class="page">
 ${head('LÀM LẠI CÂU SAI · SAU 1 TUẦN')}
 <div class="card soft" style="padding:1mm 3mm"><b>Câu lấy từ:</b> trang ${10 + OFF} (câu ……………) · trang ${11 + OFF} (câu ……………)</div>
-${[1, 2, 3, 4, 5].map((i) => `<h3><i>${i}</i>Câu …… <span class="hint">(từ trang ……)</span> &nbsp;<span class="ck"></span>lần này đúng</h3>${box(lines(3))}`).join('')}
+${(TOM_TAT ? [1, 2, 3, 4] : [1, 2, 3, 4, 5]).map((i) => `<h3><i>${i}</i>Câu …… <span class="hint">(từ trang ……)</span> &nbsp;<span class="ck"></span>lần này đúng</h3>${box(lines(TOM_TAT ? 4 : 3))}`).join('')}
 <div class="card soft" style="margin-top:1.5mm;padding:1mm 3mm"><b>Kết quả:</b> đúng ……/…… &nbsp;<span class="ck"></span>đã hỏi thầy câu còn sai</div>
 ${gioiThieu}
 ${foot(12)}</section>
@@ -311,7 +311,7 @@ const diag = await p.evaluate(() => [...document.querySelectorAll('.page')].map(
   const gt = pg.querySelector('.page>.gt');   // ô QR đặt tuyệt đối ở đáy → nội dung phải dừng trên mép ô ≥ 1 mm
   const lim = gt ? gt.getBoundingClientRect().top - 3.7795 : pg.getBoundingClientRect().bottom - 14 * 3.7795;
   let max = 0; pg.querySelectorAll('.page>*:not(.foot):not(.gt)').forEach(e => { max = Math.max(max, e.getBoundingClientRect().bottom); });
-  return `trang ${i + 1}: dư ${Math.round((lim - max) / 3.7795)} mm; katexErr=${pg.querySelectorAll('.katex-error').length}`;
+  return `trang ${i + 1}: dư ${Math.round((lim - max) / 3.7795)} mm; katexErr=${pg.querySelectorAll('.katex-error').length}${pg.querySelector('.chb') ? '; dòng sửa bài ' + [...pg.querySelectorAll('.chb')].map((c) => c.querySelectorAll('.ln').length).join(',') : ''}`;
 }));
 console.log(diag.join('\n'));
 await p.pdf({ path: out, preferCSSPageSize: true, printBackground: true });

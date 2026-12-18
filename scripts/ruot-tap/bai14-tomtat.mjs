@@ -45,6 +45,7 @@ table.gon td,table.gon th{padding:.4mm 1.5mm;font-size:var(--fs-body);line-heigh
 .co{border:0;border-top:.2mm solid var(--grid);border-radius:0;margin-bottom:0}.co:last-of-type{border-bottom:.2mm solid var(--grid)}
 .co .q{border-right:.2mm solid var(--grid);padding:1mm 2mm 1mm 0}
 .page .fig{border:0;padding:0}
+.page div[style*="border:.3mm solid var(--grid)"]{border:0!important;border-radius:0!important;padding-left:0!important;padding-right:0!important}
 .page>.top:not(:first-child){margin-top:4mm}
 h3{margin-top:2.2mm}
 /* 17/12: chú giải kí hiệu dưới công thức là nội dung cần đọc → cùng cỡ thân với lời văn (một cỡ đọc, C3) */
@@ -76,7 +77,7 @@ export const tomTatPages = ({ m, head, foot, tag, lines, wl, hinh, rkTable, rkRo
     7: { de: `Hạt nhân urani ${m('{}^{238}_{92}\\mathrm{U}')} có`, ops: ['238 nuclôn, 238 prôtôn, 92 nơtron.', '238 nuclôn, 92 prôtôn, 92 nơtron.', '238 nuclôn, 92 prôtôn, 146 nơtron.', '330 nuclôn, 92 prôtôn, 238 nơtron.'], k: 1, doc: true },
   };
   // câu chép từ tl-quiz của theory.src.html (giữ thứ tự câu, đổi chính tả theo tập: prôtôn, nơtron, êlectron); không in đáp án; doc: phương án dài → một cột
-  const ktn = (ds) => `<div class="ktn gian"><div class="mh"><span>Kiểm tra nhanh</span><span></span></div>${ds.map((c) => { const q = KTN[c];
+  const ktn = (ds) => `<div class="ktn gian" data-gian="2"><div class="mh"><span>Kiểm tra nhanh</span><span></span></div>${ds.map((c) => { const q = KTN[c];
     return `<div class="kq"><b>Câu ${c}.</b> ${q.de}</div><div class="${q.doc ? 'pa pa1' : 'pa'}">${q.ops.map((x, i) => `<div><b>${'ABCD'[i]}.</b> ${x}</div>`).join('')}</div>${lines(q.k)}`; }).join('')}</div>`;
 
   return `
@@ -190,9 +191,9 @@ ${wl('Ghi chú về đề:', 2)}
 <h3><i>2</i>Thử thách phân tầng</h3>
 <div class="fig-side" style="grid-template-columns:1fr 42mm">${box(`<div class="tth"><b>★</b><span>Hạt nhân ${m('{}^{4}_{2}\\mathrm{He}')}: <span class="nw">số prôtôn <span class="fill" style="min-width:10mm"></span>,</span> <span class="nw">số nơtron <span class="fill" style="min-width:10mm"></span></span></span></div>`
   + `<div class="tth"><b>★★</b><span>Vì sao nơtron làm hạt nhân bền hơn?</span></div>` + lines(3)
-  + `<div class="tth"><b>★★★</b><span>Hạt nhân vàng ${m('{}^{197}_{79}\\mathrm{Au}')} chiếm bao nhiêu phần thể tích nguyên tử? <span class="nw">(Bán kính nguyên tử cỡ ${m('10^{-10}')} m.)</span></span></div>` + lines(5))}${hinh.kichThuoc()}</div>
+  + `<div class="tth"><b>★★★</b><span>Hạt nhân vàng ${m('{}^{197}_{79}\\mathrm{Au}')} chiếm bao nhiêu phần thể tích nguyên tử? <span class="nw">(Bán kính nguyên tử cỡ ${m('10^{-10}')} m.)</span></span></div>` + lines(6))}${hinh.kichThuoc()}</div>
 <h3><i>3</i>Mô phỏng PhET</h3>
-${box(wl('Bắn hạt alpha (Rutherford) · Dự đoán:', 1) + wl('Thấy:', 2) + wl('Đồng vị neon · Dự đoán:', 1) + wl('Thấy / vì sao 20,18:', 2))}
+${box(wl('Rutherford · Dự đoán:', 1) + wl('Thấy:', 2) + wl('Neon · Dự đoán:', 1) + wl('Thấy, vì sao 20,18 u:', 2))}
 ${foot(6)}</section>
 
 <!-- TRANG 7–9: bài tập mẫu viết theo cấu trúc đề TN THPT của Bộ (B3–B11, E1); ví dụ để trống cho giáo viên giải mẫu trên lớp -->

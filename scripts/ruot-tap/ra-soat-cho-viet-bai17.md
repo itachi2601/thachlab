@@ -101,3 +101,13 @@ Dựng lại bằng lệnh `RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=to
 6. Dự đoán (trang 1) chỉ đủ khi học sinh ghi chữ cái. Nếu muốn học sinh ghi lí do thì cần 2 dòng, nhưng trang 1 chỉ dư 5 mm, nên giữ nguyên.
 
 **Ghi chú về `.gian`:** dòng lấp đáy trang chia vòng cho các khối trên trang. Vì vậy có câu Kiểm tra nhanh trả lời một dòng mà có tới 4–6 dòng. Nếu muốn dòng thừa dồn về Tự làm hoặc Ví dụ, đặt `data-gian="0"` cho `.ktn` (hoặc bỏ lớp `gian` ở `ktn`). Chỗ trống đáy trang 2–5 khi đó dồn vào cột Cornell hay mục kế tiếp. Thay đổi này chưa làm vì cần thầy chọn.
+
+## Đã xử lý tiếp (18/12, thầy chọn "gộp và sửa nốt")
+- Thử thách ★★★: 5 → 6 dòng (★★ giữ 3).
+- PhET: rút nhãn ("Rutherford · Dự đoán:", "Neon · Dự đoán:", "Thấy, vì sao 20,18 u:") để nhãn không ăn nửa dòng viết.
+- Sửa bài trên lớp: 4 câu, ks [5,3,3,3] (bỏ câu thứ 5 để câu Phần III đủ 4 dòng + Mẹo nhớ, không bị bớt dòng). Sửa bài kiểm tra chương: ks [5,3,3,2].
+- Làm lại câu sai: 4 câu × 4 dòng (thay 5 câu × 3).
+- Kiểm tra nhanh: dòng lấp đáy trang tối đa +2 mỗi khối (data-gian="2"), phần dư dồn cho khối khác.
+- Dự đoán trang 1: giữ 1 dòng (ghi chữ cái A/B/C là đủ; trang 1 chỉ dư 5 mm).
+- Bỏ khung ô "Làm lại câu sai" và ô ghi nhớ (chỉ khung mục cần ghi nhớ).
+- Kết quả: 16 trang, mọi trang dư 2–22 mm, không tràn; build in ra số dòng từng ô sửa bài để kiểm.
