@@ -17,6 +17,7 @@ export const tomTat = (K, T) => {
   const I = m('I'), dq = m('\\Delta q'), dt = m('\\Delta t');
   const eC = u('e=1{,}6\\cdot10^{-19}\\ \\mathrm C');
   const nCu = u('n=8{,}5\\cdot10^{28}\\ \\mathrm{m^{-3}}');
+  const tthG = (ds) => ds.map((x) => `<div class="gian" data-gian="2">${thuThach([x])}</div>`).join('');
   const fs = (w) => `grid-template-columns:1fr ${w}mm`;
   // Kiểm tra nhanh: chép tl-quiz của theory.src.html (7 câu, bỏ ô "chắc/không chắc"), không in đáp án
   const ktn = ktnTu({
@@ -106,7 +107,7 @@ ${head('BA CÁI BẪY · BÀI TOÁN MẪU')}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
 <div class="trap"><span><b>“Dòng mạnh là electron chạy như ánh sáng.”</b> Electron trôi cỡ mm/s hoặc chậm hơn; gần ${u('3\\cdot10^{8}\\ \\mathrm{m/s}')} là tốc độ điện trường lan dọc dây.</span></div>
 <div class="trap"><span><b>“Một chiều thì là không đổi.”</b> Dòng không đổi cần cả chiều <b>và</b> cường độ không đổi; dòng chỉnh lưu nhấp nhô chỉ là dòng một chiều.</span></div>
-<div class="trap"><span><b>Ampe kế mắc song song, đơn vị để nguyên.</b> Ampe kế gần như không cản dòng: nối thẳng vào hai cực pin thì dòng rất lớn, hỏng pin và ampe kế. Đổi mC ra C, phút ra giây, mm² ra m² trước khi tính.</span></div></div>
+<div class="trap"><span><b>“Ampe kế mắc song song, đơn vị để nguyên.”</b> Ampe kế gần như không cản dòng: nối thẳng vào hai cực pin thì dòng rất lớn, hỏng pin và ampe kế. Đổi mC ra C, phút ra giây, mm² ra m² trước khi tính.</span></div></div>
 ${ktn([3, 4, 5])}
 <h3><i>2</i>Bài toán mẫu: cáp kích bình ô tô</h3>${tag('3·2')}
 <div class="tt-ly fig-side" style="${fs(46)}"><div>
@@ -141,13 +142,13 @@ ${foot(5)}</section>
 ${head('BÀI TẬP VỀ NHÀ · THỬ THÁCH')}
 ${K.btvn()}
 <h3><i>2</i>Thử thách phân tầng</h3>
-${thuThach([
-    ['★', `Đèn pin chạy dòng không đổi ${u('0{,}25\\ \\mathrm A')} trong 10 phút. Tính điện lượng qua đèn.`, 2],
-    ['★★', `Pin dự phòng ghi ${nw('10 000 mAh')} phóng dòng không đổi ${u('2{,}0\\ \\mathrm A')}. Pin dùng được bao lâu? Coi điện lượng ghi trên pin đi ra hết ở dòng này.`, 3],
+${tthG([
+    ['★', `Đèn pin chạy dòng không đổi ${u('0{,}25\\ \\mathrm A')} trong 10 phút. Tính điện lượng qua đèn.`, 1],
+    ['★★', `Pin dự phòng ghi ${nw('10 000 mAh')} phóng dòng không đổi ${u('2{,}0\\ \\mathrm A')}. Pin dùng được bao lâu? Coi điện lượng ghi trên pin đi ra hết ở dòng này.`, 2],
     ['★★★', `Muốn electron đi hết 5 m dây đồng ${u('1{,}5\\ \\mathrm{mm^2}')} trong đúng 1 phút thì dòng điện phải bằng bao nhiêu? Có thực tế không? (${nCu}, ${eC})`, 4],
   ])}
 <h3><i>3</i>Mô phỏng và video thí nghiệm</h3>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:0 4mm">${phet([
+<style>.ph3 .phq{grid-template-columns:minmax(0,1fr);gap:1mm}</style><div class="ph3" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 4mm">${phet([
     ['circuit-construction-kit-dc', 'Dựng mạch, đo dòng (PhET)', wl('Dự đoán:', 1) + wl('Thấy:', 1)],
     [CLIP(2, '20261127'), 'Sạc điện thoại qua đồng hồ USB', wl('Dự đoán:', 1) + wl('Thấy:', 1)],
     [CLIP(3, '20261202'), 'Bật công tắc: electron đi đâu?', wl('Dự đoán:', 1) + wl('Thấy:', 1)],
@@ -186,7 +187,7 @@ ${vd('Phần II', `<div class="fig-side" style="${fs(46)}"><div>Dây nối bình
         `Tốc độ trôi trong đoạn ${u('1{,}0\\ \\mathrm{mm^2}')} gấp 2,5 lần trong lõi ${u('2{,}5\\ \\mathrm{mm^2}')}.`,
         `Mật độ dòng điện trong đoạn ${u('1{,}0\\ \\mathrm{mm^2}')} là ${nw('10 A/mm²')}.`]), 6)}
 ${tl('Phần I', `Dây đồng tiết diện ${u('4{,}0\\ \\mathrm{mm^2}')} mang dòng điện không đổi 16 A. Tốc độ trôi của electron trong dây là`
-  + p1(['0,029 mm/s.', '0,29 mm/s.', '2,9 mm/s.', '1,2 mm/s.']), chon())}
+  + p1(['0,029 mm/s.', '0,29 mm/s.', '2,9 mm/s.', '1,2 mm/s.']), lines(2) + chon())}
 ${foot(8)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}

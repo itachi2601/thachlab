@@ -159,16 +159,16 @@ ${head('BÀI TẬP VỀ NHÀ · THỬ THÁCH')}
 ${K.btvn()}
 <h3><i>2</i>Thử thách phân tầng</h3>
 ${thuThach([
-    ['★', `Pin ${u('\\mathcal E=3{,}0\\ \\mathrm V')}, ${Om('r=0{,}40')} nối với ${Om('R=3{,}6')}. Tính ${I} và ${U}.`, 3],
-    ['★★', `Nguồn nối ${Om('R_1=4{,}0')} thì ${A('I_1=1{,}0')}; nối ${Om('R_2=9{,}0')} thì ${A('I_2=0{,}50')}. Tìm ${E} và ${r}.`, 4],
-    ['★★★', `Xe máy: ắc quy ${u('\\mathcal E=12{,}6\\ \\mathrm V')}, mô tơ đề lấy ${A('60')}. Đèn pha còn sáng rõ khi ${m('U\\ge9{,}0\\ \\mathrm V')}. Tìm ${r} tối đa. Ắc quy mới (${Om('0{,}02')}) và ắc quy yếu (${Om('0{,}05')}), cái nào đạt?`, 5],
+    ['★', `Pin ${u('\\mathcal E=3{,}0\\ \\mathrm V')}, ${Om('r=0{,}40')} nối với ${Om('R=3{,}6')}. Tính ${I} và ${U}.`, 2],
+    ['★★', `Nối ${Om('R_1=4{,}0')} thì ${A('I_1=1{,}0')}; nối ${Om('R_2=9{,}0')} thì ${A('I_2=0{,}50')}. Tìm ${E}, ${r}.`, 3],
+    ['★★★', `Xe máy: ắc quy ${u('\\mathcal E=12{,}6\\ \\mathrm V')}, mô tơ đề lấy ${A('60')}. Đèn pha còn sáng rõ khi ${m('U\\ge9{,}0\\ \\mathrm V')}. Tìm ${r} tối đa. Ắc quy mới (${Om('0{,}02')}) và ắc quy yếu (${Om('0{,}05')}), cái nào đạt?`, 3],
   ])}
 <h3><i>3</i>Mô phỏng và video thí nghiệm</h3>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:0 4mm">${phet([
     ['circuit-construction-kit-dc', 'Pin có điện trở trong (PhET, màn Lab)', wl('Dự đoán:', 1) + wl('Thấy:', 1)],
-    [CLIP(1), 'Tụ nạp sẵn và pin cùng nuôi điện trở', wl('Dự đoán:', 1) + wl('Thấy:', 1)],
-    [CLIP(2), 'Vôn kế ở hai cực pin khi đổi R', wl('Dự đoán:', 1) + wl('Thấy:', 1)],
     [CLIP(3), 'Nối tắt pin mới và pin đã dùng', wl('Dự đoán:', 1) + wl('Thấy:', 1)],
+    [CLIP(1), 'Tụ nạp sẵn và pin cùng nuôi điện trở', wl('Thấy:', 1)],
+    [CLIP(2), 'Vôn kế ở hai cực pin khi đổi R', wl('Thấy:', 1)],
   ])}</div>
 ${foot(6)}</section>
 
@@ -183,7 +183,7 @@ ${vd('Phần II', `Ắc quy ${u('\\mathcal E=12\\ \\mathrm V')} cho dòng điệ
         `Pin ${V('1{,}5')} đưa cùng lượng điện tích đó qua nguồn: công lực lạ là ${u('1{,}8\\cdot10^{3}\\ \\mathrm J')}.`,
         'Trong ắc quy, lực lạ đưa điện tích dương từ cực (+) sang cực (−).']), 3)}
 ${tl('Phần I', `Pin có suất điện động ${V('9{,}0')}. Công của lực lạ khi đưa ${u('20\\ \\mathrm C')} điện tích dương qua nguồn là`
-  + p1([u('2{,}2\\ \\mathrm J'), u('0{,}45\\ \\mathrm J'), u('180\\ \\mathrm J'), u('29\\ \\mathrm J')]), chon())}
+  + p1([u('2{,}2\\ \\mathrm J'), u('0{,}45\\ \\mathrm J'), u('180\\ \\mathrm J'), u('29\\ \\mathrm J')]), lines(2) + chon())}
 <h3><i>2</i>Dạng 2 · Định luật Ohm cho toàn mạch: I, U hai cực ★</h3>${tag('7·2')}
 ${vd('Phần III', `<div class="fig-side" style="${fs(32)}"><div>Nguồn điện có suất điện động ${V('4{,}5')}, điện trở trong ${Om('0{,}60')} nối với điện trở ${Om('R=8{,}4')} thành mạch kín. Hiệu điện thế giữa hai cực nguồn bằng bao nhiêu vôn?</div>${H.mach('')}</div>`, 3)}
 ${tl('Phần III', `Nguồn điện có suất điện động ${V('9{,}0')}, điện trở trong ${Om('1{,}2')} nối với điện trở ${Om('R=5{,}0')} thành mạch kín. Hiệu điện thế giữa hai cực nguồn bằng bao nhiêu vôn? <i>(Làm tròn kết quả đến chữ số hàng phần mười.)</i>`, lines(2) + p3())}
@@ -210,7 +210,7 @@ ${vd('Phần II', `<div class="fig-side" style="${fs(38)}"><div>Đèn pin dùng 
         `Cường độ dòng điện qua bóng đèn là ${A('1{,}5')}.`,
         `Cường độ dòng điện qua mỗi pin là ${A('1{,}5')}.`]), 3)}
 ${tl('Phần I', `<div class="fig-side" style="${fs(44)}"><div>Bốn pin giống nhau, mỗi pin ${V('1{,}5')}, ${Om('0{,}50')}, mắc nối tiếp nhưng pin thứ ba bị lắp ngược; mạch ngoài là điện trở ${Om('R=4{,}0')}. Cường độ dòng điện qua ${R} là</div>${H.nguoc()}</div>`
-  + p1([A('1{,}0'), A('0{,}75'), A('1{,}5'), A('0{,}50')]), chon())}
+  + p1([A('1{,}0'), A('0{,}75'), A('1{,}5'), A('0{,}50')]), lines(2) + chon())}
 <h3><i>6</i>Bài tổng hợp: ắc quy xe máy lúc đề</h3>${tag('9·2')}
 ${tl('Phần II · gộp dạng 1–5', `Một ắc quy xe máy. Chỉ bật đèn pha: ampe kế chỉ ${A('2{,}0')}, vôn kế ở hai cực ắc quy chỉ ${V('12{,}5')}. Bấm đề: dòng điện qua ắc quy là ${A('60')}, vôn kế chỉ ${V('9{,}6')}.`
   + p2([`Điện trở trong của ắc quy là ${Om('0{,}050')}.`,

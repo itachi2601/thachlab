@@ -30,7 +30,7 @@ export const tomTat = (K, T) => {
   return `
 <!-- TRANG 1: mục tiêu, dự đoán, điện trở, đường đặc trưng vôn – ampe -->
 <section class="page">
-${head('BÀI 23 · ĐIỆN TRỞ. ĐỊNH LUẬT OHM', K.sub)}
+${head('BÀI 23 · ĐIỆN TRỞ. <span>Đ</span>ỊNH LUẬT OHM', K.sub)}
 <h3><i>1</i>Mục tiêu</h3>
 <div class="card soft">
 <div style="margin:.3mm 0"><span class="ck"></span>Tính <b>điện trở</b> ${m('R=U/I')}, đổi đúng kΩ, mA; dùng <b>định luật Ohm</b></div>
@@ -153,11 +153,11 @@ ${head('BÀI TẬP VỀ NHÀ · THỬ THÁCH')}
 ${K.btvn()}
 <h3><i>2</i>Thử thách phân tầng</h3>
 <div class="fig-side" style="${fs(44)}"><div>${thuThach([
-    ['★', `Điện trở ${Om('470')} mắc vào ${V('9{,}4')}. Tính ${m('I')} ra mA.`, 2],
+    ['★', `Điện trở ${Om('470')} mắc vào ${V('9{,}4')}. Tính ${m('I')} ra mA.`, 1],
     ['★★', `Hình bên: đường đứt nối ${m('O')} với điểm ${nw('(6,0 V; 0,50 A)')} của bảng đo đèn. Điểm đo ${nw('(2,0 V; 0,26 A)')} nằm trên hay dưới đường đứt? Vì sao?`, 3],
   ])}</div>${H.luoiDen('Đường đứt: R = 12 Ω không đổi.')}</div>
 ${thuThach([
-    ['★★★', `Cuộn dây đồng động cơ máy giặt: ${Om('1{,}50')} ở ${oC('20')} (${nw(m('\\alpha_{\\mathrm{Cu}}=4{,}3\\cdot10^{-3}\\ \\mathrm{K^{-1}}'))}). Chạy một giờ, tắt máy đo ngay được ${Om('1{,}80')}. Nhiệt độ cuộn dây lúc đó bao nhiêu? Vì sao phải đo “ngay”?`, 4],
+    ['★★★', `Cuộn dây đồng máy giặt: ${Om('1{,}50')} ở ${oC('20')} (${nw(m('\\alpha_{\\mathrm{Cu}}=4{,}3\\cdot10^{-3}\\ \\mathrm{K^{-1}}'))}); chạy một giờ, tắt máy đo ngay: ${Om('1{,}80')}. Tìm nhiệt độ cuộn dây. Vì sao phải đo “ngay”?`, 3],
   ])}
 <h3><i>3</i>Mô phỏng và video thí nghiệm</h3>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:0 4mm">${phet([
@@ -181,7 +181,7 @@ ${vd('Phần II', `Hai linh kiện X và Y: một là điện trở thuần, m�
         'Đường đặc trưng của Y là đường thẳng qua gốc.',
         'Y là NTC: dòng lớn làm Y nóng, điện trở giảm.']), 3)}
 ${tl('Phần I', `Một linh kiện cho các số đo ${nw('(2,0 V; 0,40 A)')}, ${nw('(4,0 V; 0,62 A)')}, ${nw('(6,0 V; 0,75 A)')}, mỗi lần chờ ổn định. Linh kiện này là`
-  + p1([`điện trở thuần ${Om('5{,}0')}.`, 'bóng đèn sợi đốt.', 'điện trở nhiệt NTC.', 'dây đồng giữ ở nhiệt độ không đổi.']), chon())}
+  + p1([`điện trở thuần ${Om('5{,}0')}.`, 'bóng đèn sợi đốt.', 'điện trở nhiệt NTC.', 'dây đồng giữ ở nhiệt độ không đổi.']), lines(2) + chon())}
 ${foot(7)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
@@ -202,7 +202,7 @@ ${vd('Phần II', `Dây nung bàn là bằng nicrom: ở ${oC('20')} có ${m('R_
         'Lúc vừa cắm (dây 20 °C), dòng gấp 1,1 lần dòng khi nóng.',
         `Điện trở suất khi nóng vẫn là ${nw(m('1{,}10\\cdot10^{-6}\\ \\Omega{\\cdot}\\mathrm m'))}.`]), 4)}
 ${tl('Phần I', `Dây tóc vonfram: ${m('R_0=10\\ \\Omega')} ở ${oC('20')}; ${aK('4{,}5')}. Đèn cắm vào ${V('220')}, khi sáng dây tóc ở ${oC('2\\,020')}. Dòng điện lúc vừa bật (dây ${oC('20')}) gấp mấy lần dòng lúc sáng?`
-  + p1(['4,5 lần.', '9,0 lần.', '10 lần.', '11 lần.']), chon())}
+  + p1(['4,5 lần.', '9,0 lần.', '10 lần.', '11 lần.']), lines(2) + chon())}
 <h3><i>6</i>Bài tổng hợp: dây tóc bóng đèn 12 V</h3>${tag('9·2')}
 ${tl('Phần II · gộp dạng 1, 3, 4, 5', `Bóng đèn 12 V có dây tóc vonfram, ${m('R_0=4{,}0\\ \\Omega')} ở ${oC('20')}; ${aK('4{,}5')}. Khi đèn sáng bình thường, dòng điện qua đèn là ${A('0{,}30')}.`
   + p2([`Khi sáng bình thường, điện trở dây tóc là ${Om('40')}.`,

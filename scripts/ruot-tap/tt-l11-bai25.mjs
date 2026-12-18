@@ -10,6 +10,7 @@ export const traTT = 'năng lượng điện, kWh 1·1 · công suất, nhãn 2�
 const CLIP = (n, ngay) => `https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-nang-luong-dien-0${n}-${ngay}.mp4`;
 
 export const tomTat = (K, T) => {
+  const tthG = (ds) => ds.map((x) => `<div class="gian" data-gian="2">${thuThach([x])}</div>`).join('');
   const { m, head, foot, tag } = K;
   const { tl, vd, p1, p2, p3, chon, cot, ktnTu, phet, thuThach, wl, lines } = T;
   const nw = (s) => `<span class="nw">${s}</span>`;
@@ -156,13 +157,13 @@ ${foot(5)}</section>
 ${head('BÀI TẬP VỀ NHÀ · THỬ THÁCH')}
 ${K.btvn()}
 <h3><i>2</i>Thử thách phân tầng</h3>
-${thuThach([
+${tthG([
     ['★', `Tủ lạnh chạy suốt ngày đêm, công suất trung bình ${W('50')} (máy nén có lúc nghỉ). Giá điện ${gia}. Tính điện năng và tiền điện một ngày.`, 2],
     ['★★', `Ấm ${nhan(220, 1800)} dùng đúng định mức, đun ${u('1{,}0\\ \\mathrm{kg}')} nước từ ${oC('25')} lên ${oC('100')} hết 200 s. Nhiệt dung riêng của nước ${u('c=4200\\ \\mathrm{J/(kg\\cdot K)}')}. Tính hiệu suất của ấm.`, 3],
     ['★★★', `Nguồn ${m('\\mathcal E=12\\ \\mathrm V')}, ${m('r=1{,}0\\ \\Omega')} nuôi biến trở ${m('R')}. Thử ${m('R')} = 0,5; 1,0; 2,0 Ω: ${m('R')} nào cho mạch ngoài công suất lớn nhất? Hiệu suất lúc đó?`, 4],
   ])}
 <h3><i>3</i>Video thí nghiệm</h3>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:0 4mm">${phet([
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 3mm">${phet([
     [CLIP(1, '20261203'), 'Hai ấm điện, hai công tơ', wl('Thấy:', 1)],
     [CLIP(2, '20261127'), 'Đèn xe máy 12 V – 21 W', wl('Thấy:', 1)],
     [CLIP(3, '20261127'), 'Hiệu suất pin theo điện trở R', wl('Thấy:', 1)],
@@ -182,7 +183,7 @@ ${vd('Phần II', `Một bàn là ghi ${nhan(220, 1100)}. Ở khu vực xa trạ
         `Công suất thực của bàn là bằng ${W('880')}.`,
         `Bàn là chạy liên tục 30 phút ở hiệu điện thế này thì tiêu thụ ${kWh('0{,}352')}.`]), 3)}
 ${tl('Phần I', `Một ấm điện ghi ${nhan(220, 1000)} được dùng ở hiệu điện thế ${V('198')}. Coi điện trở của ấm không đổi. Công suất thực của ấm là`
-  + p1(['900 W.', '810 W.', '1000 W.', '1222 W.']), chon())}
+  + p1(['900 W.', '810 W.', '1000 W.', '1222 W.']), lines(2) + chon())}
 ${foot(7)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
@@ -203,9 +204,9 @@ ${vd('Phần II', `Ắc quy xe máy có ${m('\\mathcal E=12\\ \\mathrm V')}, ${m
         `Dây chập làm điện trở mạch ngoài chỉ còn ${Om('0{,}010')}: dòng điện bằng ${A('300')}.`,
         `Lúc chập, công suất toả nhiệt trong ắc quy bằng ${W('900')}.`]), 3)}
 ${tl('Phần I', `Một ấm điện ${nhan(220, 2000)} được cắm qua một cầu chì. Nên chọn cầu chì có dòng định mức`
-  + p1(['5 A.', '10 A.', '25 A.', '40 A.']), chon())}
+  + p1(['5 A.', '10 A.', '25 A.', '40 A.']), lines(2) + chon())}
 <h3><i>6</i>Bài tổng hợp: ắc quy nuôi dây sưởi</h3>${tag('9·2')}
-${tl('Phần II · gộp dạng 1–5', `Bộ ắc quy ${m('\\mathcal E=12\\ \\mathrm V')}, ${m('r=0{,}50\\ \\Omega')} nối qua cầu chì 3 A với một dây sưởi ghi ${nhan(12, 24)}; coi điện trở dây sưởi không đổi, bỏ qua điện trở dây nối.`
+${tl('Phần II · gộp dạng 1, 2, 4, 5', `Bộ ắc quy ${m('\\mathcal E=12\\ \\mathrm V')}, ${m('r=0{,}50\\ \\Omega')} nối qua cầu chì 3 A với một dây sưởi ghi ${nhan(12, 24)}; coi điện trở dây sưởi không đổi, bỏ qua điện trở dây nối.`
   + p2([`Điện trở của dây sưởi bằng ${Om('6{,}0')}.`,
         `Dây sưởi chạy 2 giờ tiêu thụ ${kWh('0{,}048')}.`,
         'Hiệu suất của nguồn khoảng 92 %.',
