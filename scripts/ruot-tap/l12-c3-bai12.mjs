@@ -9,6 +9,8 @@ import { dirname as dn, resolve as rs } from 'node:path';
 import { fileURLToPath as fu } from 'node:url';
 import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, yn } from './khung.mjs';
 import { hinhL12c3b12 as H } from './hinh-l12-c3-bai12.mjs';
+import { tomTat, traTT } from './tt-l12-c3-bai12.mjs';
+import { TOM_TAT } from './khung.mjs';
 
 if (process.argv[2] === '--hinh') {
   const { createRequire } = await import('node:module');
@@ -35,7 +37,7 @@ if (process.argv[2] === '--hinh') {
   process.exit(0);
 }
 
-const K = khoiTao({ bai: 12, lid: 13, ten: 'HIỆN TƯỢNG CẢM ỨNG ĐIỆN TỪ', lop: 12, baiDau: 9, sub: 'Vật lí 12 · Chương 3: Từ trường' });
+const K = khoiTao({ bai: TOM_TAT ? 16 : 12, lid: 13, ten: 'HIỆN TƯỢNG CẢM ỨNG ĐIỆN TỪ', lop: 12, baiDau: 9, sub: 'Vật lí 12 · Chương 3: Từ trường' });
 const { head, h3, foot } = K;
 const fs = (w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
 const tb = (s) => `<div><b>${s}</b><span class="ck" style="float:right;margin:0"></span></div>`;
@@ -251,9 +253,10 @@ const tuongTu = {
 };
 
 await K.dung({
+  tomTat,
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'từ thông 1·4 · thí nghiệm điện kế 2·1 · hiện tượng 2·3 · bẫy từ thông lớn 2·4 · Lenz 3·1 · ống nhôm 3·3 · Faraday 4·1 · thanh trượt 4·2 · bài toán mẫu 5·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tra: TOM_TAT ? traTT : 'từ thông 1·4 · thí nghiệm điện kế 2·1 · hiện tượng 2·3 · bẫy từ thông lớn 2·4 · Lenz 3·1 · ống nhôm 3·3 · Faraday 4·1 · thanh trượt 4·2 · bài toán mẫu 5·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2] ?? rs(dn(fu(import.meta.url)), 'out/ruot-tap-vl12-c3-bai12.pdf'),
 });
