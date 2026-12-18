@@ -91,6 +91,16 @@ export const hinhL10b5 = {
     b += T(160, 92, '1 vòng = 111 m', { a: 'middle', w: 700 });
     return wrap('0 0 320 184', b, c, 'Đường đua trượt băng nhìn từ trên xuống');
   },
+  // Bố cục tóm tắt (18/12) · Dự đoán theo theory.src.html: đạp xe một vòng quanh hồ 1 200 m, về đúng cổng cũ
+  hoXe: (c = 'Một vòng 1 200 m, hết 300 s.') => {
+    let b = defs('hx1');
+    b += `<rect x="14" y="14" width="292" height="140" rx="70" fill="#fff" stroke="${INK}" stroke-width="${SW}"/>`;
+    b += `<rect x="52" y="52" width="216" height="64" rx="32" fill="#eef3fb" stroke="${INK}" stroke-width="${SW}"/>`;
+    b += ln(160, 116, 160, 154, RED, 5) + T(160, 176, 'cổng công viên', { a: 'middle', c: RED });
+    b += arr(186, 136, 246, 136, 'hx1', BLUE, '6 4') + arr(246, 34, 186, 34, 'hx1', BLUE, '6 4');
+    b += T(160, 80, 'hồ', { a: 'middle' }) + T(160, 104, '1 vòng = 1 200 m', { a: 'middle', w: 700 });
+    return wrap('0 0 320 184', b, c, 'Đường đạp xe quanh hồ nhìn từ trên xuống');
+  },
   // Trang 2 · thí nghiệm: bấm giờ đi bộ qua 10 m
   diBo: (c = 'Bấm giờ lúc chân chạm vạch 1 và vạch 2.') => {
     let b = defs('db1') + defs('db2');
@@ -183,7 +193,7 @@ export const hinhL10b5 = {
     b += arr(A[0], A[1], C[0] - 4, C[1] + 4, 'lt2', RED, '8 4') + T(88, 44, 'd = ?', { c: RED, w: 700, a: 'end' });
     b += `<path d="M${B[0] - 12},${B[1]} L${B[0] - 12},${B[1] - 12} L${B[0]},${B[1] - 12}" fill="none" stroke="${INK}" stroke-width="1.8"/>`;
     b += T(A[0], A[1] + 22, 'A', { w: 700, a: 'middle' }) + T(B[0], B[1] + 22, 'B', { w: 700, a: 'middle' }) + T(C[0] - 8, C[1] + 8, 'C', { w: 700, a: 'end' });
-    b += T(96, 86, '480 m', { a: 'middle' }) + T(184, 60, '360', {});
+    b += T(96, 86, '480 m', { a: 'middle' }) + T(168, 60, '360 m', { a: 'end' });
     b += arr(226, 60, 226, 22, 'lt1', INK) + T(224, 84, 'Bắc', { a: 'middle', size: 16 });
     return wrap('0 0 240 118', b, c, 'Lộ trình gấp khúc');
   },

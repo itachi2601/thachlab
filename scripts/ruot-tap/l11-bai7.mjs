@@ -7,7 +7,8 @@
 // Đáp số Bài tương tự (tuongTu.dap) tính bằng Python 13/11/2026.
 // Chạy: node scripts/ruot-tap/l11-bai7.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl11-bai7.pdf
 //       node scripts/ruot-tap/l11-bai7.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l11-bai7/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l11-bai7.mjs';
 import { hinhL11b7 as H } from './hinh-l11-bai7.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -245,6 +246,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang: dang.map((d) => (d.hinh ? { ...d, de: `<div class="fig-side" style="grid-template-columns:1fr 46mm"><div>${d.de}</div>${d.hinh()}</div>` } : d)), tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'bốn họ 1·4 · họ 1 1·5 · đo W theo A 2·1 · họ 2 2·2 · đồ thị theo x 2·3 · theo t 3·1 · con lắc đơn 3·2 · bẫy 3·4 · bài toán mẫu 4·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'bốn họ 1·4 · họ 1 1·5 · đo W theo A 2·1 · họ 2 2·2 · đồ thị theo x 2·3 · theo t 3·1 · con lắc đơn 3·2 · bẫy 3·4 · bài toán mẫu 4·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });
