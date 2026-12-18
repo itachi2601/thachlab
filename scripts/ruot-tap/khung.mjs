@@ -466,7 +466,7 @@ export function tachTrang({ start, bai, ghiSau, nhom, catDong, gon = false, noi 
   for (let t = w.nextNode(); t; t = w.nextNode()) {
     if (t.parentElement.closest('.katex,svg,.tag,.foot')) continue;
     let v = t.textContent;
-    v = v.replace(/(?<![\p{L}\d,.])\d+·\d+(?![\d,])/gu, (a) => tagMap[a] ?? a);   // không đụng D5·2 (đáp số bài tương tự), 1,6·10
+    v = v.replace(/(?<![\p{L}\d,.])\d+·\d+(?!\d|,\d)/gu, (a) => tagMap[a] ?? a);   // không đụng D5·2 (đáp số bài tương tự), 1,6·10
     v = v.replace(/\b(tr\.\s?|trang\s)(\d+)(\s?[–-]\s?)?(\d+)?/g, (a, p, x, d, y) => p + doi(x, false) + (y ? d + doi(y, true) : d ?? ''));
     if (v !== t.textContent) t.textContent = v;
   }

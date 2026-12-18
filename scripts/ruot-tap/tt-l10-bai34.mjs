@@ -163,7 +163,7 @@ ${foot(6)}</section>
 ${head('BÀI TẬP MẪU', 'Đề theo cấu trúc đề thi tốt nghiệp THPT: Phần I chọn A–D, Phần II Đúng/Sai, Phần III trả lời ngắn')}
 <h3><i>1</i>Dạng 1 · Khối lượng riêng và áp suất ${m('p=F/S')}&nbsp;★</h3>${tag('7·1')}
 <div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần I', `Một khối kim loại hình hộp chữ nhật kích thước ${nw('3,0 cm × 4,0 cm × 15 cm')}, khối lượng 1,26 kg, đặt trên mặt bàn nằm ngang. Lấy ${u('g=10\\ \\mathrm{m/s^2}')}. Khi dựng đứng khối trên mặt nhỏ nhất (${nw('3,0 cm × 4,0 cm')}), áp suất khối ép lên mặt bàn là`
-  + p1([u('1{,}05\\ \\mathrm{Pa}'), u('1050\\ \\mathrm{Pa}'), u('2100\\ \\mathrm{Pa}'), u('10\\,500\\ \\mathrm{Pa}')], true), 0)}${H.khoiHop('Cùng một khối, hai cách đặt trên bàn.')}</div>
+  + p1([u('1{,}05\\ \\mathrm{Pa}'), u('1050\\ \\mathrm{Pa}'), u('2100\\ \\mathrm{Pa}'), u('10\\,500\\ \\mathrm{Pa}')]), 0)}${H.khoiHop('Cùng một khối, hai cách đặt trên bàn.')}</div>
 ${tl('Phần I', `Một khối sắt hình hộp kích thước ${nw('2,0 cm × 5,0 cm × 12 cm')}, khối lượng 936 g. Khối lượng riêng của sắt là`
   + p1([u('7{,}8\\ \\mathrm{kg/m^3}'), u('780\\ \\mathrm{kg/m^3}'), u('7800\\ \\mathrm{kg/m^3}'), u('78\\,000\\ \\mathrm{kg/m^3}')]), chon())}
 <h3><i>2</i>Dạng 2 · Áp suất chất lỏng theo độ sâu ${m('p=\\rho gh')}&nbsp;★</h3>${tag('7·2')}
