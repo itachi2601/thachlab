@@ -35,7 +35,7 @@ if (process.argv[2] === '--hinh') {
   process.exit(0);
 }
 
-const K = khoiTao({ bai: 8, lid: 9, ten: 'ÁP SUẤT · ĐỘNG NĂNG CỦA PHÂN TỬ KHÍ', lop: 12, baiDau: 5, sub: 'Vật lí 12 · Chương 2: Khí lí tưởng' });
+const K = khoiTao({ bai: TOM_TAT ? 12 : 8, lid: 9, ten: 'ÁP SUẤT · ĐỘNG NĂNG CỦA PHÂN TỬ KHÍ', lop: 12, baiDau: 5, sub: 'Vật lí 12 · Chương 2: Khí lí tưởng' });
 const { head, h3, foot } = K;
 const fs = (w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
 const tb = (s) => `<div><b>${s}</b><span class="ck" style="float:right;margin:0"></span></div>`;
