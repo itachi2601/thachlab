@@ -6,7 +6,8 @@
 // Đáp số Bài tương tự (tuongTu.dap) và các ô "em tự tính" tính bằng Python 12/11/2026.
 // Chạy: node scripts/ruot-tap/l12-bai2.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl12-bai2.pdf
 //       node scripts/ruot-tap/l12-bai2.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l12-bai2/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, MOC } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, MOC, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l12-bai2.mjs';
 // Kiểu mộc (RUOT_TAP_KIEU=moc): bỏ ô tick tự đánh giá (ô tick là lựa chọn trả lời thì giữ), nhãn viết như lời nói thường
 const ckM = MOC ? '' : ck;
 import { hinhL12b2 as H } from './hinh-l12-bai2.mjs';
@@ -250,6 +251,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 3], kq: [[1, 2, 3], [4, 5, 6]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'cân bằng nhiệt 1·4 · Celsius 2·1 · hai mốc 2·2 · Kelvin 3·1 · Fahrenheit 3·2 · bảng đổi 3·3 · nhiệt kế 4·2 · bẫy 4·3 · bài toán mẫu 5·2 · dạng 1–3 → 6·1 · dạng 4–6 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'cân bằng nhiệt 1·4 · Celsius 2·1 · hai mốc 2·2 · Kelvin 3·1 · Fahrenheit 3·2 · bảng đổi 3·3 · nhiệt kế 4·2 · bẫy 4·3 · bài toán mẫu 5·2 · dạng 1–3 → 6·1 · dạng 4–6 → 7·1',
   out: process.argv[2],
 });
