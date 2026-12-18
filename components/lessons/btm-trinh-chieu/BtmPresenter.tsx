@@ -91,7 +91,9 @@ export default function BtmPresenter({
     const out: Nhip[] = [{ k: "de" }];
     if (bai.kien_thuc_html) out.push({ k: "kt" });
     bai.buoc.forEach((buoc, b) => {
-      const coHoi = !!buoc.hoi || !!buoc.lua_chon?.length || !buoc.dong.length;
+      // Câu `hoi` dạng khẩu hiệu (nhắc lại tên bước thành câu hỏi) không chiếu nữa (thầy chốt 18/12/2026):
+      // bước chỉ dừng ở nhịp "hỏi lớp" khi có phương án `lua_chon` cho lớp chọn.
+      const coHoi = !!buoc.lua_chon?.length || !buoc.dong.length;
       for (let n = coHoi ? 0 : 1; n <= buoc.dong.length; n++) out.push({ k: "buoc", b, n });
     });
     out.push({ k: "het" });
@@ -489,11 +491,10 @@ export default function BtmPresenter({
                         <span className={s.buocSo}>{i + 1}</span>
                         <span>{b.tieu_de}</span>
                       </h2>
-                      {(b.hoi || b.lua_chon) && (
+                      {!!b.lua_chon?.length && (
                         <div className={s.hoi} data-mo={hien === 0}>
                           <span className={s.hoiNhan}>Hỏi lớp</span>
                           <div>
-                            {b.hoi && <H html={b.hoi} className="block" />}
                             {b.lua_chon && (
                               <ol className={s.luaChon}>
                                 {b.lua_chon.map((c, j) => (
