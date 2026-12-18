@@ -29,6 +29,10 @@ h1,h2{margin:0;line-height:1.15}
 h1{font-size:2.4em} h2{font-size:1.3em}
 p{margin:0}
 ul{margin:0;padding-left:1.1em} li{margin:.12em 0}
+/* ul.cap = ý mẹ (đậm) + ý con thụt vào, gạch đầu dòng: mỗi ý một dòng, phân cấp (thầy chốt 18/12/2026) */
+/* ul.sai = giải thích phương án sai, mỗi phương án một dòng (thầy chốt 18/12/2026) */
+ul.sai{list-style:none;padding-left:0} ul.sai li{margin:.05em 0}
+ul.cap>li{font-weight:700} ul.cap ul{font-weight:400;list-style:"–  ";padding-left:1.3em}
 .giua{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.6vh}
 .hoi{font-weight:800}
 ol.opt{list-style:none;margin:0;padding:0;display:grid;gap:.7vh}
@@ -434,7 +438,7 @@ table.gon th,table.gon td{padding:.06em .4em}
     <li><b>D.</b>$8\ \text{m/s}^2$</li>
   </ol>
   <button class="mo" data-mo="a5f">Mở đáp án → đánh dấu "Đúng?"</button>
-  <div class="an" id="a5f" hidden><p><b>B.</b> $m_1a_1=m_2a_2$ → $a_2=\dfrac{1\cdot4}{2}=2\ \text{m/s}^2$.</p><p class="nho">C: quên khối lượng · D: nhân thay vì chia · A: quên nhân $a_1$.</p></div>
+  <div class="an" id="a5f" hidden><p><b>B.</b> $m_1a_1=m_2a_2$ → $a_2=\dfrac{1\cdot4}{2}=2\ \text{m/s}^2$.</p><ul class="nho sai"><li><b>C:</b> quên khối lượng</li><li><b>D:</b> nhân thay vì chia</li><li><b>A:</b> quên nhân $a_1$</li></ul></div>
 </section>
 
 <section class="man" id="m5g">

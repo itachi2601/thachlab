@@ -30,6 +30,10 @@ h1,h2{margin:0;line-height:1.15}
 h1{font-size:2.4em} h2{font-size:1.3em}
 p{margin:0}
 ul{margin:0;padding-left:1.1em} li{margin:.12em 0}
+/* ul.cap = ý mẹ (đậm) + ý con thụt vào, gạch đầu dòng: mỗi ý một dòng, phân cấp (thầy chốt 18/12/2026) */
+/* ul.sai = giải thích phương án sai, mỗi phương án một dòng (thầy chốt 18/12/2026) */
+ul.sai{list-style:none;padding-left:0} ul.sai li{margin:.05em 0}
+ul.cap>li{font-weight:700} ul.cap ul{font-weight:400;list-style:"–  ";padding-left:1.3em}
 .giua{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.6vh}
 .hoi{font-weight:800}
 ol.opt{list-style:none;margin:0;padding:0;display:grid;gap:.7vh}
@@ -431,7 +435,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
       <p class="nhin">Ắc quy $12{,}6$ V, $r=0{,}05\ \Omega$; mô tơ đề lấy $60$ A.<br>Tính $U$ giữa hai cực, ghi ô 25·3.</p>
       <button class="mo" data-mo="a6">Mở: đáp án</button>
       <div class="an" id="a6" hidden><p>$U=12{,}6-60\cdot0{,}05=9{,}6$ V</p><p><b>C.</b> Dòng đề lớn, $Ir$ lớn: hai cực tụt áp, đèn tối. $\mathcal E$ không đổi (Bẫy 1).</p>
-        <p class="nho">A: đèn vẫn nối thẳng hai cực · B: ắc quy không hết rồi tự nạp · D: dây chưa kịp nóng trong một giây.</p></div>
+        <ul class="nho sai"><li><b>A:</b> đèn vẫn nối thẳng hai cực</li><li><b>B:</b> ắc quy không hết rồi tự nạp</li><li><b>D:</b> dây chưa kịp nóng trong một giây</li></ul></div>
     </div>
   </div>
 </section>

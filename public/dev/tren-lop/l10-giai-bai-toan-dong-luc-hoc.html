@@ -30,6 +30,10 @@ h1,h2{margin:0;line-height:1.15}
 h1{font-size:2.4em} h2{font-size:1.3em}
 p{margin:0}
 ul{margin:0;padding-left:1.1em} li{margin:.12em 0}
+/* ul.cap = ý mẹ (đậm) + ý con thụt vào, gạch đầu dòng: mỗi ý một dòng, phân cấp (thầy chốt 18/12/2026) */
+/* ul.sai = giải thích phương án sai, mỗi phương án một dòng (thầy chốt 18/12/2026) */
+ul.sai{list-style:none;padding-left:0} ul.sai li{margin:.05em 0}
+ul.cap>li{font-weight:700} ul.cap ul{font-weight:400;list-style:"–  ";padding-left:1.3em}
 .giua{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.6vh}
 .hoi{font-weight:800}
 ol.opt{list-style:none;margin:0;padding:0;display:grid;gap:.7vh}
@@ -370,7 +374,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
     <button class="mo" data-mo="a4">Mở đáp án</button>
     <div class="an" id="a4" hidden>
       <p><b>D.</b> $a=10\,(0{,}5-0{,}2\cdot0{,}866)\approx3{,}3\ \text{m/s}^2$</p>
-      <p class="nho">A: quên ma sát · B: lấy ma sát $\mu mg$ · C: cộng ma sát thay vì trừ.</p>
+      <ul class="nho sai"><li><b>A:</b> quên ma sát</li><li><b>B:</b> lấy ma sát $\mu mg$</li><li><b>C:</b> cộng ma sát thay vì trừ</li></ul>
     </div>
   </div>
 </section>
@@ -484,7 +488,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
       <button class="mo" data-mo="a6">Mở: ai tới trước</button>
       <div class="an" id="a6" hidden><p><b>C.</b> Hai người tới gần như cùng lúc: $a=g(\sin\alpha-\mu\cos\alpha)$ không chứa $m$.</p></div>
       <button class="mo" data-mo="a7">Mở: vì sao</button>
-      <div class="an" id="a7" hidden><p class="nho">A, B: nặng gấp đôi thì lực kéo xuống dốc gấp đôi, nhưng ma sát và khối lượng cũng gấp đôi · D: ma sát của bạn lớn hơn, nhưng chỉ lớn theo đúng tỉ lệ khối lượng.</p></div>
+      <div class="an" id="a7" hidden><ul class="nho sai"><li><b>A, B:</b> nặng gấp đôi thì lực kéo xuống dốc gấp đôi, nhưng ma sát và khối lượng cũng gấp đôi</li><li><b>D:</b> ma sát của bạn lớn hơn, nhưng chỉ lớn theo đúng tỉ lệ khối lượng</li></ul></div>
     </div>
   </div>
 </section>

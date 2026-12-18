@@ -29,6 +29,10 @@ h1,h2{margin:0;line-height:1.15}
 h1{font-size:2.4em} h2{font-size:1.3em}
 p{margin:0}
 ul{margin:0;padding-left:1.1em} li{margin:.12em 0}
+/* ul.cap = ý mẹ (đậm) + ý con thụt vào, gạch đầu dòng: mỗi ý một dòng, phân cấp (thầy chốt 18/12/2026) */
+/* ul.sai = giải thích phương án sai, mỗi phương án một dòng (thầy chốt 18/12/2026) */
+ul.sai{list-style:none;padding-left:0} ul.sai li{margin:.05em 0}
+ul.cap>li{font-weight:700} ul.cap ul{font-weight:400;list-style:"–  ";padding-left:1.3em}
 .giua{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.6vh}
 .hoi{font-weight:800}
 ol.opt{list-style:none;margin:0;padding:0;display:grid;gap:.7vh}
@@ -437,7 +441,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
     <p class="hoi">Lực căng dây bằng:</p>
     <ol class="opt lo hai-cot"><li><b>A.</b> $5$ N</li><li data-dung><b>B.</b> $4$ N</li><li><b>C.</b> $1$ N</li><li><b>D.</b> $20$ N</li></ol>
     <button class="mo" data-mo="a5">Mở đáp án</button>
-    <div class="an" id="a5" hidden><p><b>B.</b> $T=m_Aa=2\cdot2=4$ N, nhỏ hơn $P_B=5$ N.</p><p class="nho">A: coi $T=P_B$ · C: lấy $m_Ba$ · D: lấy $P_A$.</p></div>
+    <div class="an" id="a5" hidden><p><b>B.</b> $T=m_Aa=2\cdot2=4$ N, nhỏ hơn $P_B=5$ N.</p><ul class="nho sai"><li><b>A:</b> coi $T=P_B$</li><li><b>C:</b> lấy $m_Ba$</li><li><b>D:</b> lấy $P_A$</li></ul></div>
   </div>
 </section>
 
@@ -491,7 +495,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
       <button class="mo" data-mo="a6">Mở: đĩa CD</button>
       <div class="an" id="a6" hidden><p><b>B.</b> Dây kéo dài đi qua tâm lỗ → $G$ ở tâm lỗ, ngoài phần nhựa.</p></div>
       <button class="mo" data-mo="a7">Mở: vì sao A, C, D sai</button>
-      <div class="an" id="a7" hidden><p class="nho">A: điểm buộc là chỗ đặt lực căng · C: các lực hút gộp lại thành một lực đặt ở $G$ · D: gần đất nhất không phải điểm đặt.</p></div>
+      <div class="an" id="a7" hidden><ul class="nho sai"><li><b>A:</b> điểm buộc là chỗ đặt lực căng</li><li><b>C:</b> các lực hút gộp lại thành một lực đặt ở $G$</li><li><b>D:</b> gần đất nhất không phải điểm đặt</li></ul></div>
     </div>
   </div>
 </section>

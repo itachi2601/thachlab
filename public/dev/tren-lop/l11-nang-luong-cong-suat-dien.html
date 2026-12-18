@@ -30,6 +30,10 @@ h1,h2{margin:0;line-height:1.15}
 h1{font-size:2.4em} h2{font-size:1.3em}
 p{margin:0}
 ul{margin:0;padding-left:1.1em} li{margin:.12em 0}
+/* ul.cap = ý mẹ (đậm) + ý con thụt vào, gạch đầu dòng: mỗi ý một dòng, phân cấp (thầy chốt 18/12/2026) */
+/* ul.sai = giải thích phương án sai, mỗi phương án một dòng (thầy chốt 18/12/2026) */
+ul.sai{list-style:none;padding-left:0} ul.sai li{margin:.05em 0}
+ul.cap>li{font-weight:700} ul.cap ul{font-weight:400;list-style:"–  ";padding-left:1.3em}
 .giua{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.6vh}
 .hoi{font-weight:800}
 ol.opt{list-style:none;margin:0;padding:0;display:grid;gap:.7vh}
@@ -227,7 +231,7 @@ ol.opt.hang3 li b{min-width:0;margin-right:.3em}
     <button class="mo" data-mo="a2">Mở đáp án</button>
     <div class="an" id="a2" hidden>
       <p><b>B.</b> $t=900$ s; $A=UIt=220\cdot4{,}0\cdot900=792\,000$ J $=792$ kJ $=0{,}22$ kWh.</p>
-      <p class="nho">A: để nguyên 15 phút · C: nhân 60 s (1 phút) · D: quên nhân $I$.</p>
+      <ul class="nho sai"><li><b>A:</b> để nguyên 15 phút</li><li><b>C:</b> nhân 60 s (1 phút)</li><li><b>D:</b> quên nhân $I$</li></ul>
     </div>
   </div>
 </section>
@@ -309,7 +313,7 @@ ol.opt.hang3 li b{min-width:0;margin-right:.3em}
     <button class="mo" data-mo="a3">Mở đáp án</button>
     <div class="an" id="a3" hidden>
       <p><b>A.</b> $R=484\ \Omega$; $P=\dfrac{U^2}{R}=\dfrac{110^2}{484}=25$ W. $U$ giảm 2 lần thì $P$ giảm $2^2=4$ lần.</p>
-      <p class="nho">B: coi $P$ tỉ lệ với $U$ · C: chỉ đúng ở $220$ V · D: $U$ giảm thì $P$ phải giảm.</p>
+      <ul class="nho sai"><li><b>B:</b> coi $P$ tỉ lệ với $U$</li><li><b>C:</b> chỉ đúng ở $220$ V</li><li><b>D:</b> $U$ giảm thì $P$ phải giảm</li></ul>
     </div>
   </div>
 </section>
@@ -398,7 +402,7 @@ ol.opt.hang3 li b{min-width:0;margin-right:.3em}
     <button class="mo" data-mo="a5b">Mở đáp án</button>
     <div class="an" id="a5b" hidden>
       <p><b>B.</b> $I=\dfrac{1800}{220}\approx$ <b class="o">$8{,}2$</b> A → cầu chì <b class="o">$10$</b> A.</p>
-      <p class="nho">A: vừa bật ấm đã đứt · C: dòng 16 A mới đứt, dây đã nóng đỏ.</p>
+      <ul class="nho sai"><li><b>A:</b> vừa bật ấm đã đứt</li><li><b>C:</b> dòng 16 A mới đứt, dây đã nóng đỏ</li></ul>
     </div>
   </div>
 </section>
@@ -417,7 +421,7 @@ ol.opt.hang3 li b{min-width:0;margin-right:.3em}
     <button class="mo" data-mo="a5c">Mở đáp án</button>
     <div class="an" id="a5c" hidden>
       <p><b>B.</b> $1{,}2\cdot8\cdot30=$ <b class="o">$288$</b> kWh. kW là <b class="o">công suất</b> (trên nhãn); kWh là <b class="o">năng lượng</b> (trên hoá đơn).</p>
-      <p class="nho">A: mới một đêm · C: quên 8 giờ · D: đúng số, sai đơn vị.</p>
+      <ul class="nho sai"><li><b>A:</b> mới một đêm</li><li><b>C:</b> quên 8 giờ</li><li><b>D:</b> đúng số, sai đơn vị</li></ul>
     </div>
   </div>
 </section>
@@ -436,7 +440,7 @@ ol.opt.hang3 li b{min-width:0;margin-right:.3em}
     <button class="mo" data-mo="a5d">Mở đáp án</button>
     <div class="an" id="a5d" hidden>
       <p><b>D.</b> $I=\dfrac{9{,}0}{4{,}5}=2{,}0$ A; $P_{ng}=\mathcal EI=$ <b class="o">$18$</b> W, mạch ngoài <b class="o">$16$</b> W, chênh lệch <b class="o">$I^2r$</b> $=2{,}0$ W.</p>
-      <p class="nho">A: $UI$ mạch ngoài · B: $I^2r$ · C: cộng nhiệt hai lần.</p>
+      <ul class="nho sai"><li><b>A:</b> $UI$ mạch ngoài</li><li><b>B:</b> $I^2r$</li><li><b>C:</b> cộng nhiệt hai lần</li></ul>
     </div>
   </div>
 </section>
@@ -483,7 +487,7 @@ ol.opt.hang3 li b{min-width:0;margin-right:.3em}
       <p class="nho">Lật về tr.37: ghi ô 37·3, rồi tích ba mục tiêu ô 37·1 (20 s).</p>
       <button class="mo" data-mo="a6">Mở: đáp án</button>
       <div class="an" id="a6" hidden><p><b>C.</b> $100$ W $\cdot\,10$ h $=1000$ Wh $=1$ kWh $=1$ số. Số điện là năng lượng: công suất nhân thời gian.</p>
-        <p class="nho">A: chưa nhân thời gian · B: $1000$ Wh, chưa chia 1000 · D: 10 là số giờ.</p></div>
+        <ul class="nho sai"><li><b>A:</b> chưa nhân thời gian</li><li><b>B:</b> $1000$ Wh, chưa chia 1000</li><li><b>D:</b> 10 là số giờ</li></ul></div>
     </div>
   </div>
 </section>

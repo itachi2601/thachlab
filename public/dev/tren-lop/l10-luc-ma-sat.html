@@ -9,7 +9,8 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-<style>/* Bản chiếu cho TIVI 50 inch: một cột, mỗi màn một ý, cỡ chữ tính theo chiều cao màn (vh)
+<style>@media (min-width:761px){.z85{font-size:calc(min(5.2vh,2.95vw)*.85)} .z93{font-size:calc(min(5.2vh,2.95vw)*.93)}}
+/* Bản chiếu cho TIVI 50 inch: một cột, mỗi màn một ý, cỡ chữ tính theo chiều cao màn (vh)
    nên lên 1080p hay 4K chữ vẫn chiếm cùng tỉ lệ. Chữ thường = 5,2% chiều cao màn (~3,2 cm trên tivi 50"). */
 /* Màu = token nền sáng của web (app/globals.css, docs/MAU-NEN-SANG.md): ink/muted/primary/ok/warn/danger.
    Lệch có chủ ý: nền trắng (web #f5f7fa) và đường kẻ đậm hơn (web rgba .10) để rõ trên tivi xa 6–8 m. */
@@ -30,6 +31,10 @@ h1,h2{margin:0;line-height:1.15}
 h1{font-size:2.4em} h2{font-size:1.3em}
 p{margin:0}
 ul{margin:0;padding-left:1.1em} li{margin:.12em 0}
+/* ul.cap = ý mẹ (đậm) + ý con thụt vào, gạch đầu dòng: mỗi ý một dòng, phân cấp (thầy chốt 18/12/2026) */
+/* ul.sai = giải thích phương án sai, mỗi phương án một dòng (thầy chốt 18/12/2026) */
+ul.sai{list-style:none;padding-left:0} ul.sai li{margin:.05em 0}
+ul.cap>li{font-weight:700} ul.cap ul{font-weight:400;list-style:"–  ";padding-left:1.3em}
 .giua{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.6vh}
 .hoi{font-weight:800}
 ol.opt{list-style:none;margin:0;padding:0;display:grid;gap:.7vh}
@@ -239,7 +244,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
   </div>
 </section>
 
-<section class="man" id="m2e">
+<section class="man z85" id="m2e">
   <div class="top"><span class="so">2/6 · Câu 3 · 30 giây</span><span>phút 3–10</span><span class="tap">ghi chữ cái ra lề · sau chép vào ô 4·2</span></div>
   <div class="giua">
     <p class="hoi">Câu 3. Tủ $40$ kg có ma sát nghỉ cực đại $200$ N. Em đẩy ngang $120$ N, tủ đứng yên. Lực ma sát sàn tác dụng lên tủ là:</p>
@@ -254,7 +259,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
       <div class="bay"><p class="nhan">Bẫy 1: ma sát lúc nào cũng bằng $\mu N$</p>
       <p class="kw">🔑 Nghỉ (đứng yên): dùng cân bằng lực, không dùng $\mu N$</p>
       <p><b>A.</b> Đứng yên → ma sát nghỉ $=$ lực đẩy $=120$ N. $200$ N chỉ là "trần".</p></div>
-      <p class="nho">B: lấy nhầm mức cực đại · C: lấy hiệu $200-120$ · D: quên ma sát nghỉ.</p>
+      <ul class="nho sai"><li><b>B:</b> lấy nhầm mức cực đại</li><li><b>C:</b> lấy hiệu $200-120$</li><li><b>D:</b> quên ma sát nghỉ</li></ul>
       <p class="nho tick">✔ Ô 4·2 Câu 3: tích «Đúng» nếu em chọn A</p>
     </div>
   </div>
@@ -340,7 +345,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
   </div>
 </section>
 
-<section class="man" id="m4b">
+<section class="man z93" id="m4b">
   <div class="top"><span class="so">4/6 · Câu 2 · 30 giây</span><span>phút 17–21</span><span class="tap">ghi chữ cái ra lề · sau chép vào ô 4·2</span></div>
   <div class="giua">
     <p class="hoi">Câu 2. Kéo vật $3$ kg trên sàn ngang bằng lực $20$ N chếch lên $30^\circ$. Lấy $g=9{,}8\ \text{m/s}^2$. Áp lực của vật lên sàn là:</p>
@@ -355,7 +360,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
       <div class="bay"><p class="nhan">Bẫy 2: phản lực $N$ (áp lực) luôn bằng $mg$</p>
       <p class="kw">🔑 Chỉ mặt ngang, kéo ngang mới có $N = mg$</p>
       <p><b>D.</b> $N=mg-F\sin30^\circ=29{,}4-10=19{,}4$ N.</p></div>
-      <p class="nho">A: quên $F\sin\alpha$ · B: cộng nhầm · C: dùng $F\cos30^\circ$ thay cho $F\sin30^\circ$.</p>
+      <ul class="nho sai"><li><b>A:</b> quên $F\sin\alpha$</li><li><b>B:</b> cộng nhầm</li><li><b>C:</b> dùng $F\cos30^\circ$ thay cho $F\sin30^\circ$</li></ul>
       <p class="nho tick">✔ Ô 4·2 Câu 2: tích «Đúng» nếu em chọn D</p>
     </div>
   </div>
@@ -456,7 +461,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
       <button class="mo" data-mo="a6">Mở: thùng nước</button>
       <div class="an" id="a6" hidden><p><b>B.</b> Thùng đứng yên → hợp lực $=0$ → ma sát nghỉ $=50$ N, ngược chiều đẩy.</p></div>
       <button class="mo" data-mo="a7">Mở: vì sao A, C, D sai</button>
-      <div class="an" id="a7" hidden><p class="nho">A: không có ma sát thì $50$ N đã làm thùng chạy · C: chỉ mức <b>cực đại</b> mới cố định · D: ma sát lớn hơn lực đẩy thì thùng phải lùi về phía An.</p></div>
+      <div class="an" id="a7" hidden><ul class="nho sai"><li><b>A:</b> không có ma sát thì $50$ N đã làm thùng chạy</li><li><b>C:</b> chỉ mức <b>cực đại</b> mới cố định</li><li><b>D:</b> ma sát lớn hơn lực đẩy thì thùng phải lùi về phía An</li></ul></div>
     </div>
   </div>
 </section>

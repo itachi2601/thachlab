@@ -30,6 +30,10 @@ h1,h2{margin:0;line-height:1.15}
 h1{font-size:2.4em} h2{font-size:1.3em}
 p{margin:0}
 ul{margin:0;padding-left:1.1em} li{margin:.12em 0}
+/* ul.cap = ý mẹ (đậm) + ý con thụt vào, gạch đầu dòng: mỗi ý một dòng, phân cấp (thầy chốt 18/12/2026) */
+/* ul.sai = giải thích phương án sai, mỗi phương án một dòng (thầy chốt 18/12/2026) */
+ul.sai{list-style:none;padding-left:0} ul.sai li{margin:.05em 0}
+ul.cap>li{font-weight:700} ul.cap ul{font-weight:400;list-style:"–  ";padding-left:1.3em}
 .giua{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.6vh}
 .hoi{font-weight:800}
 ol.opt{list-style:none;margin:0;padding:0;display:grid;gap:.7vh}
@@ -254,7 +258,7 @@ table.gon td,table.gon th{font-size:.8em;padding:.04em .35em}
       <div class="buoc" data-t="8.1"><p class="so-lon">B: còn khoảng 1/4</p><p class="hoi">Xem tiếp ở 2 m và 3 m: xa gấp 2 (từ chỗ nào cũng vậy) thì còn 1/4.</p></div>
       <div class="buoc" data-t="45.6" data-dung><p class="hoi">Lùi từ 1 m ra 6 m. Nhịp thực giảm mấy lần?</p>
         <ol class="opt lo" style="font-size:.86em"><li><b>A.</b> 6 lần</li><li><b>B.</b> 25 lần</li><li><b>C.</b> 12 lần</li><li data-dung><b>D.</b> 36 lần</li></ol></div>
-      <div class="buoc" data-t="45.7"><p class="so-lon">D: giảm 36 lần</p><p class="hoi">Xa gấp 6 ⇒ chia $6^2=36$.</p><p class="nho">A: lấy tỉ số, quên bình phương · B: lấy hiệu 5 m rồi bình phương · C: nhân đôi thay vì bình phương.</p></div>
+      <div class="buoc" data-t="45.7"><p class="so-lon">D: giảm 36 lần</p><p class="hoi">Xa gấp 6 ⇒ chia $6^2=36$.</p><ul class="nho sai"><li><b>A:</b> lấy tỉ số, quên bình phương</li><li><b>B:</b> lấy hiệu 5 m rồi bình phương</li><li><b>C:</b> nhân đôi thay vì bình phương</li></ul></div>
     </div>
   </div>
     <div class="vnut"><button class="vn" data-v="tiep">▶ Phát</button><button class="vn phu" data-v="lai">↺ Xem lại đoạn</button><span class="moc"></span></div>
@@ -398,7 +402,7 @@ table.gon td,table.gon th{font-size:.8em;padding:.04em .35em}
     </ol>
     <button class="mo" data-mo="a7">Mở đáp án</button>
     <div class="an" id="a7" hidden><p><b>A.</b> Xa gấp 2 ⇒ $120/4=30$ µSv/h; $t=20/30$ h $=40$ phút.</p>
-      <p class="nho">B: quên đổi khoảng cách · C: dùng $1/r$ · D: chia 16.</p></div>
+      <ul class="nho sai"><li><b>B:</b> quên đổi khoảng cách</li><li><b>C:</b> dùng $1/r$</li><li><b>D:</b> chia 16</li></ul></div>
   </div>
 </section>
 
@@ -435,7 +439,7 @@ table.gon td,table.gon th{font-size:.8em;padding:.04em .35em}
       <p class="nhin">Lùi từ 1 m ra 3 m. Suất liều ở chỗ mới sẽ còn:</p>
       <button class="mo" data-mo="a8">Mở: suất liều còn…</button>
       <div class="an" id="a8" hidden><p><b>C.</b> Còn một phần chín: xa gấp 3 ⇒ chia $3^2=9$.</p>
-        <p class="nho">A, B: nghĩ liều giảm theo $1/r$ · D: quên rằng tia trải rộng ra.</p></div>
+        <ul class="nho sai"><li><b>A, B:</b> nghĩ liều giảm theo $1/r$</li><li><b>D:</b> quên rằng tia trải rộng ra</li></ul></div>
     </div>
   </div>
 </section>

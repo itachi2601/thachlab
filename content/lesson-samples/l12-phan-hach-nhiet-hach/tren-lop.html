@@ -29,6 +29,10 @@ h1,h2{margin:0;line-height:1.15}
 h1{font-size:2.4em} h2{font-size:1.3em}
 p{margin:0}
 ul{margin:0;padding-left:1.1em} li{margin:.12em 0}
+/* ul.cap = ý mẹ (đậm) + ý con thụt vào, gạch đầu dòng: mỗi ý một dòng, phân cấp (thầy chốt 18/12/2026) */
+/* ul.sai = giải thích phương án sai, mỗi phương án một dòng (thầy chốt 18/12/2026) */
+ul.sai{list-style:none;padding-left:0} ul.sai li{margin:.05em 0}
+ul.cap>li{font-weight:700} ul.cap ul{font-weight:400;list-style:"–  ";padding-left:1.3em}
 .giua{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.6vh}
 .hoi{font-weight:800}
 ol.opt{list-style:none;margin:0;padding:0;display:grid;gap:.7vh}
@@ -399,7 +403,7 @@ table.gon td,table.gon th{font-size:.8em;padding:.04em .35em}
     </ol>
     <button class="mo" data-mo="a7">Mở đáp án</button>
     <div class="an" id="a7" hidden><p><b>A.</b> $200\cdot1{,}6\cdot10^{-13}=3{,}2\cdot10^{-11}$ J; $1/3{,}2\cdot10^{-11}\approx3{,}1\cdot10^{10}$. Ghi luôn bước 2 ở tr.28.</p>
-      <p class="nho">B: lấy 1 MeV $=1{,}6\cdot10^{-16}$ J · C: lấy 500 MeV · D: quên nhân 200.</p></div>
+      <ul class="nho sai"><li><b>B:</b> lấy 1 MeV $=1{,}6\cdot10^{-16}$ J</li><li><b>C:</b> lấy 500 MeV</li><li><b>D:</b> quên nhân 200</li></ul></div>
   </div>
 </section>
 
@@ -435,7 +439,7 @@ table.gon td,table.gon th{font-size:.8em;padding:.04em .35em}
       <p class="nhin">Không có lửa, nhiệt lấy từ đâu?</p>
       <button class="mo" data-mo="a8">Mở: năng lượng đến từ…</button>
       <div class="an" id="a8" hidden><p><b>B.</b> Hạt nhân urani vỡ ra; phần khối lượng nghỉ hụt thành năng lượng $W=\Delta m\,c^2$.</p>
-        <p class="nho">A: hoá học chỉ đụng lớp êlectron, toả ít hơn hàng triệu lần · C, D: không phải nguồn nhiệt của lò.</p></div>
+        <ul class="nho sai"><li><b>A:</b> hoá học chỉ đụng lớp êlectron, toả ít hơn hàng triệu lần</li><li><b>C, D:</b> không phải nguồn nhiệt của lò</li></ul></div>
     </div>
   </div>
 </section>
