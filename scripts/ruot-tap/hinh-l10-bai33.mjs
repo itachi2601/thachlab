@@ -125,3 +125,38 @@ export const hinhL10b33 = {
     return wrap('0 0 320 236', b, cap, 'Lò xo treo vật trong thang máy');
   },
 };
+
+// Bản tóm tắt (tt-l10-bai33.mjs, 18/12/2026): mũi tên đầu V vuốt nhọn — hai cạnh nhỏ hợp thân 30°, đỉnh miter (quy ước mũi tên, AGENTS.md)
+const vA = (x1, y1, x2, y2, c = INK, w = SW, L = 11) => {
+  const a = Math.atan2(y2 - y1, x2 - x1), h = (s) => [x2 - L * Math.cos(a + s), y2 - L * Math.sin(a + s)].map(f1).join(',');
+  return ln(x1, y1, x2, y2, c, w) + `<path d="M${h(Math.PI / 6)} L${f1(x2)},${f1(y2)} L${h(-Math.PI / 6)}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="miter" stroke-miterlimit="8"/>`;
+};
+export const hinhTT = {
+  // mục 2: lực đàn hồi lên vật — dãn thì kéo về phía lò xo (1), nén thì đẩy ra xa (2)
+  lucDH: (cap = 'Vạch đứt: đầu lò xo khi chưa biến dạng. (1) lò xo dãn kéo vật về phía tường; (2) lò xo nén đẩy vật ra xa.') => {
+    let b = tuong(24, 10, 190);
+    b += lxN(24, 190, 52, 10, 12) + `<rect x="190" y="30" width="54" height="44" rx="3" fill="#fff" stroke="${INK}" stroke-width="${SW}"/>` + T(256, 60, '(1)', { w: 700 });
+    b += vA(238, 52, 198, 52, RED) + T(217, 22, `${gk('F')}${sb('đh')}`, { c: RED, a: 'middle' });
+    b += lxN(24, 96, 148, 8, 13) + `<rect x="96" y="126" width="54" height="44" rx="3" fill="#fff" stroke="${INK}" stroke-width="${SW}"/>` + T(256, 156, '(2)', { w: 700 });
+    b += vA(102, 148, 144, 148, RED) + T(178, 154, `${gk('F')}${sb('đh')}`, { c: RED, a: 'middle' });
+    b += ln(140, 14, 140, 120, GREY, 2, '5 4');
+    return wrap('0 0 320 196', b, cap, 'Lực đàn hồi của lò xo dãn và lò xo nén lên vật');
+  },
+  // mục đo k: 5 điểm số liệu minh hoạ (g = 9,8) nằm trên đường thẳng qua gốc; sau A (giới hạn đàn hồi) đồ thị cong
+  doThi: (cap = 'Chấm tròn: số liệu bảng dưới. Đường thẳng qua gốc; quá giới hạn đàn hồi (sau A) đồ thị cong đi.') => {
+    const ox = 52, oy = 196, sx = 18, sy = 52, X = (d) => ox + d * sx, Y = (F) => oy - F * sy;
+    let b = '';
+    for (let i = 1; i <= 13; i++) b += ln(X(i), oy, X(i), Y(3), '#d3dbec', 1.2);
+    for (let j = 1; j <= 6; j++) b += ln(ox, Y(j / 2), X(13), Y(j / 2), '#d3dbec', 1.2);
+    b += vA(ox, oy, X(13) + 22, oy) + vA(ox, oy, ox, Y(3) - 22);
+    for (const i of [0, 2, 4, 6, 8, 10, 12]) b += T(X(i), oy + 24, String(i), { a: 'middle' });
+    for (const j of [1, 2, 3]) b += T(ox - 8, Y(j) + 7, String(j), { a: 'end' });
+    b += T(X(13) + 20, oy - 10, `${gk('Δl')} (cm)`, { a: 'end' }) + T(ox + 10, 16, `${gk('F')} (N)`);
+    const k = 0.25;   // N/cm ≈ 25 N/m
+    b += ln(X(0), Y(0), X(11), Y(11 * k), BLUE, 2.8);
+    b += `<path d="M${f1(X(11))},${f1(Y(11 * k))} Q${f1(X(12))},${f1(Y(12 * k - 0.05))} ${f1(X(13))},${f1(Y(2.9))}" fill="none" stroke="${BLUE}" stroke-width="2.8" stroke-dasharray="6 4"/>`;
+    for (const [d, F] of [[1.9, 0.49], [3.9, 0.98], [5.9, 1.47], [7.9, 1.96], [9.8, 2.45]]) b += `<circle cx="${f1(X(d))}" cy="${f1(Y(F))}" r="4.5" fill="${INK}"/>`;
+    b += `<circle cx="${f1(X(11))}" cy="${f1(Y(11 * k))}" r="4" fill="#fff" stroke="${RED}" stroke-width="2.4"/>` + T(X(11) - 4, Y(11 * k) - 10, 'A', { c: RED, a: 'end', w: 700 });
+    return wrap('0 0 320 228', b, cap, 'Đồ thị lực đàn hồi theo độ dãn');
+  },
+};
