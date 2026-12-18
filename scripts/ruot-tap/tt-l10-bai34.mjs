@@ -6,7 +6,7 @@
 // Thử thách: ★ 2700 kg/m³ · ★★ 3,0 cm · ★★★ p₁ = 2,0·10⁵ Pa, p₆ = 5,0·10⁴ Pa ≥ 0,3·10⁵ → đủ.
 import { hinhL10b34 as H } from './hinh-l10-bai34.mjs';
 
-export const traTT = 'khối lượng riêng 1·1 · đo khối lượng riêng 1·2 · áp suất 2·1 · áp suất chất lỏng 2·2 · bình thông nhau 3·1 · Archimedes 3·2 · bẫy 3·3 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1';
+export const traTT = 'khối lượng riêng 1·1 · đo khối lượng riêng 1·2 · áp suất 2·1 · áp suất chất lỏng 2·2 · bình thông nhau 3·1 · Archimedes 3·2 · bẫy 3·3 · dạng 1–2 → 7·1–7·2 · dạng 3–4 → 8·1–8·2 · dạng 5 → 9·1';
 
 export const tomTat = (K, T) => {
   const { m, head, foot, tag, btvn, off } = K;
@@ -184,11 +184,11 @@ ${tl('Phần II', `Một thợ lặn ở độ sâu 20 m trong nước biển c�
         'Áp suất tuyệt đối tại chỗ thợ lặn xấp xỉ 3,02 atm.',
         'Khi thợ lặn nổi lên độ sâu 10 m, áp suất tuyệt đối tại chỗ thợ lặn giảm còn một nửa.']), lines(3))}
 <h3><i>4</i>Dạng 4 · Bình thông nhau chứa hai chất lỏng ★★★</h3>${tag('8·2')}
-<div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần III', `Một ống chữ U tiết diện đều, hai đầu hở, chứa thuỷ ngân (${u('13\\,600\\ \\mathrm{kg/m^3}')}). Rót nước vào nhánh trái, tạo cột nước cao 20,4 cm tính từ mặt phân cách nước – thuỷ ngân. Hai chất lỏng đứng yên. Mặt nước ở nhánh trái cao hơn mặt thuỷ ngân ở nhánh phải bao nhiêu centimet? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, 6)}${H.uHg('Nước nằm trên thuỷ ngân ở nhánh trái; hai nhánh hở.')}</div>
+<div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần III', `Một ống chữ U tiết diện đều, hai đầu hở, chứa thuỷ ngân (${u('13\\,600\\ \\mathrm{kg/m^3}')}). Rót nước vào nhánh trái, tạo cột nước cao 20,4 cm tính từ mặt phân cách nước – thuỷ ngân. Hai chất lỏng đứng yên. Mặt nước ở nhánh trái cao hơn mặt thuỷ ngân ở nhánh phải bao nhiêu xentimét? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, 6)}${H.uHg('Nước nằm trên thuỷ ngân ở nhánh trái; hai nhánh hở.')}</div>
 ${foot(8)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
-<div class="fig-side" style="grid-template-columns:1fr 40mm">${tl('Phần III', `Một ống chữ U tiết diện đều, hai đầu hở, chứa nước. Rót dầu ăn (${u('920\\ \\mathrm{kg/m^3}')}) vào nhánh trái, tạo cột dầu cao 12 cm tính từ mặt phân cách dầu – nước. Mặt dầu ở nhánh trái cao hơn mặt nước ở nhánh phải bao nhiêu centimet? <i>(Kết quả làm tròn đến chữ số hàng phần trăm.)</i>`, lines(4) + p3())}${H.uDau('Dầu nổi trên nước ở nhánh trái; hai nhánh hở.')}</div>
+<div class="fig-side" style="grid-template-columns:1fr 40mm">${tl('Phần III', `Một ống chữ U tiết diện đều, hai đầu hở, chứa nước. Rót dầu ăn (${u('920\\ \\mathrm{kg/m^3}')}) vào nhánh trái, tạo cột dầu cao 12 cm tính từ mặt phân cách dầu – nước. Mặt dầu ở nhánh trái cao hơn mặt nước ở nhánh phải bao nhiêu xentimét? <i>(Kết quả làm tròn đến chữ số hàng phần trăm.)</i>`, lines(4) + p3())}${H.uDau('Dầu nổi trên nước ở nhánh trái; hai nhánh hở.')}</div>
 <h3><i>5</i>Dạng 5 · Lực đẩy Archimedes, vật nổi và chìm hẳn ★★★</h3>${tag('9·1')}
 ${vd('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 40mm"><div>Một khối gỗ hình hộp đáy ${nw('20 cm × 20 cm')}, cao 10 cm, khối lượng 2,4 kg, được thả vào nước sao cho đáy nằm ngang. Lấy ${u('g=10\\ \\mathrm{m/s^2}')}. Bể đủ rộng để mực nước coi như không đổi.</div>${H.goNoi()}</div>`
   + p2([`Khối lượng riêng của gỗ là ${u('600\\ \\mathrm{kg/m^3}')}.`,

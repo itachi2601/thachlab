@@ -4,7 +4,7 @@
 // Dựng: RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/l10-bai33.mjs → out/ruot-tap-vl10-bai33-tomtat.pdf
 import { hinhL10b33 as H, hinhTT as HT } from './hinh-l10-bai33.mjs';
 
-export const traTT = 'biến dạng 1·1 · bút bi 1·2 · lực đàn hồi 1·3 · định luật Hooke 2·1 · đo k 2·2 · bẫy 3·1 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1';
+export const traTT = 'biến dạng 1·1 · bút bi 1·2 · lực đàn hồi 1·3 · định luật Hooke 2·1 · đo k 2·2 · bẫy 3·1 · dạng 1–2 → 7·1–7·2 · dạng 3–4 → 8·1–8·2 · dạng 5 → 9·1';
 
 export const tomTat = (K, T) => {
   const { m, head, foot, tag, btvn, sub, off } = K;
