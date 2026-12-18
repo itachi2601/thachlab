@@ -6,7 +6,8 @@
 // Đáp số Bài tương tự (tuongTu.dap) và các dạng tính bằng Python 13/11/2026 (math.cos/sin/acos theo radian), làm tròn 3 chữ số có nghĩa.
 // Chạy: node scripts/ruot-tap/l10-bai13.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl10-bai13.pdf
 //       node scripts/ruot-tap/l10-bai13.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l10-bai13/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai13.mjs';
 import { hinhL10b13 as H } from './hinh-l10-bai13.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -248,6 +249,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 3], kq: [[1, 2, 3], [4, 5, 6]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'tổng hợp 1·4 · cùng phương 2·1 · hình bình hành 2·2 · song song 3·1 · phân tích 3·2 · dốc 3·3 · cân bằng 3·4 · bẫy 4·1 · mẫu 5·2, 5·3 · dạng 1–3 → 6·1 · 4–6 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'tổng hợp 1·4 · cùng phương 2·1 · hình bình hành 2·2 · song song 3·1 · phân tích 3·2 · dốc 3·3 · cân bằng 3·4 · bẫy 4·1 · mẫu 5·2, 5·3 · dạng 1–3 → 6·1 · 4–6 → 7·1',
   out: process.argv[2],
 });
