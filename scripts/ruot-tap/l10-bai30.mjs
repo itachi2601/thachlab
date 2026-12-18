@@ -5,7 +5,8 @@
 // Hình: hinh-l10-bai30.mjs (SVG tự vẽ). Không dùng ảnh Halliday.
 // Chạy: node scripts/ruot-tap/l10-bai30.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl10-bai30.pdf
 //       node scripts/ruot-tap/l10-bai30.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l10-bai30/ để soát chữ/nét
-import { khoiTao, m, lines, wl as wl0, fill as f, nw, ck, box, opt, chon } from './khung.mjs';
+import { khoiTao, m, lines, wl as wl0, fill as f, nw, ck, box, opt, chon, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai30.mjs';
 import { hinhL10b30 as H } from './hinh-l10-bai30.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -232,8 +233,9 @@ const tuongTu = {
 
 await K.dung({
   trang1to5: [ttHaiCot, p1, p2, p3, p4, p5].join('\n'),
+  tomTat,
   btm: { dang, tach: [2, 2], kq: [[1, 2], [3, 4]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'dụng cụ 1·4 · ý tưởng đo 2·1 · bố trí 2·2 · bảng thí nghiệm 1 3·1 · công thức sai số 3·3 · thí nghiệm 2 4·1 · bảng 4 4·3 · bẫy 5·2 · dạng 1–2 → 6·1 · dạng 3–4 → 7·1',
+  tra: TOM_TAT ? traTT : 'dụng cụ 1·4 · ý tưởng đo 2·1 · bố trí 2·2 · bảng thí nghiệm 1 3·1 · công thức sai số 3·3 · thí nghiệm 2 4·1 · bảng 4 4·3 · bẫy 5·2 · dạng 1–2 → 6·1 · dạng 3–4 → 7·1',
   out: process.argv[2],
 });
