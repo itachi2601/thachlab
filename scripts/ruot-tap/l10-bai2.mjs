@@ -6,7 +6,8 @@
 // Đáp số Bài tương tự tính bằng Python 13/11/2026. Không dùng ảnh Halliday.
 // Chạy: node scripts/ruot-tap/l10-bai2.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl10-bai2.pdf
 //       node scripts/ruot-tap/l10-bai2.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l10-bai2/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, dapSo } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, dapSo, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai2.mjs';
 import { hinhL10b2 as H } from './hinh-l10-bai2.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -216,6 +217,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [2, 2], kq: [[1, 2], [3, 4]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'nhãn thiết bị 1·4 · kí hiệu 2·1 · mười quy tắc 2·3 · khoảng cách 3·1 · ba bẫy 3·2 · bài toán mẫu 4·2 · dạng 1–2 → 6·1 · dạng 3–4 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'nhãn thiết bị 1·4 · kí hiệu 2·1 · mười quy tắc 2·3 · khoảng cách 3·1 · ba bẫy 3·2 · bài toán mẫu 4·2 · dạng 1–2 → 6·1 · dạng 3–4 → 7·1',
   out: process.argv[2],
 });

@@ -100,6 +100,16 @@ export const hinhL10b1 = {
     b += T(130, 100, '1,5 m', { a: 'middle' }) + T(230, 100, 'bốn góc rẽ', { c: RED });
     return wrap('0 0 320 176', b, cap, 'Đường đi của robot hút bụi');
   },
+  // Ruột tập tóm tắt · Thử thách ★★: phòng 3 m × 1,5 m (chu vi 9 m), bốn góc rẽ, không ghi đáp số
+  robotPhong: (cap = '') => {
+    let b = defs('rb2');
+    b += `<path d="M50,40 L250,40 L250,140 L50,140 z" fill="none" stroke="${GREY}" stroke-width="2.4" stroke-dasharray="6 5"/>`;
+    b += arr(126, 140, 80, 140, 'rb2', BLUE) + arr(50, 118, 50, 66, 'rb2', BLUE) + arr(120, 40, 180, 40, 'rb2', BLUE) + arr(250, 64, 250, 116, 'rb2', BLUE) + arr(228, 140, 178, 140, 'rb2', BLUE);
+    [[50, 40], [250, 40], [250, 140], [50, 140]].forEach(([x, y]) => { b += circ(x, y, 7, '#fff', RED, 2.6); });
+    b += circ(150, 140, 15, '#fff', INK, SW) + T(150, 147, 'R', { a: 'middle', w: 700 });
+    b += T(150, 28, '3 m', { a: 'middle' }) + T(262, 97, '1,5 m');
+    return wrap('0 0 320 164', b, cap, 'Đường đi của robot hút bụi quanh phòng');
+  },
   // Trang 5 · Bài toán mẫu: ly nước đá đọng giọt
   lyNuoc: (cap = 'Ly nước đá để ngoài trời nóng vài phút.') => {
     let b = coc(40, 160, 30, 56, 144, 150);

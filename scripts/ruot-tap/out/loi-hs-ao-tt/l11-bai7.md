@@ -1,0 +1,7 @@
+A 0 · B 3 · C 1
+tr.100 · KTN câu 3 · "Nhìn hình năng lượng theo thời gian ở trên" nhưng hình nằm ở tr.99 (bản chữ to tách trang) → "ở mục Họ 3".
+tr.106 · Dạng 2 Ví dụ (Phần I) · không có dòng "Lời giải" để chép lời giải mẫu x = A/√(n+1) → thêm 1 dòng (2 dòng làm bài thành 17 trang).
+tr.106 · Dạng 2 Tự làm (Phần I) · không có dòng nháp tính vmax/2 — CÒN TREO: thêm 1 dòng làm bài thành 17 trang, lệch các bài sau; HS nháp lề.
+C · Thí nghiệm đo W theo A (tr.98) ghi "Số minh hoạ, tính từ mô hình kèm sai số dụng cụ, chưa phải số đo thật." — giọng ghi chú người soạn; giữ vì báo đúng số không phải đo thật.
+Đã tính lại bằng Python: ví dụ Họ 1 0,20/0,072/0,128 J; KTN 1–7 (C, A, D, A, D, C, B); bảng đo: k = 49 N/m, ½mv² = 2,28·5,25·9,45·21,5·37,8 mJ, W/A² 2,28–2,39 (mô hình 2,45, thấp 2–7 %); mẹo √16 = 4 → x = ±2 cm; Họ 3 k = 32 N/m; xích đu h = 0,268 m, W = 105 J, v = 2,29 m/s; bài toán mẫu 0,08 J · ±2 cm, 1,10 m/s · 10 Hz; thử thách 0,1 J · 2,68 m/s · 36 N/m; D1 ví dụ Đ-S-Đ-S (v = 1,2 m/s), tự làm 1,039 → 1,04; D2 ví dụ 2,0 cm (A), tự làm 80 cm/s (B); D3 ví dụ (W 36 mJ, A 6 cm) Đ-S-Đ-S, tự làm √1,6 = 1,265 → 1,26; D4 ví dụ Đ-Đ-S (lệch 9,7 %)-Đ (2,567), tự làm 1,894 → 1,89; D5 ví dụ (45 mJ là chỗ cắt = W/2 → W = 90 mJ, T = 0,4 s, k = 50, A = 6 cm) S-Đ-S-Đ, tự làm T = 0,2 s → k = 100; tổng hợp Đ-Đ-S-S (0,866 m/s; f_W = 6,37 Hz): khớp đáp án in ngược. Mã trang, "tr.112", "tr.105–109" đúng.
+Dựng lại (TRANG_BAI=97): 16 trang như cũ, dư 1–14 mm, katexErr=0, pdffonts sạch.

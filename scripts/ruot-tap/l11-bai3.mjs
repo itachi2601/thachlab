@@ -5,7 +5,8 @@
 // Đáp số Bài tương tự (tuongTu.dap) tính bằng Python 13/11/2026 (math, radian), làm tròn 3 chữ số có nghĩa.
 // Chạy: node scripts/ruot-tap/l11-bai3.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl11-bai3.pdf
 //       node scripts/ruot-tap/l11-bai3.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l11-bai3/
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l11-bai3.mjs';
 import { hinhL11b3 as H } from './hinh-l11-bai3.mjs';
 const fc = (w = 16) => `<span class="fill" style="min-width:${w}mm;height:9mm;vertical-align:-3mm"></span>`;
 
@@ -256,6 +257,7 @@ await K.dung({
   trang1to5: ttHaiCot + [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'vận tốc 1·4 · gia tốc 2·1 · đồ thị x, v, a 2·2 · pha, vị trí đặc biệt 2·3 · thí nghiệm 3·1 · hệ thức 3·2 · thời gian tới mốc 3·3 · bẫy 4·1 · bài toán mẫu 5·1 · dạng 1–3: 6·1 · dạng 4–5: 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'vận tốc 1·4 · gia tốc 2·1 · đồ thị x, v, a 2·2 · pha, vị trí đặc biệt 2·3 · thí nghiệm 3·1 · hệ thức 3·2 · thời gian tới mốc 3·3 · bẫy 4·1 · bài toán mẫu 5·1 · dạng 1–3: 6·1 · dạng 4–5: 7·1',
   out: process.argv[2],
 });

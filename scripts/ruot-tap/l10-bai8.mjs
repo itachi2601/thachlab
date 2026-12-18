@@ -5,7 +5,8 @@
 // thử thách phân tầng, 5 dạng bài tập mẫu. Đáp số bài mẫu, Bài tương tự (tuongTu.dap) tính bằng Python 13/11/2026.
 // Chạy: node scripts/ruot-tap/l10-bai8.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl10-bai8.pdf
 //       node scripts/ruot-tap/l10-bai8.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l10-bai8/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai8.mjs';
 import { hinhL10b8 as H, vongH as V } from './hinh-l10-bai8.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -230,6 +231,7 @@ await K.dung({
   trang1to5: ttCot + [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'chuyển động biến đổi 1·4 · vết bi 1·5 · gia tốc 2·1 · xe lăn 2·2 · nhanh/chậm dần 2·3 · đồ thị v–t 3·1 · bẫy 3·2 · bài toán mẫu 4·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'chuyển động biến đổi 1·4 · vết bi 1·5 · gia tốc 2·1 · xe lăn 2·2 · nhanh/chậm dần 2·3 · đồ thị v–t 3·1 · bẫy 3·2 · bài toán mẫu 4·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });

@@ -135,6 +135,9 @@ export const hinhL10b20 = {
   d5: (cap = 'Hệ số ma sát 0,2 cho cả lúc nghỉ và lúc trượt.') => rongRoc(cap, { m1: '2 kg', m2: '1 kg', id: 'd5' }),
   // ===== Bài tương tự =====
   t22: (cap = 'Cùng 40 N: kéo xiên 60° hay kéo ngang nhanh hơn?') => keo(cap, { F: '40 N', nhanGoc: '60°', goc: 60, id: 't22' }),
+  // ===== Ruột tập tóm tắt (18/12/2026) =====
+  rrDuong: (cap = 'Chiều (+) đi vòng theo dây.') => rongRoc(cap, { id: 'rd' }),
+  d6: (cap = 'Hệ số ma sát 0,2.') => rongRoc(cap, { m1: '3 kg', m2: '2 kg', id: 'd6' }),
   t32: (cap = 'Dốc nhẵn; chiều (+) lên dốc.') => doc(cap, { nhanGoc: '30°', N: true, id: 't32' })
     .replace('</svg>', `${defs('t32m')}<path d="M150,70 L96,40" stroke="${BLUE}" stroke-width="2.4" stroke-dasharray="6 4" marker-end="url(#t32m)"/>${T(56, 34, `v${sb('0')}`, { c: BLUE, w: 700 })}</svg>`),
 };
