@@ -42,8 +42,8 @@ export const tomTat = (K, T) => {
   // Kiểm tra nhanh: chép 6 câu tl-quiz của theory.src.html (đúng thứ tự phương án), không in đáp án
   const ktn = ktnTu({
     1: { de: `Đang đo với dòng ${A_('3{,}0')} thì cân chỉ ${G_('+1{,}45')}. Giữ nguyên độ lớn dòng nhưng đảo chiều dòng điện. Số trên cân sẽ là`, ops: ['0,00 g, vì hai chiều dòng điện triệt tiêu nhau', '+1,45 g, vì độ lớn của lực từ không đổi', '−1,45 g, vì lực từ đổi chiều còn độ lớn giữ nguyên', '+2,90 g, vì lực từ cộng thêm lực cũ'], doc: true },
-    2: { de: 'Một nhóm lỡ để chân giá đỡ khung tựa lên chính bệ cân (cùng nam châm). Khi đóng mạch, số trên cân sẽ', ops: ['gần như vẫn 0,00 g, vì hai lực ngược chiều triệt tiêu trên cân', 'báo lỗi quá tải, vì giá đỡ đè thêm lên bệ cân', `vẫn chỉ đúng ${dm} như trước, giá đỡ không ảnh hưởng`, 'tăng gấp đôi, vì cân đo cả lực lên dây lẫn nam châm'], doc: true },
-    3: { de: `Về thí nghiệm đo ${dm} ở năm nấc dòng 1,0–5,0 A, phát biểu nào <b>sai</b>?`, ops: [`Tăng ${I} thì ${dm} tăng theo.`, `Lực từ tỉ lệ thuận với cường độ ${I}.`, 'Chưa biết lực đổi thế nào khi dây lệch góc.', 'Lực từ lên dây hướng lên nên cân chỉ giảm.'], doc: true },
+    3: { de: 'Một nhóm lỡ để chân giá đỡ khung tựa lên chính bệ cân (cùng nam châm). Khi đóng mạch, số trên cân sẽ', ops: ['gần như vẫn 0,00 g, vì hai lực ngược chiều triệt tiêu trên cân', 'báo lỗi quá tải, vì giá đỡ đè thêm lên bệ cân', `vẫn chỉ đúng ${dm} như trước, giá đỡ không ảnh hưởng`, 'tăng gấp đôi, vì cân đo cả lực lên dây lẫn nam châm'], doc: true },
+    2: { de: `Về thí nghiệm đo ${dm} ở năm nấc dòng 1,0–5,0 A, phát biểu nào <b>sai</b>?`, ops: [`Tăng ${I} thì ${dm} tăng theo.`, `Lực từ tỉ lệ thuận với cường độ ${I}.`, 'Chưa biết lực đổi thế nào khi dây lệch góc.', 'Lực từ lên dây hướng lên nên cân chỉ giảm.'], doc: true },
     4: { de: `So hai lần đo: ${A_('I=1{,}0')} (${G_('\\Delta m=0{,}50')}) và ${A_('I=5{,}0')} (${G_('\\Delta m=2{,}44')}). Lần nào cho ${Bm} có sai số tương đối nhỏ hơn?`, ops: ['Lần 1,0 A, vì dòng nhỏ thì dây ít nóng hơn nhiều', 'Lần 5,0 A, vì số đo lớn thì sai số tỉ đối nhỏ', 'Hai lần như nhau, vì dụng cụ giống nhau', `Lần 1,0 A, vì ${dm} nhỏ thì sai số của cân cũng nhỏ theo`], doc: true },
     5: { de: `Khi đóng mạch, cân tăng thêm ${G_('1{,}45')}. Lực từ lên dây hướng`, ops: ['lên, vì phản lực lên nam châm hướng xuống', 'nằm ngang, vì dây nằm ngang trong khe', 'xuống, vì cân tăng nghĩa là có lực ép xuống', 'chưa xác định được, vì đề chưa cho chiều dòng điện'], doc: true },
     6: { de: `Do giá đỡ lệch, dây hợp với đường sức góc ${nw(m('60^\\circ'))} thay vì ${nw(m('90^\\circ'))}, nhưng nhóm vẫn dùng ${nw(m('B=\\dfrac{\\Delta m\\,g}{Il}'))}. Giá trị ${Bm} tính ra so với thật là`, ops: ['lớn hơn khoảng 13 %, vì dây lệch làm lực tăng', `nhỏ hơn khoảng 50 %, vì lực chỉ còn ${m('\\cos60^\\circ')} lần`, `nhỏ hơn khoảng 13 %, vì lực chỉ còn ${m('\\sin60^\\circ')} lần`, `không đổi, vì ${Bm} là đặc trưng của nam châm`], doc: true },
@@ -98,13 +98,13 @@ ${head('CÁC BƯỚC TIẾN HÀNH')}
 <ul><li><b>(5)</b> Lặp lại ở 2,0; 3,0; 4,0; 5,0 A. Ghi vào bảng (trang ${P(3)}).</li></ul>
 <ul><li><b>Coi rằng</b> từ trường trong khe đều, đoạn dây vuông góc đường sức. <b>Bỏ qua</b> lực lên hai cạnh bên và từ trường Trái Đất.</li></ul>
 </div>
-${ktn([3])}
+${ktn([2])}
 <h3><i>2</i>Vì sao giá đỡ khung phải đứng riêng?</h3>${tag('2·2')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 50mm"><div>
 <ul style="margin-top:0"><li>Cân chỉ đo tổng lực mà vật bên ngoài tác dụng lên những vật đang tựa trên đĩa cân.</li></ul>
 <ul><li>Giá đỡ tựa lên đĩa cân thì cả dây lẫn nam châm cùng nằm trên cân: cặp lực – phản lực giữa chúng triệt tiêu, cân gần như vẫn chỉ 0,00 g.</li></ul>
 </div>${H.soDo('Chân giá đứng đặt lên đĩa cân.', true)}</div>
-${ktn([2])}
+${ktn([3])}
 ${foot(2)}</section>
 
 <!-- TRANG 3: bảng số liệu, xử lí số liệu, nguồn sai số, bẫy -->

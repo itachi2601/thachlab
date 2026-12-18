@@ -25,6 +25,7 @@ export const tomTat = (K, T) => {
   const BdV = (v) => nw(`${Bd} = ${uT(v)}`);
   const Bday = `${m('B')}<sub>dây</sub>`;
   const chi = 'Chỉ xét từ trường của dây và của Trái Đất; từ trường của mỗi dây tại kim nằm ngang.';
+  const chi1 = 'Chỉ xét từ trường của dây và của Trái Đất; từ trường của dây tại kim nằm ngang.';
   const KTN = {
     1: { de: 'Về thí nghiệm Oersted, phát biểu nào <b>sai</b>?', ops: ['Đóng mạch thì kim lệch, ngắt mạch thì kim về hướng cũ.', 'Dòng điện có tác dụng từ: điện và từ có liên hệ.', 'Thí nghiệm chưa cho biết độ lớn cảm ứng từ của dây.', 'Kim lệch vì dây đồng bị nhiễm từ, không do dòng điện.'], doc: true },
     2: { de: 'Hướng của từ trường tại một điểm được quy ước là', ops: ['chiều nam → bắc của kim nam châm nhỏ cân bằng tại đó.', 'chiều bắc → nam của kim nam châm nhỏ cân bằng tại đó.', 'luôn là hướng bắc địa lí, ở bất kì điểm nào trong không gian.'], doc: true },
@@ -216,8 +217,8 @@ ${head('BÀI TẬP MẪU (TIẾP)')}
         'Tại B, từ trường hướng sang phải.',
         'Từ trường tại A mạnh hơn từ trường tại C.']), lines(1))}${H.dayTT()}</div>
 <h3><i>3</i>Dạng 3 · La bàn dưới dây: hai từ trường vuông góc ★★</h3>${tag('8·1')}
-<div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần III', `Một la bàn nằm ngang; ${BdV('40')} hướng bắc. Dây dẫn thẳng dài nằm ngang theo phương bắc – nam, ngay phía trên la bàn. Khi dòng điện chạy từ nam đến bắc, kim lệch ${dg('37')} về phía tây. ${chi} Lấy ${m('\\tan37^\\circ\\approx0{,}754')}. Cảm ứng từ ${Bday} của dây tại la bàn là bao nhiêu ${m('\\mu\\mathrm T')}? <i>(Kết quả làm tròn đến hàng đơn vị.)</i>`, 4)}${H.laBanD3()}</div>
-${tl('Phần III', `Một la bàn nằm ngang; ${BdV('36')} hướng bắc. Dây dẫn thẳng dài nằm ngang theo phương bắc – nam, ngay phía trên la bàn; khi có dòng điện, kim lệch ${dg('30')}. ${chi} Lấy ${m('\\cos30^\\circ\\approx0{,}866')}. Cảm ứng từ tổng hợp tại kim là bao nhiêu ${m('\\mu\\mathrm T')}? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(3) + p3())}
+<div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần III', `Một la bàn nằm ngang; ${BdV('40')} hướng bắc. Dây dẫn thẳng dài nằm ngang theo phương bắc – nam, ngay phía trên la bàn. Khi dòng điện chạy từ nam đến bắc, kim lệch ${dg('37')} về phía tây. ${chi1} Lấy ${nw(m('\\tan37^\\circ\\approx0{,}754') + '.')} Cảm ứng từ ${Bday} của dây tại la bàn là bao nhiêu ${m('\\mu\\mathrm T')}? <i>(Kết quả làm tròn đến hàng đơn vị.)</i>`, 4)}${H.laBanD3()}</div>
+${tl('Phần III', `Một la bàn nằm ngang; ${BdV('36')} hướng bắc. Dây dẫn thẳng dài nằm ngang theo phương bắc – nam, ngay phía trên la bàn; khi có dòng điện, kim lệch ${dg('30')}. ${chi1} Lấy ${m('\\cos30^\\circ\\approx0{,}866')}. Cảm ứng từ tổng hợp tại kim là bao nhiêu ${m('\\mu\\mathrm T')}? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(3) + p3())}
 <h3><i>4</i>Dạng 4 · Hai dây quanh la bàn ★★★</h3>${tag('8·2')}
 <div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần II', `Hai dây dẫn thẳng dài nằm ngang theo phương bắc – nam: dây (1) ngay phía trên la bàn, dây (2) ngay phía dưới. ${BdV('40')} hướng bắc. Khi chỉ dây (1) có dòng chạy từ nam đến bắc, từ trường của nó tại la bàn là ${uT('B_1=30')}. Cho dòng vào cả hai dây: dây (1) từ nam đến bắc, dây (2) từ bắc đến nam; kim lệch ${dg('45')} về phía tây. ${chi}`
   + p2(['Từ trường của dây (1) tại la bàn hướng về phía tây.',

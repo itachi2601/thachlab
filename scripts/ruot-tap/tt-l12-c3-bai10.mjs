@@ -32,7 +32,7 @@ export const tomTat = (K, T) => {
     3: { de: 'Phát biểu nào đúng về vectơ cảm ứng từ tại một điểm?', ops: ['Chiều từ cực nam sang cực bắc của nam châm thử.', 'Chiều từ cực bắc sang cực nam của nam châm thử.', 'Cùng phương với dòng điện chạy gần điểm đó.', 'Độ lớn tăng theo cường độ dòng điện thử.'], doc: true },
     4: { de: 'Vì sao ngẫu lực từ làm khung quay mà không đẩy cả khung đi?', ops: ['Khung nhẹ nên chỉ quay mà không dịch chuyển.', 'Khung kín không chịu lực từ.', 'Hợp lực bằng 0 nhưng mômen khác 0.', 'Hai lực cùng chiều hợp thành ngẫu lực.'], doc: true },
     5: { de: `Ống dây nằm ngang. Nhìn từ đầu bên phải vào ống, dòng điện trong các vòng chạy ngược chiều kim đồng hồ. Trong lòng ống, ${vB} hướng`, ops: ['dọc trục, sang trái (ra xa người nhìn).', 'dọc trục, sang phải (về phía người nhìn).', 'theo vòng tròn quanh trục ống, như dây thẳng.', 'bằng 0 vì các vòng triệt tiêu nhau.'], doc: true },
-    6: { de: `Êlectron chuyển động tròn đều trong từ trường đều. Tăng tốc độ gấp đôi (vẫn vuông góc đường sức) thì bán kính ${m('r')} và chu kì ${m('T')}:`, ops: [`${m('r')} không đổi, ${m('T')} giảm một nửa.`, `${m('r')} tăng gấp đôi, ${m('T')} tăng gấp đôi.`, `${m('r')} giảm một nửa, ${m('T')} không đổi.`, `${m('r')} tăng gấp đôi, ${m('T')} không đổi.`], doc: true },
+    6: { de: `Electron chuyển động tròn đều trong từ trường đều. Tăng tốc độ gấp đôi (vẫn vuông góc đường sức) thì bán kính ${m('r')} và chu kì ${m('T')}:`, ops: [`${m('r')} không đổi, ${m('T')} giảm một nửa.`, `${m('r')} tăng gấp đôi, ${m('T')} tăng gấp đôi.`, `${m('r')} giảm một nửa, ${m('T')} không đổi.`, `${m('r')} tăng gấp đôi, ${m('T')} không đổi.`], doc: true },
     7: { de: `Dây dài ${u('5', 'cm')} mang dòng ${u('2', 'A')}, vuông góc đường sức, lực từ đo được ${u('0{,}01', 'N')}. Tăng dòng lên ${u('4', 'A')} thì ${m('B')}`, ops: [`không đổi, vẫn bằng ${u('0{,}1', 'T')}.`, `tăng gấp đôi, thành ${u('0{,}2', 'T')}.`, `giảm một nửa, còn ${u('0{,}05', 'T')}.`, 'không xác định được vì thiếu chiều dài.'], doc: true },
   };
   const ktn = ktnTu(KTN);
@@ -70,7 +70,7 @@ ${H.kheDuDoan()}</div>
 </div>
 <h3><i>4</i>Thí nghiệm: dây treo giữa hai cực nam châm</h3>${tag('1·2')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 42mm"><div><ul style="margin-top:0">
-<li><b>Làm:</b> treo dây nhôm mảnh nằm ngang giữa hai cực nam châm chữ U, nối nguồn một chiều 3–6 V qua khoá K.</li>
+<li><b>Làm:</b> treo dây nhôm mảnh nằm ngang giữa hai cực nam châm chữ U, nối nguồn một chiều ${nw('3–6 V')} qua ${nw('khoá K.')}</li>
 <li><b>Thấy:</b> đóng mạch thì dây lệch; đảo chiều dòng thì dây lệch ngược lại; xoay cho dây song song đường sức thì dây đứng yên.</li>
 <li><b>Rút ra:</b> lực từ có khi dây không song song đường sức; chiều lực đổi theo chiều dòng điện.</li>
 </ul></div>${H.dayTreo()}</div>
@@ -137,13 +137,13 @@ ${ktn([5])}
 <h3><i>3</i>Lực từ lên hạt mang điện chuyển động: lực Lorentz (mở rộng)</h3>${tag('3·3')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 40mm"><div><ul style="margin-top:0">
 <li><b>Độ lớn:</b> ${nw(m('f=|q|\\,v\\,B\\sin\\alpha'))}, ${m('\\alpha')} là góc giữa ${m('\\vec v')} và ${vB}. <b>Phương:</b> vuông góc với cả ${m('\\vec v')} và ${vB}.</li>
-<li><b>Chiều:</b> bàn tay trái, bốn ngón theo ${m('\\vec v')}; ngón cái chỉ chiều lực nếu ${m('q>0')}, với êlectron thì ngược lại.</li>
+<li><b>Chiều:</b> bàn tay trái, bốn ngón theo ${m('\\vec v')}; ngón cái chỉ chiều lực nếu ${m('q>0')}, với electron thì ngược lại.</li>
 <li>Lực luôn vuông góc vận tốc nên không sinh công: tốc độ không đổi, chỉ hướng bay đổi.</li>
 </ul></div>${H.lorentz()}</div>
 <div class="tt-ly">
 <div class="fx"><div class="ten">Hạt bay vuông góc đường sức: chuyển động tròn đều</div>
 <div class="fxl">${m('r=\\dfrac{m\\,v}{|q|\\,B}\\qquad T=\\dfrac{2\\pi m}{|q|\\,B}')}</div></div>
-<ul><li><b>Ví dụ:</b> êlectron ${u('v=2\\cdot10^{7}', 'm/s')} vuông góc ${u('B=2\\cdot10^{-3}', 'T')} quay tròn bán kính khoảng ${u('5{,}7', 'cm')}, chu kì khoảng ${u('1{,}8\\cdot10^{-8}', 's')}.</li></ul></div>
+<ul><li><b>Ví dụ:</b> electron ${u('v=2\\cdot10^{7}', 'm/s')} vuông góc ${u('B=2\\cdot10^{-3}', 'T')} quay tròn bán kính khoảng ${u('5{,}7', 'cm')}, chu kì khoảng ${u('1{,}8\\cdot10^{-8}', 's')}.</li></ul></div>
 ${ktn([6])}
 <h3><i>4</i>Ba cái bẫy hay sập</h3>${tag('3·4')}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
