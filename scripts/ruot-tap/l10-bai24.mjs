@@ -2,7 +2,8 @@
 // hình: hinh-l10-bai24.mjs (SVG tự vẽ, không dùng ảnh Halliday). Nội dung theo bài web (book/cache/69.json): khung ghi bài theo mục I–VI,
 // 3 bẫy, Trả bài 6 câu, bài toán mẫu thang máy 800 kg, 5 dạng bài tập mẫu. Bài tương tự: 2 bài/dạng, đáp số tính bằng Python (lật ngược).
 // Chạy: node scripts/ruot-tap/l10-bai24.mjs [file.pdf] → scripts/ruot-tap/out/ruot-tap-vl10-bai24.pdf
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai24.mjs';
 import { hinhL10b24 as H } from './hinh-l10-bai24.mjs';
 const K = khoiTao({ bai: 24, lid: 69, ten: 'CÔNG SUẤT', lop: 10, baiDau: 23, sub: 'Vật lí 10 · Chương 4: Năng lượng, công, công suất' });
 const { head, h3, foot } = K;
@@ -187,6 +188,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu,
-  tra: `công suất 1·4 · đơn vị 1·5 · leo cầu thang 2·1 · P = Fv 2·2 · dốc cầu 2·3 · bẫy 3·1 · dạng 1–3 ${m('\\to')} 6·1 · dạng 4–5 ${m('\\to')} 7·1`,
+  tomTat,
+  tra: TOM_TAT ? traTT : `công suất 1·4 · đơn vị 1·5 · leo cầu thang 2·1 · P = Fv 2·2 · dốc cầu 2·3 · bẫy 3·1 · dạng 1–3 ${m('\\to')} 6·1 · dạng 4–5 ${m('\\to')} 7·1`,
   out: process.argv[2],
 });
