@@ -1,6 +1,7 @@
 // Ruột tập VL12 – Bài 15 · Năng lượng liên kết hạt nhân (lesson id 16). Khung chung: khung.mjs; hình: hinh-ch4.mjs.
 // Chạy: node scripts/ruot-tap/bai15.mjs [file.pdf] → scripts/ruot-tap/out/ruot-tap-vl12-bai15.pdf
-import { khoiTao, m, lines, wl, fill as f, nw, exp, ck, box, opt, chon, rkHai, rkRow, rkTable, hinh } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, exp, ck, box, opt, chon, rkHai, rkRow, rkTable, hinh, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-bai15.mjs';
 const K = khoiTao({ bai: 18, baiDau: 17, lid: 16, gon: true, ten: 'NĂNG LƯỢNG LIÊN KẾT HẠT NHÂN' });
 const { head, h3, card, foot } = K;
 const fs = (fig, w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
@@ -191,6 +192,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 3], kq: [[1, 2, 3], [4, 5, 6]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'lực hạt nhân 1·4 · khối lượng, u 1·5 · Einstein 2·1 · Δm, E<sub>lk</sub>, E<sub>lkr</sub> 2·2 · bốn hạt nhân 2·3 · đường cong 2·4 · bẫy 3·2 · dạng 1–3 → 6·1 · dạng 4–6 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'lực hạt nhân 1·4 · khối lượng, u 1·5 · Einstein 2·1 · Δm, E<sub>lk</sub>, E<sub>lkr</sub> 2·2 · bốn hạt nhân 2·3 · đường cong 2·4 · bẫy 3·2 · dạng 1–3 → 6·1 · dạng 4–6 → 7·1',
   out: process.argv[2],
 });
