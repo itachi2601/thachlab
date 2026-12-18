@@ -201,4 +201,6 @@ export const hinhL11b17 = {
   // ===== Bài tương tự =====
   ttD3: (cap = 'Dầu <i style="font-family:KaTeX_Math">ε</i> = 3.') => tia({ q: { s: '+', t: '+6 nC' }, pts: [['M', 3, '3 cm'], ['N', 6, '6 cm']], k: 40, cap }),
   ttD5: (cap = 'MA = MB = ?') => trungTruc({ qa: { s: '+', t: '+6 nC' }, qb: { s: '−', t: '−6 nC' }, ab: 6, mh: 4, k: 26, cap, id: 'tt5', h: 200 }),
+  // ===== Bố cục tóm tắt (tt-l11-bai17.mjs, 18/12/2026) =====
+  ttTH: (cap = 'H là trung điểm AB.') => trungTruc({ qa: { s: '+', t: '+8 nC' }, qb: { s: '−', t: '−8 nC' }, ab: 8, mh: 3, k: 26, cap, id: 'tth', h: 190 }),
 };
