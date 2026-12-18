@@ -26,7 +26,7 @@ export const tomTat = (K, T) => {
     1: { de: 'Một lượng khí xác định chuyển từ trạng thái 1 sang trạng thái 2. Hệ thức nào luôn đúng?', ops: [`${m('p_1V_1=p_2V_2')}, vì ${m('p')} và ${m('V')} luôn tỉ lệ nghịch.`, `${pt}.`, `${m('\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}')}, vì ${m('p')} luôn tỉ lệ thuận với ${m('T')}.`], doc: true },
     2: { de: 'Về thí nghiệm bình kín ngâm nước ở năm nhiệt độ, phát biểu nào <b>sai</b>?', ops: ['Nước càng nóng, áp kế chỉ áp suất càng lớn.', `${m('p/T')} gần như không đổi nên ${m('p')} tỉ lệ thuận với ${m('T')}.`, `${m('p')} tăng vì khí nóng làm số phân tử trong bình tăng thêm.`, 'Thí nghiệm không cho biết quy luật khi xả bớt khí khỏi bình.'], doc: true },
     3: { de: 'Một quá trình biến đổi trạng thái mà thể tích của lượng khí không đổi. Hệ thức nào đúng?', ops: [m('\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}'), m('\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}'), m('p_1V_1=p_2V_2')] },
-    4: { de: `Khí trong bình kín ở ${dC('27')} có áp suất ${Pa('3{,}0\\cdot10^5')}. Hạ nhiệt độ xuống ${dC('0')} thì áp suất là`, ops: [`${Pa('3{,}0\\cdot10^5')}, không đổi vì bình vẫn kín.`, `${Pa('2{,}73\\cdot10^5')}.`, `${Pa('0')}, vì ${dC('0')} ứng với 0 K.`], doc: true },
+    4: { de: `Khí trong bình kín ở ${dC('27')} có áp suất ${Pa('3{,}0\\cdot10^5')}. Hạ nhiệt độ xuống ${dC('0')} thì áp suất là`, ops: [`${Pa('3{,}0\\cdot10^5')}, không đổi vì bình vẫn kín.`, `${Pa('2{,}73\\cdot10^5')}.`, `${Pa('0')}, vì ${dC('0')} ứng với 0&nbsp;K.`], doc: true },
     5: { de: `Xả bớt khí cho vơi bình, rồi đem phơi cho nóng lên. Có dùng được ${pt} cho trạng thái trước khi xả khí và trạng thái sau khi phơi nắng không?`, ops: ['Có, vì bình vẫn kín và thể tích không đổi.', `Có, vì ${m('pV/T')} là một hằng số chung cho mọi bình khí.`, `Không, vì lượng khí đã thay đổi nên hằng số ${m('pV/T')} của hai trạng thái khác nhau.`], doc: true },
     6: { de: `Trên đồ thị ${m('p')}–${m('T')}, hai đường đẳng tích của cùng một lượng khí. Đường nằm trên ứng với`, ops: ['thể tích nhỏ hơn.', 'thể tích lớn hơn.', 'cùng thể tích, chỉ khác lượng khí.'], doc: true },
     7: { de: `Bình khí nén mini ${lit('4')} để ngoài nắng: buổi sáng ${dC('27')}, áp suất ${Pa('5{,}0\\cdot10^5')}; giữa trưa ${dC('47')}, thể tích bình không đổi. Áp suất giữa trưa là`, ops: [`${Pa('8{,}7\\cdot10^5')}.`, `${Pa('5{,}3\\cdot10^5')}.`, `${Pa('4{,}7\\cdot10^5')}.`, `${Pa('5{,}0\\cdot10^5')}, không đổi.`] },
@@ -46,7 +46,7 @@ ${head('BÀI 11 · PHƯƠNG TRÌNH TRẠNG THÁI CỦA KHÍ LÍ TƯỞNG', K.sub
 </div>
 <h3><i>2</i>Dự đoán trước khi học</h3>
 <div class="card fig-side" style="grid-template-columns:1fr 40mm"><div>
-<p style="margin:0 0 1mm">Bình khí nén mini kín (lượng khí và thể tích không đổi) để ngoài sân. Sáng áp suất khí là ${nw('5,0 bar')} (áp suất tuyệt đối), khí ở ${dC('27')} (300 K); trưa khí lên ${dC('47')} (320 K). Áp suất thay đổi thế nào?</p>
+<p style="margin:0 0 1mm">Bình khí nén mini kín (lượng khí và thể tích không đổi) để ngoài sân. Sáng áp suất khí là ${nw('5,0 bar')} (áp suất tuyệt đối), khí ở ${dC('27')} (300&nbsp;K); trưa khí lên ${dC('47')} (320&nbsp;K). Áp suất thay đổi thế nào?</p>
 <div class="opt"><span class="b">A</span><span>Tăng khoảng ${m('47/27\\approx1{,}74')} lần</span></div>
 <div class="opt"><span class="b">B</span><span>Tăng khoảng ${m('320/300\\approx1{,}07')} lần</span></div>
 <div class="opt"><span class="b">C</span><span>Không tăng, vì thể tích bình không đổi</span></div>
@@ -63,7 +63,7 @@ ${H.binhNang()}</div>
 <ul class="dn"><li><span class="ky">${m('p')}</span><span>áp suất khí; hai trạng thái cùng đơn vị</span></li><li><span class="ky">${m('V')}</span><span>thể tích khí; hai trạng thái cùng đơn vị</span></li><li><span class="ky">${m('T')}</span><span>nhiệt độ tuyệt đối, ${m('T=t+273')} (K), bắt buộc đổi ra K</span></li></ul></div>
 <ul>
 <li><b>Điều kiện áp dụng:</b> khí lí tưởng; khí thực dùng được khi áp suất không quá cao, nhiệt độ không quá thấp.</li>
-<li><b>Ví dụ:</b> khí ${Pa('1{,}0\\cdot10^5')}, ${lit('2{,}0')}, ${u('300', 'K')} bị nén còn ${lit('1{,}0')} và nóng lên ${u('330', 'K')}:<br>${m('p_2=1{,}0\\cdot10^5\\cdot\\dfrac{2{,}0}{1{,}0}\\cdot\\dfrac{330}{300}=2{,}2\\cdot10^5')} Pa.</li>
+<li><b>Ví dụ:</b> khí ${Pa('1{,}0\\cdot10^5')}, ${lit('2{,}0')}, ${u('300', 'K')} bị nén còn ${lit('1{,}0')} và nóng lên ${u('330', 'K')}:<br>${nw(m('p_2=1{,}0\\cdot10^5\\cdot\\dfrac{2{,}0}{1{,}0}\\cdot\\dfrac{330}{300}=2{,}2\\cdot10^5')+' Pa')}.</li>
 </ul>
 </div>
 ${ktn([1])}
@@ -92,9 +92,9 @@ ${head('QUÁ TRÌNH ĐẲNG TÍCH · BA ĐỊNH LUẬT')}
 <table class="gon"><tr><th>${m('t')} (°C)</th><th>0</th><th>25</th><th>50</th><th>75</th><th>100</th></tr>
 <tr><td>${m('T')} (K)</td><td>273</td><td>298</td><td>323</td><td>348</td><td>373</td></tr>
 <tr><td>${m('p')} (kPa)</td><td>100,0</td><td>108,9</td><td>118,4</td><td>126,9</td><td>136,3</td></tr>
-<tr><td>${m('p/T')} (kPa/K)</td><td>0,366</td><td>0,365</td><td>0,367</td><td>0,365</td><td></td></tr></table>
+<tr><td>${m('p/T')} (kPa/K)</td><td>0,366</td><td>0,365</td><td>0,367</td><td>0,365</td><td>……</td></tr></table>
 <ul>
-<li><b>Thấy:</b> ${m('p/T')} gần không đổi. Lệch có chiều: đọc ${m('p')} khi khí chưa kịp cân bằng nhiệt với nước, bình nở ra khi nóng; giảm bằng cách khuấy nước, đợi kim đứng yên, dùng ống nối ngắn. Chia ${m('p')} cho nhiệt độ Celsius thì tỉ số đổi rất mạnh: đó là lỗi khái niệm, không phải sai số.</li>
+<li><b>Thấy:</b> (tự tính ô ${m('p/T')} còn trống) ${m('p/T')} gần không đổi. Lệch có chiều: đọc ${m('p')} khi khí chưa kịp cân bằng nhiệt với nước, bình nở ra khi nóng; giảm bằng cách khuấy nước, đợi kim đứng yên, dùng ống nối ngắn. Chia ${m('p')} cho nhiệt độ Celsius thì tỉ số đổi rất mạnh: đó là lỗi khái niệm, không phải sai số.</li>
 </ul>
 <div class="fx"><div class="ten">Quá trình đẳng tích</div>Lượng khí và thể tích không đổi: áp suất tỉ lệ thuận với nhiệt độ tuyệt đối.
 <div class="fxl">${m('\\dfrac{p}{T}=\\mathrm{const}\\qquad \\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}')}</div>
@@ -103,7 +103,7 @@ ${head('QUÁ TRÌNH ĐẲNG TÍCH · BA ĐỊNH LUẬT')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 44mm"><div><ul style="margin-top:0">
 <li>Hằng số ${m('p/T')} phụ thuộc lượng khí và thể tích bình.</li>
 <li><b>Đường đẳng tích</b> trên đồ thị ${m('p')}–${m('T')} là đường thẳng, kéo dài đi qua gốc toạ độ.</li>
-<li><b>Ví dụ:</b> ${u('100{,}0', 'kPa')} ở ${u('273', 'K')} thì ở ${u('373', 'K')}: ${m('p=100{,}0\\cdot\\tfrac{373}{273}=136{,}6')} kPa (áp kế đọc 136,3 kPa).</li>
+<li><b>Ví dụ:</b> ${u('100{,}0', 'kPa')} ở ${u('273', 'K')} thì ở ${u('373', 'K')}: ${nw(m('p=100{,}0\\cdot\\tfrac{373}{273}=136{,}6')+' kPa')} (áp kế đọc 136,3&nbsp;kPa).</li>
 </ul></div>${H.dangTich()}</div>
 ${ktn([2])}
 <h3><i>3</i>Ba định luật nằm gọn trong một phương trình</h3>${tag('2·3')}
@@ -129,13 +129,13 @@ ${head('PHƯƠNG TRÌNH CLAPEYRON · BẪY · BÀI TOÁN MẪU')}
 <ul class="dn"><li><span class="ky">${m('p,\\ V,\\ T')}</span><span>áp suất (Pa), thể tích (m³), nhiệt độ tuyệt đối (K)</span></li><li><span class="ky">${m('R')}</span><span>hằng số khí, ${RC}</span></li><li><span class="ky">${m('m,\\ M')}</span><span>khối lượng khí, khối lượng mol (cùng hệ: g và g/mol, hoặc kg và kg/mol)</span></li></ul></div>
 </div>
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 34mm"><div><ul style="margin-top:0">
-<li><b>Điều kiện tiêu chuẩn</b> (${dC('0')}, 1 atm ${m('\\approx1{,}013\\cdot10^5')} Pa): 1 mol khí chiếm 22,4 lít.</li>
+<li><b>Điều kiện tiêu chuẩn</b> (${dC('0')}, 1&nbsp;atm ${nw(m('\\approx1{,}013\\cdot10^5')+' Pa')}): 1&nbsp;mol khí chiếm 22,4&nbsp;lít.</li>
 <li>Hai bình cùng dung tích, một bình nạp nhiều khí hơn thì ${m('n')} lớn hơn, hằng số ${m('pV/T')} lớn hơn.</li>
-<li><b>Ví dụ:</b> 32 g oxygen (${m('n=1')} mol) ở ${dC('27')}, ${Pa('1{,}0\\cdot10^5')}:<br>${m('V=\\dfrac{1\\cdot8{,}31\\cdot300}{1{,}0\\cdot10^5}\\approx24{,}9\\cdot10^{-3}\\ \\mathrm{m^3}')}, tức 24,9 lít, không phải 22,4 lít.</li>
+<li><b>Ví dụ:</b> 32&nbsp;g oxygen (${nw(m('n=1')+' mol')}) ở ${dC('27')}, ${Pa('1{,}0\\cdot10^5')}:<br>${m('V=\\dfrac{1\\cdot8{,}31\\cdot300}{1{,}0\\cdot10^5}\\approx24{,}9\\cdot10^{-3}\\ \\mathrm{m^3}')}, tức 24,9&nbsp;lít, không phải 22,4&nbsp;lít.</li>
 </ul></div>${H.molKhi()}</div>
 <h3><i>2</i>Ba cái bẫy hay sập</h3>${tag('3·2')}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
-<div class="trap"><span><b>“Lấy tỉ số hai nhiệt độ Celsius.”</b> ${dC('20')} lên ${dC('40')} nghe như nóng gấp đôi, nhưng 293 K → 313 K chỉ tăng khoảng 7 %. Tỉ số nhiệt độ chỉ dùng thang Kelvin.</span></div>
+<div class="trap"><span><b>“Lấy tỉ số hai nhiệt độ Celsius.”</b> ${dC('20')} lên ${dC('40')} nghe như nóng gấp đôi, nhưng 293&nbsp;K → 313&nbsp;K chỉ tăng khoảng 7&nbsp;%. Tỉ số nhiệt độ chỉ dùng thang Kelvin.</span></div>
 <div class="trap"><span><b>“Bình vẫn kín thì dùng phương trình trạng thái được.”</b> Đã xả bớt hoặc bơm thêm khí thì lượng khí đổi, hằng số ${m('pV/T=nR')} đổi: viết ${m('pV=nRT')} riêng cho từng trạng thái.</span></div>
 <div class="trap"><span><b>“Đường dốc hơn là thể tích lớn hơn.”</b> Giữ nguyên một giá trị ${m('T')}, đọc hai giá trị ${m('p')}, rồi dùng ${m('pV/T')} không đổi.</span></div></div>
 ${ktn([4, 5, 6])}
@@ -143,10 +143,10 @@ ${ktn([4, 5, 6])}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 36mm"><div>
 <p style="margin:0 0 1mm">Thân bơm xe đạp (bịt kín đầu vòi) chứa ${u('200', 'cm^3')} không khí ở ${dC('27')}, ${Pa('1{,}0\\cdot10^5')}. <b>a)</b> Nén nhanh còn ${u('40', 'cm^3')}, khí lên ${dC('87')}. Tính áp suất khí. <b>b)</b> Nén thật chậm, nhiệt độ giữ ${dC('27')}: áp suất bao nhiêu? <b>c)</b> Tính số mol khí sau khi nén nhanh; ${RC}.</p>
 <ul style="margin-top:0">
-<li><b>Lời giải:</b> ${m('T_1=27+273=300')} K, ${m('T_2=87+273=360')} K.</li>
-<li>a) Cả ba thông số đổi: ${m('p_2=p_1\\cdot\\dfrac{V_1}{V_2}\\cdot\\dfrac{T_2}{T_1}')}<br>${m('p_2=1{,}0\\cdot10^5\\cdot\\dfrac{200}{40}\\cdot\\dfrac{360}{300}=6{,}0\\cdot10^5')} Pa.</li>
+<li><b>Lời giải:</b> ${nw(m('T_1=27+273=300')+' K')}, ${nw(m('T_2=87+273=360')+' K')}.</li>
+<li>a) Cả ba thông số đổi: ${m('p_2=p_1\\cdot\\dfrac{V_1}{V_2}\\cdot\\dfrac{T_2}{T_1}')}<br>${nw(m('p_2=1{,}0\\cdot10^5\\cdot\\dfrac{200}{40}\\cdot\\dfrac{360}{300}=6{,}0\\cdot10^5')+' Pa')}.</li>
 <li>b) Giữ ${m('T')}: Boyle, ${m("p'_2=\\dfrac{1{,}0\\cdot10^5\\cdot200}{40}=5{,}0\\cdot10^5")} Pa.</li>
-<li>c) ${m('V_2=40\\cdot10^{-6}\\ \\mathrm{m^3}')}:<br>${m('n=\\dfrac{p_2V_2}{RT_2}=\\dfrac{6{,}0\\cdot10^5\\cdot40\\cdot10^{-6}}{8{,}31\\cdot360}\\approx8{,}0\\cdot10^{-3}')} mol.</li>
+<li>c) ${m('V_2=40\\cdot10^{-6}\\ \\mathrm{m^3}')}:<br>${nw(m('n=\\dfrac{p_2V_2}{RT_2}=\\dfrac{6{,}0\\cdot10^5\\cdot40\\cdot10^{-6}}{8{,}31\\cdot360}\\approx8{,}0\\cdot10^{-3}')+' mol')}.</li>
 </ul></div>${H.bom()}</div>
 <ul><li><b>Tự kiểm:</b> ${m('pV/T')} hai trạng thái bằng nhau (giữ ${m('V')} bằng cm³: cùng khoảng 66 667). Dùng ${m('R=8{,}31')} thì ${m('V')} phải đổi ra m³.</li></ul>
 ${ktn([7])}
@@ -160,7 +160,7 @@ ${cot(`<b>2.</b> Vì sao phải dùng ${m('T')} (K), không dùng ${m('t')} (°C
 ${cot(`<b>3.</b> Quá trình đẳng tích: định nghĩa, hệ thức, dạng đồ thị ${m('p')}–${m('T')}.`, 5)}
 ${cot(`<b>4.</b> Hằng số ${m('p/T')} và ${m('pV/T')} phụ thuộc những gì?`, 4)}
 ${cot('<b>5.</b> Từ phương trình trạng thái suy ra ba định luật thế nào?', 5)}
-${cot(`<b>6.</b> Viết phương trình Clapeyron; ${m('R')} bằng bao nhiêu? 1 mol khí ở điều kiện tiêu chuẩn chiếm bao nhiêu lít?`, 5)}
+${cot(`<b>6.</b> Viết phương trình Clapeyron; ${m('R')} bằng bao nhiêu? 1&nbsp;mol khí ở điều kiện tiêu chuẩn chiếm bao nhiêu lít?`, 5)}
 ${foot(4)}</section>
 <section class="page trong">
 ${head('GHI CHÚ SAU BUỔI HỌC (TIẾP)')}
@@ -191,13 +191,13 @@ ${vd('Phần I', `Một bình thép kín chứa khí nén ở ${dC('27')}, áp s
 ${tl('Phần I', `Khí trong một lốp xe ở ${dC('17')} có áp suất ${Pa('2{,}9\\cdot10^5')}. Xe chạy đường dài, khí trong lốp nóng lên tới ${dC('47')}; coi thể tích lốp không đổi. Áp suất khí trong lốp lúc đó là`
   + p1([u('2{,}6\\cdot10^5', 'Pa.'), u('8{,}0\\cdot10^5', 'Pa.'), u('3{,}2\\cdot10^5', 'Pa.'), u('2{,}9\\cdot10^5', 'Pa.')]), chon())}
 <h3><i>2</i>Dạng 2 · Cả p, V, T cùng đổi ★★</h3>${tag('7·2')}
-${vd('Phần III', `Trong xi lanh của một động cơ đốt trong có ${u('2{,}4', 'dm^3')} hỗn hợp khí ở áp suất ${u('1{,}0', 'atm')} và nhiệt độ ${dC('27')}. Pit-tông nén hỗn hợp xuống còn ${u('0{,}20', 'dm^3')} thì áp suất tăng lên ${u('18', 'atm')}; coi lượng khí không đổi. Nhiệt độ của khí cuối quá trình nén là bao nhiêu độ C? Lấy ${m('T=t+273')}.`, 4)}
+${vd('Phần III', `Trong xilanh của một động cơ đốt trong có ${u('2{,}4', 'dm^3')} hỗn hợp khí ở áp suất ${u('1{,}0', 'atm')} và nhiệt độ ${dC('27')}. Pittông nén hỗn hợp xuống còn ${u('0{,}20', 'dm^3')} thì áp suất tăng lên ${u('18', 'atm')}; coi lượng khí không đổi. Nhiệt độ của khí cuối quá trình nén là bao nhiêu độ C? Lấy ${m('T=t+273')}.`, 4)}
 ${tl('Phần III', `Một bóng thám không chứa ${u('6{,}0', 'm^3')} khí ở mặt đất, áp suất ${Pa('1{,}0\\cdot10^5')}, nhiệt độ ${dC('27')}. Lên cao, áp suất khí trong bóng còn ${Pa('0{,}45\\cdot10^5')}, nhiệt độ ${dC('-23')}; lượng khí không đổi. Thể tích bóng lúc đó là bao nhiêu ${m('\\mathrm{m^3}')}? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(4) + p3())}
 ${foot(7)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>3</i>Dạng 3 · Đọc đồ thị p–T của hai đường đẳng tích ★★</h3>${tag('8·1')}
-<div class="fig-side" style="grid-template-columns:1fr 46mm">${vd('Phần II', `Một lượng khí xác định được nung nóng trong bình kín ${lit('V_1=4{,}0')}: đoạn MN trên đường (1) kéo dài qua gốc O, tại M: ${u('300', 'K')}, ${Pa('3{,}0\\cdot10^5')}; tại N: ${u('500', 'K')}. Cũng lượng khí đó trong một bình kín khác ứng với đường (2) qua O và Q (${u('300', 'K')}, ${Pa('1{,}5\\cdot10^5')}).`
+<div class="fig-side" style="grid-template-columns:1fr 46mm">${vd('Phần II', `Một lượng khí xác định được nung nóng trong bình kín ${lit('V_1=4{,}0')}: đoạn MN trên đường (1) kéo dài qua gốc O, tại M: ${u('300', 'K')}, ${Pa('3{,}0\\cdot10^5')}; tại N: ${u('500', 'K')}. Cũng lượng khí đó trong một bình kín khác ứng với đường (2) qua O và Q ${nw('(' + u('300', 'K') + ',')} ${nw(Pa('1{,}5\\cdot10^5') + ')')}.`
   + p2(['Đường (1) và đường (2) đều là đường đẳng tích.',
         `Áp suất khí tại N là ${Pa('5{,}0\\cdot10^5')}.`,
         `Thể tích bình ứng với đường (2) là ${lit('2{,}0')}.`,
@@ -208,20 +208,20 @@ ${tl('Phần II', `Cùng một lượng khí: đường đẳng tích (1) ứng 
         `Trên đường (2), tại ${u('500', 'K')} áp suất khí là ${Pa('2{,}0\\cdot10^5')}.`,
         'Đường (2) nằm trên đường (1).']), lines(2))}
 <h3><i>4</i>Dạng 4 · Phương trình Clapeyron: số mol, khối lượng ★★</h3>${tag('8·2')}
-${vd('Phần III', `Một bình thép dung tích ${lit('12')} chứa khí nitrogen (${u('M=28', 'g/mol')}) ở ${dC('27')}, áp suất ${Pa('2{,}0\\cdot10^6')}. Lấy ${RC}. Khối lượng khí nitrogen trong bình là bao nhiêu gam? <i>(Kết quả làm tròn đến hàng đơn vị.)</i>`, 4)}
+${vd('Phần III', `Một bình thép dung tích ${lit('12')} chứa khí nitrogen ${nw('(' + u('M=28', 'g/mol') + ')')} ở ${dC('27')}, áp suất ${Pa('2{,}0\\cdot10^6')}. Lấy ${RC}. Khối lượng khí nitrogen trong bình là bao nhiêu gam? <i>(Kết quả làm tròn đến hàng đơn vị.)</i>`, 4)}
 ${foot(8)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
-${tl('Phần III', `Một bình dung tích ${lit('10')} chứa khí oxygen (${u('M=32', 'g/mol')}) ở ${dC('27')}, áp suất ${Pa('1{,}5\\cdot10^6')}. Lấy ${RC}. Khối lượng khí oxygen trong bình là bao nhiêu gam? <i>(Kết quả làm tròn đến hàng đơn vị.)</i>`, lines(4) + p3())}
+${tl('Phần III', `Một bình dung tích ${lit('10')} chứa khí oxygen ${nw('(' + u('M=32', 'g/mol') + ')')} ở ${dC('27')}, áp suất ${Pa('1{,}5\\cdot10^6')}. Lấy ${RC}. Khối lượng khí oxygen trong bình là bao nhiêu gam? <i>(Kết quả làm tròn đến hàng đơn vị.)</i>`, lines(4) + p3())}
 <h3><i>5</i>Dạng 5 · Lượng khí thay đổi: khối lượng khí đã dùng ★★★</h3>${tag('9·1')}
-<div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần III', `Một bình thép dung tích ${lit('8{,}0')} chứa khí oxygen (${u('M=32', 'g/mol')}). Lúc mới nạp, khí ở ${dC('27')}, áp suất ${Pa('4{,}5\\cdot10^6')}. Sau một thời gian dùng để hàn, van được đóng lại; bình để trong kho ở ${dC('17')}, áp suất khí còn ${Pa('1{,}5\\cdot10^6')}. Lấy ${RC}. Khối lượng oxygen đã dùng là bao nhiêu gam? <i>(Kết quả làm tròn đến hàng đơn vị.)</i>`, 6)}${H.haiLanD5()}</div>
-${tl('Phần III', `Một bình dung tích ${lit('20')} chứa khí nitrogen (${u('M=28', 'g/mol')}). Lúc đầu khí ở ${dC('27')}, áp suất ${Pa('5{,}0\\cdot10^6')}; sau khi dùng bớt, khí ở ${dC('7')}, áp suất còn ${Pa('2{,}0\\cdot10^6')}. Lấy ${RC}. Khối lượng nitrogen đã dùng là bao nhiêu kilôgam? <i>(Kết quả làm tròn đến chữ số hàng phần trăm.)</i>`, lines(4) + p3())}
+<div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần III', `Một bình thép dung tích ${lit('8{,}0')} chứa khí oxygen ${nw('(' + u('M=32', 'g/mol') + ')')}. Lúc mới nạp, khí ở ${dC('27')}, áp suất ${Pa('4{,}5\\cdot10^6')}. Sau một thời gian dùng để hàn, van được đóng lại; bình để trong kho ở ${dC('17')}, áp suất khí còn ${Pa('1{,}5\\cdot10^6')}. Lấy ${RC}. Khối lượng oxygen đã dùng là bao nhiêu gam? <i>(Kết quả làm tròn đến hàng đơn vị.)</i>`, 6)}${H.haiLanD5()}</div>
+${tl('Phần III', `Một bình dung tích ${lit('20')} chứa khí nitrogen ${nw('(' + u('M=28', 'g/mol') + ')')}. Lúc đầu khí ở ${dC('27')}, áp suất ${Pa('5{,}0\\cdot10^6')}; sau khi dùng bớt, khí ở ${dC('7')}, áp suất còn ${Pa('2{,}0\\cdot10^6')}. Lấy ${RC}. Khối lượng nitrogen đã dùng là bao nhiêu kilôgam? <i>(Kết quả làm tròn đến chữ số hàng phần trăm.)</i>`, lines(4) + p3())}
 <h3><i>6</i>Bài tổng hợp: bình oxygen phơi nắng rồi xả bớt khí</h3>${tag('9·2')}
-${tl('Phần II · gộp dạng 1, 4, 5', `Một bình thép kín dung tích ${lit('10')} chứa khí oxygen (${u('M=32', 'g/mol')}) ở ${dC('27')}, áp suất ${Pa('2{,}0\\cdot10^6')}. Đem bình phơi nắng, khí nóng lên tới ${dC('57')}; thể tích bình không đổi. Sau đó mở van cho khí thoát ra đến khi áp suất còn ${Pa('1{,}1\\cdot10^6')}, nhiệt độ vẫn là ${dC('57')}. Lấy ${RC}.`
-  + p2(['Số mol khí trong bình lúc đầu khoảng 8,0 mol.',
+${tl('Phần II · gộp dạng 1, 4, 5', `Một bình thép kín dung tích ${lit('10')} chứa khí oxygen ${nw('(' + u('M=32', 'g/mol') + ')')} ở ${dC('27')}, áp suất ${Pa('2{,}0\\cdot10^6')}. Đem bình phơi nắng, khí nóng lên tới ${dC('57')}; thể tích bình không đổi. Sau đó mở van cho khí thoát ra đến khi áp suất còn ${Pa('1{,}1\\cdot10^6')}, nhiệt độ vẫn là ${dC('57')}. Lấy ${RC}.`
+  + p2(['Số mol khí trong bình lúc đầu khoảng 8,0&nbsp;mol.',
         `Ở ${dC('57')}, trước khi mở van, áp suất khí là ${Pa('2{,}2\\cdot10^6')}.`,
         `Dùng được ${pt} cho trạng thái ban đầu và trạng thái sau khi mở van.`,
-        'Khối lượng oxygen đã thoát ra khoảng 128 g.']), lines(6))}
+        'Khối lượng oxygen đã thoát ra khoảng 128&nbsp;g.']), lines(6))}
 <div class="dap"><b>Đáp án phần tự làm (in ngược; bài cùng dạng trên web, mã QR trang ${P(12)}):</b> D1: C &nbsp;|&nbsp; D2: 11,1 &nbsp;|&nbsp; D3: a) Đúng · b) Đúng · c) Sai · d) Sai &nbsp;|&nbsp; D4: 193 &nbsp;|&nbsp; D5: 0,64 &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Đúng · c) Sai · d) Đúng</div>
 ${foot(9)}</section>`;
 };

@@ -25,11 +25,11 @@ export const tomTat = (K, T) => {
   const ktn = ktnTu({
     1: { de: 'Về thí nghiệm hạt khói trên, phát biểu nào sau đây <b>sai</b>?', ops: ['Mỗi hạt khói nhảy hỗn loạn, gấp khúc, không dừng.', 'Phân tử khí chuyển động hỗn loạn, không ngừng.', 'Hạt bị phân tử va đập không cân bằng từ mọi phía.', 'Đường gấp khúc của hạt chính là đường đi của phân tử.'], doc: true },
     2: { de: 'Điều nào đúng khi nói về lực tương tác giữa các phân tử khí?', ops: ['Giữa các phân tử khí không có lực nào.', 'Có cả lực hút và lực đẩy, nhưng rất yếu vì khoảng cách lớn.', 'Chỉ có lực hút rất mạnh, hơn cả thể rắn.', 'Lực đẩy mạnh đến mức phân tử không lại gần nhau.'], doc: true },
-    3: { de: `Ở đktc, 44,8 lít khí ${CO2} chứa bao nhiêu phân tử?`, ops: [`${u('1{,}204\\cdot10^{24}')} phân tử.`, `${u('6{,}02\\cdot10^{23}')} phân tử.`, '2 phân tử.', `${u('2{,}70\\cdot10^{25}')} phân tử.`] },
+    3: { de: `Ở đktc, 44,8&nbsp;lít khí ${CO2} chứa bao nhiêu phân tử?`, ops: [`${u('1{,}204\\cdot10^{24}')} phân tử.`, `${u('6{,}02\\cdot10^{23}')} phân tử.`, '2 phân tử.', `${u('2{,}70\\cdot10^{25}')} phân tử.`] },
     4: { de: 'Ống thuỷ tinh kín ở thí nghiệm ống khói trắng không có gió; vòng khói hiện ra sau cỡ 3 phút dù phân tử bay vài trăm m/s. Vì sao chậm vậy?', ops: ['Vì tốc độ vài trăm m/s là sai, từng phân tử bay rất chậm.', 'Vì phân tử bị va đập liên tục, đường đi gấp khúc; cả đám chỉ lan cỡ 0,1 cm/s.', 'Vì mắt người cần vài phút mới nhìn ra vòng khói.', 'Vì phân tử khí chỉ di chuyển khi có gió thổi.'], doc: true },
     5: { de: 'Câu nào mô tả đúng mô hình khí lí tưởng?', ops: ['Phân tử thật sự không có kích thước, không có lực tương tác.', 'Phân tử hút nhau rất mạnh nên dính thành cụm.', 'Phân tử là chất điểm, chỉ tương tác khi va chạm (đàn hồi); giữa hai va chạm đi thẳng đều.', 'Giữa hai va chạm, phân tử đi theo đường cong vì hút nhau.'], doc: true },
-    6: { de: `Bình A chứa 1 mol ${N2}, bình B chứa 1 mol ${CO2}, cùng ở đktc. Kết luận nào đúng?`, ops: ['Hai bình cùng thể tích, khối lượng khí khác nhau.', 'Hai bình cùng thể tích và cùng khối lượng.', `Bình ${CO2} thể tích lớn hơn vì phân tử nặng hơn.`, 'Hai bình cùng khối lượng, thể tích khác nhau.'], doc: true },
-    7: { de: `Một bình chứa 2 mol khí helium (He, ${gmol('4')}) ở đktc. Khối lượng và thể tích lượng khí đó là`, ops: ['8 g và 2 lít.', '4 g và 44,8 lít.', '8 g và 22,4 lít.', '8 g và 44,8 lít.'] },
+    6: { de: `Bình A chứa 1&nbsp;mol ${N2}, bình B chứa 1&nbsp;mol ${CO2}, cùng ở đktc. Kết luận nào đúng?`, ops: ['Hai bình cùng thể tích, khối lượng khí khác nhau.', 'Hai bình cùng thể tích và cùng khối lượng.', `Bình ${CO2} thể tích lớn hơn vì phân tử nặng hơn.`, 'Hai bình cùng khối lượng, thể tích khác nhau.'], doc: true },
+    7: { de: `Một bình chứa 2&nbsp;mol khí helium (He, ${gmol('4')}) ở đktc. Khối lượng và thể tích lượng khí đó là`, ops: ['8&nbsp;g và 2&nbsp;lít.', '4&nbsp;g và 44,8&nbsp;lít.', '8&nbsp;g và 22,4&nbsp;lít.', '8&nbsp;g và 44,8&nbsp;lít.'] },
   });
 
   return `
@@ -73,7 +73,7 @@ ${ktn([1])}
 <div class="fx"><div class="ten">Tốc độ trung bình của phân tử</div><div class="fxl">${m('\\bar v=\\dfrac{v_1+v_2+\\dots+v_N}{N}')}</div>
 <ul class="dn"><li><span class="ky">${m('v_1,\\dots,v_N')}</span><span>tốc độ từng phân tử, đổi sau mỗi va chạm</span></li><li><span class="ky">${m('N')}</span><span>số phân tử (rất lớn): tốc độ chỉ có nghĩa thống kê</span></li></ul></div>
 <div class="tt-ly"><ul>
-<li>Ở đktc (0 °C, 1 atm), ${m('\\bar v')} cỡ vài trăm m/s; phân tử ${N2} ở 0 °C khoảng 455 m/s.</li>
+<li>Ở đktc (0&nbsp;°C, 1&nbsp;atm), ${m('\\bar v')} cỡ vài trăm m/s; phân tử ${N2} ở 0&nbsp;°C khoảng 455&nbsp;m/s.</li>
 <li>Bóng bay buộc kín nhúng nước nóng thì căng, nhúng nước đá thì xẹp: nóng hơn thì phân tử nhanh hơn, đập vào vỏ mạnh hơn.</li>
 <li>Áp suất khí càng lớn khi mỗi giây càng nhiều phân tử va vào thành và mỗi va chạm càng mạnh.</li>
 </ul></div>
@@ -85,16 +85,16 @@ ${foot(1)}</section>
 ${head('PHÂN TỬ NHANH, KHÍ LAN CHẬM · KHÍ LÍ TƯỞNG · MOL')}
 <h3><i>1</i>Ống khói trắng: khí tự lan nhanh cỡ nào? <span class="hint">(mở rộng)</span></h3>${tag('2·1')}
 <div class="tt-ly"><ul>
-<li><b>Làm:</b> ống thuỷ tinh dài 40 cm nằm ngang; tẩm bông đầu A bằng amoniac ${NH3}, đầu B bằng axit clohiđric HCl, bịt kín, bấm đồng hồ. Hai khí gặp nhau tạo vòng khói trắng ${ch('NH_4Cl')}.</li>
+<li><b>Làm:</b> ống thuỷ tinh dài 40&nbsp;cm nằm ngang; tẩm bông đầu A bằng amoniac ${NH3}, đầu B bằng axit clohiđric HCl, bịt kín, bấm đồng hồ. Hai khí gặp nhau tạo vòng khói trắng ${ch('NH_4Cl')}.</li>
 <li><b>Thấy:</b> vòng khói hiện sau cỡ 3 phút, luôn gần đầu HCl hơn.</li>
 </ul></div>
 <div class="fig-side" style="grid-template-columns:1fr 46mm"><table class="gon"><tr><th>Lần đo (số minh hoạ)</th><th>1</th><th>2</th><th>3</th></tr>
 <tr><td>Vòng khói cách đầu ${NH3}: ${m('x')} (cm)</td><td>23,5</td><td>24,0</td><td>24,2</td></tr>
 <tr><td>Thời gian ${m('t')} (s)</td><td>180</td><td>177</td><td>188</td></tr></table>${H.ongKhoi()}</div>
 <div class="tt-ly"><ul>
-<li><b>Rút ra:</b> không có gió, hai khí vẫn tự đi vào nhau (khuếch tán). Tốc độ lan chỉ cỡ ${m('24/180\\approx0{,}13')} cm/s, chậm hơn tốc độ một phân tử (455 m/s) cỡ ba trăm nghìn lần, vì phân tử va chạm liên tục, đường đi gấp khúc.</li>
+<li><b>Rút ra:</b> không có gió, hai khí vẫn tự đi vào nhau (khuếch tán). Tốc độ lan chỉ cỡ ${m('24/180\\approx0{,}13')} cm/s, chậm hơn tốc độ một phân tử (455&nbsp;m/s) cỡ ba trăm nghìn lần, vì phân tử va chạm liên tục, đường đi gấp khúc.</li>
 <li>Cùng nhiệt độ, phân tử nặng hơn chuyển động chậm hơn: HCl (${gmol('36{,}5')}) chậm hơn ${NH3} (${gmol('17')}) nên vòng khói gần đầu HCl.</li>
-<li><b>Sai số:</b> ba lần đo lệch nhau gần 1 cm do mắt xác định lúc vòng khói hiện (cỡ ±5 s), khí ngoài lọt vào lúc tẩm bông, nhiệt độ phòng thay đổi giữa các lần đo.</li>
+<li><b>Sai số:</b> ba lần đo lệch nhau gần 1&nbsp;cm do mắt xác định lúc vòng khói hiện (cỡ ±5 s), khí ngoài lọt vào lúc tẩm bông, nhiệt độ phòng thay đổi giữa các lần đo.</li>
 </ul></div>
 <h3><i>2</i>Mô hình khí lí tưởng: Chấm – Không lực – Thẳng – Nảy</h3>${tag('2·2')}
 <div class="tt-ly">
@@ -106,9 +106,9 @@ ${head('PHÂN TỬ NHANH, KHÍ LAN CHẬM · KHÍ LÍ TƯỞNG · MOL')}
 </ul></div>
 <h3><i>3</i>Lượng chất, mol và số Avogadro <span class="hint">(ôn Hoá học 10)</span></h3>${tag('2·3')}
 <div class="tt-ly"><ul>
-<li>Lượng chất đo bằng số phân tử, đơn vị <b>mol</b>: 1 mol chứa ${NA} phân tử (số Avogadro).</li>
-<li><b>Khối lượng mol</b> ${m('M')}: khối lượng của 1 mol chất (g/mol), mỗi chất một khác.</li>
-<li><b>Thể tích mol</b> ở đktc (0 °C, 1 atm): mọi chất khí đều là 22,4 lít ${m('=0{,}0224\\ \\mathrm{m^3}')}.</li>
+<li>Lượng chất đo bằng số phân tử, đơn vị <b>mol</b>: 1&nbsp;mol chứa ${NA} phân tử (số Avogadro).</li>
+<li><b>Khối lượng mol</b> ${m('M')}: khối lượng của 1&nbsp;mol chất (g/mol), mỗi chất một khác.</li>
+<li><b>Thể tích mol</b> ở đktc (0&nbsp;°C, 1&nbsp;atm): mọi chất khí đều là 22,4&nbsp;lít ${m('=0{,}0224\\ \\mathrm{m^3}')}.</li>
 </ul></div>
 <div class="fx"><div class="ten">Lượng chất (số mol)</div><div class="fxl">${m('n=\\dfrac{N}{N_A}=\\dfrac{m}{M}\\qquad n=\\dfrac{V}{22{,}4}')} &nbsp;<span class="hint">(khí ở đktc)</span></div>
 <ul class="dn"><li><span class="ky">${m('n')}</span><span>lượng chất (mol)</span></li><li><span class="ky">${m('N')}</span><span>số phân tử trong mẫu (không đơn vị)</span></li><li><span class="ky">${m('m,\\ M')}</span><span>khối lượng mẫu (g); khối lượng mol (g/mol)</span></li><li><span class="ky">${m('V')}</span><span>thể tích khí ở đktc (lít)</span></li></ul></div>
@@ -121,14 +121,14 @@ ${foot(2)}</section>
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
 <div class="trap"><span><b>“Phân tử bay vài trăm m/s thì khí phải lan tức thì”.</b> Lẫn tốc độ một phân tử với tốc độ lan của cả đám: phân tử va chạm liên tục, đường đi gấp khúc, cả đám chỉ lan cỡ 0,1 cm/s trong ống kín. Mùi lan nhanh trong phòng là nhờ luồng không khí mang đi.</span></div>
 <div class="trap"><span><b>“Khí lí tưởng: phân tử không có kích thước, không có lực”.</b> Mô hình <b>bỏ qua</b> hai thứ đó vì chúng không đáng kể khi khí loãng; phân tử thật vẫn có cả hai.</span></div>
-<div class="trap"><span><b>“1 mol khí nào cũng nặng 22,4 g”.</b> 22,4 là <b>lít</b> (thể tích mol ở đktc, như nhau cho mọi khí); khối lượng mol mỗi khí một khác: ${N2} 28, ${O2} 32, ${CO2} 44 g/mol.</span></div></div>
+<div class="trap"><span><b>“1&nbsp;mol khí nào cũng nặng 22,4 g”.</b> 22,4 là <b>lít</b> (thể tích mol ở đktc, như nhau cho mọi khí); khối lượng mol mỗi khí một khác: ${N2} 28, ${O2} 32, ${CO2} 44 g/mol.</span></div></div>
 ${ktn([4, 5, 6])}
 <h3><i>5</i>Bài toán mẫu: túi khí an toàn trên ô tô</h3>${tag('3·2')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 34mm"><div>
-<p style="margin:0 0 .6mm">Túi khí phồng lên bằng khí ${N2}. Coi túi ở đktc chứa 84 g ${N2}, ${gmol('28')}; ${NA}. Tìm số mol, số phân tử, thể tích túi; túi thứ hai cùng thể tích, cùng điều kiện chứa ${CO2} (${gmol('44')}) thì khối lượng khí bao nhiêu?</p>
-<div class="vd"><b>Lời giải:</b> ${m('n=\\dfrac{m}{M}=\\dfrac{84}{28}=3')} mol; ${u('N=nN_A=3\\cdot6{,}02\\cdot10^{23}\\approx1{,}806\\cdot10^{24}')}; ${u('V=n\\cdot22{,}4=67{,}2')} lít. Cùng ${m('V')}, cùng điều kiện nên cùng ${m('n=3')} mol: ${u('m\'=nM\'=3\\cdot44=132')} g. Khác vì khối lượng mol khác.<br><b>Kiểm:</b> ${m('3\\cdot28=84')} g và ${m('67{,}2:22{,}4=3')} mol khớp đề.</div>
+<p style="margin:0 0 .6mm">Túi khí phồng lên bằng khí ${N2}. Coi túi ở đktc chứa 84&nbsp;g ${N2}, ${gmol('28')}; ${NA}. Tìm số mol, số phân tử, thể tích túi; túi thứ hai cùng thể tích, cùng điều kiện chứa ${CO2} (${gmol('44')}) thì khối lượng khí bao nhiêu?</p>
+<div class="vd"><b>Lời giải:</b> ${nw(m('n=\\dfrac{m}{M}=\\dfrac{84}{28}=3')+' mol')}; ${u('N=nN_A=3\\cdot6{,}02\\cdot10^{23}\\approx1{,}806\\cdot10^{24}')}; ${u('V=n\\cdot22{,}4=67{,}2')} lít. Cùng ${nw(m('V')+',')} cùng điều kiện nên cùng ${nw(m('n=3')+' mol')}: ${u('m\'=nM\'=3\\cdot44=132')} g. Khác vì khối lượng mol khác.<br><b>Kiểm:</b> ${nw(m('3\\cdot28=84')+' g')} và ${nw(m('67{,}2:22{,}4=3')+' mol')} khớp đề.</div>
 </div>${H.tuiKhi()}</div>
-<div class="tt-ly"><ul><li>Bí ở bước nào thì xem Dạng 2 (${m('m\\to n\\to N')}, Tập 7·2) và Dạng 3 (${m('N\\to n\\to m,\\ V')}, Tập 8·1).</li><li><b>Các bước:</b> ${m('m\\to n=m/M')} (${m('m')} tính bằng g) ${m('\\to N=nN_A')} ${m('\\to V=n\\cdot22{,}4')} lít.</li></ul></div>
+<div class="tt-ly"><ul><li>Bí ở bước nào thì xem Dạng 2 ${nw('(' + m('m\\to n\\to N')+',')} Tập 7·2) và Dạng 3 ${nw('(' + m('N\\to n\\to m,\\ V')+',')} Tập 8·1).</li><li><b>Các bước:</b> ${m('m\\to n=m/M')} (${m('m')} tính bằng g) ${m('\\to N=nN_A')} ${nw(m('\\to V=n\\cdot22{,}4')+' lít')}.</li></ul></div>
 ${ktn([7])}
 ${foot(3)}</section>
 
@@ -153,8 +153,8 @@ ${head('BÀI TẬP VỀ NHÀ · THỬ THÁCH')}
 ${btvn()}
 <h3><i>2</i>Thử thách phân tầng</h3>
 ${thuThach([
-    ['★', `Bình chứa 0,5 mol khí; ${NA}. Số phân tử trong bình là bao nhiêu?`, 2],
-    ['★★', `Vì sao vòng khói trắng trong ống khuếch tán (Tập ${P(2)}·1) luôn hiện gần đầu HCl hơn?`, 3],
+    ['★', `Bình chứa 0,5&nbsp;mol khí; ${NA}. Bình có bao nhiêu phân tử?`, 2],
+    ['★★', `Ống khói trắng (Tập ${P(2)}·1) dùng HBr (${gmol('81')}) thay HCl: vòng khói gần đầu HBr hơn hay xa hơn lúc dùng HCl? Vì sao?`, 3],
     ['★★★', `${u('1\\ \\mathrm{cm^3}')} khí ở đktc chứa bao nhiêu phân tử? Vì sao hạt khói nhỏ nhảy hỗn loạn dữ dội?`, 5]])}
 <h3><i>3</i>Mô phỏng PhET</h3>
 ${phet([['gas-properties', 'Tính chất chất khí: màn hình Khí lý tưởng, bơm khoảng 50 hạt, tích Máy đếm số va chạm', wl('Dự đoán: áp kế chỉ số từ đâu?', 1) + wl('Thấy khi bơm thêm hạt:', 2)],
@@ -184,10 +184,10 @@ ${foot(7)}</section>
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>3</i>Dạng 3 · Từ số phân tử tính khối lượng, thể tích ở đktc ★★</h3>${tag('8·1')}
 <div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần II', `Bình 1 chứa ${u('1{,}505\\cdot10^{23}')} nguyên tử helium (He, ${gmol('4')}) ở đktc. Bình 2 cùng thể tích, cùng điều kiện, chứa khí hydrogen ${H2} (${gmol('2')}). Lấy ${NA}.`
-  + p2(['Số mol helium trong bình 1 là 0,25 mol.',
-        'Khối lượng helium trong bình 1 là 4 g.',
-        'Thể tích mỗi bình là 5,6 lít.',
-        'Khối lượng hydrogen trong bình 2 là 0,5 g.']), 5)}${H.haiBinhD3()}</div>
+  + p2([`Số mol helium trong bình 1 là ${nw('0,25&nbsp;mol')}.`,
+        'Khối lượng helium trong bình 1 là 4&nbsp;g.',
+        'Thể tích mỗi bình là 5,6&nbsp;lít.',
+        'Khối lượng hydrogen trong bình 2 là 0,5&nbsp;g.']), 5)}${H.haiBinhD3()}</div>
 ${tl('Phần III', `Bình 1 chứa ${u('3{,}01\\cdot10^{23}')} phân tử ${O2} ở đktc. Bình 2 cùng thể tích, cùng điều kiện, chứa khí ${N2} (${gmol('28')}). Lấy ${NA}. Khối lượng ${N2} trong bình 2 là bao nhiêu gam?`, lines(3) + p3())}
 <h3><i>4</i>Dạng 4 · Chuỗi nhiều khâu: thể tích, khối lượng, số mol, số phân tử ★★★</h3>${tag('8·2')}
 <div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần III', `Một giọt nước hình cầu đường kính ${u('4{,}0\\ \\mathrm{mm}')}. Nước có khối lượng riêng ${u('\\rho=1{,}0\\ \\mathrm{g/cm^3}')}, ${gmol('18')}; ${NA}; thể tích hình cầu ${u('V=\\dfrac{\\pi d^3}{6}')}. Số phân tử nước trong giọt là ${m('x\\cdot10^{21}')}. Tìm ${m('x')} <i>(làm tròn kết quả đến chữ số hàng phần trăm)</i>.`, 6)}${H.giotD4()}</div>
@@ -196,13 +196,13 @@ ${foot(8)}</section>
 ${head('BÀI TẬP MẪU (TIẾP)')}
 ${tl('Phần III', `Một khối nhôm hình lập phương cạnh ${u('2{,}0\\ \\mathrm{cm}')}. Nhôm có khối lượng riêng ${u('\\rho=2{,}7\\ \\mathrm{g/cm^3}')}, ${gmol('27')}; ${NA}. Số nguyên tử nhôm trong khối là ${m('x\\cdot10^{23}')}. Tìm ${m('x')} <i>(làm tròn kết quả đến chữ số hàng phần trăm)</i>.`, lines(4) + p3())}
 <h3><i>5</i>Dạng 5 · Khoảng cách giữa các phân tử khí so với kích thước phân tử ★★★</h3>${tag('9·1')}
-<div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần III', `Khí nitrogen ở đktc có thể tích mol 22,4 lít; ${NA}. Coi mỗi phân tử nằm ở tâm một hình lập phương nhỏ cạnh ${m('d')}; các hình xếp khít, lấp đầy thể tích khí. Đường kính phân tử ${N2} cỡ ${u('D=3{,}0\\cdot10^{-10}\\ \\mathrm{m}')}. Khoảng cách ${m('d')} giữa hai phân tử kề nhau gấp bao nhiêu lần ${m('D')}? <i>(Kết quả làm tròn đến hàng đơn vị.)</i>`, 6)}${H.lapPhuongD5()}</div>
-${tl('Phần III', `Khí nitrogen ở 0 °C nhưng áp suất chỉ 0,10 atm có thể tích mol 224 lít; ${NA}; đường kính phân tử ${u('D=3{,}0\\cdot10^{-10}\\ \\mathrm{m}')}. Coi mỗi phân tử ở tâm một hình lập phương cạnh ${m('d')} xếp khít. Khoảng cách ${m('d')} gấp bao nhiêu lần ${m('D')}? <i>(Kết quả làm tròn đến hàng đơn vị.)</i>`, lines(4) + p3())}
+<div class="fig-side" style="grid-template-columns:1fr 40mm">${vd('Phần III', `Khí nitrogen ở đktc có thể tích mol 22,4&nbsp;lít; ${NA}. Coi mỗi phân tử nằm ở tâm một hình lập phương nhỏ cạnh ${m('d')}; các hình xếp khít, lấp đầy thể tích khí. Đường kính phân tử ${N2} cỡ ${u('D=3{,}0\\cdot10^{-10}\\ \\mathrm{m}')}. Khoảng cách ${m('d')} giữa hai phân tử kề nhau gấp bao nhiêu lần ${m('D')}? <i>(Kết quả làm tròn đến hàng đơn vị.)</i>`, 6)}${H.lapPhuongD5()}</div>
+${tl('Phần III', `Khí nitrogen ở 0&nbsp;°C nhưng áp suất chỉ 0,10&nbsp;atm có thể tích mol 224&nbsp;lít; ${NA}; đường kính phân tử ${u('D=3{,}0\\cdot10^{-10}\\ \\mathrm{m}')}. Coi mỗi phân tử ở tâm một hình lập phương cạnh ${m('d')} xếp khít. Khoảng cách ${m('d')} gấp bao nhiêu lần ${m('D')}? <i>(Kết quả làm tròn đến hàng đơn vị.)</i>`, lines(4) + p3())}
 <h3><i>6</i>Bài tổng hợp: bình oxygen y tế</h3>${tag('9·2')}
 ${tl('Phần II · gộp dạng 1–3', `Một bình chứa ${u('0{,}32\\ \\mathrm{kg}')} khí oxygen ${O2} (${gmol('32')}) ở đktc. Lấy ${NA}.`
-  + p2(['Lượng khí trong bình là 10 mol.',
+  + p2(['Lượng khí trong bình là 10&nbsp;mol.',
         `Số phân tử ${O2} trong bình là ${u('6{,}02\\cdot10^{23}')}.`,
-        `Một bình cùng thể tích, cùng điều kiện chứa helium (${gmol('4')}) thì khối lượng helium là 40 g.`,
+        `Một bình cùng thể tích, cùng điều kiện chứa helium ${nw('('+gmol('4')+')')} thì khối lượng helium là 40&nbsp;g.`,
         'Áp suất khí lên thành bình là do trọng lượng của khí đè lên đáy bình.']), lines(4))}
 <div class="dap"><b>Đáp án phần tự làm (in ngược; bài cùng dạng trên web, mã QR trang ${P(12)}):</b> D1: a) Đúng · b) Sai · c) Sai · d) Đúng &nbsp;|&nbsp; D2: 1,20 &nbsp;|&nbsp; D3: 14 &nbsp;|&nbsp; D4: 4,82 &nbsp;|&nbsp; D5: 24 &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Sai · c) Đúng · d) Sai</div>
 ${foot(9)}</section>`;

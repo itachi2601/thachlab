@@ -1,2 +1,3 @@
 - (l10-bai30, HS ảo 18/12) khung.mjs dòng "Kế hoạch ôn chương … phần tự làm tr.${7 + off}–${9 + off}": bài thực hành (bai30) trang logic 7–8 là phiếu, phần tự làm thật ở 9 → in "tr.38–42" thay vì "tr.40–42". Cần tham số trang tự làm theo bài.
 - (vl10-chuong4) khung.mjs trang Sửa bài kiểm tra chương + tom-tat Làm lại câu sai: "hỏi thầy", "mang hỏi thầy" — chữ giao diện xưng "thầy" (brief mục B) → đề xuất "hỏi giáo viên".
+- (vl12-chuong2, HS ảo 18/12) khung.mjs `tieuDeThuong`: regex `^BÀI \d+$` không nhận "BÀI 9–10" → tiêu đề thành "Bài 9–10, định luật …". Tạm viết tay trong tt-l12-bai6.mjs (`BÀI 9–10. Định luật Boyle, …`); đề xuất đổi regex thành `^BÀI \d+(–\d+)?$`.

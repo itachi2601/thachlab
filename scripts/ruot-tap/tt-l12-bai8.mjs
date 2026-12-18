@@ -31,7 +31,7 @@ export const tomTat = (K, T) => {
     4: { de: 'Về thí nghiệm bình kín ở trên, phát biểu nào <b>sai</b>?', ops: ['Nước càng nóng, áp kế chỉ càng lớn.', `${m('p/T')} gần không đổi nên ${m('p')} tỉ lệ thuận với nhiệt độ tuyệt đối.`, 'Phân tử nhanh hơn, va chạm mạnh hơn và dày hơn.', 'Thí nghiệm đo trực tiếp động năng phân tử.'], doc: true },
     5: { de: `Hai bình kín cùng thể tích, cùng số phân tử, cùng ở ${dC('27')}: bình 1 chứa ${ch('H', 2)}, bình 2 chứa ${ch('O', 2)}. So sánh áp suất hai bình.`, ops: [`Bình ${ch('O', 2)} lớn hơn vì phân tử ${ch('O', 2)} nặng hơn.`, `Bình ${ch('H', 2)} lớn hơn vì phân tử ${ch('H', 2)} nhanh hơn.`, `Hai bình bằng nhau, vì cùng ${m('N')}, ${m('V')}, ${m('T')} nên ${m('m\\overline{v^2}')} như nhau.`, 'Không so sánh được vì hai khí khác khối lượng phân tử.'], doc: true },
     6: { de: `Bình kín ${nw(`${m('2{,}0')} lít`)} chứa ${u('0{,}30', 'mol')} ${ch('N', 2)}. Mật độ phân tử là`, ops: [u('9{,}0\\cdot10^{25}', 'm^{-3}'), u('9{,}0\\cdot10^{22}', 'm^{-3}'), u('6{,}0\\cdot10^{23}', 'm^{-3}'), u('0{,}15', 'm^{-3}')] },
-    7: { de: `Cũng bình đó, nung từ ${dC('27')} lên ${dC('327')} (${m('V')} không đổi). Động năng tịnh tiến trung bình`, ops: ['tăng 2 lần, vì nhiệt độ tuyệt đối tăng từ 300 K lên 600 K.', `tăng 12,1 lần, vì ${m('327:27=12{,}1')}.`, 'không đổi, vì thể tích bình không đổi.', 'tăng 4 lần, vì động năng tỉ lệ với bình phương nhiệt độ.'], doc: true },
+    7: { de: `Cũng bình đó, nung từ ${dC('27')} lên ${dC('327')} (${m('V')} không đổi). Động năng tịnh tiến trung bình`, ops: ['tăng 2 lần, vì nhiệt độ tuyệt đối tăng từ 300&nbsp;K lên 600&nbsp;K.', `tăng 12,1 lần, vì ${m('327:27=12{,}1')}.`, 'không đổi, vì thể tích bình không đổi.', 'tăng 4 lần, vì động năng tỉ lệ với bình phương nhiệt độ.'], doc: true },
   };
   const ktn = ktnTu(KTN);
 
@@ -53,7 +53,7 @@ ${head('BÀI 12 · ÁP SUẤT KHÍ · ĐỘNG NĂNG PHÂN TỬ', K.sub)}
 <div class="opt"><span class="b">C</span><span>Không đổi; hơi nước thấm qua vỏ làm số phân tử tăng</span></div>
 <div class="opt"><span class="b">D</span><span>Không đổi; vỏ bóng gặp nóng mềm ra và tự phồng lại</span></div>
 <div class="ln"><b>Dự đoán:</b></div></div>
-${H.bongBan()}</div>
+${H.bongBan('Bóng bẹp nhúng vào nước 80&nbsp;°C: cái gì đẩy vỏ ra?')}</div>
 <h3><i>3</i>Mô hình khí lí tưởng nhìn từ thành bình</h3>${tag('1·1')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 42mm"><div><ul style="margin-top:0">
 <li><b>Nhỏ, Loạn:</b> rất nhiều phân tử, kích thước rất nhỏ so với khoảng cách giữa chúng, chuyển động hỗn loạn không ngừng. Bỏ qua lực tương tác khi chưa va chạm: giữa hai va chạm, phân tử bay thẳng đều.</li>
@@ -87,10 +87,10 @@ ${head('ÁP SUẤT CỦA KHÍ · ĐỘNG NĂNG VÀ NHIỆT ĐỘ')}
 <div class="tt-ly"><div class="fx"><div class="ten">Áp suất của khí (N phân tử)</div><div class="fxl">${m('p=\\dfrac13\\rho\\,\\overline{v^2}=\\dfrac23\\mu\\,\\overline{E_d}')}</div>
 <ul class="dn"><li><span class="ky">${mu}</span><span>mật độ phân tử, ${m('\\mu=N/V')} (m⁻³)</span></li><li><span class="ky">${m('\\rho')}</span><span>khối lượng riêng, ${m('\\rho=\\mu m')} (kg/m³)</span></li><li><span class="ky">${Ed}</span><span>động năng tịnh tiến trung bình, ${m('\\overline{E_d}=\\tfrac12m\\overline{v^2}')} (J)</span></li><li><span class="ky">${v2}</span><span>trung bình bình phương tốc độ (m²/s²)</span></li></ul></div></div>
 <div class="tt-ly"><ul>
-<li><b>Ví dụ:</b> bình 2,0 lít chứa ${m('6{,}02\\cdot10^{22}')} phân tử ${ch('N', 2)}: ${m('\\rho=1{,}4')} kg/m³; với ${m('\\overline{v^2}=2{,}5\\cdot10^5')} m²/s² thì ${m('p\\approx1{,}2\\cdot10^5')} Pa.</li>
+<li><b>Ví dụ:</b> bình 2,0&nbsp;lít chứa ${m('6{,}02\\cdot10^{22}')} phân tử ${ch('N', 2)}: ${nw(m('\\rho=1{,}4')+' kg/m³')}; với ${nw(m('\\overline{v^2}=2{,}5\\cdot10^5')+' m²/s²')} thì ${nw(m('p\\approx1{,}2\\cdot10^5')+' Pa')}.</li>
 </ul></div>
 <div class="tt-ly"><ul>
-<li><b>Khớp định luật Boyle:</b> nhân hai vế với ${m('V')}: ${m('pV=\\tfrac23N\\overline{E_d}')}. Giữ nguyên ${m('N')} và nhiệt độ (${Ed} không đổi) thì ${m('pV')} không đổi.</li>
+<li><b>Khớp định luật Boyle:</b> nhân hai vế với ${m('V')}: ${m('pV=\\tfrac23N\\overline{E_d}')}. Giữ nguyên ${m('N')} và nhiệt độ ${nw('(' + Ed)} không đổi) thì ${m('pV')} không đổi.</li>
 </ul></div>
 ${ktn([3])}
 <h3><i>2</i>Động năng tịnh tiến trung bình và nhiệt độ tuyệt đối</h3>${tag('2·2')}
@@ -101,12 +101,12 @@ ${ktn([3])}
 <ul class="dn"><li><span class="ky">${m('k')}</span><span>hằng số Boltzmann, ${m('k=R/N_A=1{,}38\\cdot10^{-23}')} J/K</span></li><li><span class="ky">${m('T')}</span><span>nhiệt độ tuyệt đối (K)</span></li></ul></div>
 </div>
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 44mm"><div><ul style="margin-top:0">
-<li><b>Ví dụ:</b> khí trong bóng ở ${dC('80')} (${m('T=353')} K): ${m('\\overline{E_d}=\\tfrac32\\cdot1{,}38\\cdot10^{-23}\\cdot353\\approx7{,}3\\cdot10^{-21}')} J.</li>
+<li><b>Ví dụ:</b> khí trong bóng ở ${dC('80')} (${nw(m('T=353')+' K')}): ${nw(m('\\overline{E_d}=\\tfrac32\\cdot1{,}38\\cdot10^{-23}\\cdot353\\approx7{,}3\\cdot10^{-21}')+' J')}.</li>
 <li>Hệ số ${m('\\tfrac32')}: ba phương tịnh tiến, mỗi phương góp ${m('\\tfrac12kT')}.</li>
 <li>${Ed} chỉ phụ thuộc ${m('T')}: mọi khí ở cùng nhiệt độ có cùng ${Ed}. Nhiệt độ tuyệt đối là số đo động năng trung bình của phân tử.</li>
 </ul></div>${H.phanBo()}</div>
 <div class="chot"><b>Tốc độ căn quân phương:</b> ${m('v_{rms}=\\sqrt{\\overline{v^2}}=\\sqrt{\\dfrac{3kT}{m}}')}. Cùng ${m('T')}, khí nhẹ hơn bay nhanh hơn; nhiệt độ cao hơn, phân tử chạy nhanh hơn.</div>
-<div class="tt-ly"><ul><li><b>Ví dụ:</b> ở 300 K, phân tử heli (${m('m=6{,}64\\cdot10^{-27}')} kg) có ${m('v_{rms}=\\sqrt{3kT/m}\\approx1{,}37\\cdot10^3')} m/s.</li></ul></div>
+<div class="tt-ly"><ul><li><b>Ví dụ:</b> ở 300&nbsp;K, phân tử helium (${nw(m('m=6{,}64\\cdot10^{-27}')+' kg')}) có ${nw(m('v_{rms}=\\sqrt{3kT/m}\\approx1{,}37\\cdot10^3')+' m/s')}.</li></ul></div>
 <div class="card soft" style="padding:.8mm 3mm"><b>Hằng số dùng trong bài:</b> ${kB}; ${NA}; ${RR}; ${nw(m('T=t+273'))}</div>
 ${foot(2)}</section>
 
@@ -131,22 +131,22 @@ ${head('THÍ NGHIỆM · HAI CÁI BẪY · BÀI TOÁN MẪU')}
 ${ktn([4])}
 <h3><i>2</i>Hai cái bẫy hay sập</h3>${tag('3·2')}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
-<div class="trap"><span><b>“Nhiệt độ gấp đôi thì động năng gấp đôi.”</b> ${m('T')} trong ${m('\\overline{E_d}=\\tfrac32kT')} là nhiệt độ tuyệt đối. ${dC('20')} → ${dC('40')} là 293 K → 313 K: ${Ed} chỉ tăng ${m('\\tfrac{313}{293}\\approx1{,}07')} lần. Đổi ra K rồi mới lấy tỉ số.</span></div>
-<div class="trap"><span><b>“Phân tử nặng hơn thì động năng trung bình lớn hơn.”</b> Ở 300 K, ${vr} của ${ch('H', 2)} ≈ 1930 m/s, của ${ch('O', 2)} ≈ 484 m/s, nhưng ${Ed} như nhau. ${ch('O', 2)} nặng gấp 16 lần nên ${vr} của ${ch('H', 2)} gấp 4 lần.</span></div></div>
+<div class="trap"><span><b>“Nhiệt độ gấp đôi thì động năng gấp đôi.”</b> ${m('T')} trong ${m('\\overline{E_d}=\\tfrac32kT')} là nhiệt độ tuyệt đối. ${dC('20')} → ${dC('40')} là 293&nbsp;K → 313&nbsp;K: ${Ed} chỉ tăng ${m('\\tfrac{313}{293}\\approx1{,}07')} lần. Đổi ra K rồi mới lấy tỉ số.</span></div>
+<div class="trap"><span><b>“Phân tử nặng hơn thì động năng trung bình lớn hơn.”</b> Ở 300&nbsp;K, ${vr} của ${ch('H', 2)} ≈ 1930&nbsp;m/s, của ${ch('O', 2)} ≈ 484&nbsp;m/s, nhưng ${Ed} như nhau. ${ch('O', 2)} nặng gấp 16 lần nên ${vr} của ${ch('H', 2)} gấp 4 lần.</span></div></div>
 ${ktn([5])}
-<h3><i>3</i>Bài toán mẫu: bình khí nitơ trong phòng thí nghiệm</h3>${tag('3·3')}
+<h3><i>3</i>Bài toán mẫu: bình khí nitrogen trong phòng thí nghiệm</h3>${tag('3·3')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 40mm"><div>
-<p style="margin:0 0 1mm">Bình kín dung tích ${nw(`${m('3{,}0')} lít`)} chứa ${u('0{,}20', 'mol')} khí nitơ ở ${dC('27')}; ${u('M=28', 'g/mol')}. <b>a)</b> Tính ${mu} và ${Ed}. <b>b)</b> Tính ${vr}. <b>c)</b> Tính ${m('p')} theo hai cách. <b>d)</b> Nung lên ${dC('87')} (${m('V')} không đổi): ${m('p')} và ${Ed} tăng mấy lần?</p>
+<p style="margin:0 0 1mm">Bình kín dung tích ${nw(`${m('3{,}0')} lít`)} chứa ${u('0{,}20', 'mol')} khí nitrogen ở ${dC('27')}; ${u('M=28', 'g/mol')}. <b>a)</b> Tính ${mu} và ${Ed}. <b>b)</b> Tính ${vr}. <b>c)</b> Tính ${m('p')} theo hai cách. <b>d)</b> Nung lên ${dC('87')} (${m('V')} không đổi): ${m('p')} và ${Ed} tăng mấy lần?</p>
 <ul style="margin-top:0">
-<li><b>Lời giải:</b> ${m('V=3{,}0\\cdot10^{-3}\\ \\mathrm{m^3}')}, ${m('T=300')} K, ${m('m=\\tfrac{M}{N_A}=\\tfrac{0{,}028}{6{,}02\\cdot10^{23}}=4{,}65\\cdot10^{-26}')} kg.</li>
+<li><b>Lời giải:</b> ${m('V=3{,}0\\cdot10^{-3}\\ \\mathrm{m^3}')}, ${nw(m('T=300')+' K')}, ${nw(m('m=\\tfrac{M}{N_A}=\\tfrac{0{,}028}{6{,}02\\cdot10^{23}}=4{,}65\\cdot10^{-26}')+' kg')}.</li>
 </ul></div>${H.binhN2()}</div>
 <ul>
-<li>a) ${m('\\mu=\\tfrac{nN_A}{V}=\\tfrac{0{,}20\\cdot6{,}02\\cdot10^{23}}{3{,}0\\cdot10^{-3}}\\approx4{,}0\\cdot10^{25}\\ \\mathrm{m^{-3}}')}; ${m('\\overline{E_d}=\\tfrac32kT\\approx6{,}2\\cdot10^{-21}')} J.</li>
-<li>b) ${m('v_{rms}=\\sqrt{3kT/m}\\approx5{,}2\\cdot10^2')} m/s.</li>
-<li>c) ${m('p=\\tfrac23\\mu\\overline{E_d}')} và ${m('p=\\tfrac{nRT}{V}')} cùng cho ${m('p\\approx1{,}66\\cdot10^5')} Pa.</li>
+<li>a) ${m('\\mu=\\tfrac{nN_A}{V}=\\tfrac{0{,}20\\cdot6{,}02\\cdot10^{23}}{3{,}0\\cdot10^{-3}}\\approx4{,}0\\cdot10^{25}\\ \\mathrm{m^{-3}}')}; ${nw(m('\\overline{E_d}=\\tfrac32kT\\approx6{,}2\\cdot10^{-21}')+' J')}.</li>
+<li>b) ${nw(m('v_{rms}=\\sqrt{3kT/m}\\approx5{,}2\\cdot10^2')+' m/s')}.</li>
+<li>c) ${m('p=\\tfrac23\\mu\\overline{E_d}')} và ${m('p=\\tfrac{nRT}{V}')} cùng cho ${nw(m('p\\approx1{,}66\\cdot10^5')+' Pa')}.</li>
 <li>d) ${m('T\'/T=360/300=1{,}2')}: ${m('p')} và ${Ed} cùng tăng 1,2 lần; ${vr} chỉ tăng ${m('\\sqrt{1{,}2}\\approx1{,}1')} lần.</li>
 </ul>
-<ul><li><b>Tự kiểm:</b> thay số đã làm tròn (4,0 và 6,2) ra ${m('1{,}65\\cdot10^5')} Pa: lệch chữ số thứ ba do làm tròn. Áp suất cỡ 1,6 atm là hợp lí cho bình kín.</li></ul>
+<ul><li><b>Tự kiểm:</b> thay số đã làm tròn (4,0 và 6,2) ra ${nw(m('1{,}65\\cdot10^5')+' Pa')}: lệch chữ số thứ ba do làm tròn. Áp suất cỡ 1,6&nbsp;atm là hợp lí cho bình kín.</li></ul>
 ${ktn([6, 7])}
 ${foot(3)}</section>
 
@@ -188,9 +188,9 @@ ${head('BÀI TẬP MẪU', 'Đề theo cấu trúc đề thi tốt nghiệp THPT
 <h3><i>1</i>Dạng 1 · Động năng tịnh tiến trung bình ở một nhiệt độ ★</h3>${tag('7·1')}
 ${vd('Phần I', `Trong phòng sấy, khí ${ch('H', 2)} và khí ${ch('O', 2)} trộn lẫn trong một bình kín, cùng ở ${dC('47')}. Động năng tịnh tiến trung bình của một phân tử ${ch('O', 2)} là`
   + p1([u('9{,}73\\cdot10^{-22}', 'J.'), u('4{,}42\\cdot10^{-21}', 'J.'), u('6{,}62\\cdot10^{-21}', 'J.'), u('1{,}32\\cdot10^{-20}', 'J.')]), 0)}
-${tl('Phần III', `Khí trong một bình kín ở ${dC('127')}. Động năng tịnh tiến trung bình của một phân tử khí là ${m('x\\cdot10^{-21}')} J. Tìm ${m('x')} (làm tròn đến chữ số hàng phần trăm).`, lines(3) + p3())}
+${tl('Phần III', `Khí trong một bình kín ở ${dC('127')}. Động năng tịnh tiến trung bình của một phân tử khí là ${nw(m('x\\cdot10^{-21}')+' J')}. Tìm ${m('x')} (làm tròn đến chữ số hàng phần trăm).`, lines(3) + p3())}
 <h3><i>2</i>Dạng 2 · Nhiệt độ đổi thì động năng, tốc độ, áp suất đổi mấy lần ★★</h3>${tag('7·2')}
-${vd('Phần II', `Khí heli trong bình kín (thể tích, lượng khí không đổi) được hơ nóng từ ${dC('27')} lên ${dC('147')}.`
+${vd('Phần II', `Khí helium trong bình kín (thể tích, lượng khí không đổi) được hơ nóng từ ${dC('27')} lên ${dC('147')}.`
   + p2([`Động năng tịnh tiến trung bình của phân tử tăng 1,4 lần.`,
         `Tốc độ căn quân phương ${vr} của phân tử tăng 1,4 lần.`,
         'Áp suất khí trong bình tăng 1,4 lần.',
@@ -201,25 +201,25 @@ ${foot(7)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>3</i>Dạng 3 · Áp suất từ khối lượng riêng và tốc độ căn quân phương ★★</h3>${tag('8·1')}
-${vd('Phần III', `Bình kín chứa khí neon có khối lượng riêng ${u('0{,}90', 'kg/m^3')}; tốc độ căn quân phương của phân tử là ${u('600', 'm/s')}. Áp suất khí trong bình là ${m('y\\cdot10^5')} Pa. Tìm ${m('y')} (làm tròn đến chữ số hàng phần trăm).`, 3)}
-${tl('Phần III', `Khí nitơ trong bình kín có khối lượng riêng ${u('1{,}2', 'kg/m^3')}, tốc độ căn quân phương ${u('500', 'm/s')}. Nung nóng khí (thể tích, lượng khí không đổi) đến khi tốc độ căn quân phương là ${u('600', 'm/s')}. Áp suất khí khi đó là ${m('y\\cdot10^5')} Pa. Tìm ${m('y')} (làm tròn đến chữ số hàng phần trăm).`, lines(3) + p3())}
-<h3><i>4</i>Dạng 4 · Tốc độ căn quân phương từ nhiệt độ và khối lượng mol ★★★</h3>${tag('8·2')}
-${vd('Phần III', `Bình kín chứa khí argon (${u('M=40', 'g/mol')}) ở ${dC('77')}. Tốc độ căn quân phương của phân tử argon là bao nhiêu mét trên giây (làm tròn đến hàng đơn vị)?`, 5)}
-${tl('Phần II', `Bình kín chứa khí nitơ (${u('M=28', 'g/mol')}) ở ${dC('27')}. Khí hydrogen có ${u('M=2', 'g/mol')}.`
-  + p2([`Khối lượng một phân tử nitơ là ${u('4{,}65\\cdot10^{-26}', 'kg')}.`,
+${vd('Phần III', `Bình kín chứa khí neon có khối lượng riêng ${u('0{,}90', 'kg/m^3')}; tốc độ căn quân phương của phân tử là ${u('600', 'm/s')}. Áp suất khí trong bình là ${nw(m('y\\cdot10^5')+' Pa')}. Tìm ${m('y')} (làm tròn đến chữ số hàng phần trăm).`, 3)}
+${tl('Phần III', `Khí nitrogen trong bình kín có khối lượng riêng ${u('1{,}2', 'kg/m^3')}, tốc độ căn quân phương ${u('500', 'm/s')}. Nung nóng khí (thể tích, lượng khí không đổi) đến khi tốc độ căn quân phương là ${u('600', 'm/s')}. Áp suất khí khi đó là ${nw(m('y\\cdot10^5')+' Pa')}. Tìm ${m('y')} (làm tròn đến chữ số hàng phần trăm).`, lines(3) + p3())}
+<h3><i>4</i>Dạng 4 · Tốc độ căn quân phương theo nhiệt độ, khối lượng mol ★★★</h3>${tag('8·2')}
+${vd('Phần III', `Bình kín chứa khí argon ${nw('(' + u('M=40', 'g/mol') + ')')} ở ${dC('77')}. Tốc độ căn quân phương của phân tử argon là bao nhiêu mét trên giây (làm tròn đến hàng đơn vị)?`, 5)}
+${tl('Phần II', `Bình kín chứa khí nitrogen ${nw('(' + u('M=28', 'g/mol') + ')')} ở ${dC('27')}. Khí hydrogen có ${u('M=2', 'g/mol')}.`
+  + p2([`Khối lượng một phân tử nitrogen là ${u('4{,}65\\cdot10^{-26}', 'kg')}.`,
         `Ở cùng nhiệt độ, ${Ed} của phân tử ${ch('N', 2)} lớn hơn của phân tử ${ch('H', 2)}, vì ${ch('N', 2)} nặng hơn.`,
-        `Tốc độ căn quân phương của phân tử nitơ xấp xỉ ${u('517', 'm/s')}.`,
+        `Tốc độ căn quân phương của phân tử nitrogen xấp xỉ ${u('517', 'm/s')}.`,
         `Ở cùng nhiệt độ, ${vr} của ${ch('H', 2)} gấp 14 lần của ${ch('N', 2)}.`]), lines(4))}
 ${foot(8)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>5</i>Dạng 5 · Bài ngược: từ áp suất và mật độ tìm nhiệt độ ★★★</h3>${tag('9·1')}
-<div class="fig-side" style="grid-template-columns:1fr 44mm">${vd('Phần III', `Bình kín chứa khí heli có mật độ phân tử ${u('2{,}4\\cdot10^{25}', 'm^{-3}')}, áp suất ${u('1{,}0\\cdot10^5', 'Pa')}. Hút bớt khí cho số phân tử còn một nửa, rồi nung đến ${dC('117')} (vẫn bình đó). Áp suất khí lúc này là bao nhiêu kilôpascal (làm tròn đến hàng đơn vị)?`, 5)}${H.truocSau()}</div>
+<div class="fig-side" style="grid-template-columns:1fr 44mm">${vd('Phần III', `Bình kín chứa khí helium có mật độ phân tử ${u('2{,}4\\cdot10^{25}', 'm^{-3}')}, áp suất ${u('1{,}0\\cdot10^5', 'Pa')}. Hút bớt khí cho số phân tử còn một nửa, rồi nung đến ${dC('117')} (vẫn bình đó). Áp suất khí lúc này là bao nhiêu kilôpascal (làm tròn đến hàng đơn vị)?`, 5)}${H.truocSau()}</div>
 ${tl('Phần III', `Bình kín chứa khí neon có mật độ phân tử ${u('2{,}0\\cdot10^{25}', 'm^{-3}')}, áp suất ${u('9{,}0\\cdot10^4', 'Pa')}. Nhiệt độ tuyệt đối của khí là bao nhiêu kenvin (làm tròn đến hàng đơn vị)?`, lines(3) + p3())}
-<h3><i>6</i>Bài tổng hợp: bình khí heli</h3>${tag('9·2')}
-${tl('Phần II · gộp dạng 1, 2, 4, 5', `Bình kín dung tích ${nw(`${m('2{,}0')} lít`)} chứa ${u('0{,}10', 'mol')} khí heli (${u('M=4', 'g/mol')}) ở ${dC('27')}.`
+<h3><i>6</i>Bài tổng hợp: bình khí helium</h3>${tag('9·2')}
+${tl('Phần II · gộp dạng 1, 2, 4, 5', `Bình kín dung tích ${nw(`${m('2{,}0')} lít`)} chứa ${u('0{,}10', 'mol')} khí helium ${nw('(' + u('M=4', 'g/mol') + ')')} ở ${dC('27')}.`
   + p2([`Mật độ phân tử khí trong bình là ${u('3{,}01\\cdot10^{22}', 'm^{-3}')}.`,
-        `Động năng tịnh tiến trung bình của một phân tử heli là ${u('6{,}21\\cdot10^{-21}', 'J')}.`,
+        `Động năng tịnh tiến trung bình của một phân tử helium là ${u('6{,}21\\cdot10^{-21}', 'J')}.`,
         `Áp suất khí trong bình xấp xỉ ${u('1{,}25\\cdot10^5', 'Pa')}.`,
         `Nung khí tới ${dC('327')} thì tốc độ căn quân phương của phân tử tăng gấp đôi.`]), lines(6))}
 <div class="dap"><b>Đáp án phần tự làm (in ngược; bài cùng dạng trên web, mã QR trang ${P(12)}):</b> D1: 8,28 &nbsp;|&nbsp; D2: B &nbsp;|&nbsp; D3: 1,44 &nbsp;|&nbsp; D4: a) Đúng · b) Sai · c) Đúng · d) Sai &nbsp;|&nbsp; D5: 326 &nbsp;|&nbsp; Tổng hợp: a) Sai · b) Đúng · c) Đúng · d) Sai</div>
