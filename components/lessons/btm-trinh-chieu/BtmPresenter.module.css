@@ -374,6 +374,7 @@
   min-height: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
+  overflow-anchor: none; /* tự cuộn theo nhịp bấm, không để trình duyệt neo cuộn đẩy lệch */
   padding: clamp(14px, 2vh, 28px) clamp(14px, 3vw, 56px) 30vh;
   scrollbar-width: thin;
 }
@@ -667,6 +668,63 @@
 }
 
 /* ── điện thoại / màn dọc: tóm đề lên trên, gọn ── */
+/* Lúc giải (màn ≥ 861px): tóm đề thành CỘT TRÁI hẹp như góc bảng — Cho/Tìm bằng kí hiệu, mỗi ý một dòng, hình nhỏ,
+   bảng ①② dưới; lời giải chiếm phần còn lại (thầy chốt 18/12/2026, thay dải đề nằm ngang chiếm 30vh — N1, M3). */
+@media (min-width: 861px) {
+  .than[data-nhip="giai"]:not([data-mo-de="true"]) {
+    grid-template-columns: clamp(230px, 24%, 420px) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+  }
+  .than[data-nhip="giai"]:not([data-mo-de="true"]) .trai {
+    grid-column: 1;
+    grid-row: 1;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 14px;
+    max-height: none;
+    padding: 12px clamp(10px, 1.4vw, 24px) 12px clamp(14px, 2vw, 40px);
+    border-bottom: 0;
+    border-right: 1px solid var(--pres-line);
+    font-size: 0.74em;
+    overflow-y: auto;
+  }
+  .than[data-nhip="giai"]:not([data-mo-de="true"]) .tomDe {
+    flex: none;
+    gap: 10px;
+  }
+  .than[data-nhip="giai"]:not([data-mo-de="true"]) .choTim {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+  .than[data-nhip="giai"]:not([data-mo-de="true"]) .choNhan {
+    justify-self: start;
+  }
+  .than[data-nhip="giai"]:not([data-mo-de="true"]) .choTim ul {
+    flex-direction: column;
+    gap: 2px;
+  }
+  .than[data-nhip="giai"]:not([data-mo-de="true"]) .hinh {
+    flex: none;
+  }
+  .than[data-nhip="giai"]:not([data-mo-de="true"]) .hinh svg {
+    width: 100%;
+    height: auto;
+    max-height: 34vh;
+  }
+  .than[data-nhip="giai"]:not([data-mo-de="true"]) .bang {
+    align-self: start;
+  }
+  .than[data-nhip="giai"]:not([data-mo-de="true"]) .moDeNut {
+    align-self: flex-start;
+    margin-top: auto;
+  }
+  .than[data-nhip="giai"]:not([data-mo-de="true"]) .phai {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}
+
 @media (max-width: 860px) {
   .than {
     grid-template-columns: minmax(0, 1fr);

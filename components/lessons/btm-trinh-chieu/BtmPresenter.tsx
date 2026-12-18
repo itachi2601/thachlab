@@ -85,6 +85,7 @@ export default function BtmPresenter({
   const ink = usePresenterInk(`dang-${d}`);
   const rootRef = useRef<HTMLDivElement>(null);
   const cuoiRef = useRef<HTMLDivElement>(null);
+  const cuonRef = useRef<HTMLDivElement>(null);
 
   // Dãy nhịp bấm: đề → kiến thức → (mỗi bước: câu hỏi, dòng 1..n) → tổng kết.
   const nhip = useMemo<Nhip[]>(() => {
@@ -233,9 +234,30 @@ export default function BtmPresenter({
     return () => window.removeEventListener("keydown", onKey);
   }, [tiep, lui, batFull, doiBg, thoat, doiDang, nhayBuoc, nhip.length, bai.buoc.length, zoom, doiZoom, noteOpen, helpOpen, moDe, ink, lessonId]);
 
-  // Cuộn tới dòng vừa hiện (chỉ trong cột phải — cột tối thiểu 0 nên không kéo lệch khung).
+  // Cuộn cột lời giải: dòng vừa hiện nằm ở ~3/4 khung, nhưng KHÔNG cuộn quá đầu bước đang giải (tên bước luôn thấy
+  // khi bước còn vừa khung). Trước đây scrollIntoView "nearest" kéo cuối bước lên mép dưới → đầu bước (tên, phương
+  // án) bị cắt lưng chừng khi bấm Tiếp (thầy báo 18/12/2026). Chỉ cuộn trong .cuon, không kéo lệch khung ngoài.
+  // Đo lại sau khi công thức (KaTeX) và hiệu ứng hiện dòng xong — đo ngay lúc đổi nhịp thì chiều cao còn lệch.
   useEffect(() => {
-    cuoiRef.current?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    const canh = () => {
+      const box = cuonRef.current;
+      const end = cuoiRef.current;
+      if (!box || !end) return;
+      const dau = end.closest("article") ?? end.parentElement ?? end;
+      const goc = box.getBoundingClientRect().top - box.scrollTop;
+      const top = Math.max(0, dau.getBoundingClientRect().top - goc - 12);
+      const day = end.getBoundingClientRect().top - goc;
+      const muon = day - box.clientHeight * 0.75;
+      const vua = day - top <= box.clientHeight * 0.85;
+      const dich = Math.max(0, vua ? Math.min(top, muon) : muon);
+      if (Math.abs(box.scrollTop - dich) > 2) box.scrollTo({ top: dich, behavior: "smooth" });
+    };
+    const raf = requestAnimationFrame(canh);
+    const t = window.setTimeout(canh, 320);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.clearTimeout(t);
+    };
   }, [k, d]);
 
   // V/hình: nhãn chữ trong hình (SVG tự co theo khung) không nhỏ hơn 0,7 cỡ chữ thường khi hình đang to (nhịp đề, dải
@@ -450,7 +472,7 @@ export default function BtmPresenter({
             ))}
           </nav>
 
-          <div className={s.cuon}>
+          <div className={s.cuon} ref={cuonRef}>
             {hienTai.k === "de" ? (
               <div className={s.deTo}>
                 <p className={s.kicker}>Đề bài</p>
