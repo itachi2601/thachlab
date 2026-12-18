@@ -4,7 +4,8 @@
 // Nội dung theo bài web (book/cache/45.json, tải 12/11/2026). Đáp số mọi bài (BTM, tương tự) tính bằng Python 12/11/2026.
 // Chạy: node scripts/ruot-tap/l11-bai26.mjs [file.pdf]   → scripts/ruot-tap/out/ruot-tap-vl11-bai26.pdf
 //       node scripts/ruot-tap/l11-bai26.mjs --hinh       → chụp từng hình ở cỡ in vào out/hinh-l11-bai26/
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l11-bai26.mjs';
 import { hinhL11b26 as H } from './hinh-l11-bai26.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -214,6 +215,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [2, 1], kq: [[1, 2], [3]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'nhắc lại 1·4 · dụng cụ 2·1 · điện trở bảo vệ 2·2 · các bước 3·1 · bẫy 3·2 · bảng số liệu 4·1 · sai số 4·2 · đồ thị 5·1 · dạng 1–2 → 6·1 · dạng 3 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'nhắc lại 1·4 · dụng cụ 2·1 · điện trở bảo vệ 2·2 · các bước 3·1 · bẫy 3·2 · bảng số liệu 4·1 · sai số 4·2 · đồ thị 5·1 · dạng 1–2 → 6·1 · dạng 3 → 7·1',
   out: process.argv[2],
 });
