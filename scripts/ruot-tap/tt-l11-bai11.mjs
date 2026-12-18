@@ -68,7 +68,7 @@ ${foot(1)}</section>
 
 <!-- TRANG 2: truyền trong chân không, bước sóng, đổi môi trường, hộp sắt; đo c bằng lò vi sóng -->
 <section class="page">
-${head('TỐC ĐỘ VÀ BƯỚC SÓNG · ĐO TỐC ĐỘ BẰNG LÒ VI SÓNG')}
+${head('TỐC ĐỘ VÀ BƯỚC SÓNG · ĐO TỐC ĐỘ BẰNG LÒ vi SÓNG')}
 <h3><i>1</i>Truyền cả trong chân không, nhanh nhất là ${c}</h3>${tag('2·1')}
 <div class="tt-ly"><ul style="margin-top:0">
 <li>Sóng điện từ truyền trong rắn, lỏng, khí và cả <b>chân không</b>; sóng cơ thì không.</li>
