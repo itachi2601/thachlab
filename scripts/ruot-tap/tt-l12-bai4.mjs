@@ -135,7 +135,7 @@ ${K.btvn()}
 ${thuThach([
   ['★', `Đun ${m('0{,}500\\ \\mathrm{kg}')} nước bằng bếp ${m('300\\ \\mathrm W')}, sau ${m('420\\ \\mathrm s')} nhiệt độ tăng từ 25 °C lên 85 °C. Bỏ qua mất nhiệt: ${nw(`${c} = ${f(26)}`)}`, 0],
   ['★★', `Ấm đun ${m('0{,}800\\ \\mathrm{kg}')} nước từ 25 °C bằng bếp ${m('1000\\ \\mathrm W')}, hiệu suất 75 %. Sau bao lâu nước sôi (100 °C)?`, 3],
-  ['★★★', `Đun ${m('0{,}500\\ \\mathrm{kg}')} nước đá ở −10 °C bằng bếp ${m('500\\ \\mathrm W')} tới khi toàn bộ thành hơi ở 100 °C, bỏ qua mất nhiệt. Tính tổng thời gian. Giai đoạn nào tốn nhiều nhiệt nhất?`, 5],
+  ['★★★', `Đun ${m('0{,}500\\ \\mathrm{kg}')} nước đá ở −10 °C bằng bếp ${m('500\\ \\mathrm W')} tới khi toàn bộ thành hơi ở 100 °C, bỏ qua mất nhiệt. Tính tổng thời gian. Giai đoạn nào tốn nhiều nhiệt nhất?`, 5],
 ])}
 <h3><i>3</i>Clip thí nghiệm dựng lại</h3>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:4mm">${phet([
@@ -168,8 +168,8 @@ ${head('BÀI TẬP MẪU (TIẾP)')}
 <div class="fig-side" style="grid-template-columns:1fr 46mm">${vd('Phần III', `Đun ${m('0{,}200\\ \\mathrm{kg}')} nước đá đang tan (từ 0 °C) bằng bếp ${m('P=400\\ \\mathrm W')} không đổi, khuấy đều; đồ thị dừng khi nước vừa hoá hơi hết; các mốc gãy ở ${m('170')}, ${m('385')}, ${m('1535\\ \\mathrm s')}. Coi nhiệt bếp truyền hết cho chất. Nhiệt hoá hơi riêng của nước là ${m('x\\cdot10^{6}\\ \\mathrm{J/kg}')}. Tìm ${m('x')} <i>(làm tròn kết quả đến chữ số hàng phần trăm)</i>.`, 4)}${H.doThi('Đồ thị của đề; mốc gãy trên trục τ.', ['170', '385', '1535'])}</div>
 ${tl('Phần III', `Đun ${m('0{,}250\\ \\mathrm{kg}')} nước đá đang tan (từ 0 °C) bằng bếp ${m('500\\ \\mathrm W')}, coi nhiệt bếp truyền hết cho chất. Đoạn ngang thứ nhất kết thúc ở ${m('\\tau=170\\ \\mathrm s')}; đoạn nghiêng (0 °C lên 100 °C) kết thúc ở ${m('380\\ \\mathrm s')}; đoạn ngang thứ hai kết thúc ở ${m('1510\\ \\mathrm s')}. Nhiệt dung riêng của nước tính theo đoạn nghiêng là bao nhiêu J/(kg·K)?`, lines(3) + p3())}
 <h3><i>2</i>Dạng 4 · Giá trị trung bình và sai số ★★</h3>${tag('8·2')}
-${vd('Phần III', `Ba lần đo nhiệt dung riêng của nước được 4240; 4180; 4210${cdv}. Bỏ qua sai số dụng cụ; sai số tuyệt đối lấy bằng trung bình các độ lệch ${m('|c_i-\\bar c|')}. Sai số tỉ đối của phép đo là bao nhiêu phần trăm? <i>(Kết quả làm tròn đến chữ số hàng phần trăm.)</i>`, 3)}
-${tl('Phần III', `Ba lần đo nhiệt hoá hơi riêng của nước được ${m('2{,}46')}; ${m('2{,}58')}; ${m('2{,}40')} (đơn vị ${m('10^{6}\\ \\mathrm{J/kg}')}). Bỏ qua sai số dụng cụ; sai số tuyệt đối lấy bằng trung bình các độ lệch ${m('|L_i-\\bar L|')}. Sai số tỉ đối của phép đo là bao nhiêu phần trăm? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(2) + p3())}
+${vd('Phần III', `Ba lần đo nhiệt dung riêng của nước được 4240; 4180; 4210${cdv}. Sai số tuyệt đối lấy bằng trung bình các độ lệch ${m('|c_i-\\bar c|')} (bỏ qua sai số dụng cụ). Sai số tỉ đối là bao nhiêu phần trăm <i>(làm tròn đến hàng phần trăm)</i>?`, 3)}
+${tl('Phần III', `Ba lần đo nhiệt hoá hơi riêng của nước được ${m('2{,}46')}; ${m('2{,}58')}; ${m('2{,}40')} (đơn vị ${m('10^{6}\\ \\mathrm{J/kg}')}). Sai số tuyệt đối lấy bằng trung bình các độ lệch ${m('|L_i-\\bar L|')} (bỏ qua sai số dụng cụ). Sai số tỉ đối là bao nhiêu phần trăm <i>(làm tròn đến hàng phần mười)</i>?`, lines(3) + p3())}
 ${foot(8)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}

@@ -5,7 +5,7 @@
 // Thang Fahrenheit: SGK chỉ nêu ở "Em có biết" → in nhãn "mở rộng" như web (mục 4, dạng 3, dạng 6).
 // Đáp số tính bằng Python 18/12/2026 (T = t + 273, t_F = 1,8t + 32):
 //   Tự làm: D1 B · D2 −196 · D3 263 K → −10 °C → 14 °F · D4 1,8·75 = 135 · D5 25 °C, 27 °C → Đ Đ S Đ · D6 32/1,2 = 26,67 → 26,7 · tổng hợp Đ Đ S Đ (180 °C = 356 °F; 40 °C chênh = 72 °F; 170 K không phải 443 K; 86 °F).
-//   Ví dụ (không in đáp án): D1 S S Đ S · D2 B (−268,78 °C) · D3 37 °C → 310 K · D4 Đ S Đ S (12; 12 K; 21,6 °F) · D5 Đ Đ S Đ · D6 160.
+//   Ví dụ (không in đáp án): D1 Đ S Đ S (a: 120 − 25 = 95 °C) · D2 B (−268,78 °C) · D3 37 °C → 310 K · D4 Đ S Đ S (12; 12 K; 21,6 °F) · D5 Đ Đ S Đ · D6 160.
 import { hinhL12b2 as H } from './hinh-l12-bai2.mjs';
 
 const VID = (n) => `https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thangnhietdo-0${n}-20261126.mp4`;
@@ -22,7 +22,7 @@ export const tomTat = (K, T) => {
   const cK = nw(m('T=t+273')), cF = nw(m('t_F=1{,}8\\,t+32'));
   // Kiểm tra nhanh: chép 7 câu tl-quiz của theory.src.html (giữ thứ tự, chính tả theo tập); không in đáp án.
   const ktn = ktnTu({
-    1: { de: 'Về thí nghiệm trộn nước nóng với nước lạnh ở trên, phát biểu nào <b>sai</b>?', ops: ['Hỗn hợp dừng ở một nhiệt độ giữa hai nhiệt độ ban đầu.', 'Kết quả phù hợp giả thuyết đã nêu.', 'Nhiệt năng truyền từ phần nước nhiều hơn sang phần ít hơn.', 'Phép đo không tách được phần nhiệt mất ra ca và không khí.'], doc: true },
+    1: { de: 'Về thí nghiệm trộn nước nóng với nước lạnh ở trên, phát biểu nào <b>sai</b>?', ops: ['Hỗn hợp dừng ở một nhiệt độ giữa hai nhiệt độ ban đầu.', 'Số đo lệch mô hình chưa tới 1 °C.', 'Nhiệt năng truyền từ phần nước nhiều hơn sang phần ít hơn.', 'Phép đo không tách được phần nhiệt mất ra ca và không khí.'], doc: true },
     2: { de: 'Về thí nghiệm kiểm tra hai mốc ở trên, phát biểu nào <b>sai</b>?', ops: [`Số đọc ở nước đá đang tan lệch ${dC('0')} dưới ${dC('0{,}5')}.`, 'Kết quả phù hợp giả thuyết đã nêu.', 'Nước đang sôi đứng nhiệt độ vì không nhận thêm nhiệt lượng.', 'Thí nghiệm chưa cho biết nhiệt kế chia đều giữa hai mốc.'], doc: true },
     3: { de: `Điều nào đúng khi nói về ${dK('0')}?`, ops: [`Nhiệt độ nước đá đang tan, tức ${dC('0')}.`, `Nhiệt độ thấp nhất có thể có, tức ${dC('-273{,}15')}.`, `Nhiệt độ thấp nhất có thể có, tức ${dC('0')}.`, `Nhiệt độ thấp nhất có thể có, tức ${dF('-273{,}15')}.`], doc: true },
     4: { de: `Nhiệt độ phòng là ${dC('25')}. Trên thang Fahrenheit, đó là`, ops: [`${dF('25')}.`, `${dF('57')}.`, `${dF('77')}.`, `${dF('298')}.`] },

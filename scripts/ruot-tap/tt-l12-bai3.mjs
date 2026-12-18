@@ -24,7 +24,7 @@ export const tomTat = (K, T) => {
   const ktn = ktnTu({
     1: { de: `Hai miếng sắt cùng khối lượng: miếng ngoài nắng ${oC('45')}, miếng trong bóng râm ${oC('30')}. Kết luận nào đúng về nội năng?`, ops: ['Miếng trong bóng râm lớn hơn, vì giữ nhiệt tốt hơn.', 'Bằng nhau, vì cùng là sắt, cùng khối lượng.', 'Miếng ngoài nắng lớn hơn, vì phân tử chuyển động nhanh hơn.'], doc: true },
     2: { de: 'Về hai thí nghiệm trên, phát biểu nào <b>sai</b>?', ops: ['Bơm nhanh, đáy ống bơm nóng nhất.', 'Công và nhiệt lượng tương đương, cộng được với nhau.', 'Ống bơm nóng chủ yếu do pit-tông cọ xát thành ống.', 'Sờ thân bơm không biết được nhiệt độ khí bên trong.'], doc: true },
-    3: { de: `Cần bao nhiêu nhiệt lượng để đun ${kg('2')} nước từ ${oC('25')} lên ${oC('100')}? Lấy ${m('c=4200')} ${cDv}.`, ops: [J('210 000'), J('630 000'), J('840 000'), J('8 400')] },
+    3: { de: `Cần bao nhiêu nhiệt lượng để đun ${kg('2')} nước từ ${oC('25')} lên ${oC('100')}? Lấy <span class="nw">${m('c=4\\,200')} ${cDv}</span>.`, ops: [J('210 000'), J('630 000'), J('840 000'), J('8 400')] },
     4: { de: `Khí trong xilanh nhận nhiệt ${J('100')}; khí giãn nở sinh công ${J('60')}. Độ biến thiên nội năng của khí là`, ops: [J('+160'), J('−40'), J('+60'), J('+40')] },
     5: { de: `Khí bị nén, nhận công ${J('90')}, đồng thời toả ra môi trường ${J('30')}. Độ biến thiên nội năng của khí là`, ops: [J('+120'), J('+60'), J('−60'), J('−120')] },
   });
@@ -148,7 +148,7 @@ ${head('BÀI TẬP VỀ NHÀ · THỬ THÁCH')}
 ${K.btvn()}
 <h3><i>2</i>Thử thách phân tầng</h3>
 ${thuThach([
-    ['★', `Đun ${kg('1,5')} nước từ ${oC('20')} lên ${oC('80')}, nhiệt dung riêng của nước ${m('c=4200')} ${cDv}. Tính nhiệt lượng cần.`, 2],
+    ['★', `Đun ${kg('1,5')} nước từ ${oC('20')} lên ${oC('80')}, nhiệt dung riêng của nước <span class="nw">${m('c=4\\,200')} ${cDv}</span>. Tính nhiệt lượng cần.`, 2],
     ['★★', `Khối nhôm 400 g ở ${oC('250')} thả vào ${kg('0,80')} nước ở ${oC('25')}. Nhiệt dung riêng của nhôm 880 ${cDv}, của nước 4 200 ${cDv}. Bỏ qua mất mát, tính nhiệt độ cân bằng.`, 4],
     ['★★★', `${kg('0,500')} nước đá ở ${oC('0')} đun bằng bếp 500 W: tan hết sau 334 s, suốt lúc đó nhiệt độ đứng yên ở ${oC('0')}. Vì sao nhiệt độ không tăng? Tính nhiệt lượng cần để làm tan hết 1 kg nước đá ở ${oC('0')}.`, 4]])}
 <h3><i>3</i>Mô phỏng PhET <span class="hint">(đọc thêm)</span></h3>
