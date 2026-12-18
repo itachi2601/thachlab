@@ -115,7 +115,7 @@ ${head(title)}
 ${ks.map(TT === 'tt' ? chuaTT : chua).join('')}
 <h3><i>2</i>Ghi nhớ sau buổi sửa</h3>
 ${box(lines(2))}
-${lap && TT === 'tt' ? `<div class="card soft" style="padding:1mm 3mm;margin-top:1.5mm"><b>Kế hoạch ôn chương:</b> dạng em còn yếu D…… · ôn bằng <span class="ck"></span>phần tự làm tr.${7 + off}–${9 + off} &nbsp;<span class="ck"></span>web &nbsp;<span class="ck"></span>hỏi thầy</div>` : ''}
+${lap && TT === 'tt' ? `<div class="card soft" style="padding:1mm 3mm;margin-top:1.5mm"><b>Kế hoạch ôn chương:</b> dạng còn yếu D…… · ôn bằng <span class="ck"></span>phần tự làm tr.${7 + off}–${9 + off} &nbsp;<span class="ck"></span>web &nbsp;<span class="ck"></span>hỏi thầy</div>` : ''}
 <div class="tra"><b>Xem lại ở Tập:</b> ${absAll(tra)}</div>
 ${foot(n)}</section>`;
 
