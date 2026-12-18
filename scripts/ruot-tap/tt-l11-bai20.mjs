@@ -159,7 +159,8 @@ ${K.btvn()}
 <h3><i>2</i>Thử thách phân tầng</h3>
 ${thuThach([
     ['★', `Gần mặt đất có điện trường ${m('E=120\\ \\mathrm{V/m}')} hướng thẳng xuống, coi là đều. Chọn mốc điện thế ở mặt đất, tính điện thế tại điểm cao ${u('4', 'm')}.`, 2],
-    ['★★', `Ở bài toán mẫu hai bản song song, electron rời bản âm với vận tốc bằng 0. Tính tốc độ của electron khi tới bản dương; ${e19}, ${nw(m('m_e=9{,}1\\cdot10^{-31}\\ \\mathrm{kg}'))}.`, 3],
+    ['★★', `Ở bài toán mẫu hai bản song song, electron rời bản âm với vận tốc bằng 0. Tính tốc độ của electron khi tới bản dương; ${e19}, ${nw(m('m_e=9{,}1\\cdot10^{-31}\\ \\mathrm{kg}'))}.`, 0],
+  ])}${'<div class="lg"></div>'.repeat(3)}${thuThach([
     ['★★★', `Hai bản của bài toán mẫu đặt nằm ngang. Hạt bụi tích điện âm, ${nw(m('m=9{,}8\\cdot10^{-13}\\ \\mathrm{kg}'))}, lơ lửng giữa hai bản; ${nw(m('g=9{,}8\\ \\mathrm{m/s^2}'))}. Bản nào phải ở trên? Hạt thừa bao nhiêu electron?`, 0],
   ])}${'<div class="lg"></div>'.repeat(3)}
 <h3><i>3</i>Mô phỏng PhET</h3>
