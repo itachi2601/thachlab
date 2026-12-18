@@ -7,7 +7,8 @@
 // để trống cho HS chấm) · ô rộng cho phân số/đáp án dài · số dòng kẻ ≥ số ý ở Dạng 1–3.
 // Chạy: node scripts/ruot-tap/l11-bai23.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl11-bai23.pdf
 //       node scripts/ruot-tap/l11-bai23.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l11-bai23/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l11-bai23.mjs';
 import { hinhL11b23 as H } from './hinh-l11-bai23.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -257,6 +258,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'R, đổi đơn vị 1·4 · đo R 2·1 · Ohm 2·2 · ion 3·1 · đèn 3·2 · R(t) 3·3 · NTC 4·1 · bẫy 4·2 · mẫu 5·2 · dạng 1–3 6·1 · dạng 4–5 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'R, đổi đơn vị 1·4 · đo R 2·1 · Ohm 2·2 · ion 3·1 · đèn 3·2 · R(t) 3·3 · NTC 4·1 · bẫy 4·2 · mẫu 5·2 · dạng 1–3 6·1 · dạng 4–5 7·1',
   out: process.argv[2],
 });

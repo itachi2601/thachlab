@@ -1,2 +1,4 @@
 - (l10-bai30, HS ảo 18/12) khung.mjs dòng "Kế hoạch ôn chương … phần tự làm tr.${7 + off}–${9 + off}": bài thực hành (bai30) trang logic 7–8 là phiếu, phần tự làm thật ở 9 → in "tr.38–42" thay vì "tr.40–42". Cần tham số trang tự làm theo bài.
 - (vl10-chuong4) khung.mjs trang Sửa bài kiểm tra chương + tom-tat Làm lại câu sai: "hỏi thầy", "mang hỏi thầy" — chữ giao diện xưng "thầy" (brief mục B) → đề xuất "hỏi giáo viên".
+- (l11-bai23, HS ảo 18/12) khung.mjs tieuDeThuong/hoaDau hạ chữ hoa sau ". " trong tên bài: "Điện trở. định luật Ohm". Đã lách bằng <span>Đ</span> trong tt-l11-bai23.mjs; nên giữ hoa chữ đầu sau dấu chấm.
+- (l10-bai18, HS ảo 18/12) khung.mjs đánh số lại "tr. N"/"làm lại (tr.N)"/"Câu lấy từ: trang N" theo vị trí trang gốc và giả định 12 trang gốc; bài nào gộp hai trang gốc vào một section (thiếu foot(k)) thì các số này lệch mà không cảnh báo (bài 18: làm lại tr.98 thay vì 103). Đề xuất: khung cảnh báo khi số section ≠ 12 hoặc foot(k) không liên tục.

@@ -208,6 +208,11 @@ Thầy nói "làm ruột sách chương X lớp Y" → phiên chính KHÔNG so�
    ("sửa theo `out/loi-hs-ao/l11-b6.md` + `chung.md`, xong commit theo đường dẫn, vào main") — ≤20 `SendMessage` mỗi lượt.
    Bài 0 lỗi A/B thì không gửi. Mỗi phiên bài ở worktree riêng nên HS ảo phải commit thư mục `loi-hs-ao/` vào main TRƯỚC khi
    phiên chính gửi tin (phiên bài `git merge origin/main` là đọc được); lượt HS ảo sau ghi đè file cùng tên.
+- 2026-12-18 · L11 Ch.3–4: agent viết quá dài lần đầu (17–19 trang, 6 lượt dựng cắt) → ước trước theo cỡ đo: trang chữ to dùng ~212 mm, Ví dụ Phần II ~70 mm, Phần I ~40 mm; Kiểm tra nhanh 5–6 câu; chỉ thêm hình cạnh ví dụ khi trang dư >30 mm.
+- 2026-12-18 · `RUOT_TAP_DO=1` đo khối SAU khi lấp dòng; đầu mục có thể bị đẩy mồ côi cuối trang mà "dư" vẫn báo bình thường → đọc danh sách khối; thử thách/ví dụ dùng `wl()` bị khung bớt còn 1–2 dòng → dòng giải phải `.lg`.
+- 2026-12-18 · Bài thực hành: bảng số liệu + lưới đồ thị bọc `display:flow-root` để không tách; cân lý thuyết trước cho bảng+lưới đứng chung trang. Nhãn "gộp dạng …" của bài tổng hợp phải khớp ý thật (HS ảo bắt 2 bài sai).
+- 2026-12-18 · HS ảo L11 Ch.4: ô Tự làm Phần I chỉ có `chon()` thì không có chỗ nháp → câu cần tính viết `lines(2) + chon()`; đếm dòng thử thách bằng `RUOT_TAP_DO=1` thay xem ảnh; đổi lưới QR thì chụp lại trang (QR đè chữ). Khung hạ chữ hoa sau dấu chấm trong tên bài ("Điện trở. định luật Ohm") — chưa sửa khung.mjs, bài 23 lách riêng.
+- 2026-12-18 · Nhiều agent chung scratchpad ghi đè file tên chung (`do.txt`, `p-*.png`) → mỗi bài một thư mục con; 6 agent Opus song song × 4 phiên cạn hạn mức 5 giờ → tối đa 2 agent/phiên.
 
 ## Nhật ký rút kinh nghiệm (ruột tập)
 - 2026-11-10 · Lỗi "chữ đậm lẫn Helvetica": khai báo `@font-face` nhiều tệp con (latin/vietnamese) mà không có `unicode-range` thì tệp sau đè tệp trước, ký tự thiếu rơi về font hệ thống → mỗi tệp con PHẢI kèm `unicode-range` (đã có ở `bai14.mjs`). Kiểm bằng `pdffonts <pdf>`: không được còn Helvetica/Lucida/Hiragino (còn sót ★, φ, chỉ số trên ở bài 14 tr.1/5/6).
@@ -257,6 +262,11 @@ Thầy nói "làm ruột sách chương X lớp Y" → phiên chính KHÔNG so�
 - 2026-12-18 · Hình xếp cạnh câu Kiểm tra nhanh thành khối 53 mm không tách → trang hở 50 mm; tiêu đề mục + khối <15 mm bị `gon` đẩy sang trang sau → hở 50–58 mm → hình nổi trong lý thuyết, bớt vài mm khối trên (`\tfrac`).
 - 2026-12-18 · Chữ "đ" trong KaTeX rơi phông (W_đ) → in W_d như VL10 Ch.4; `div` chưa đóng làm nhãn chân trang cũ in đè giữa trang (bắt được nhờ HS ảo, không qua bộ đo mm) → nhãn lạc thì đếm thẻ trước.
 - 2026-12-18 · `jsqr` không có trong `book/node_modules` → giải mã bằng `npx tsx scripts/ruot-tap/giai-ma-qr.mts <ảnh cắt sát mã>` (cắt nửa trang không đọc được mã thứ hai).
+- 2026-12-18 · VL10 bài 1–22: 6 agent Opus song song ở 4 phiên cạn hạn mức 5 giờ trong vài phút → mỗi phiên ≤2 agent; một file giao việc chung (`out/prompt-soan-l10.md`, thay {N}) để lời giao ngắn; agent bị cắt thì SendMessage cho làm tiếp file dở.
+- 2026-12-18 · Kí tự ngoài phông BV rơi Hiragino/Lucida (①②③ trong chữ, → trong nhãn SVG) → vòng tròn tự vẽ (`tt-l10-bai7.mjs`), nhãn SVG viết chữ; soát `pdffonts` từng bài chứ không chỉ cả quyển.
+- 2026-12-18 · HS ảo bắt nhiều nhất: phần Quan sát/Rút ra của thí nghiệm cùng trang trả lời thẳng câu Dự đoán, số liệu ví dụ trong bẫy trùng câu Kiểm tra nhanh ngay sau, phương án đúng dài hẳn → để ô điền trong dòng (không thêm dòng viết: dễ tràn trang), đổi số, viết gọn phương án.
+- 2026-12-18 · Tự làm Phần I đứng cuối trang bị khung kéo +10–20 dòng lấp đáy → đặt cạnh câu khác, `data-gian` riêng; chỗ dư lấp bằng đổi Ví dụ sang Phần II; lưới hai cột dùng `minmax(0,1fr)`; câu hỏi + dòng viết chung một khối, mỗi câu Kiểm tra nhanh một khối.
+- 2026-12-18 · Giải mã QR nhiều mã/trang: `giai-ma-qr.mts` chỉ đọc một mã → sharp.extract (cửa sổ trượt 1/3 bề rộng, chừa lề trắng) + jsqr từ `/Users/MAC/Projects/thachlab/node_modules`; ghép 6 trang/ảnh bằng sharp trước khi đọc (máy không có PIL/ImageMagick).
 
 ## Nhật ký rút kinh nghiệm
 - 2026-10-07 · Đổi `①`, `✓`, `<`, chỉ số dưới unicode bằng regex trên cả chuỗi làm vỡ KaTeX và SVG → tách token (svg / `$…$` / văn bản) rồi xử lý riêng (`bw.to_print`); trong math dùng `\boxed`, `\checkmark`, `\lt`/`\gt`.

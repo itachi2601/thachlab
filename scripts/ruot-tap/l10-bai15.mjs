@@ -8,7 +8,8 @@
 //       node scripts/ruot-tap/l10-bai15.mjs --hinh       → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l10-bai15/
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { khoiTao, TRANG_DAU, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, TRANG_DAU, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai15.mjs';
 import { hinhL10b15 as H } from './hinh-l10-bai15.mjs';
 // ô viết phân số cao 9 mm (HS ảo: phân số viết tay cần ≥ 9 mm)
 const ft = (w) => `<span class="fill" style="min-width:${w}mm;height:9mm"></span>`;
@@ -244,6 +245,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 3], kq: [[1, 2, 3], [4, 5, 6]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'hành trang 1·4 · thí nghiệm a–F 2·1 · a–m 2·2 · định luật 2·3 · khối lượng 3·1 · các bước giải 3·2 · bẫy 3·3 · trả bài 4·1 · bài toán mẫu 4·2 · đổi chiều 5·3 · dạng 1–3 → 6·1 · dạng 4–6 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'hành trang 1·4 · thí nghiệm a–F 2·1 · a–m 2·2 · định luật 2·3 · khối lượng 3·1 · các bước giải 3·2 · bẫy 3·3 · trả bài 4·1 · bài toán mẫu 4·2 · đổi chiều 5·3 · dạng 1–3 → 6·1 · dạng 4–6 → 7·1',
   out: process.argv[2],
 });

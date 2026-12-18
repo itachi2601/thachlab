@@ -5,7 +5,8 @@
 // bài toán mẫu cáp kích bình, thử thách ⭐–⭐⭐⭐, 5 dạng bài tập mẫu. Đáp số Bài tương tự (tuongTu.dap) tính bằng Python 12/11/2026.
 // Chạy: node scripts/ruot-tap/l11-bai22.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl11-bai22.pdf
 //       node scripts/ruot-tap/l11-bai22.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l11-bai22/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l11-bai22.mjs';
 import { hinhL11b22 as H } from './hinh-l11-bai22.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -240,6 +241,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'định nghĩa I 1·4 · ampe kế 2·1 · đồng hồ USB, mAh 2·3 · chiều dòng, không đổi/một chiều 3·1 · I = Snve 3·2 · tốc độ trôi 3·3 · bẫy 4·1 · bài toán mẫu 5·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'định nghĩa I 1·4 · ampe kế 2·1 · đồng hồ USB, mAh 2·3 · chiều dòng, không đổi/một chiều 3·1 · I = Snve 3·2 · tốc độ trôi 3·3 · bẫy 4·1 · bài toán mẫu 5·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });

@@ -109,4 +109,15 @@ export const hinhL11b26 = {
     b += dot(x0, 48, 5.5, RED) + T(x0 - 6, 54, `${gk('E')}`, { a: 'end', c: RED, w: 700 });
     return wrap('0 0 320 186', b, cap.replace('ℰ', 'E'), 'Hai đường thẳng U theo I cùng cắt trục U');
   },
+  // Bản tóm tắt · BTM Dạng 1: đường U–I có số trên trục (I 0–0,6 A; U 1,0–1,6 V), lưới đứt theo vạch; chỉ vẽ đường, không ghi ℰ, r
+  doThiSo: (cap = 'Đường U–I của một pin.', o = {}) => {
+    const { e = 1.5, i2 = 0.6, u2 = 1.14 } = o;
+    const X = (i) => 60 + i * 400, Y = (u) => 176 - (u - 1.0) * 250;
+    let b = ln(60, 176, 316, 176) + ln(60, 176, 60, 12) + `<path d="M316,176 l-9,-5 v10 z" fill="${INK}"/><path d="M60,12 l-5,9 h10 z" fill="${INK}"/>`;
+    [1.1, 1.2, 1.3, 1.4, 1.5].forEach((u) => { b += ln(60, Y(u), X(0.6), Y(u), GREY, 1.2, '3 4') + T(52, Y(u) + 7, String(u).replace('.', ','), { a: 'end', size: 18 }); });
+    [0.1, 0.2, 0.3, 0.4, 0.5, 0.6].forEach((i) => { b += ln(X(i), 176, X(i), Y(1.55), GREY, 1.2, '3 4') + T(X(i), 198, String(i).replace('.', ','), { a: 'middle', size: 18 }); });
+    b += T(52, 183, '1,0', { a: 'end', size: 18 }) + T(60, 198, '0', { a: 'middle', size: 18 }) + ln(X(0), Y(e), X(i2), Y(u2), INK, SW);
+    b += T(70, 22, `${gk('U')} (V)`, { w: 700 }) + T(320, 164, `${gk('I')} (A)`, { a: 'end', w: 700 });
+    return wrap('0 0 330 206', b, cap, 'Đồ thị hiệu điện thế hai cực pin theo cường độ dòng điện');
+  },
 };

@@ -3,7 +3,8 @@
 // Hình: hinh-l10-bai1.mjs (SVG tự vẽ). Nội dung theo bài web (book/cache/46.json, tải từ DB 13/11/2026): mục tiêu, dự đoán ấm nước, II.1–II.5,
 // hai thí nghiệm (giọt mực, sách–giấy rơi), ba bẫy, Trả bài 6 câu, bài toán mẫu ly nước đá, 3 dạng bài tập mẫu.
 // Đáp số Bài tương tự tính bằng Python 13/11/2026. Chạy: node scripts/ruot-tap/l10-bai1.mjs [file.pdf] | --hinh
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, dapSo } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, dapSo, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai1.mjs';
 import { hinhL10b1 as H } from './hinh-l10-bai1.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -218,6 +219,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [2, 1], kq: [[1, 2], [3]], khoNhat: true },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'đối tượng 1·4 · giọt mực 1·5 · vai trò 2·2 · hai phương pháp 2·3 · năm bước 3·1 · sách–giấy rơi 3·3 · ba bẫy 4·1 · bài toán mẫu 5·1 · dạng 1–2 → 6·1 · dạng 3 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'đối tượng 1·4 · giọt mực 1·5 · vai trò 2·2 · hai phương pháp 2·3 · năm bước 3·1 · sách–giấy rơi 3·3 · ba bẫy 4·1 · bài toán mẫu 5·1 · dạng 1–2 → 6·1 · dạng 3 → 7·1',
   out: process.argv[2],
 });

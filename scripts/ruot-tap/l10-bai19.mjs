@@ -6,7 +6,8 @@
 // Đáp số Bài tương tự (tuongTu.dap) tính bằng Python 13/11/2026.
 // Chạy: node scripts/ruot-tap/l10-bai19.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl10-bai19.pdf
 //       node scripts/ruot-tap/l10-bai19.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l10-bai19/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai19.mjs';
 import { hinhL10b19 as H } from './hinh-l10-bai19.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -241,6 +242,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [2, 1], kq: [[1, 2], [3]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'lực cản 1·5 · phễu giấy 2·1 · ba giai đoạn 2·2 · bình tràn 3·1 · Archimedes 3·2 · chênh áp suất 3·3 · nổi, chìm 3·4 · bẫy 4·1 · bài toán mẫu 5·1 · dạng 1–2 → 6·1 · dạng 3 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'lực cản 1·5 · phễu giấy 2·1 · ba giai đoạn 2·2 · bình tràn 3·1 · Archimedes 3·2 · chênh áp suất 3·3 · nổi, chìm 3·4 · bẫy 4·1 · bài toán mẫu 5·1 · dạng 1–2 → 6·1 · dạng 3 → 7·1',
   out: process.argv[2],
 });

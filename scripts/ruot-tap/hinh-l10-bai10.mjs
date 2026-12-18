@@ -106,7 +106,7 @@ export const hinhL10b10 = {
     for (let i = 0; i <= 18; i++) b += ln(70, 18 + i * 10, i % 5 ? 78 : 86, 18 + i * 10, INK, 1.4);
     // ngón cái + ngón trỏ ở vạch 0 (lúc buông) — vẽ bằng hai cung
     b += `<path d="M38,150 Q60,140 66,150 Q60,160 38,158" fill="#fff" stroke="${INK}" stroke-width="2.4"/><path d="M136,150 Q114,140 108,150 Q114,160 136,158" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`;
-    b += T(4, 186, 'tay em', { size: 20 });
+    b += T(4, 186, 'tay bắt', { size: 20 });
     b += ngoac(150, 18, 150, 'đoạn rơi', { c: BLUE }) ;
     return wrap('0 0 250 214', b, cap, 'Thước đo thời gian phản xạ');
   },
