@@ -19,7 +19,7 @@ export const tomTat = (K, T) => {
     1: { de: `Thả bóng tennis từ độ cao 1,0 m xuống sàn gạch, bóng nảy thấp dần. Phần lớn nhiệt năng và năng lượng âm thanh sinh ra vào lúc nào?`, ops: ['Lúc bóng rơi xuống.', 'Lúc bóng chạm sàn.', 'Lúc bóng bay lên.', 'Chia đều cho cả ba lúc.'] },
     2: { de: `Kéo vali bằng lực 50 N, dây hợp với phương ngang ${m('60^\\circ')}, vali đi thẳng 20 m trên sàn. Công của lực kéo là`, ops: [m('1000\\ \\mathrm J.'), m('866\\ \\mathrm J.'), m('-500\\ \\mathrm J.'), m('500\\ \\mathrm J.')] },
     3: { de: 'Thang máy hạ cabin thẳng xuống, chậm đều. Công của lực căng dây cáp lên cabin', ops: ['âm, vì lực hướng lên, cabin đi xuống.', 'dương, vì dây cáp kéo giữ cabin.', 'bằng 0, vì cabin đi đều.', 'dương, vì cabin đi cùng chiều trọng lực.'], doc: true },
-    4: { de: 'Kéo đều xe 2,0 N lên cùng độ cao 0,20 m. Máng dài gấp đôi (từ 0,40 m lên 0,80 m) thì công kéo F·s', ops: ['giảm còn một nửa.', 'tăng gấp đôi.', 'gần như không đổi.'] },
+    4: { de: 'Kéo đều xe 2,0 N lên cùng độ cao 0,20 m. Máng dài gấp đôi (từ 0,40 m lên 0,80 m) thì công kéo F·s', ops: ['giảm còn một nửa.', 'tăng gấp đôi.', 'gần như không đổi.', 'tăng gấp bốn.'] },
     5: { de: 'Một người xách xô nước nặng 100 N, đi đều 10 m trên sàn nằm ngang, xô giữ ở độ cao không đổi. Công của lực tay lên xô là', ops: [m('1000\\ \\mathrm J.'), m('-1000\\ \\mathrm J.'), m('0.'), m('10\\ \\mathrm J.')] },
     6: { de: 'Một học sinh ngồi trên ghế xoay có bánh xe, đẩy mép bàn bằng lực 150 N và lùi ra xa được 2 m. Công của lực đẩy lên mép bàn là', ops: [m('300\\ \\mathrm J.'), m('0.'), m('-300\\ \\mathrm J.'), m('75\\ \\mathrm J.')] },
     7: { de: `Kéo thùng lên dốc nghiêng ${m('30^\\circ')} bằng lực 200 N song song mặt dốc, thùng đi được 5 m dọc dốc. Công của lực kéo là`, ops: [m('866\\ \\mathrm J.'), m('500\\ \\mathrm J.'), m('-1000\\ \\mathrm J.'), m('1000\\ \\mathrm J.')] },
@@ -94,7 +94,7 @@ ${ktn([2, 3])}
 <div class="fx"><div class="ten">Công của trọng lực và của ma sát trượt</div><div class="fxl"><div>Đi xuống, độ cao giảm ${m('h')}: &nbsp;${m('A_P=+Ph')}</div><div>Đi lên, độ cao tăng ${m('h')}: &nbsp;${m('A_P=-Ph')}</div><div>Đi ngang: &nbsp;${m('A_P=0')}</div><div>Ma sát trượt, quãng đường ${m('s')}: &nbsp;${m('A_{\\mathrm{ms}}=-F_{\\mathrm{ms}}\\,s')}</div></div>
 <ul class="dn"><li><span class="ky">${m('P')}</span><span>trọng lượng (N), ${m('P=mg')}</span></li><li><span class="ky">${m('h')}</span><span>độ chênh cao (m)</span></li><li><span class="ky">${m('F_{\\mathrm{ms}}')}</span><span>độ lớn lực ma sát (N), ${m('F_{\\mathrm{ms}}=\\mu N')}; ${m('N')}: phản lực, ${m('\\mu')}: hệ số ma sát</span></li></ul></div>
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 40mm"><div><ul style="margin-top:0">
-<li>Dốc dài ${m('s')}, nghiêng góc ${m('\\beta')}: ${m('h=s\\sin\\beta')}. Đi lên tới độ cao ${m('h')} theo đường nào cũng có ${m('A_P=-Ph')}.</li>
+<li>Dốc dài ${m('s')}, nghiêng góc ${m('\\theta')}: ${m('h=s\\sin\\theta')}. Đi lên tới độ cao ${m('h')} theo đường nào cũng có ${m('A_P=-Ph')}.</li>
 <li>Công của trọng lực chỉ phụ thuộc độ cao đầu và cuối, không phụ thuộc đường đi: trọng lực là <b>lực thế</b>.</li>
 <li>Ma sát trượt ngược hướng chuyển động (${m('\\alpha=180^\\circ')}) nên công của nó <b>luôn âm</b>.</li>
 <li><b>Ví dụ:</b> xe 2,0 N kéo lên cao 0,20 m: ${m('A_P=-0{,}40\\ \\mathrm J')}; hộp trượt 2 m, ma sát 3 N: ${m('A_{\\mathrm{ms}}=-6\\ \\mathrm J')}.</li>
@@ -160,7 +160,7 @@ ${K.btvn()}
 ${thuThach([
     ['★', 'Nâng đều hộp 2 kg lên kệ cao 1,5 m. Công của lực nâng?', 1],
     ['★★', 'Thanh sô-cô-la ghi 200 kcal. Đổi ra jun; năng lượng đó đủ nâng người 50 kg lên cao bao nhiêu nếu chuyển hết thành công?', 3],
-    ['★★★', `Vật 2 kg trượt xuống hết dốc dài 4 m nghiêng ${m('30^\\circ')}, hệ số ma sát 0,1. Công của trọng lực, phản lực, ma sát? <span class="nw">(Trên dốc ${m('N=P\\cos30^\\circ')}.)</span>`, 5],
+    ['★★★', `Vật 2 kg trượt xuống hết dốc dài 4 m nghiêng ${m('30^\\circ')}, hệ số ma sát 0,1. Công của trọng lực, phản lực, ma sát? <span class="nw">(Trên dốc ${m('N=P\\cos30^\\circ')}.)</span>`, 6],
   ])}
 <h3><i>3</i>Video thí nghiệm</h3>
 <div style="display:grid;grid-template-columns:1fr 1fr;column-gap:4mm">${phet([

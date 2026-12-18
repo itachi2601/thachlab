@@ -4,10 +4,11 @@
 // Bật: RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/l10-bai26.mjs → out/ruot-tap-vl10-bai26-tomtat.pdf
 import { hinh26 as H } from './hinh-l10-bai26.mjs';
 
-export const traTT = 'cơ năng 1·1 · bảo toàn 1·2 · con lắc 2·1 · ma sát 2·2 · bẫy 3·1 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5, tổng hợp → 9·1';
+export const traTT = 'cơ năng 1·1 · bảo toàn 1·2 · con lắc 2·1 · ma sát 2·2 · bẫy 3·1 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1 · tổng hợp → 9·2';
 
 export const tomTat = (K, T) => {
   const { m, head, foot, tag } = K;
+  const P = (n) => n + K.off;
   const { tl, p1, p2, p3, chon, vd, cot, ktnTu, phet, thuThach, wl, lines } = T;
   const g10 = `<span class="nw">${m('g=10\\ \\mathrm{m/s^2}')}</span>`;
   const u = (x, d) => `<span class="nw">${x}&nbsp;${d}</span>`;
@@ -74,7 +75,7 @@ ${head('KIỂM CHỨNG BẰNG CON LẮC · KHI CÓ MA SÁT')}
 <h3><i>1</i>Thí nghiệm con lắc qua cổng quang</h3>${tag('2·1')}
 <div class="tt-ly"><!-- mỗi ý một ul: tachTrang tách được từng ý khi sang trang -->
 <ul><li><b>Làm:</b> gắn tấm chắn sáng bề rộng ${m('d')} lên quả nặng, cổng quang ở vị trí thấp nhất. Kéo quả nặng lên độ cao ${m('h')} rồi thả; cổng quang đo thời gian chắn sáng ${m('t')}, tính ${m('v=d/t')}. Làm với ${m('h=5;\\,10;\\,15;\\,20')} cm.</li></ul>
-<ul><li><b>Thấy:</b> tỉ số ${m('W_\\mathrm{d}')} ở đáy / ${m('W_\\mathrm{t}')} lúc thả đạt 96–97 % ở cả 4 lần.</li></ul>
+<ul><li><b>Thấy:</b> tỉ số ${m('W_\\mathrm{d}')} ở đáy / ${m('W_\\mathrm{t}')} lúc thả (tính với ${g10}) đạt 96–97 % ở cả 4 lần.</li></ul>
 <ul><li><b>Rút ra:</b> thế năng lúc thả gần như chuyển hết thành động năng ở chỗ thấp nhất; lực căng dây không sinh công. Lần nào cũng hơi dưới 100 % là sai số hệ thống: lực cản không khí, ma sát ở điểm treo lấy đi một ít cơ năng; tấm chắn đo tốc độ trung bình, hơi nhỏ hơn tốc độ lớn nhất.</li></ul>
 <ul><li><b>Sai số:</b> lần ${m('h=5')} cm thấp hơn các lần khác thêm khoảng 0,3–1 %: sai số ngẫu nhiên khi đọc ${m('h')} (lệch 1 mm đã là 2 % của 5 cm, nhưng chỉ 0,5 % của 20 cm).</li></ul>
 <div class="fig-side" style="grid-template-columns:1fr 36mm;align-items:center"><table class="gon"><tr><th>${m('h')} (cm)</th><th>5</th><th>10</th><th>15</th><th>20</th></tr>
@@ -102,7 +103,7 @@ ${head('BA CÁI BẪY')}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
 <div class="trap"><span><b>“Cơ năng lúc nào cũng bảo toàn”.</b> Sai: bảo toàn có điều kiện. Trước khi dùng ${m('W_1=W_2')}, kể hết các lực tác dụng lên vật và xem lực nào sinh công.</span></div>
 <div class="trap"><span><b>“Cơ năng bảo toàn thì động năng cũng không đổi”.</b> Sai: bảo toàn là giữ <b>tổng</b> ${m('W_\\mathrm{d}+W_\\mathrm{t}')}; từng phần vẫn đổi qua lại. Ở vị trí cao nhất của con lắc, vật dừng nhưng ${m('W=W_\\mathrm{t}\\neq0')}.</span></div>
-<div class="trap"><span><b>Mỗi vị trí một mốc thế năng.</b> Chọn mốc một lần, giữ đến hết bài; mọi ${m('z')} đo từ mốc đó, dưới mốc thì ${m('z<0')}. Cơ năng tuỳ mốc, nhưng tốc độ tính ra thì không.</span></div></div>
+<div class="trap"><span><b>“Mỗi vị trí chọn một mốc thế năng cho tiện.”</b> Sai: chọn mốc một lần, giữ đến hết bài; mọi ${m('z')} đo từ mốc đó, dưới mốc thì ${m('z<0')}. Cơ năng tuỳ mốc, nhưng tốc độ tính ra thì không.</span></div></div>
 ${ktn([4, 5, 6, 7])}
 ${foot(3)}</section>
 
@@ -170,12 +171,12 @@ ${head('BÀI TẬP MẪU (TIẾP)')}
 <div class="fig-side" style="grid-template-columns:1fr 44mm">${vd('Phần III', `Vận động viên trượt tuyết khối lượng ${u('50', 'kg')} (kể cả dụng cụ) xuất phát từ nghỉ ở đỉnh dốc ${m('A')} cao ${u('10', 'm')} so với chân dốc ${m('B')}, trượt tới ${m('B')} với tốc độ ${u('12', 'm/s')}. Lấy ${g10}, mốc thế năng ở ${m('B')}. Lực cản đã lấy đi bao nhiêu phần trăm cơ năng ban đầu?`, 6)}${H.docTruot('Từ nghỉ ở A, tới B được 12&nbsp;m/s.')}</div>
 ${tl('Phần I', `Xe trượt cỏ khối lượng ${u('40', 'kg')} (kể cả người) xuất phát từ nghỉ ở đỉnh dốc cao ${u('8,0', 'm')}, tới chân dốc với tốc độ ${u('10', 'm/s')}. Lấy ${g10}. Công của lực cản trên dốc là`
   + p1([m('1200\\ \\mathrm{J}'), m('-1200\\ \\mathrm{J}'), m('-2000\\ \\mathrm{J}'), m('5200\\ \\mathrm{J}')]), chon())}
-<h3><i>6</i>Bài tổng hợp: con lắc đơn</h3>
+<h3><i>6</i>Bài tổng hợp: con lắc đơn</h3>${tag('9·2')}
 ${tl('Phần II · gộp dạng 1–5', `Quả nặng ${u('0,20', 'kg')} treo vào sợi dây dài ${u('0,80', 'm')}. Kéo quả nặng lên vị trí cao ${u('0,20', 'm')} so với vị trí thấp nhất rồi thả nhẹ. Lấy ${g10}, mốc thế năng ở vị trí thấp nhất.`
   + p2([`Bỏ qua lực cản, cơ năng của con lắc là ${u('0,40', 'J')}.`,
         'Lực căng dây sinh công nên cơ năng của con lắc không được bảo toàn.',
         `Bỏ qua lực cản, tốc độ quả nặng ở vị trí thấp nhất là ${u('2,0', 'm/s')}.`,
-        `Thực tế, sau khi qua vị trí thấp nhất, quả nặng chỉ lên tới độ cao ${u('0,18', 'm')} ở phía bên kia; công của lực cản trong lượt đi này là ${u('−0,04', 'J')}.`]), lines(6))}
-<div class="dap"><b>Đáp án phần tự làm (in ngược):</b> D1: C &nbsp;|&nbsp; D2: 4,9 &nbsp;|&nbsp; D3: a) Đúng · b) Đúng · c) Đúng · d) Sai &nbsp;|&nbsp; D4: 1,9 &nbsp;|&nbsp; D5: B &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Sai · c) Đúng · d) Đúng</div>
+        `Thực tế, sau khi qua vị trí thấp nhất, quả nặng chỉ lên tới độ cao ${u('0,18', 'm')} ở phía bên kia; công của lực cản trong lượt đi này là ${u('−0,04', 'J')}.`]), lines(8))}
+<div class="dap"><b>Đáp án phần tự làm (in ngược; bài cùng dạng trên web, mã QR trang ${P(12)}):</b> D1: C &nbsp;|&nbsp; D2: 4,9 &nbsp;|&nbsp; D3: a) Đúng · b) Đúng · c) Đúng · d) Sai &nbsp;|&nbsp; D4: 1,9 &nbsp;|&nbsp; D5: B &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Sai · c) Đúng · d) Đúng</div>
 ${foot(9)}</section>`;
 };

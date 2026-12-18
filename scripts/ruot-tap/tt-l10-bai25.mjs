@@ -110,7 +110,7 @@ ${head('THẾ NĂNG · CÔNG CỦA TRỌNG LỰC')}
 <ul class="dn"><li><span class="ky">${m('A_{MN}')}</span><span>công của lực thế khi vật đi từ ${m('M')} đến ${m('N')} (J)</span></li></ul></div>
 <ul>
 <li>Đi xuống: ${m('A_P>0')}, thế năng giảm; đi lên: ${m('A_P<0')}, thế năng tăng.</li>
-<li>Sách rơi từ giá xuống sàn: ${u('A_P=10\\ \\mathrm J')}, mốc sàn (${m('10-0')}) hay mốc trần (${m('-5+15')}) đều vậy.</li>
+<li>Sách rơi từ giá xuống sàn: ${u('A_P=10\\ \\mathrm J')}, mốc sàn (${m('10-0')}) hay mốc trần (${m('-5-(-15)')}) đều vậy.</li>
 <li>Ma sát <b>không phải</b> lực thế: công của nó phụ thuộc đường đi.</li>
 </ul></div>${H.haiDuong('Hai đường từ A lên B, cùng độ cao h.')}</div>
 <h3><i>3</i>Thí nghiệm: con lắc vướng đinh</h3>${tag('2·3')}
@@ -201,7 +201,7 @@ ${tl('Phần II · gộp dạng 1–5', `<div class="fig-side" style="grid-templ
   + p2([`Động năng của toa tại A là ${u('25\\ \\mathrm{kJ}')}.`,
         `Chọn mốc thế năng tại B thì thế năng của toa tại A là ${u('90\\ \\mathrm{kJ}')}.`,
         `Công của trọng lực từ A đến B là ${u('-75\\ \\mathrm{kJ}')}.`,
-        `Tốc độ của toa tại B là ${u('20\\ \\mathrm{m/s}')}.`]), lines(7))}
+        `Tốc độ của toa tại B là ${u('20\\ \\mathrm{m/s}')}.`]), lines(9))}
 <div class="dap"><b>Đáp án phần tự làm (in ngược; bài cùng dạng trên web, mã QR trang ${12 + K.off}):</b> D1: C &nbsp;|&nbsp; D2: a) Đúng · b) Sai · c) Đúng · d) Sai &nbsp;|&nbsp; D3: 186 &nbsp;|&nbsp; D4: −7,7 &nbsp;|&nbsp; D5: 5,92 &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Sai · c) Sai · d) Đúng</div>
 ${foot(9)}</section>`;
 };

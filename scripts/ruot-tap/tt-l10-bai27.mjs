@@ -149,7 +149,7 @@ ${K.btvn()}
 <div class="fig-side" style="grid-template-columns:1fr 42mm">${box(thuThach([
     ['★', `Máy có ${nw(m('P_{\\mathrm{ci}}=800\\ \\mathrm{W}'))}, ${nw(m('H=80\\,\\%'))}. Công suất toàn phần: ${nw(m('P_{\\mathrm{tp}}=') + '<span class="fill" style="min-width:16mm"></span> W')}`, 1],
     ['★★', `Tấm pin diện tích ${u('1{,}6', 'm^2')} nhận ${u('1000', 'W/m^2')} ánh sáng, ${nw(m('H=20\\,\\%'))}. Công suất điện tấm pin cho ra?`, 3],
-    ['★★★', `Động cơ (${pct('90')}), hộp giảm tốc (${pct('80')}), vít me (${pct('75')}) nối tiếp. Cần ${u('2{,}7', 'kW')} ở đầu ra thì điện vào bao nhiêu?`, 4],
+    ['★★★', `Động cơ ${nw('(' + pct('90') + ')')}, hộp giảm tốc ${nw('(' + pct('80') + ')')}, vít me ${nw('(' + pct('75') + ')')} nối tiếp. Cần ${u('2{,}7', 'kW')} ở đầu ra thì điện vào bao nhiêu?`, 5],
   ]))}${H.pinMT()}</div>
 <h3><i>3</i>Video thí nghiệm</h3>
 ${phet([
@@ -191,14 +191,14 @@ ${foot(8)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>5</i>Dạng 5 · Ghép nhiều khâu nối tiếp ★★★</h3>${tag('9·1')}
-<div class="fig-side" style="grid-template-columns:1fr 44mm">${vd('Phần III', `Xe điện nhỏ: pin → bộ điều khiển (${pct('95')}) → động cơ (${pct('80')}) → hộp số (${pct('75')}) → bánh xe. Để bánh xe nhận ${u('5{,}7', 'kJ')} năng lượng có ích, pin phải cấp bao nhiêu kilôjun?`, 3)}${H.baKhau()}</div>
-${tl('Phần III', `Khi sạc rồi chạy xe điện, năng lượng đi qua bộ sạc (${pct('90')}), pin (${pct('80')}) rồi động cơ (${pct('85')}). Hiệu suất của cả chuỗi là bao nhiêu phần trăm? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(1) + p3())}
+<div class="fig-side" style="grid-template-columns:1fr 44mm">${vd('Phần III', `Xe điện nhỏ: pin → bộ điều khiển ${nw('(' + pct('95') + ')')} → động cơ ${nw('(' + pct('80') + ')')} → hộp số ${nw('(' + pct('75') + ')')} → bánh xe. Để bánh xe nhận ${u('5{,}7', 'kJ')} năng lượng có ích, pin phải cấp bao nhiêu kilôjun?`, 3)}${H.baKhau()}</div>
+${tl('Phần III', `Khi sạc rồi chạy xe điện, năng lượng đi qua bộ sạc ${nw('(' + pct('90') + ')')}, pin ${nw('(' + pct('80') + ')')} rồi động cơ ${nw('(' + pct('85') + ')')}. Hiệu suất của cả chuỗi là bao nhiêu phần trăm? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(1) + p3())}
 <h3><i>6</i>Bài tổng hợp: máy bơm lên bể nước</h3>${tag('9·2')}
-${tl('Phần II · gộp dạng 1–5', `Một máy bơm đưa ${u('1200', 'kg')} nước lên bể cao ${u('10', 'm')} trong ${nw('4 phút')}. Máy gồm động cơ điện (${pct('80')}) nối tiếp với bơm (${pct('75')}). Lấy ${g10}.`
+${tl('Phần II · gộp dạng 1–5', `Một máy bơm đưa ${u('1200', 'kg')} nước lên bể cao ${u('10', 'm')} trong ${nw('4 phút')}. Máy gồm động cơ điện ${nw('(' + pct('80') + ')')} nối tiếp với bơm ${nw('(' + pct('75') + ')')}. Lấy ${g10}.`
     + p2([`Công có ích để đưa nước lên bể là ${u('120', 'kJ')}.`,
           `Hiệu suất của cả máy bơm là ${pct('77{,}5')}.`,
           `Điện năng máy bơm tiêu thụ là ${u('200', 'kJ')}.`,
           `Công suất hao phí trung bình của máy là ${u('500', 'W')}.`]), lines(5))}
-<div class="dap"><b>Đáp án phần tự làm (bài cùng dạng trên web, mã QR trang ${P(12)}):</b> D1: C &nbsp;|&nbsp; D2: 62,5 &nbsp;|&nbsp; D3: B &nbsp;|&nbsp; D4: 30 &nbsp;|&nbsp; D5: 61,2 &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Sai · c) Đúng · d) Sai</div>
+<div class="dap"><b>Đáp án phần tự làm (in ngược; bài cùng dạng trên web, mã QR trang ${P(12)}):</b> D1: C &nbsp;|&nbsp; D2: 62,5 &nbsp;|&nbsp; D3: B &nbsp;|&nbsp; D4: 30 &nbsp;|&nbsp; D5: 61,2 &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Sai · c) Đúng · d) Sai</div>
 ${foot(9)}</section>`;
 };

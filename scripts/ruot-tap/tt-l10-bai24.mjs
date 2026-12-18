@@ -53,7 +53,7 @@ ${head('BÀI 24 · CÔNG SUẤT', K.sub)}
 <div class="fx"><div class="ten">Công suất trung bình</div>
 <div><span class="big" style="font-size:6mm">${m('P=\\dfrac{A}{t}')}</span></div>
 <ul class="dn"><li><span class="ky">${m('P')}</span><span>công suất trung bình (W)</span></li><li><span class="ky">${m('A')}</span><span>công sinh ra (J)</span></li><li><span class="ky">${m('t')}</span><span>thời gian sinh công (s)</span></li></ul></div>
-<div class="vd"><b>Ví dụ:</b> mở bài (${g10}): cả hai thang ${m('A=500\\cdot10\\cdot20=100\\,000\\ \\mathrm{J}')}. Thang A: ${m('P=100\\,000/10=10\\,000\\ \\mathrm{W}')}; thang B: ${m('P=5\\,000\\ \\mathrm{W}')}. Cùng công, xong nhanh hơn thì công suất lớn hơn.</div>
+<div class="vd"><b>Ví dụ:</b> hai thang máy ở phần Dự đoán (${g10}): cả hai thang ${m('A=500\\cdot10\\cdot20=100\\,000\\ \\mathrm{J}')}. Thang A: ${m('P=100\\,000/10=10\\,000\\ \\mathrm{W}')}; thang B: ${m('P=5\\,000\\ \\mathrm{W}')}. Cùng công, xong nhanh hơn thì công suất lớn hơn.</div>
 <ul><li>Với mọi nguồn năng lượng, ${m('P')} là năng lượng phát ra hoặc tiêu thụ mỗi giây: đèn ${u('10\\ W')} tiêu thụ 10 J điện mỗi giây.</li></ul>
 </div>
 ${ktn([1])}
@@ -80,7 +80,7 @@ ${head('ĐƠN VỊ · LỰC VÀ VẬN TỐC')}
 <tr><td>kilôoát (kW)</td><td>${m('10^{3}\\ \\mathrm{W}')}</td><td>mã lực Anh (HP)</td><td>${m('746\\ \\mathrm{W}')}</td></tr>
 <tr><td>mêgaoát (MW)</td><td>${m('10^{6}\\ \\mathrm{W}')}</td><td>kilôoát giờ (kWh)</td><td><b>đơn vị công</b>: ${m('3{,}6\\cdot10^{6}\\ \\mathrm{J}')}</td></tr></table>
 <ul>
-<li>Thang A ở mở bài: ${m('P=10\\ \\mathrm{kW}')}, tương đương ${m('10\\,000/736\\approx13{,}6')} mã lực Pháp.</li>
+<li>Thang A ở phần Dự đoán: ${m('P=10\\ \\mathrm{kW}')}, tương đương ${m('10\\,000/736\\approx13{,}6')} mã lực Pháp.</li>
 <li>Thiết bị ${u('1\\ kW')} chạy 1 giờ tiêu thụ ${m('1\\ \\mathrm{kWh}=3\\,600\\,000\\ \\mathrm{J}')}. Hoá đơn tiền điện tính theo đơn vị này.</li>
 </ul>
 </div>
