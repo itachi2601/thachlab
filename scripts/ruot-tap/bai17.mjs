@@ -1,6 +1,7 @@
 // Ruột tập VL12 – Bài 17 · Hiện tượng phóng xạ (lesson id 18). Khung: khung.mjs; hình: hinh-ch4.mjs.
 // Chạy: node scripts/ruot-tap/bai17.mjs [file.pdf] → scripts/ruot-tap/out/ruot-tap-vl12-bai17.pdf
-import { khoiTao, m, lines, wl, fill as f, nw, exp, ck, box, opt, chon, rkHai, hinh } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, exp, ck, box, opt, chon, rkHai, hinh, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-bai17.mjs';
 const K = khoiTao({ bai: 20, baiDau: 17, lid: 18, gon: true, ten: 'HIỆN TƯỢNG PHÓNG XẠ' });
 const { head, h3, foot } = K;
 const fs = (w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
@@ -184,6 +185,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]] },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'phóng xạ 1·4 · đếm xung 1·5 · bốn loại tia 2·1 · dịch ô 2·2 · định luật phóng xạ 2·3 · độ phóng xạ 2·4 · bẫy 3·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'phóng xạ 1·4 · đếm xung 1·5 · bốn loại tia 2·1 · dịch ô 2·2 · định luật phóng xạ 2·3 · độ phóng xạ 2·4 · bẫy 3·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });
