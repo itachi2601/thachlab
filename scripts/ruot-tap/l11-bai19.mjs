@@ -6,7 +6,8 @@
 // Đáp số Bài tương tự (tuongTu.dap) tính bằng Python 12/11/2026.
 // Chạy: node scripts/ruot-tap/l11-bai19.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl11-bai19.pdf
 //       node scripts/ruot-tap/l11-bai19.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l11-bai19/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l11-bai19.mjs';
 import { hinhL11b19 as H } from './hinh-l11-bai19.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -244,6 +245,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [2, 2], kq: [[1, 2], [3, 4]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'công A = qEd 1·4 · dấu của d 2·1 · không phụ thuộc đường đi 2·2 · thế năng 2·3 · thí nghiệm 3·1 · công và thế năng 3·2 · bẫy 3·4 · bài toán mẫu 4·3 · dạng 1–2 → 6·1 · dạng 3–4 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'công A = qEd 1·4 · dấu của d 2·1 · không phụ thuộc đường đi 2·2 · thế năng 2·3 · thí nghiệm 3·1 · công và thế năng 3·2 · bẫy 3·4 · bài toán mẫu 4·3 · dạng 1–2 → 6·1 · dạng 3–4 → 7·1',
   out: process.argv[2],
 });
