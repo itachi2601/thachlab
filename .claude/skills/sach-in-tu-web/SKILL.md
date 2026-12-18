@@ -274,6 +274,7 @@ Thầy nói "làm ruột sách chương X lớp Y" → phiên chính KHÔNG so�
 - 2026-12-18 · HS ảo bắt nhiều nhất: phần Quan sát/Rút ra của thí nghiệm cùng trang trả lời thẳng câu Dự đoán, số liệu ví dụ trong bẫy trùng câu Kiểm tra nhanh ngay sau, phương án đúng dài hẳn → để ô điền trong dòng (không thêm dòng viết: dễ tràn trang), đổi số, viết gọn phương án.
 - 2026-12-18 · Tự làm Phần I đứng cuối trang bị khung kéo +10–20 dòng lấp đáy → đặt cạnh câu khác, `data-gian` riêng; chỗ dư lấp bằng đổi Ví dụ sang Phần II; lưới hai cột dùng `minmax(0,1fr)`; câu hỏi + dòng viết chung một khối, mỗi câu Kiểm tra nhanh một khối.
 - 2026-12-18 · Giải mã QR nhiều mã/trang: `giai-ma-qr.mts` chỉ đọc một mã → sharp.extract (cửa sổ trượt 1/3 bề rộng, chừa lề trắng) + jsqr từ `/Users/MAC/Projects/thachlab/node_modules`; ghép 6 trang/ảnh bằng sharp trước khi đọc (máy không có PIL/ImageMagick).
+- 2026-12-18 · Sửa tiêu đề "(tiếp)" bằng CSS `white-space:nowrap` + ellipsis làm 6 bài dài thêm 1–2 trang (đo chiều cao sai) → cắt chữ bằng JS, đo lại sau mỗi lần cắt. Sau mọi lần sửa `khung.mjs`, dựng lại cả 15 quyển và so số trang từng bài với bản cũ (join bảng tên–số trang); trang bắt đầu: VL11 Ch.2 nối Ch.1, VL12 Ch.1–3 nối nhau, các quyển khác từ 1.
 
 ## Nhật ký rút kinh nghiệm
 - 2026-10-07 · Đổi `①`, `✓`, `<`, chỉ số dưới unicode bằng regex trên cả chuỗi làm vỡ KaTeX và SVG → tách token (svg / `$…$` / văn bản) rồi xử lý riêng (`bw.to_print`); trong math dùng `\boxed`, `\checkmark`, `\lt`/`\gt`.
