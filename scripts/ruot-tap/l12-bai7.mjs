@@ -7,6 +7,8 @@
 //       node scripts/ruot-tap/l12-bai7.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l12-bai7/ để soát chữ/nét
 import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
 import { hinhL12b7 as H } from './hinh-l12-bai7.mjs';
+import { tomTat, traTT } from './tt-l12-bai7.mjs';
+import { TOM_TAT } from './khung.mjs';
 
 if (process.argv[2] === '--hinh') {
   const { createRequire } = await import('node:module');
@@ -232,6 +234,7 @@ await K.dung({
   trang1to5: [p1_, p2_, p3_, p4_, p5_].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'ba thông số 1·4 · đổi K 2·3 · suy ra 2·1 · bóng bàn 2·2 · đẳng tích 3·1 · ba định luật 3·3 · Clapeyron 4·1 · bẫy 4·2 · trả bài 5·1 · bài mẫu 5·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'ba thông số 1·4 · đổi K 2·3 · suy ra 2·1 · bóng bàn 2·2 · đẳng tích 3·1 · ba định luật 3·3 · Clapeyron 4·1 · bẫy 4·2 · trả bài 5·1 · bài mẫu 5·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });
