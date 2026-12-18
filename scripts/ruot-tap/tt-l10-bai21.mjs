@@ -60,14 +60,14 @@ ${head('BÀI 21 · MOMENT LỰC · CÂN BẰNG CỦA VẬT RẮN', K.sub)}
 <h3><i>2</i>Dự đoán trước khi học</h3>
 <div class="card fig-side" style="grid-template-columns:1fr 50mm"><div>
 <p style="margin:0 0 1mm">Minh cầm búa cách điểm tì ${cm(8)}, ấn ${N(300)}: đinh không nhúc nhích. Anh Tuấn cầm cuối cán, cách điểm tì ${cm(30)}, chỉ ấn ${N(150)}: đinh nhổ lên được. Cả hai ấn vuông góc với cán. Điều gì quyết định tác dụng làm quay của lực?</p>
-<div class="opt"><span class="b">A</span><span>Chỉ độ lớn của lực.</span></div>
-<div class="opt"><span class="b">B</span><span>Độ lớn lực và khoảng cách từ trục quay tới giá của lực.</span></div>
-<div class="opt"><span class="b">C</span><span>Khối lượng của cái búa.</span></div>
-<div class="opt"><span class="b">D</span><span>Tay ấn nhanh hay chậm.</span></div>
-<div class="ln"><b>Dự đoán:</b></div><div class="ln"><b>Lí do:</b></div></div>
+<div class="opt"><span class="b">A</span><span>Chỉ độ lớn của lực ấn lên cán búa.</span></div>
+<div class="opt"><span class="b">B</span><span>Độ lớn lực và khoảng cách từ trục tới giá lực.</span></div>
+<div class="opt"><span class="b">C</span><span>Khối lượng và chiều dài của cái búa.</span></div>
+<div class="opt"><span class="b">D</span><span>Tốc độ ấn tay và độ cứng của gỗ.</span></div>
+<div class="ln"><b>Dự đoán:</b></div><div class="ln"><b>Lí do:</b></div><div class="ln"></div></div>
 ${H.buaNhoDinh('O: trục quay, chỗ đầu búa tì lên gỗ. Nét đứt: giá của lực (đường thẳng chứa lực).')}</div>
+${ul(`<li><b>Nhắc nhanh:</b> tam giác vuông: cạnh đối = huyền × sin; cạnh kề = huyền × cos. Đòn bẩy (KHTN 8): lực nhỏ đặt xa điểm tựa cân bằng được lực lớn đặt gần.</li>`)}
 ${ktn([1, 2])}
-${ul(`<li><b>Nhắc nhanh:</b> khoảng cách từ điểm tới đường thẳng là độ dài đoạn vuông góc kẻ từ điểm đó. Tam giác vuông: cạnh đối = huyền × sin; cạnh kề = huyền × cos. Đòn bẩy (KHTN 8): lực nhỏ đặt xa điểm tựa cân bằng được lực lớn đặt gần.</li>`)}
 <h3><i>3</i>Moment lực</h3>${tag('1·1')}
 ${ul('<li>Moment lực đặc trưng cho <b>tác dụng làm quay</b> của lực quanh một trục.</li>')}
 <div class="fx"><div class="ten">Moment lực</div>
@@ -79,7 +79,7 @@ ${ul('<li>Moment lực đặc trưng cho <b>tác dụng làm quay</b> của lự
 <li><b>Lực xiên:</b> lực hợp với đoạn ${m('r')} (từ trục tới điểm đặt) góc ${m('\\alpha')} thì kéo dài giá lực, hạ vuông góc từ trục: ${u('d=r\\sin\\alpha')}.</li>
 <li><b>Thí nghiệm mở cửa · Làm:</b> một ngón tay đẩy cửa vuông góc mặt cửa ở mép ngoài, ở giữa, sát bản lề. Cuối cùng đẩy ở mép ngoài, hướng thẳng vào bản lề.</li></ul></div>
 ${H.lucXien()}</div>
-<div class="tt-ly">${wl('Quan sát: đẩy ở đâu nhẹ tay nhất? Lần cuối cửa có quay không?', 1)}${wl(`Rút ra (dùng ${m('M=F\\,d')}):`, 1)}</div>
+<div class="tt-ly">${wl('Quan sát: đẩy ở đâu nhẹ tay nhất? Lần cuối cửa có quay không?', 2)}${wl(`Rút ra (dùng ${m('M=F\\,d')}):`, 2)}</div>
 ${ktn([3])}
 ${foot(1)}</section>
 
@@ -219,7 +219,7 @@ ${vd('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 46mm">
         'Giá đỡ O nằm gần đầu A hơn đầu B.',
         `Khoảng cách ${u('OA=0{,}33\\ \\mathrm m')}.`,
         `Lực giá đỡ tác dụng lên thanh bằng ${N(60)}.`]), 5)}
-${tl('Phần III', `Thanh đồng chất AB dài ${mm('1{,}2')}, trọng lượng ${N(30)}. Treo vật ${N(60)} ở A và vật ${N(15)} ở B. Đặt giá đỡ nhọn O dưới thanh để thanh nằm ngang cân bằng. Khoảng cách OA bằng bao nhiêu mét (làm tròn đến hàng phần trăm)?`, lines(3) + p3(), 3)}
+${tl('Phần III · dạng 4', `Thanh đồng chất AB dài ${mm('1{,}2')}, trọng lượng ${N(30)}. Treo vật ${N(60)} ở A và vật ${N(15)} ở B. Đặt giá đỡ nhọn O dưới thanh để thanh nằm ngang cân bằng. Khoảng cách OA bằng bao nhiêu mét (làm tròn đến hàng phần trăm)?`, lines(3) + p3(), 3)}
 <h3><i>5</i>Dạng 5 · Thanh gắn bản lề giữ bằng dây xiên ★★★</h3>${tag('8·3')}
 ${vd('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 46mm"><div>Thanh đồng chất AB dài ${mm('1{,}5')}, trọng lượng ${N(40)}, nằm ngang, đầu A gắn vào tường bằng bản lề; biển hiệu ${N(16)} gắn ở đầu B. Dây buộc vào điểm C với ${u('AC=1{,}2\\ \\mathrm m')}, đầu kia buộc vào tường phía trên bản lề; dây hợp với thanh góc ${dg(30)}.</div>${sm(H.banLe(''), 46)}</div>`
   + p2([`Cánh tay đòn của lực căng dây đối với trục qua A là ${mm('1{,}2')}.`,

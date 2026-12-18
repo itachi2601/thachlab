@@ -69,7 +69,7 @@ export const tomTat = (K, T) => {
 ${head('BÀI 22 · THỰC HÀNH: TỔNG HỢP LỰC', K.sub)}
 <h3><i>1</i>Mục tiêu</h3>
 <div class="card soft">
-<div style="margin:.3mm 0"><span class="ck"></span>Tổng hợp hai lực đồng quy bằng <b>ba lực kế</b> và một nút dây; hai lực <b>song song</b> cùng chiều</div>
+<div style="margin:.3mm 0"><span class="ck"></span>Tổng hợp hai lực đồng quy (<b>ba lực kế</b>, nút dây); hai lực <b>song song</b> cùng chiều</div>
 <div style="margin:.3mm 0"><span class="ck"></span>Vẽ <b>hình bình hành</b> theo tỉ lệ xích, so lực vẽ với lực đo</div>
 <div style="margin:.3mm 0"><span class="ck"></span>Kết luận bằng độ lệch ${dl} và sai số ${Dl}</div>
 </div>

@@ -44,7 +44,7 @@ export const tomTat = (K, T) => {
       ops: [N(30), N(24), N(36), N('10{,}4')] },
     4: { de: `Hộp trượt xuống dốc nghiêng ${u('30^\\circ')}, ${u('\\mu=0{,}2')}, ${g10}. Gia tốc của hộp xấp xỉ`,
       ops: [ms2('5{,}0'), ms2('3{,}0'), ms2('6{,}7'), ms2('3{,}3')] },
-    5: { de: `Với chiều (+) đi vòng theo dây như hình ở mục 3, phương trình đúng cho vật treo ${m('m_2')} là`,
+    5: { de: `Với chiều (+) đi vòng theo dây như hình ở Tình huống 3, phương trình đúng cho vật treo ${m('m_2')} là`,
       ops: [m('P_2-T=m_2a'), m('T-P_2=m_2a'), m('P_2=m_2a'), m('P_2-T=(m_1+m_2)\\,a')], doc: true },
     6: { de: 'Đẩy hộp trượt lên một con dốc rồi buông tay. Lúc hộp còn đang trượt lên, các lực tác dụng lên hộp là',
       ops: [`${m('\\vec P')}, ${m('\\vec N')}, lực đẩy của tay và ma sát.`, `${m('\\vec P')}, ${m('\\vec N')}, “lực đà” lên dốc và ma sát.`,
@@ -152,10 +152,7 @@ ${head('BỐN CÁI BẪY · BÀI TOÁN MẪU')}
 <div class="trap"><span><b>“Phản lực lúc nào cũng bằng ${m('mg')}.”</b> Chỉ đúng trên mặt ngang, không có lực xiên. Kéo xiên lên: ${u('N=mg-F\\sin\\alpha')}; mặt nghiêng: ${u('N=mg\\cos\\alpha')}. Đọc ${m('N')} từ trục Oy.</span></div>
 <div class="trap"><span><b>“Đổi chiều (+) giữa chừng.”</b> Tung bóng thẳng lên, chọn (+) hướng lên: ${u('a=-g')} cả lúc lên, lúc ở đỉnh, lúc xuống. Vật quay đầu thì ${m('v')} đổi dấu, ${m('a')} thì không.</span></div>
 <div class="trap"><span><b>“Ma sát nghỉ cũng bằng ${m('\\mu N')}.”</b> Hộp ${kg(10)}, ${u('\\mu_n=0{,}5')}, đẩy ngang ${N(30)} mà hộp đứng yên: ma sát nghỉ bằng ${N(30)} (từ cân bằng), không phải ${N(50)}. Chỉ ma sát trượt mới bằng ${m('\\mu N')}.</span></div></div>
-${ktn([6])}
-${ktn([7])}
-${ktn([8])}
-${ktn([9])}
+${ktn([6, 7, 8, 9])}
 <h3><i>2</i>Bài toán mẫu: hai vật nối dây qua ròng rọc</h3>${tag('3·2')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 46mm"><div><ul style="margin-top:0">
 <li>Khối gỗ ${u('m_1=2\\ \\mathrm{kg}')} trên mặt bàn ngang, nối dây nhẹ không dãn vắt qua ròng rọc ở mép bàn với quả nặng ${u('m_2=1\\ \\mathrm{kg}')} treo thẳng đứng. Hệ số ma sát gỗ – bàn ${u('0{,}2')} (nghỉ và trượt như nhau). Thả hệ từ nghỉ; bỏ qua khối lượng, ma sát của ròng rọc; ${g10}. Tính gia tốc, lực căng dây và quãng đường quả nặng đi được sau ${ss(1)}.</li>

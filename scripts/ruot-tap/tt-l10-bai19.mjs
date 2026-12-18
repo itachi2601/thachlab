@@ -161,8 +161,7 @@ ${ktn([4])}
 <div class="trap"><span><b>“Rơi đều là hết lực.”</b> Trọng lực không bao giờ tắt. Hạt mưa rơi đều: lực cản bằng trọng lượng, hợp lực bằng 0, nên vận tốc không đổi.</span></div>
 <div class="trap"><span><b>“Lấy ${m('\\rho')} của vật, ${m('V')} cả vật.”</b> ${m('\\rho')} là của chất lỏng; ${m('V')} là phần chìm, đổi ra m³. Quả bóng ${dm3('4{,}0')} nổi, chìm ${dm3('0{,}5')}: ${u('F_A=1000\\cdot10\\cdot0{,}5\\cdot10^{-3}=5\\ \\mathrm N')}, không phải ${N(40)}.</span></div>
 <div class="trap"><span><b>“Càng sâu, lực đẩy càng lớn.”</b> Áp suất tăng theo độ sâu, nhưng ${u('F_A=\\rho gV')} không có ${m('h')}: chìm hẳn rồi, sâu mấy cũng thế.</span></div></div>
-${ktn([5])}
-${ktn([6, 7])}
+${ktn([5, 6, 7])}
 <h3><i>6</i>Bài toán mẫu: khối nhôm treo lực kế</h3>${tag('3·6')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 46mm"><div><ul style="margin-top:0">
 <li>Một khối nhôm đặc treo vào lực kế, ngoài không khí lực kế chỉ ${N('5{,}4')}. Nhúng khối nhôm chìm hoàn toàn trong nước. Khối lượng riêng của nhôm ${kgm3(2700)}, của nước ${kgm3(1000)}, ${g10}. Tìm thể tích khối nhôm, lực đẩy Archimedes và số chỉ lực kế.</li>

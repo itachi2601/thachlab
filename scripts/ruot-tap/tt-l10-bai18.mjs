@@ -46,7 +46,7 @@ ${head('BÀI 18 · LỰC MA SÁT', K.sub)}
 <h3><i>1</i>Mục tiêu</h3>
 <div class="card soft">
 <div style="margin:.3mm 0"><span class="ck"></span>Phân biệt ma sát <b>nghỉ</b>, <b>trượt</b>, <b>lăn</b>: khi nào xuất hiện, hướng ra sao, lớn bao nhiêu</div>
-<div style="margin:.3mm 0"><span class="ck"></span>Dùng ${u('F_{\\mathrm{mst}}=\\mu N')}; tính đúng phản lực ${m('N')} trên mặt ngang, khi kéo chếch, trên mặt nghiêng</div>
+<div style="margin:.3mm 0"><span class="ck"></span>Dùng ${u('F_{\\mathrm{mst}}=\\mu N')}; tính phản lực ${m('N')} trên mặt ngang, khi kéo chếch, trên dốc</div>
 <div style="margin:.3mm 0"><span class="ck"></span>Tìm hệ số ma sát từ bảng số liệu; giải bài toán có ma sát, kể cả trên mặt nghiêng</div>
 </div>
 <h3><i>2</i>Dự đoán trước khi học</h3>
@@ -58,8 +58,8 @@ ${head('BÀI 18 · LỰC MA SÁT', K.sub)}
 <div class="opt"><span class="b">D</span><span>lớn hơn ${N(50)}, nên thùng mới đứng yên.</span></div>
 <div class="ln"><b>Dự đoán:</b></div></div>
 ${H.anDay()}</div>
-${ktn([1, 2])}
 ${ul(`<li><b>Nhắc nhanh:</b> lực ${m('F')} hợp với phương ngang góc ${m('\\alpha')}: ${u('F_x=F\\cos\\alpha')}, ${u('F_y=F\\sin\\alpha')}. Vật đứng yên: các lực theo mỗi phương triệt tiêu nhau. Định luật 2 Newton: ${u('a=F/m')}, ${m('F')} là hợp lực.</li>`)}
+${ktn([1, 2])}
 <h3><i>3</i>Ma sát nghỉ</h3>${tag('1·1')}
 ${ul('<li>Xuất hiện khi có ngoại lực kéo/đẩy mà vật vẫn <b>đứng yên</b> trên mặt tiếp xúc.</li>')}
 ${ul('<li>Điểm đặt: trên vật, tại mặt tiếp xúc. Phương: song song mặt tiếp xúc. Chiều: ngược <b>xu hướng</b> chuyển động tương đối.</li>')}
@@ -70,7 +70,7 @@ ${ul('<li>Có giới hạn: lực đẩy vượt ma sát nghỉ cực đại th�
 <div class="fxg">Ma sát nghỉ tự điều chỉnh theo ngoại lực, không tính bằng ${m('\\mu N')}. Chỉ mức cực đại tính được: ${u('F_{\\mathrm{msn\\,max}}=\\mu_n N')} (${m('\\mu_n')}: hệ số ma sát nghỉ, không đơn vị).</div></div>
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 50mm"><div><ul style="margin-top:0">
 <li><b>Đồ thị bên:</b> đoạn OA hộp còn đứng yên, ma sát nghỉ tăng theo lực kéo; tại A ma sát nghỉ cực đại; từ B hộp trượt, ma sát trượt gần như không đổi.</li>
-<li><b>Ví dụ hai bạn đẩy tủ:</b> muốn tủ dịch cần lực ngang ít nhất ${N(250)}. Một bạn đẩy ${N(180)}, bạn kia kéo ${N(50)} cùng chiều. Tủ chuyển động hay nằm yên? Ma sát nghỉ khi đó bằng bao nhiêu?</li></ul>${lines(2)}</div>
+<li><b>Ví dụ hai bạn đẩy tủ:</b> muốn tủ dịch cần lực ngang ít nhất ${N(250)}. Một bạn đẩy ${N(180)}, bạn kia kéo ${N(50)} cùng chiều. Tủ chuyển động hay nằm yên? Ma sát nghỉ khi đó bằng bao nhiêu?</li></ul>${lines(3)}</div>
 ${H.doThi('Kéo hộp gỗ, tăng dần lực kéo. Trục đứng: lực ma sát.')}</div>
 ${foot(1)}</section>
 
@@ -205,6 +205,9 @@ ${tl('Phần II', `Đẩy hộp ${kg('2{,}0')} trên mặt bàn nằm ngang; h�
         `Độ lớn gia tốc của hộp là ${ms2('3{,}0')}.`,
         `Lực ma sát trượt tác dụng lên hộp có độ lớn ${N('3{,}0')}.`,
         `Hệ số ma sát trượt giữa hộp và mặt bàn là ${m('0{,}30')}.`]), lines(3), 5)}
+${foot(7)}</section>
+<section class="page">
+${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>3</i>Dạng 3 · Kéo chếch lên: áp lực thay đổi ★★</h3>${tag('8·1')}
 ${vd('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 46mm"><div>Thùng ${kg('6{,}0')} trên sàn nằm ngang, hệ số ma sát trượt ${u('\\mu=0{,}30')}. Kéo thùng bằng dây chếch lên, hợp với phương ngang góc ${dg(30)}, lực kéo ${N(30)}; thùng trượt từ trạng thái nghỉ. Lấy ${g98}.</div>${sm(H.d3(), 46)}</div>`
   + p2([`Áp lực của thùng lên sàn bằng ${N('58{,}8')}.`,
