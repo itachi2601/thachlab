@@ -192,6 +192,7 @@ export const hinhL11b17 = {
     return wrap('0 0 320 124', b, cap, 'Lực lên điện tích thử âm');
   },
   d2: (cap = 'Q &lt; 0: E tại M hướng nào?') => duong({ ds: [['Q', 0, '−', '−6 nC']], pts: [['M', 6, '3 cm']], k: 36, x0: 50, cap }),
+  d3P: (cap = '') => tia({ q: { s: '+', t: '+8 nC' }, pts: [['P', 20, 'r = ?']], k: 12, cap }),
   d3: (cap = 'Cùng Q, cùng dầu.') => tia({ q: { s: '+', t: '+8 nC' }, pts: [['M', 4, '4 cm'], ['N', 12, '12 cm']], k: 22, cap }),
   d4: (cap = 'Tại M, tại I: cùng hay ngược chiều?') => duong({ ds: [['A', 0, '+', '+9 nC'], ['B', 4, '−', '−4 nC']], pts: [['I', 2, ''], ['M', 6, '']], k: 40, x0: 30, cap,
     w: 320, h: 110 }).replace('</svg>', `${doDai(30, 50, 110, 50, '2 cm', -30)}${doDai(110, 50, 190, 50, '2 cm', -30)}${doDai(190, 50, 270, 50, '2 cm', -30)}</svg>`)
