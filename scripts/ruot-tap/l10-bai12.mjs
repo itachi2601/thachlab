@@ -6,7 +6,8 @@
 // Đáp số Bài tương tự (tuongTu.dap) tính bằng Python 13/11/2026; Bài tương tự giải vào vở (vo: true), mỗi dạng 2 bài.
 // Chạy: node scripts/ruot-tap/l10-bai12.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl10-bai12.pdf
 //       node scripts/ruot-tap/l10-bai12.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l10-bai12/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai12.mjs';
 import { hinhL10b12 as H } from './hinh-l10-bai12.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -241,6 +242,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 3], kq: [[1, 2, 3], [4, 5, 6]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'ném ngang 1·4 · quỹ đạo 2·1 · t, L 2·2 · vận tốc 2·4 · bẫy 3·1 · bờ kè 3·2 · ném xiên 4·1 · H, t, L 4·2 · cú sút 4·4 · dạng 1–3 → 6·1 · dạng 4–6 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'ném ngang 1·4 · quỹ đạo 2·1 · t, L 2·2 · vận tốc 2·4 · bẫy 3·1 · bờ kè 3·2 · ném xiên 4·1 · H, t, L 4·2 · cú sút 4·4 · dạng 1–3 → 6·1 · dạng 4–6 → 7·1',
   out: process.argv[2],
 });
