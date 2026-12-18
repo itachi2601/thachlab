@@ -99,7 +99,7 @@ ${ktn([4])}
 <h3><i>2</i>Ba cái bẫy mất điểm</h3>${tag('3·2')}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
 <div class="trap"><span><b>Số mốc khác số khoảng.</b> ${m('n')} ngọn liên tiếp cách nhau ${m('(n-1)\\lambda')}; ${m('n')} vân sáng liên tiếp cách nhau ${m('(n-1)i')}.</span></div>
-<div class="trap"><span><b>Nguồn ngược pha.</b> Cực đại và cực tiểu đổi chỗ: cực đại khi ${m('d_2-d_1=\\left(k+\\tfrac12\\right)\\lambda')}; trung điểm AB là cực tiểu.</span></div>
+<div class="trap"><span><b>Nguồn ngược pha.</b> Cực đại và cực tiểu đổi chỗ: cực đại khi ${nw(m('d_2-d_1=\\left(k+\\tfrac12\\right)\\lambda') + ';')} trung điểm AB là cực tiểu.</span></div>
 <div class="trap"><span><b>Quên hai đầu dây.</b> Hai đầu cố định cũng là nút; một bó là đoạn giữa hai nút liền kề, chứa một bụng. Đầu tự do là bụng, không phải nút.</span></div></div>
 ${ktn([5, 6])}
 <h3><i>3</i>Bài toán mẫu: đếm trên AB</h3>${tag('3·3')}
@@ -146,7 +146,7 @@ ${foot(6)}</section>
 ${head('BÀI TẬP MẪU', 'Đề theo cấu trúc đề thi tốt nghiệp THPT: Phần I chọn A–D, Phần II Đúng/Sai, Phần III trả lời ngắn')}
 <h3><i>1</i>Dạng 1 · Đọc hình dạng sóng: bước sóng, tốc độ ★</h3>${tag('7·1')}
 ${vd('Phần I', `<div class="fig-side" style="grid-template-columns:1fr 54mm"><div>Một sóng hình sin truyền trên sợi dây theo chiều dương trục Ox với tần số ${u('f=4\\ \\mathrm{Hz}')}. Hình bên là hình dạng một đoạn dây tại một thời điểm; các chấm đỏ là bốn đỉnh sóng liên tiếp. Tốc độ truyền sóng là</div>${H.d1()}</div>`
-  + p1([u('36\\ \\mathrm{cm/s}'), u('48\\ \\mathrm{cm/s}'), u('3{,}0\\ \\mathrm{cm/s}'), u('144\\ \\mathrm{cm/s}')]), 0)}
+  + p1([u('36\\ \\mathrm{cm/s}'), u('48\\ \\mathrm{cm/s}'), u('3{,}0\\ \\mathrm{cm/s}'), u('144\\ \\mathrm{cm/s}')]), 3)}
 ${tl('Phần III', `Trên mặt hồ, khoảng cách giữa 7 ngọn sóng liên tiếp là ${nw('3,0 m')}; một chiếc phao nhô lên cao 10 lần trong ${nw('18 s')}. Tốc độ truyền sóng bằng bao nhiêu m/s? <i>(Kết quả làm tròn đến chữ số hàng phần trăm.)</i>`, lines(3) + p3())}
 <h3><i>2</i>Dạng 2 · Độ lệch pha giữa hai điểm trên phương truyền sóng ★★</h3>${tag('7·2')}
 ${vd('Phần II', `Trên một sợi dây đàn hồi rất dài có sóng hình sin lan truyền với tần số ${u('f=20\\ \\mathrm{Hz}')}, tốc độ ${u('v=4{,}0\\ \\mathrm{m/s}')}. Hai điểm M, N trên dây cách nhau ${u('MN=0{,}45\\ \\mathrm m')} theo phương truyền sóng.`
@@ -158,7 +158,7 @@ ${tl('Phần III', `Sóng truyền dọc một sợi dây với tốc độ ${nw
 ${foot(7)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
-<h3><i>3</i>Dạng 3 · Giao thoa hai nguồn cùng pha: loại điểm M, đếm trên AB ★★</h3>${tag('8·1')}
+<h3><i>3</i>Dạng 3 · Hai nguồn cùng pha: loại điểm M, đếm trên AB ★★</h3>${tag('8·1')}
 ${vd('Phần I', `Trên mặt nước có hai nguồn kết hợp A, B dao động cùng pha, tần số ${nw('25 Hz')}, ${nw('AB = 12 cm')}. Tốc độ truyền sóng là ${nw('0,50 m/s')}. Điểm M cách A ${nw('15 cm')}, cách B ${nw('8 cm')}. Kết luận nào sau đây <b>đúng</b>?`
   + p1(['M là cực đại; trên AB có 11 cực đại.', 'M là cực tiểu; trên AB có 11 cực đại.', 'M là cực tiểu; trên AB có 13 cực đại.', 'M là cực đại; trên AB có 13 cực đại.'], true), 2)}
 ${tl('Phần III', `Hai nguồn A, B trên mặt nước dao động cùng pha, tần số ${nw('40 Hz')}, ${nw('AB = 17 cm')}; tốc độ truyền sóng ${nw('1,2 m/s')}. Trên đoạn AB có bao nhiêu điểm dao động với biên độ cực tiểu?`, lines(3) + p3())}
