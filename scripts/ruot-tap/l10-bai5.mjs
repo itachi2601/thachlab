@@ -5,7 +5,8 @@
 // sông, thử thách, 6 dạng bài tập mẫu. Đáp số Bài tương tự (tuongTu.dap) tính bằng Python 13/11/2026.
 // Chạy: node scripts/ruot-tap/l10-bai5.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl10-bai5.pdf
 //       node scripts/ruot-tap/l10-bai5.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l10-bai5/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai5.mjs';
 import { hinhL10b5 as H } from './hinh-l10-bai5.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -247,6 +248,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 3], kq: [[1, 2, 3], [4, 5, 6]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'tốc độ TB 1·4 · đo tốc độ 2·1 · tức thời 2·2 · vận tốc 2·3 · tương đối 3·1 · cộng vận tốc 3·2 · bẫy 4·2 · bài toán mẫu 5·1 · dạng 1–3 → 6·1 · dạng 4–6 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'tốc độ TB 1·4 · đo tốc độ 2·1 · tức thời 2·2 · vận tốc 2·3 · tương đối 3·1 · cộng vận tốc 3·2 · bẫy 4·2 · bài toán mẫu 5·1 · dạng 1–3 → 6·1 · dạng 4–6 → 7·1',
   out: process.argv[2],
 });
