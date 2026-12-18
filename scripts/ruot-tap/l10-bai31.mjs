@@ -9,6 +9,8 @@
 //       node scripts/ruot-tap/l10-bai31.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l10-bai31/ để soát chữ/nét
 import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
 import { hinhL10b31 as H } from './hinh-l10-bai31.mjs';
+import { TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai31.mjs';
 
 if (process.argv[2] === '--hinh') {
   const { createRequire } = await import('node:module');
@@ -230,6 +232,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: `radian 1·4 · 1 rad 2·1 · ${w}, T, f 2·2 · đĩa lò vi sóng 2·3 · ${m('v=\\omega r')} 2·4 · vectơ vận tốc 3·1 · bẫy 3·2 · bài toán mẫu 4·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1`,
+  tomTat,
+  tra: TOM_TAT ? traTT : `radian 1·4 · 1 rad 2·1 · ${w}, T, f 2·2 · đĩa lò vi sóng 2·3 · ${m('v=\\omega r')} 2·4 · vectơ vận tốc 3·1 · bẫy 3·2 · bài toán mẫu 4·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1`,
   out: process.argv[2],
 });

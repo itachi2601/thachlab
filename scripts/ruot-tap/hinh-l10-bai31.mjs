@@ -66,7 +66,7 @@ export const hinhL10b31 = {
     pts.forEach(([px, py], k) => { b += tron(px, py, 13, { fill: k === 0 ? GREY : '#fff' }); });
     b += T(x0, y0 + 40, 'O', { a: 'middle', w: 700 });
     b += T(pts[1][0] + 4, pts[1][1] + 38, 'người 2', { a: 'middle' });
-    b += T(pts[4][0] - 4, pts[4][1] + 40, 'ngoài cùng', { a: 'middle' });
+    b += T(pts[4][0] + 14, pts[4][1] + 40, 'ngoài cùng', { a: 'end' });   // 18/12: neo phải, không tràn mép viewBox
     return wrap('0 0 300 170', b, cap, 'Hàng người xoay quanh người trụ');
   },
   // Trang 1 · thí nghiệm 1 rad: cung dài đúng bằng bán kính
