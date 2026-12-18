@@ -30,8 +30,8 @@ export const tomTat = (K, T) => {
     5: { de: `Quyển sách nằm yên trên bàn. Lực nào là phản lực (định luật III) của trọng lực ${m('\\vec P')} (Trái Đất hút sách)?`,
       ops: [`Phản lực ${m('\\vec N')} của mặt bàn lên sách.`, 'Lực sách ép xuống mặt bàn.', 'Lực ma sát nghỉ giữa sách và bàn.', 'Lực sách hút Trái Đất.'], doc: true },
     6: { de: `Thùng ${kg(5)} đặt trên dốc nghiêng ${dg(30)}, lấy ${g10}. Thành phần trọng lực kéo thùng dọc theo dốc là`, ops: [N(25), N(50), N('43{,}3'), N(5)] },
-    7: { de: `Đèn ${N(20)} treo đối xứng bằng hai dây; đổi dây dài hơn nên góc giữa hai dây giảm từ ${dg(120)} còn ${dg(60)}. Lực căng mỗi dây`,
-      ops: ['tăng lên.', 'không đổi, vì trọng lượng đèn không đổi.', 'giảm xuống.', `luôn bằng ${N(10)}, vì mỗi dây đỡ một nửa.`], doc: true },
+    7: { de: `Đèn ${N(30)} treo đối xứng bằng hai dây; đổi dây dài hơn nên góc giữa hai dây giảm từ ${dg(100)} còn ${dg(40)}. Lực căng mỗi dây`,
+      ops: ['tăng lên.', 'không đổi, vì trọng lượng đèn không đổi.', 'giảm xuống.', `luôn bằng ${N(15)}, vì mỗi dây đỡ một nửa.`], doc: true },
   });
 
   return `
@@ -162,7 +162,7 @@ ${head('BÀI TẬP VỀ NHÀ · THỬ THÁCH')}
 ${K.btvn()}
 <h3><i>2</i>Thử thách phân tầng</h3>
 ${thuThach([
-    ['★', `Hai lực ${N(6)} và ${N(8)} đồng quy, vuông góc nhau. Tính độ lớn hợp lực.`, 2],
+    ['★', `Hai lực ${N(9)} và ${N(12)} đồng quy, vuông góc nhau. Tính độ lớn hợp lực.`, 2],
     ['★★', `Hai lực đồng quy ${u('F_1=F_2=12\\ \\mathrm N')} có hợp lực ${N(12)}. Tìm góc giữa hai lực.`, 3],
     ['★★★', `Thùng ${kg(10)} nằm yên trên dốc nghiêng ${dg(37)} (lấy ${u('\\sin37^\\circ=0{,}6')}, ${u('\\cos37^\\circ=0{,}8')}, ${g10}). Tính lực ma sát giữ thùng khỏi trượt và phản lực ${m('N')} của mặt dốc.`, 5],
   ])}
@@ -195,7 +195,7 @@ ${vd('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 44mm">
   + p2([`Thành phần nằm ngang của lực kéo có độ lớn xấp xỉ ${N('34{,}5')}.`,
         `Thành phần thẳng đứng của lực kéo có độ lớn xấp xỉ ${N('37{,}7')}.`,
         `Thành phần thẳng đứng làm thùng ép xuống sàn mạnh hơn.`,
-        `Nâng dây lên hợp với phương ngang ${dg(60)}, lực kéo vẫn ${N(45)}, thì thành phần nằm ngang còn ${N('22{,}5')}.`]), 6)}
+        `Nâng dây lên hợp với phương ngang ${dg(60)}, lực kéo vẫn ${N(45)}, thì thành phần nằm ngang còn ${N('22{,}5')}.`]), 4)}
 ${tl('Phần III', `Một người kéo vali bằng tay cầm hợp với phương ngang góc ${dg(35)}, lực kéo có độ lớn ${N(40)}. Thành phần nằm ngang của lực kéo là bao nhiêu niutơn (làm tròn kết quả đến chữ số hàng phần mười)?`, lines(3) + p3())}
 <h3><i>4</i>Dạng 4 · Phân tích trọng lực trên dốc ★★</h3>${tag('8·2')}
 ${vd('Phần I', `<div class="fig-side" style="grid-template-columns:1fr 40mm"><div>Một thùng hàng khối lượng ${kg('8{,}0')} đặt trên mặt dốc nghiêng góc ${dg(40)} so với phương ngang. Lấy ${g10}. Thành phần của trọng lực song song với mặt dốc có độ lớn xấp xỉ</div>${sm(H.docD4(), 40)}</div>`

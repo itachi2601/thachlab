@@ -73,7 +73,7 @@ ${ul(`<li><b>Làm:</b> xe ${kg('0{,}50')} trên máng đệm khí (ma sát gần
 ${H.mangDemKhi()}</div>
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 46mm"><div><ul style="margin-top:0">
 <li><b>Xử lí:</b> tính ${m('F/a')} điền vào hàng cuối; chấm 4 điểm ${m('(F;\\,a)')} lên lưới bên cạnh.</li>
-<li><b>Rút ra:</b> ${m('F/a')} gần như không đổi (cỡ khối lượng xe), các điểm nằm gần một đường thẳng qua gốc O: <b>giữ ${m('m')}, gia tốc tỉ lệ thuận với lực</b>.</li>
+<li><b>Rút ra:</b> ${m('F/a')} gần như <span class="fill" style="min-width:18mm"></span>, gần bằng <span class="fill" style="min-width:18mm"></span> của xe; các điểm nằm gần một đường <span class="fill" style="min-width:18mm"></span> qua gốc O: giữ ${m('m')}, gia tốc <span class="fill" style="min-width:24mm"></span> với lực.</li>
 <li>Lần đo ${N('0{,}10')} kém tin cậy nhất: sai số cảm biến ${N('0{,}01')} đã bằng 10 % lực, ma sát còn sót chiếm phần lớn nhất.</li>
 </ul></div>${H.doThiAF()}</div>
 ${ktn([3])}
@@ -88,7 +88,7 @@ ${ul(`<li><b>Quan sát:</b> ghi ${m('a')} đọc từ video thí nghiệm (mã Q
 <table class="gon"><tr><th>${m('m')} (kg)</th><td>0,50</td><td>0,75</td><td>1,00</td><td>1,50</td></tr>
 <tr><th>${m('a')} (m/s²)</th><td></td><td></td><td></td><td></td></tr>
 <tr><th>${m('m\\cdot a')} (N)</th><td></td><td></td><td></td><td></td></tr></table>
-${ul(`<li><b>Rút ra:</b> ${m('m')} gấp đôi, gấp ba thì ${m('a')} còn một nửa, một phần ba; tích ${m('m\\cdot a')} gần bằng ${N('0{,}40')}: <b>giữ ${m('F')}, gia tốc tỉ lệ nghịch với khối lượng</b>.</li>`)}
+${ul(`<li><b>Rút ra:</b> ${m('m')} gấp đôi, gấp ba thì ${m('a')} <span class="fill" style="min-width:30mm"></span>; tích ${m('m\\cdot a')} gần bằng <span class="fill" style="min-width:18mm"></span>: giữ ${m('F')}, gia tốc <span class="fill" style="min-width:24mm"></span> với khối lượng (đối chiếu câu Dự đoán).</li>`)}
 ${ktn([4])}
 <h3><i>2</i>Định luật 2 Newton</h3>${tag('2·2')}
 <div class="chot"><b>Định luật 2 Newton:</b> gia tốc của một vật cùng hướng với hợp lực tác dụng lên vật. Độ lớn của gia tốc tỉ lệ thuận với độ lớn của hợp lực và tỉ lệ nghịch với khối lượng của vật.</div>
@@ -210,7 +210,7 @@ ${foot(8)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>5</i>Dạng 5 · Từ quãng đường phanh tìm lực hãm ★★★</h3>${tag('9·1')}
-${vd('Phần III', `<div class="fig-side" style="grid-template-columns:1fr 44mm"><div>Ô tô khối lượng ${tan('1{,}4')} đang chạy thẳng với tốc độ ${kmh(108)} thì tài xế phanh gấp, để lại vết phanh dài ${mm(90)} rồi dừng hẳn. Coi lực hãm không đổi, bỏ qua các lực cản khác. Độ lớn lực hãm là bao nhiêu kilôniutơn?</div>${sm(H.otoPhanh(), 44)}</div>`, 5)}
+${vd('Phần III', `<div class="fig-side" style="grid-template-columns:1fr 44mm"><div>Ô tô khối lượng ${tan('1{,}4')} đang chạy thẳng với tốc độ ${kmh(108)} thì tài xế phanh gấp, để lại vết phanh dài ${mm(90)} rồi dừng hẳn. Coi lực hãm không đổi, bỏ qua các lực cản khác. Độ lớn lực hãm là bao nhiêu kilôniutơn?</div>${sm(H.otoPhanh(), 44)}</div>`, 4)}
 ${tl('Phần I', `Ô tô khối lượng ${tan('1{,}2')} đang chạy ${kmh(54)} thì phanh, đi thêm ${mm(15)} thì dừng. Coi lực hãm không đổi. Độ lớn lực hãm là`
   + p1([N(1200), N(9000), N('18\\,000'), N(4500)]), wl('Lời giải ngắn:', 3) + chon())}
 <h3><i>6</i>Dạng 6 · Tắt máy khi đang chạy đều ★★★</h3>${tag('9·2')}

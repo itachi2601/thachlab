@@ -153,12 +153,12 @@ ${ul('<li><b>Rút ra:</b> ròng rọc đổi hướng của dây nhưng lực c�
 <div class="trap"><span><b>“Người này nặng 50 kg.”</b> Trong vật lí, kg là đơn vị khối lượng (đo bằng cân, không đổi); trọng lượng tính bằng N (đo bằng lực kế, đổi theo ${m('g')}): ở nơi ${gg('9{,}8')}, người ${kg(50)} có ${u('P=490\\ \\mathrm N')}.</span></div>
 <div class="trap"><span><b>“Lực căng luôn bằng trọng lượng vật treo.”</b> Chỉ đúng khi vật đứng yên hoặc đi thẳng đều. Có gia tốc thì ${u('T\\neq P')} (bảng dưới).</span></div>
 <div class="trap"><span><b>“Vẽ ${m('\\vec T')} chĩa vào vật, hoặc đặt ở trọng tâm.”</b> Dây mềm chỉ kéo: ${m('\\vec T')} đặt ở chỗ buộc, mũi theo dây, hướng ra khỏi vật.</span></div></div>
+${ktn([6])}
 <table class="gon"><tr><th>Vật treo</th><th>Lực căng</th></tr>
 <tr><td>Đứng yên hoặc đi thẳng đều</td><td>${u('T=P')}</td></tr>
 <tr><td>Gia tốc hướng lên (đi lên nhanh dần, đi xuống chậm dần)</td><td>${u('T=m(g+a)>P')}</td></tr>
 <tr><td>Gia tốc hướng xuống (đi xuống nhanh dần, đi lên chậm dần)</td><td>${u('T=m(g-a)<P')}</td></tr></table>
 ${ul(`<li>Chọn chiều dương theo hướng gia tốc rồi viết định luật 2 Newton cho vật treo. Ví dụ: vật ${kg(2)} treo dưới lực kế trong thang máy đi lên nhanh dần với gia tốc ${ms2(1)} ${gp(10)}: ${u('T=2\\cdot(10+1)=22\\ \\mathrm N')}, lớn hơn ${u('P=20\\ \\mathrm N')}.</li>`)}
-${ktn([6])}
 ${ktn([7, 8])}
 <h3><i>5</i>Bài toán mẫu: khối trên bàn, vật treo</h3>${tag('3·5')}
 ${ul(`<li>Khối A ${kg(2)} trên mặt bàn nằm ngang nhẵn, nối bằng dây nhẹ, không dãn vắt qua ròng rọc nhẹ ở mép bàn với vật B ${kg('0{,}5')} treo thẳng đứng. Thả hệ từ nghỉ, bỏ qua mọi ma sát, ${g10}. Tính gia tốc của hệ và lực căng dây.</li>`)}
@@ -246,7 +246,7 @@ ${foot(8)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>5</i>Dạng 5 · Bài ngược: dây chỉ chịu lực căng tối đa ★★★</h3>${tag('9·1')}
-${vd('Phần III', `<div class="fig-side" style="grid-template-columns:1fr 48mm"><div>Khối A ${kg('2{,}0')} nằm trên mặt bàn nằm ngang nhẵn, nối bằng sợi dây nhẹ, không dãn vắt qua ròng rọc nhẹ ở mép bàn với vật B treo thẳng đứng. Dây chỉ chịu được lực căng tối đa ${N(12)}. Thả hệ từ nghỉ, bỏ qua mọi ma sát, ${g10}. Khối lượng lớn nhất của B để dây không đứt là bao nhiêu kilôgam?</div>${sm(H.heTT(''), 48)}</div>`, 5)}
+${vd('Phần III', `<div class="fig-side" style="grid-template-columns:1fr 48mm"><div>Khối A ${kg('2{,}0')} nằm trên mặt bàn nằm ngang nhẵn, nối bằng sợi dây nhẹ, không dãn vắt qua ròng rọc nhẹ ở mép bàn với vật B treo thẳng đứng. Dây chỉ chịu được lực căng tối đa ${N(12)}. Thả hệ từ nghỉ, bỏ qua mọi ma sát, ${g10}. Khối lượng lớn nhất của B để dây không đứt là bao nhiêu kilôgam?</div>${sm(H.heTT(''), 48)}</div>`, 4)}
 ${tl('Phần III', `Khối A ${kg('3{,}0')} trên bàn nằm ngang nhẵn nối qua ròng rọc nhẹ ở mép bàn với vật B treo; dây nhẹ, không dãn, chịu lực căng tối đa ${N('9{,}0')}; ${g10}. Khối lượng lớn nhất của B để dây không đứt khi thả hệ từ nghỉ là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?`, lines(4) + p3())}
 <h3><i>6</i>Bài tổng hợp: hệ vật nối dây trên Trái Đất và trên Mặt Trăng</h3>${tag('9·2')}
 ${tl('Phần II · gộp dạng 1, 3, 5', `Khối A ${kg('2{,}5')} nằm trên mặt bàn nằm ngang nhẵn, nối bằng sợi dây nhẹ, không dãn vắt qua ròng rọc nhẹ ở mép bàn với vật B ${kg('1{,}5')} treo thẳng đứng. Thả hệ từ nghỉ, bỏ qua mọi ma sát. Trên Trái Đất lấy ${g10}; trên Mặt Trăng ${gg('1{,}6')}.`

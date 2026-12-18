@@ -32,11 +32,11 @@ export const tomTat = (K, T) => {
     4: { de: 'Xe buýt đang chạy thẳng thì rẽ gấp sang trái. Hành khách đứng không vịn bị xô về phía nào?', ops: ['Phía trước.', 'Phía sau.', 'Bên trái.', 'Bên phải.'] },
     5: { de: 'Hòn đá vừa rời tay, đang bay thẳng lên (bỏ qua lực cản không khí). Lực tác dụng lên hòn đá là',
       ops: ['lực ném hướng lên và trọng lực.', 'chỉ có trọng lực, hướng xuống.', 'chỉ có lực ném, hướng lên.', 'không có lực nào, vì đá đang bay tự do.'], doc: true },
-    6: { de: 'Quyển sách nằm yên trên mặt bàn nằm ngang. Phát biểu nào đúng?',
-      ops: ['Không có lực nào tác dụng lên sách.', 'Chỉ có trọng lực, nhưng sách nhẹ nên không rơi.', `Có trọng lực và lực đỡ của bàn, hợp lực bằng ${v0}.`, 'Lực đỡ của bàn lớn hơn trọng lực của sách.'], doc: true },
-    7: { de: 'Xe buýt phanh gấp, hành khách chúi về phía trước. Giải thích đúng là',
-      ops: ['chân bị sàn xe kéo chậm lại, thân người vẫn giữ vận tốc cũ.', 'có một lực quán tính hướng về phía trước đẩy người.',
-        'lực phanh của xe truyền sang người, đẩy người về phía trước.', 'không khí trong xe dồn về phía trước, kéo người theo.'], doc: true },
+    6: { de: 'Chiếc đèn treo yên dưới trần nhà bằng một sợi dây. Phát biểu nào đúng?',
+      ops: ['Không có lực nào tác dụng lên đèn.', 'Chỉ có trọng lực, nhưng đèn nhẹ nên không rơi.', `Có trọng lực và lực căng dây, hợp lực bằng ${v0}.`, 'Lực căng dây lớn hơn trọng lực của đèn.'], doc: true },
+    7: { de: 'Xe buýt tăng tốc đột ngột, hành khách ngả ra sau. Giải thích đúng là',
+      ops: ['sàn kéo chân đi, thân người giữ trạng thái đứng yên.', 'có lực quán tính hướng ra sau đẩy vào người.',
+        'lực kéo của động cơ đẩy người ra phía sau.', 'không khí trong xe dồn ra sau, kéo người theo.'], doc: true },
     8: { de: `Toa tàu kín chạy thẳng đều ${kmh(72)}. Một hành khách đứng giữa toa thả rơi quả bóng từ ngang vai. So với toa, bóng chạm sàn ở đâu?`,
       ops: ['Lùi về phía đuôi toa, vì tàu chạy tới trước.', 'Vượt lên phía đầu toa, vì quán tính.', 'Chưa xác định được nếu chưa biết khối lượng bóng.', 'Ngay bên dưới chỗ thả.'], doc: true },
   });
@@ -70,7 +70,7 @@ ${ul(`<li><b>Làm:</b> thả bi từ độ cao ${u('h_0=20\\ \\mathrm{cm}')} tr�
 <tr><th>${m('d')} (cm)</th><td>37,3</td><td>69,4</td><td>180,3</td></tr>
 <tr><th>${m('h')} (cm)</th><td>18,7</td><td>18,0</td><td>15,7</td></tr></table></div>
 ${H.haiMang('Thả bi từ độ cao h<sub>0</sub> trên máng (1). Hạ dần máng (2): 30°, 15°, 5°.')}</div>
-${ul(`<li><b>Rút ra:</b> máng (2) càng thoải, bi lăn càng xa; bi lên thấp hơn ${m('h_0')} vì có ma sát. Galilei suy luận: không ma sát và máng (2) nằm ngang thì bi lăn mãi với vận tốc không đổi, không cần lực đẩy.</li>`)}
+${ul(`<li><b>Rút ra:</b> máng (2) càng thoải, bi lăn càng <span class="fill" style="min-width:22mm"></span>; bi lên thấp hơn ${m('h_0')} vì <span class="fill" style="min-width:22mm"></span>. Không ma sát, máng (2) nằm ngang thì bi <span class="fill" style="min-width:60mm"></span> (đối chiếu câu Dự đoán).</li>`)}
 ${ul(`<li>Hai hàng ${m('h')} đầu chỉ chênh ${cm('0{,}7')}, cỡ sai số hai lần đọc thước (tới ${cm(1)}) nên phải đo lặp; cột ${m('d')} tăng rõ rệt (${cm('37')} lên ${cm('180')}) mới cho kết luận chắc chắn.</li>`)}
 ${foot(1)}</section>
 
