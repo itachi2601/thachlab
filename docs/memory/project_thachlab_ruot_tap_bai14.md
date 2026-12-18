@@ -35,3 +35,16 @@ Dựng: `node scripts/ruot-tap/bai14.mjs` (+ module `bai14-btm.mjs` cho 2 trang 
 - 2026-12-18 (phiên vigorous-tereshkova, đã vào main 4c8ea4c485): **VL12 Ch.1–3 tóm tắt chữ to XONG** — `tt-l12-bai1..8.mjs`, `tt-l12-c3-bai9..16.mjs`; chân trang theo số bài SGK KNTT (`bai: TOM_TAT ? <SGK> : <cũ>`), quyển xếp theo SGK. Dựng: ch1 `dung-tom-tat.sh vl12-chuong1 tt…` 62 tr, ch2 68 tr, ch3 `BOOK_PAGE_START=131 bash scripts/ruot-tap/dung-tom-tat.sh vl12-chuong3 l12-c3-bai9 … l12-c3-bai16` → `out/tt-vl12-chuong3.pdf` 138 tr (131–268). HS ảo rà cả 3 chương (ch3: A 1 · B 8, đã sửa). Câu bài 19 "tần số càng cao thì truyền càng xa": thầy chốt giữ như SGK (18/12). Treo: in thử.
 - 2026-12-18 tối: **VL11 Ch.2 XONG** — bài 14 (a9fceb8aa4), bài 15 Thực hành đo tốc độ âm (ed3943ed80), HS ảo bài 8–15 + sửa (8b7ca3142d, 6e3d52efcf, 8e2cc12a4d; A 5 · B 14 · C 7, không còn treo). Quyển `bash scripts/ruot-tap/dung-tom-tat.sh vl11-chuong2 l11-bai8 … l11-bai15` với `BOOK_PAGE_START=113` → `out/tt-vl11-chuong2.pdf` 124 tr (113–236). Chờ thầy quyết: b14 Mục tiêu ghi "15 dạng" mà BTM 6 dạng; b15 bỏ hình bộ ống ở Dụng cụ, BTM 4 trang; khung giữ "VI" hoa (b11).
 - 2026-12-18 (chốt phiên điều phối): **đủ 79 bài tóm tắt trên main** — VL10 bài 1–34, VL11 bài 1–26, VL12 Ch.1–4; mọi chương đã qua HS ảo + sửa. Chờ thầy xem PDF và in thử giấy; khung còn treo: tiêu đề viết thường sau dấu chấm, "(tiếp)" xuống 2 dòng khi tên dài.
+- 2026-12-18 tối: **sửa khung chung** `scripts/ruot-tap/khung.mjs` (commit 77d4acab42, đã vào main). Các sửa:
+  - tiêu đề `BÀI N · A · B` → "Bài N. A. B" như SGK, có "Thực hành: …";
+  - giữ chữ hoa sau dấu chấm;
+  - số La Mã chỉ giữ hoa sau Chương/Phần hoặc cuối cụm;
+  - nhận "BÀI 9–10";
+  - "(tiếp)" tên dài cắt bằng "…" (bằng JS: CSS nowrap làm 6 bài dài thêm trang);
+  - cảnh báo khi "tr. N" trỏ trang gốc không có.
+
+  Dựng lại 15 quyển, số trang không đổi, không cảnh báo: VL10 Ch.1–7 = 42·152·174·79·45·30·31; VL11 Ch.1–4 = 112·124·96·74; VL12 Ch.1–4 = 62·68·138·83. Trang bắt đầu: VL11 Ch.2 từ 113; VL12 Ch.2 từ 63, Ch.3 từ 131; các quyển khác từ 1. Thứ tự bài VL12 Ch.1: bai1 bai3 bai2 bai4.
+
+  Còn treo:
+  - in thử giấy;
+  - các điểm nội dung chờ thầy quyết, ghi trong báo cáo các phiên con (VL10: bài thiếu bài tập mẫu web 11/14/16/19/20/22, sai số đồng hồ `51.json`, bài 17 lực căng > sức chịu cáp; VL11: 15–18 tr/bài, W_d, bài 14 "15 dạng").
