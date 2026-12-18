@@ -8,7 +8,8 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-<style>/* Bản chiếu cho TIVI 50 inch: một cột, mỗi màn một ý, cỡ chữ tính theo chiều cao màn (vh)
+<style>@media (min-width:761px){.z85{font-size:calc(min(5.2vh,2.95vw)*.85)}}
+/* Bản chiếu cho TIVI 50 inch: một cột, mỗi màn một ý, cỡ chữ tính theo chiều cao màn (vh)
    nên lên 1080p hay 4K chữ vẫn chiếm cùng tỉ lệ. Chữ thường = 5,2% chiều cao màn (~3,2 cm trên tivi 50"). */
 /* Màu = token nền sáng của web (app/globals.css, docs/MAU-NEN-SANG.md): ink/muted/primary/ok/warn/danger.
    Lệch có chủ ý: nền trắng (web #f5f7fa) và đường kẻ đậm hơn (web rgba .10) để rõ trên tivi xa 6–8 m. */
@@ -366,7 +367,7 @@ table.gon td,table.gon th{font-size:.8em;padding:.04em .35em}
   </div>
 </section>
 
-<section class="man" id="m4f">
+<section class="man z85" id="m4f">
   <div class="top"><span class="so">4/6 · Câu 6</span><span>phút 13–20</span><span class="tap">tr.2 · ô 2·4 · Câu 6</span></div>
   <div class="giua">
     <p class="hoi">Câu 6. Theo mô hình Rutherford, phát biểu nào đúng?</p>
@@ -376,7 +377,7 @@ table.gon td,table.gon th{font-size:.8em;padding:.04em .35em}
       <li><b>C.</b> Êlectron nằm trong hạt nhân, nơtron chuyển động quanh hạt nhân</li>
     </ol>
     <button class="mo" data-mo="a6">Mở đáp án</button>
-    <div class="an" id="a6" hidden><p><b>B.</b> A là Thomson · C: êlectron ở vỏ, nơtron trong hạt nhân.</p></div>
+    <div class="an" id="a6" hidden><p><b>B.</b></p><ul class="nho sai"><li><b>A:</b> là mô hình Thomson</li><li><b>C:</b> êlectron ở vỏ, nơtron trong hạt nhân</li></ul></div>
   </div>
 </section>
 
@@ -418,7 +419,7 @@ table.gon td,table.gon th{font-size:.8em;padding:.04em .35em}
   </div>
 </section>
 
-<section class="man" id="m5c">
+<section class="man z85" id="m5c">
   <div class="top"><span class="so">5/6 · Câu 5</span><span>phút 20–27</span><span class="tap">tr.2 · ô 2·4 · Câu 5</span></div>
   <div class="giua">
     <p class="hoi">Câu 5. Một mol có $N_A=6{,}022\cdot10^{23}$ nguyên tử. Từ khối lượng mol $M$ (g/mol), muốn tìm khối lượng một nguyên tử thì làm thế nào?</p>
@@ -429,7 +430,7 @@ table.gon td,table.gon th{font-size:.8em;padding:.04em .35em}
       <li><b>D.</b> Lấy $M$ chia cho số khối $A$</li>
     </ol>
     <button class="mo" data-mo="a5">Mở đáp án</button>
-    <div class="an" id="a5" hidden><p><b>B.</b> $m=M/N_A$ · C: chỉ gần đúng · D: ra gần 1 g/mol.</p></div>
+    <div class="an" id="a5" hidden><p><b>B.</b> $m=M/N_A$.</p><ul class="nho sai"><li><b>C:</b> chỉ gần đúng</li><li><b>D:</b> ra gần 1 g/mol</li></ul></div>
   </div>
 </section>
 

@@ -29,6 +29,10 @@ h1,h2{margin:0;line-height:1.15}
 h1{font-size:2.4em} h2{font-size:1.3em}
 p{margin:0}
 ul{margin:0;padding-left:1.1em} li{margin:.12em 0}
+/* ul.cap = ý mẹ (đậm) + ý con thụt vào, gạch đầu dòng: mỗi ý một dòng, phân cấp (thầy chốt 18/12/2026) */
+/* ul.sai = giải thích phương án sai, mỗi phương án một dòng (thầy chốt 18/12/2026) */
+ul.sai{list-style:none;padding-left:0} ul.sai li{margin:.05em 0}
+ul.cap>li{font-weight:700} ul.cap ul{font-weight:400;list-style:"–  ";padding-left:1.3em}
 .giua{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.6vh}
 .hoi{font-weight:800}
 ol.opt{list-style:none;margin:0;padding:0;display:grid;gap:.7vh}
@@ -467,7 +471,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
       <button class="mo" data-mo="a6">Mở: đèn flash</button>
       <div class="an" id="a6" hidden><p><b>B.</b> Pin nạp chậm cho <b>tụ</b> (tiếng "píííp"), tụ xả một lần.</p>
         <p>$W=\tfrac12\cdot150\cdot10^{-6}\cdot300^2\approx$ <b class="o">6,75</b> J, xả trong 1 ms.</p>
-        <p class="nho">A: cấp thẳng thì đâu phải chờ · C: bóng không tự sinh năng lượng · mạch tăng áp trong máy biến 3 V của pin thành cỡ 300 V để nạp tụ.</p></div>
+        <ul class="nho sai"><li><b>A:</b> cấp thẳng thì đâu phải chờ</li><li><b>C:</b> bóng không tự sinh năng lượng</li></ul><p class="nho">Mạch tăng áp trong máy biến 3 V của pin thành cỡ 300 V để nạp tụ.</p></div>
     </div>
   </div>
 </section>

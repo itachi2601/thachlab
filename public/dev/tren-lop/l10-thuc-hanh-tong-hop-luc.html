@@ -30,6 +30,10 @@ h1,h2{margin:0;line-height:1.15}
 h1{font-size:2.4em} h2{font-size:1.3em}
 p{margin:0}
 ul{margin:0;padding-left:1.1em} li{margin:.12em 0}
+/* ul.cap = ý mẹ (đậm) + ý con thụt vào, gạch đầu dòng: mỗi ý một dòng, phân cấp (thầy chốt 18/12/2026) */
+/* ul.sai = giải thích phương án sai, mỗi phương án một dòng (thầy chốt 18/12/2026) */
+ul.sai{list-style:none;padding-left:0} ul.sai li{margin:.05em 0}
+ul.cap>li{font-weight:700} ul.cap ul{font-weight:400;list-style:"–  ";padding-left:1.3em}
 .giua{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.6vh}
 .hoi{font-weight:800}
 ol.opt{list-style:none;margin:0;padding:0;display:grid;gap:.7vh}
@@ -492,7 +496,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
       <button class="mo" data-mo="a6">Mở: đáp án</button>
       <div class="an" id="a6" hidden><p><b>C.</b> Tăng: $T=\dfrac{P}{2\cos(\alpha/2)}$. $60^\circ$: $1{,}15$ N · $120^\circ$: $2{,}00$ N.</p></div>
       <button class="mo" data-mo="a7">Mở: giải thích các phương án</button>
-      <div class="an" id="a7" hidden><p class="nho">A: $2{,}0$ N là tổng của hai dây · B ngược: dây xoạc cần lực lớn hơn · D chỉ đúng khi $\alpha=0^\circ$.</p></div>
+      <div class="an" id="a7" hidden><ul class="nho sai"><li><b>A:</b> $2{,}0$ N là tổng của hai dây</li><li><b>B:</b> ngược: dây xoạc cần lực lớn hơn</li><li><b>D:</b> chỉ đúng khi $\alpha=0^\circ$</li></ul></div>
     </div>
   </div>
 </section>
