@@ -6,7 +6,8 @@
 // in sẵn trước khi hỏi · Mục tiêu/chú thích hình cạnh Dự đoán không lộ đáp án · ô đủ rộng cho phân số · dòng kẻ ≥ số ý.
 // Chạy: node scripts/ruot-tap/l10-bai28.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl10-bai28.pdf
 //       node scripts/ruot-tap/l10-bai28.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l10-bai28/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, dapSo, TRANG_DAU } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, dapSo, TRANG_DAU, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai28.mjs';
 import { hinhL10b28 as H } from './hinh-l10-bai28.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -246,6 +247,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]] },
   tuongTu,
-  tra: 'động lượng 1·4 · thí nghiệm bi 1·5 · hệ nhiều vật 2·1 · xung lượng 2·2 · đệm lò xo 2·3 · bẫy 3·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'động lượng 1·4 · thí nghiệm bi 1·5 · hệ nhiều vật 2·1 · xung lượng 2·2 · đệm lò xo 2·3 · bẫy 3·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });
