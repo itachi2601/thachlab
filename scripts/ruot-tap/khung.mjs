@@ -299,7 +299,7 @@ ${foot(n)}</section>`).join('')}`}
 // noi (bản tóm tắt bài 17, 18/12/2026): các nhóm (chỉ số trong `nhom`) cho chảy liền — trang gốc sau dồn lên nối tiếp trang trước, tiêu đề trang
 // thành tiêu đề mục giữa trang; hết chỗ mới sang trang "(tiếp)". Tránh nửa trang trống khi mỗi mục bắt đầu trang mới.
 // ghiDong (bản tóm tắt, 18/12): chỗ trống đáy trang ≥ 20 mm thành khối "Ghi chép" có dòng chấm 8 mm kín tới đáy, thay cho nhãn trên nền ô ly.
-export function tachTrang({ start, bai, ghiSau, nhom, catDong, gon = false, noi = [], ghiDong = false }) {
+export function tachTrang({ start, bai, ghiSau, nhom, catDong, gon = false, noi = [], ghiDong = false, nhanGhi = true }) {
   const MM = 3.7795;
   const pages = () => [...document.querySelectorAll('body>section.page')];
   const limitOf = (pg) => { const gt = pg.querySelector(':scope>.gt'); return gt ? gt.getBoundingClientRect().top - MM : pg.getBoundingClientRect().bottom - 14 * MM; };
@@ -309,7 +309,7 @@ export function tachTrang({ start, bai, ghiSau, nhom, catDong, gon = false, noi 
   const bottomOf = (pg) => Math.max(0, ...flow(pg).map((e) => e.getBoundingClientRect().bottom));
   const tran = (pg) => bottomOf(pg) > limitOf(pg) + 0.5;
   const coChu = (e) => [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim());
-  const tachDuoc = (e) => getComputedStyle(e).display === 'block' && e.children.length > 1 && !coChu(e) && !e.matches('.katex,svg,figure,.fig,.top,.tt,.bt,.chb,.gi');   // một bài/một Dạng (đề + ô giải) đi nguyên khối
+  const tachDuoc = (e) => (getComputedStyle(e).display === 'block' || e.matches('.fl')) && e.children.length > 1 && !coChu(e) && !e.matches('.katex,svg,figure,.fig,.top,.tt,.bt,.chb,.gi,.kc');   // một bài/một Dạng (đề + ô giải) đi nguyên khối
   const old = pages();
   old.forEach((pg, i) => { pg.dataset.goc = start + i; pg.dataset.nhom = nhom.findIndex((c) => i + 1 <= c); pg.dataset.cat = catDong.includes(i + 1) ? '1' : ''; });
   const bao = [];
@@ -321,7 +321,8 @@ export function tachTrang({ start, bai, ghiSau, nhom, catDong, gon = false, noi 
     pg.querySelectorAll(':scope>.dap').forEach((d) => daps.push([d, pg.dataset.nhom]));
     if (dau === pg) return;
     const truoc = dau.querySelector(':scope>.gt') || dau.querySelector(':scope>.foot');
-    flow(pg).forEach((e) => { if (e.matches('.top') && /\(tiếp\)/i.test(e.textContent)) e.remove(); else dau.insertBefore(e, truoc); });   // tiêu đề "(tiếp)" của trang gốc thừa khi đã nối
+    const lap = (e) => { const h = e.nextElementSibling; const t = e.querySelector('b')?.textContent.trim().toLowerCase(); return h?.matches('h3') && t && h.textContent.replace(/^\d+/, '').trim().toLowerCase().startsWith(t); };   // tiêu đề trang trùng tiêu đề mục ngay dưới → bỏ tiêu đề mục, giữ tiêu đề trang
+    flow(pg).forEach((e) => { if (e.matches('.top') && lap(e)) e.nextElementSibling.remove(); if (e.matches('.top') && /\(tiếp\)/i.test(e.textContent)) e.remove(); else if (e.isConnected) dau.insertBefore(e, truoc); });
     pg.remove();
   });
   // chuyển con cuối của `cha` sang `dich` (đặt trước `truoc`) tới khi `pg` hết tràn; khối lớn thì tách nửa sau
@@ -416,7 +417,7 @@ export function tachTrang({ start, bai, ghiSau, nhom, catDong, gon = false, noi 
     const b = t.querySelector('b'); b.textContent = /^Bài|^[A-ZĐ][a-zà-ỹ]/.test(b.textContent) && /[a-zà-ỹ]/.test(b.textContent) ? 'Ghi chép' : 'GHI CHÉP';
     s.append(t, cuoiHoc.querySelector(':scope>.foot').cloneNode(true)); cuoiHoc.after(s); themTrang = true;
   }
-  pages().forEach((pg) => { if (pg.dataset.nhom !== 'ghi' && !pg.matches('.trong') && du(pg) >= 45) nhan(pg); });
+  if (nhanGhi) pages().forEach((pg) => { if (pg.dataset.nhom !== 'ghi' && !pg.matches('.trong') && du(pg) >= 45) nhan(pg); });
   if (ghiDong) pages().forEach((pg) => {
     if (pg.matches('.trong') || du(pg) < 20) return;
     pg.querySelector(':scope>.ghi-nhan')?.remove();

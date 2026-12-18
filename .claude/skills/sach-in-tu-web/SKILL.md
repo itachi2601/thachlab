@@ -159,7 +159,7 @@ Dựng: `RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/
   Không quy đổi theo chiều cao, vì mỗi bước tính chiếm trọn một dòng. Dòng toàn khổ 135 mm chứa ~52 kí tự; cột Cornell hoặc cạnh hình 91–93 mm chứa ~35 kí tự.
 - **Mọi chỗ trống để ghi chép đều kẻ dòng chấm**:
   - Trang "Ghi chú sau buổi học (tiếp)" là trang trống (`.page.trong`) kẻ dòng chấm kín trang.
-  - Đáy trang còn ≥ 20 mm thì `tachTrang({ghiDong:true})` thêm khối "Ghi chép" có dòng chấm.
+  - **Không** lấp đáy trang bằng khối "Ghi chép" (thầy bỏ 18/12: chỗ ghi không có mục đích HS bỏ không); tắt nhãn ô ly bằng `nhanGhi:false`. Dồn trang bằng cách: hình lý thuyết nổi phải cho chữ chảy quanh (`.tt-ly.fl`, tách được từng ý), mỗi câu Kiểm tra nhanh là một khối `.kc` tách được giữa các câu, tiêu đề trang trùng tiêu đề mục ngay dưới thì bỏ tiêu đề mục. Mục tiêu: mọi trang dư ≤ 12 mm.
 - **Chỉ đóng khung mục cần ghi nhớ**: công thức (`.fx`), kết luận (`.chot`), lỗi thường gặp (`.bay`), bảng.
   Mục tiêu, dự đoán, ví dụ, tự làm, kiểm tra nhanh, Cornell, hình, BTVN, PhET, ô làm lại: không khung, tách bằng nhãn đậm và vạch mảnh.
 - **Không để nửa trang trống**:
@@ -231,6 +231,7 @@ Thầy nói "làm ruột sách chương X lớp Y" → phiên chính KHÔNG so�
 - 2026-11-16/17 · Ký tự ngoài Source Sans 3 (Hy Lạp, Δ, ≈, chỉ số trên/dưới Unicode ⁻⁵ ₀, ☐ ∛ ⅓, dấu ̊) → Chrome lấy Helvetica/Lucida/Apple Symbols → từ 17/11 `scripts/ruot-tap/ky-tu-in.mjs` tự xử lý trong `khung.mjs` và `bai14.mjs` (Hy Lạp/Δ/≈ lấy phông KaTeX qua unicode-range; ⁻⁵ ₀ đổi thành sup/sub, trong SVG thành tspan baseline-shift); ☐ ∛ ⅓ ̊ vẫn phải sửa ở nguồn (☐ → `ck`, ⅓ → `<sup>1/3</sup>`, H̊ trong SVG → vẽ circle). Kiểm: `pdffonts` từng quyển không còn Helvetica/Lucida/Symbols.
 - 2026-12-18 · Quy đổi số dòng 5 mm → 8 mm theo chiều cao (×0,65) làm 9 chỗ viết thiếu, 12 chỗ chỉ đủ nhờ dòng lấp đáy → số dòng đặt theo bài làm mẫu HS ảo; dòng lấp đáy chỉ là phần thêm.
 - 2026-12-18 · Phiên phụ HS ảo cắt từ main nên đọc mã cũ → bản giao việc cho phiên phụ phải ghi lệnh `git merge origin/<nhánh đang làm>` ngay đầu.
+- 2026-12-18 · Khối "Ghi chép" lấp đáy trang bị bỏ (không rõ ghi gì) → gỡ chỗ trống tận gốc: hình nổi phải + tách được, câu Kiểm tra nhanh tách theo câu, bỏ tiêu đề kép; khối không tách lọt thì soi `RUOT_TAP_DO=1` (chiều cao từng khối mỗi trang) xem khối nào chặn.
 - 2026-12-18 · Dồn trang chỉ bằng nối trang chưa đủ (khối lớn vẫn nhảy trang để lại 30–60 mm) → phải có thêm bước lấp đáy (`.gian`, `ghiDong`); đo bằng dòng "dư N mm" trước khi xem ảnh.
 
 ## Cuối phiên

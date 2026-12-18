@@ -45,11 +45,12 @@ table.gon td,table.gon th{padding:.4mm 1.5mm;font-size:var(--fs-body);line-heigh
 .co{border:0;border-top:.2mm solid var(--grid);border-radius:0;margin-bottom:0}.co:last-of-type{border-bottom:.2mm solid var(--grid)}
 .co .q{border-right:.2mm solid var(--grid);padding:1mm 2mm 1mm 0}
 .page .fig{border:0;padding:0}
+.tt-ly.fl{display:flow-root}.tt-ly.fl>ul{margin-top:0}
 /* PhET: mã QR mở thẳng mô phỏng (bản tiếng Việt) cạnh dòng ghi dự đoán/quan sát (18/12) */
 .phq{display:grid;grid-template-columns:22mm 1fr;gap:3mm;align-items:start;margin:1mm 0 2mm}.phq .qr{width:22mm;height:22mm;padding:0;border:0}.phq .qr svg{width:22mm;height:22mm}
 .ghi-day{margin-top:2mm}.ghi-day .ln:has(>b)>b{color:var(--hint);font-weight:400}
 .page div[style*="border:.3mm solid var(--grid)"]{border:0!important;border-radius:0!important;padding-left:0!important;padding-right:0!important}
-.page>.top:not(:first-child){margin-top:4mm}
+.page>.top:not(:first-child){margin-top:2.5mm}
 h3{margin-top:2.2mm}
 /* 18/12 (thầy chốt): câu trắc nghiệm A–D chừa chỗ nháp BÊN PHẢI phương án (dòng chấm 8 mm tự kéo theo chiều cao), không chừa dòng bên dưới */
 .tn{display:grid;grid-template-columns:1fr 44mm;gap:3mm;align-items:stretch;margin:.4mm 0 .8mm}.tn .pa{margin:0;align-content:start}
@@ -83,8 +84,8 @@ export const tomTatPages = ({ m, head, foot, tag, lines, wl, hinh, rkTable, rkRo
     7: { de: `Hạt nhân urani ${m('{}^{238}_{92}\\mathrm{U}')} có`, ops: ['238 nuclôn, 238 prôtôn, 92 nơtron.', '238 nuclôn, 92 prôtôn, 92 nơtron.', '238 nuclôn, 92 prôtôn, 146 nơtron.', '330 nuclôn, 92 prôtôn, 238 nơtron.'], k: 1, doc: true },
   };
   // câu chép từ tl-quiz của theory.src.html (giữ thứ tự câu, đổi chính tả theo tập: prôtôn, nơtron, êlectron); không in đáp án; doc: phương án dài → một cột
-  const ktn = (ds) => `<div class="ktn"><div class="mh"><span>Kiểm tra nhanh</span><span></span></div>${ds.map((c) => { const q = KTN[c];
-    return `<div class="kq"><b>Câu ${c}.</b> ${q.de}</div><div class="tn"><div class="${q.doc ? 'pa pa1' : 'pa'}">${q.ops.map((x, i) => `<div><b>${'ABCD'[i]}.</b> ${x}</div>`).join('')}</div><div class="nhap"></div></div>`; }).join('')}</div>`;
+  const ktn = (ds) => `<div class="ktn">${ds.map((c, j) => { const q = KTN[c];
+    return `<div class="kc">${j ? '' : '<div class="mh"><span>Kiểm tra nhanh</span><span></span></div>'}<div class="kq"><b>Câu ${c}.</b> ${q.de}</div><div class="tn"><div class="${q.doc ? 'pa pa1' : 'pa'}">${q.ops.map((x, i) => `<div><b>${'ABCD'[i]}.</b> ${x}</div>`).join('')}</div><div class="nhap"></div></div></div>`; }).join('')}</div>`;   // .kc: một câu đi nguyên khối khi sang trang
 
   return `
 <!-- TRANG 1: mục tiêu, dự đoán, cấu tạo hạt nhân, đồng vị -->
@@ -134,11 +135,11 @@ ${foot(1)}</section>
 <section class="page">
 ${head('MÔ HÌNH RUTHERFORD · KÍCH THƯỚC HẠT NHÂN')}
 <h3><i>1</i>Thí nghiệm tán xạ hạt alpha (1909–1911)</h3>${tag('2·1')}
-<div class="tt-ly fig-side" style="grid-template-columns:1fr 36mm"><div><ul style="margin-top:0">
+<div class="tt-ly fig-side" style="grid-template-columns:1fr 22mm"><div><ul style="margin-top:0">
 <li><b>Làm:</b> bắn chùm hạt alpha (${m('+2e')}) vào lá vàng mỏng trong buồng chân không; đếm chớp sáng trên màn kẽm sunfua ở nhiều góc lệch.</li>
 <li><b>Thấy:</b> phần lớn hạt đi thẳng; số ít lệch với các góc khác nhau; khoảng 1/8 000 hạt lệch quá ${m('90^\\circ')}; vài hạt bật ngược.</li>
 <li><b>Rút ra:</b> mô hình Thomson bị bác bỏ. Điện tích dương và gần hết khối lượng dồn vào một vùng rất nhỏ ở tâm: <b>hạt nhân</b>. Êlectron quá nhẹ (nhẹ hơn hạt alpha hơn 7 000 lần), không làm hạt alpha đổi hướng được.</li>
-</ul></div>${hinh.anh('rutherford-alpha-qua-la-vang.png', 'Hạt alpha bay qua các nguyên tử vàng; chấm đỏ là hạt nhân.')}</div>
+</ul></div>${hinh.anh('rutherford-alpha-qua-la-vang.png')}</div>
 <div class="chot"><div class="nhan">Mô hình Rutherford</div>Hạt nhân rất nhỏ mang điện dương ở giữa, êlectron ở vỏ; nguyên tử gần như trống rỗng.</div>
 <table class="gon"><tr><th style="width:24mm">Mô hình</th><th>Nguyên tử ra sao</th><th style="width:40mm">Giới hạn</th></tr>
 <tr><td>Thomson 1904</td><td>Khối cầu điện dương rải đều, êlectron cắm rải rác bên trong</td><td>Bị thí nghiệm lá vàng bác bỏ</td></tr>

@@ -307,7 +307,13 @@ const p = await b.newPage();
 await p.goto(pathToFileURL(out + '.html').href, { waitUntil: 'networkidle0' });
 await p.evaluate(chuanHoa);
 await p.evaluate('document.fonts.ready');
-if (CHU_TO) console.log(await p.evaluate(tachTrang, { start: OFF + 1, bai: 17, gon: true, ghiSau: 5, ...(TOM_TAT ? { nhom: [0, 4, 5, 6, 9, 10, 11, 12], catDong: [5, 10, 11, 12], noi: [1, 4], ghiDong: true } : { nhom: [5, 7, 9, 10, 11, 12], catDong: [10, 11, 12] }) }));
+// bản tóm tắt (18/12): khối lý thuyết có hình bên phải → hình nổi phải, danh sách chảy quanh hình, tách được từng ý khi sang trang (bớt chỗ trống đáy trang)
+if (CHU_TO && TOM_TAT) await p.evaluate(() => document.querySelectorAll('.tt-ly.fig-side').forEach((b) => {
+  const w = getComputedStyle(b).gridTemplateColumns.split(' ').at(-1); const fig = b.lastElementChild, txt = b.firstElementChild;
+  b.classList.replace('fig-side', 'fl'); b.removeAttribute('style'); fig.style.cssText += `;float:right;width:${w};margin:0 0 1mm 3mm`;
+  b.prepend(fig); if (txt.tagName === 'DIV') txt.replaceWith(...txt.childNodes);
+}));
+if (CHU_TO) console.log(await p.evaluate(tachTrang, { start: OFF + 1, bai: 17, gon: true, ghiSau: 5, ...(TOM_TAT ? { nhom: [0, 4, 5, 6, 9, 10, 11, 12], catDong: [5, 10, 11, 12], noi: [1, 4], nhanGhi: false } : { nhom: [5, 7, 9, 10, 11, 12], catDong: [10, 11, 12] }) }));
 const diag = await p.evaluate(() => [...document.querySelectorAll('.page')].map((pg, i) => {
   const gt = pg.querySelector('.page>.gt');   // ô QR đặt tuyệt đối ở đáy → nội dung phải dừng trên mép ô ≥ 1 mm
   const lim = gt ? gt.getBoundingClientRect().top - 3.7795 : pg.getBoundingClientRect().bottom - 14 * 3.7795;
@@ -315,5 +321,6 @@ const diag = await p.evaluate(() => [...document.querySelectorAll('.page')].map(
   return `trang ${i + 1}: dư ${Math.round((lim - max) / 3.7795)} mm; katexErr=${pg.querySelectorAll('.katex-error').length}${pg.querySelector('.chb') ? '; dòng sửa bài ' + [...pg.querySelectorAll('.chb')].map((c) => c.querySelectorAll('.ln').length).join(',') : ''}`;
 }));
 console.log(diag.join('\n'));
+if (process.env.RUOT_TAP_DO) console.log(await p.evaluate(() => [...document.querySelectorAll('body>section.page')].slice(0, 6).map((pg, i) => `-- trang ${i + 1} goc=${pg.dataset.goc} nhom=${pg.dataset.nhom}\n` + [...pg.children].filter((e) => !e.matches('.foot')).map((e) => `  ${Math.round(e.getBoundingClientRect().height / 3.7795)} mm ${e.tagName.toLowerCase()}.${e.className} ${e.textContent.trim().slice(0, 40)}${e.matches(".fl,.ktn") ? " [" + [...e.children].map((c) => c.tagName + ":" + Math.round(c.getBoundingClientRect().height / 3.7795) + "x" + Math.round(c.getBoundingClientRect().width / 3.7795)).join(" ") + "]" : ""}`).join('\n')).join('\n')));
 await p.pdf({ path: out, preferCSSPageSize: true, printBackground: true });
 await b.close();
