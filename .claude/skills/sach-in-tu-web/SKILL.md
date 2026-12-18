@@ -166,6 +166,7 @@ Dựng: `RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/
   - `tachTrang({noi:[…]})`: các trang gốc trong nhóm chảy liền, tiêu đề trang thành tiêu đề mục giữa trang, bỏ tiêu đề "(tiếp)" thừa.
   - `.gian`: dòng thêm lấp đáy trang cho khối viết gần nhất. Mặc định tối đa +4 dòng; khối cuối trang tối đa +20; `data-gian` đặt riêng.
   - Đích: mọi trang dư ≤ 15 mm.
+- **Mô phỏng PhET**: mỗi mô phỏng một mã QR 22 mm mở thẳng bản tiếng Việt (`…_all.html?locale=vi`, lấy URL từ `theory.src.html`, kiểm 200), dòng Dự đoán/Thấy bên cạnh. Không có mô phỏng thì QR trỏ video thí nghiệm của bài. Kiểm bằng giải mã ảnh in (`jsqr` trên `pdftoppm -r 200`).
 - **Câu dài có nhãn** (thử thách ★): lưới `.tth` (cột sao + câu xuống dòng), không `white-space:nowrap`.
 - **Sửa bài**: 4 câu, `ks` [5,3,3,3]; trang có kế hoạch ôn [5,3,3,2].
   Lệnh dựng in "dòng sửa bài a,b,c" của từng trang: số nhỏ hơn `ks` là `catDong` đã bớt dòng, phải giảm số câu.

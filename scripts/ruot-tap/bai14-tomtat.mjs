@@ -45,6 +45,8 @@ table.gon td,table.gon th{padding:.4mm 1.5mm;font-size:var(--fs-body);line-heigh
 .co{border:0;border-top:.2mm solid var(--grid);border-radius:0;margin-bottom:0}.co:last-of-type{border-bottom:.2mm solid var(--grid)}
 .co .q{border-right:.2mm solid var(--grid);padding:1mm 2mm 1mm 0}
 .page .fig{border:0;padding:0}
+/* PhET: mã QR mở thẳng mô phỏng (bản tiếng Việt) cạnh dòng ghi dự đoán/quan sát (18/12) */
+.phq{display:grid;grid-template-columns:22mm 1fr;gap:3mm;align-items:start;margin:1mm 0 2mm}.phq .qr{width:22mm;height:22mm;padding:0;border:0}.phq .qr svg{width:22mm;height:22mm}
 .ghi-day{margin-top:2mm}.ghi-day .ln:has(>b)>b{color:var(--hint);font-weight:400}
 .page div[style*="border:.3mm solid var(--grid)"]{border:0!important;border-radius:0!important;padding-left:0!important;padding-right:0!important}
 .page>.top:not(:first-child){margin-top:4mm}
@@ -56,7 +58,7 @@ h3{margin-top:2.2mm}
 .fx ul.dn{font-size:var(--fs-body)}
 `;
 
-export const tomTatPages = ({ m, head, foot, tag, lines, wl, hinh, rkTable, rkRow, OFF }) => {
+export const tomTatPages = ({ m, head, foot, tag, lines, wl, hinh, rkTable, rkRow, OFF, qrOf }) => {
   const box = (inner, extra = '') => `<div style="${extra}">${inner}</div>`;   // không khung (18/12)
   const tl = (phan, de, khung) => `<div class="tl gian"><div class="mh"><span>Tự làm · ${phan}</span><span></span></div><div class="de">${de}</div>${khung}</div>`;
   // Đề theo cấu trúc đề Bộ (E1): Phần I A. B. C. D.; Phần II a) b) c) d) + Đúng/Sai; Phần III ô đáp số 4 kí tự (B10).
@@ -197,7 +199,8 @@ ${wl('Ghi chú về đề:', 2)}
   + `<div class="tth"><b>★★</b><span>Vì sao nơtron làm hạt nhân bền hơn?</span></div>` + lines(3)
   + `<div class="tth"><b>★★★</b><span>Hạt nhân vàng ${m('{}^{197}_{79}\\mathrm{Au}')} chiếm bao nhiêu phần thể tích nguyên tử? <span class="nw">(Bán kính nguyên tử cỡ ${m('10^{-10}')} m.)</span></span></div>` + lines(6))}${hinh.kichThuoc()}</div>
 <h3><i>3</i>Mô phỏng PhET</h3>
-${box(wl('Rutherford · Dự đoán:', 1) + wl('Thấy:', 2) + wl('Neon · Dự đoán:', 1) + wl('Thấy, vì sao 20,18 u:', 2))}
+${[['rutherford-scattering', 'Tán xạ Rutherford', wl('Dự đoán:', 1) + wl('Thấy:', 2)], ['isotopes-and-atomic-mass', 'Đồng vị và khối lượng nguyên tử (neon)', wl('Dự đoán:', 1) + wl('Thấy, vì sao 20,18 u:', 2)]]
+  .map(([sim, ten, o]) => `<div class="phq"><div class="qr">${qrOf(`https://phet.colorado.edu/sims/html/${sim}/latest/${sim}_all.html?locale=vi`)}</div><div><b>${ten}</b> <span class="hint">· quét mã để mở mô phỏng</span>${o}</div></div>`).join('')}
 ${foot(6)}</section>
 
 <!-- TRANG 7–9: bài tập mẫu viết theo cấu trúc đề TN THPT của Bộ (B3–B11, E1); ví dụ để trống cho giáo viên giải mẫu trên lớp -->

@@ -28,6 +28,7 @@ const puppeteer = require('puppeteer-core');
 const m = (s) => katex.renderToString(s, { throwOnError: true, output: 'html' });
 const qr = qrcode(0, 'M'); qr.addData(LINK); qr.make();
 const qrSvg = qr.createSvgTag({ cellSize: 3, margin: 0, scalable: true });
+const qrOf = (url) => { const q = qrcode(0, 'M'); q.addData(url); q.make(); return q.createSvgTag({ cellSize: 3, margin: 0, scalable: true }); };
 // Ô cuối tập (thầy chốt 25/10 tối; 10/11: chỉ MỘT mã QR của bài học liên quan — hai mã cạnh nhau, máy quét dễ trúng nhầm): chỉ hướng dẫn xem lại bài trên web, không giới thiệu/quảng cáo.
 const gioiThieu = `<div class="gt"><div class="gtq"><div class="qr">${qrSvg}</div></div><div>
 <b>Xem lại bài 17 trên thachlab.id.vn:</b> quét mã bên để mở đúng bài này (lý thuyết, thí nghiệm, tự kiểm tra, bài tập mẫu).</div></div>`;
@@ -152,7 +153,7 @@ h3 i{display:none}h3{font-size:3.9mm;margin:1.5mm 0 1mm}
 ${MOC ? 'h3{font-size:4.3mm}.tag{font-size:2.8mm}' : ''}` : ''}
 </style></head><body${(OFF + 1) % 2 === 0 ? ' class="flip"' : ''}>
 
-${TOM_TAT ? tomTatPages({ m, head, foot, tag, lines, wl, hinh, box, rkTable, rkRow, OFF }) : `<!-- TRANG 1: mục tiêu, dự đoán, II.1 -->
+${TOM_TAT ? tomTatPages({ m, head, foot, tag, lines, wl, hinh, box, rkTable, rkRow, OFF, qrOf }) : `<!-- TRANG 1: mục tiêu, dự đoán, II.1 -->
 <section class="page">
 ${head('BÀI 17 · HẠT NHÂN VÀ NGUYÊN TỬ', 'Vật lí 12 · Chương 4: Vật lí hạt nhân')}
 <h3><i>1</i>Mục tiêu</h3>${tag('1·1')}
