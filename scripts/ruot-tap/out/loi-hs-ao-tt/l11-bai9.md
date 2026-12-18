@@ -1,0 +1,4 @@
+A 0 · B 0 · C 1
+C · tr.129 · Thí nghiệm đo tốc độ xung · "Làm 5 lần (số minh hoạ)" là giọng ghi chú người soạn; giữ vì báo đúng số không phải đo thật.
+Đã tính lại bằng Python: bảng đo t̄ = 1,154 s, v = 8/1,154 = 6,93 m/s; KTN 1A 2D 3B 4A 5D 6B 7C (λ = 0,4 m → 850 Hz); bài toán mẫu λ 0,5 m, 0,25 m, λ′ = 2,21 m; thử thách 0,34 m · 0,02 W/m² · 205,7 km; D1 VD Đ Đ S S, TL C; D2 VD Đ (7,5 s) Đ (4,5 s) Đ (16 m) S, TL 15,6; D3 VD 100 cm, TL B (0,20 m); D4 VD Đ S (1/4) Đ (2,25) Đ, TL 5,0625 → 5,1; D5 VD Đ (2,262 W) S (0,005) Đ (6,0 J) Đ, TL 5,64 → 5,6; D6 VD 252 km, TL C (216); tổng hợp Đ S (0,34 m) Đ (0,0398) S: khớp đáp án in ngược. Mã trang 128·1…139·2, "tr.143", "tr.136–140" đúng. Dòng lời giải (vd k) đủ cho từng ví dụ.
+Dựng lại (TRANG_BAI=128): 16 trang, dư 0–8 mm, katexErr=0. Không sửa nguồn.

@@ -81,6 +81,9 @@ export interface ChieuBai {
 /** Trường tuỳ chọn `trinh_chieu` của LessonWorkedQuestion — viết đè từng phần của bản tự sinh (giữ đúng thứ tự bước). */
 export interface ChieuGhiDe {
   bang?: ChieuBangTrangThai;
+  /** Tóm đề riêng cho bản chiếu: kí hiệu, mỗi ý một dòng ngắn (vd `$q_1=-8{,}0$ nC`, `$q_1', q_2'=?$`) — cột trái hẹp
+   *  nên không dùng câu chữ dài của `tom_de` trang web. Thiếu thì dùng `tom_de`. */
+  tom_de?: { cho: string[]; tim: string[] };
   /** Phần tử thứ i viết đè bước i; `null`/thiếu = giữ bản tự sinh. */
   buoc?: (Partial<Pick<ChieuBuoc, "hoi" | "dong" | "tom_tat">> | null)[];
   bay?: string[];

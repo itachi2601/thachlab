@@ -5,7 +5,8 @@
 // Đáp số mọi bài (BTM, tương tự) tính bằng Python 13/11/2026. Không dùng ảnh Halliday (SVG tự vẽ trong hinh-l10-bai3.mjs).
 // Chạy: node scripts/ruot-tap/l10-bai3.mjs [file.pdf]   → scripts/ruot-tap/out/ruot-tap-vl10-bai3.pdf
 //       node scripts/ruot-tap/l10-bai3.mjs --hinh       → chụp từng hình ở cỡ in vào out/hinh-l10-bai3/
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, yn } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, yn, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai3.mjs';
 import { hinhL10b3 as H } from './hinh-l10-bai3.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -233,6 +234,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [2, 1], kq: [[1, 2], [3]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'đơn vị SI 1·4 · thứ nguyên 2·2 · hai loại sai số 2·3 · con lắc 3·2 · tỉ đối 3·3 · gián tiếp 4·1 · CSCN 4·2 · bẫy 4·3 · bài toán mẫu 5·2 · dạng 1–2 → 6·1 · dạng 3 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'đơn vị SI 1·4 · thứ nguyên 2·2 · hai loại sai số 2·3 · con lắc 3·2 · tỉ đối 3·3 · gián tiếp 4·1 · CSCN 4·2 · bẫy 4·3 · bài toán mẫu 5·2 · dạng 1–2 → 6·1 · dạng 3 → 7·1',
   out: process.argv[2],
 });

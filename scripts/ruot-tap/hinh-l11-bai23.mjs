@@ -130,6 +130,17 @@ export const hinhL11b23 = {
     b += T(98, 146, '40,0', { size: 18 }) + T(266, 84, '?', { a: 'end', w: 700, c: RED });
     return wrap('0 0 300 236', b, cap, 'Điện trở dây nicrom theo nhiệt độ');
   },
+  // ===== Bố cục tóm tắt (tt-l11-bai23.mjs) =====
+  // Đường đặc trưng đo được: điện trở 10 Ω (thẳng qua gốc) và đèn 6 V – 3 W (cong, dốc giảm dần) — số liệu bảng thí nghiệm.
+  dacTrungTT: (cap = 'Nét liền: điện trở 10 Ω. Nét đứt: đèn 6 V – 3 W.') => {
+    let b = truc('dt', { xs: ['1', '2', '3', '4', '5', '6'], ys: ['0,1', '0,2', '0,3', '0,4', '0,5'] });
+    const X = (u) => 56 + (220 * u) / 6, Y = (i) => 196 - 340 * i;
+    b += ln(56, 196, X(5), Y(0.5), INK, SW) + T(X(5) - 6, Y(0.5) - 4, `10 ${OM}`, { a: 'end', size: 18 });
+    const den = [[0, 0], [1, 0.17], [2, 0.26], [3, 0.33], [4, 0.39], [5, 0.45], [6, 0.5]];
+    b += `<polyline points="${den.map(([u, i]) => `${X(u).toFixed(1)},${Y(i).toFixed(1)}`).join(' ')}" fill="none" stroke="${RED}" stroke-width="${SW}" stroke-dasharray="8 5" stroke-linejoin="round"/>`;
+    b += den.slice(1).map(([u, i]) => cham(X(u), Y(i), RED)).join('') + T(X(6), Y(0.36), 'đèn', { a: 'end', c: RED, w: 700 });
+    return wrap('0 0 300 236', b, cap, 'Đường đặc trưng vôn – ampe của điện trở và của bóng đèn');
+  },
   // ===== Bài tương tự =====
   uTheoI: (cap = 'Trục đứng là U, trục ngang là I.') => {
     let b = truc('ui', { y0: 170, H: 140, xs: ['1', '2'], ys: ['2', '4', '6'], xl: 'I (mA)', yl: 'U (V)' });

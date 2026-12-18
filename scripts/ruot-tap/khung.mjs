@@ -59,7 +59,10 @@ export const chon = (n = 10) => `Em chọn: ${fill(n)} <span class="ck"></span>c
 export const MOC = process.env.RUOT_TAP_KIEU === 'moc';
 // Đổi chữ IN HOA thành chữ thường cho tiêu đề: bỏ qua thẻ HTML và mọi thứ trong KaTeX (kí hiệu L, U, °C phải giữ), chỉ đổi từ ≥ 2 chữ viết hoa hết,
 // giữ từ viết tắt (GIU) và viết hoa lại tên riêng (TEN). Thiếu tên nào thì thêm vào TEN.
-const GIU = new Set(['BTVN', 'QR', 'SI', 'THPT', 'LED', 'AC', 'DC', 'GPS', 'MRI', 'PET', 'CT', 'UV', 'II', 'III', 'IV', 'VI', 'VII', 'VIII', 'IX']);
+const GIU = new Set(['BTVN', 'QR', 'SI', 'THPT', 'LED', 'AC', 'DC', 'GPS', 'MRI', 'PET', 'CT', 'UV']);
+// số La Mã chỉ giữ hoa khi đứng sau Chương/Phần hoặc cuối cụm ("LÒ VI SÓNG" → "lò vi sóng", "CHƯƠNG VI" giữ)
+const LAMA = new Set(['II', 'III', 'IV', 'VI', 'VII', 'VIII', 'IX']);
+const giuLaMa = (w, off, s) => LAMA.has(w) && (/(chương|phần|chuong|phan)\s+$/iu.test(s.slice(0, off)) || /^\s*([.,:;)–-]|$)/u.test(s.slice(off + w.length)));
 const TEN = ['Celsius', 'Kelvin', 'Fahrenheit', 'Joule', 'Coulomb', 'Newton', 'Ampère', 'Ampe', 'Ohm', 'Faraday', 'Lenz', 'Lorentz', 'Boyle', 'Charles', 'Gay-Lussac', 'Avogadro', 'Boltzmann', 'Brown', 'Clapeyron', 'Rutherford', 'Bohr', 'Einstein', 'Planck', 'Becquerel', 'Curie', 'Geiger', 'Galilei', 'Archimedes', 'Pascal', 'Hooke', 'Kepler', 'Doppler', 'Young', 'Huygens', 'Maxwell', 'Hertz', 'Volta', 'Watt', 'Oersted', 'Tesla', 'Weber', 'Henry', 'Mariotte', 'Việt Nam', 'Trái Đất', 'Mặt Trời', 'Mặt Trăng', 'PhET'];
 const hoaDau = (x, hoa = true) => {
   let sau = 0, dau = hoa;   // sau > 0: đang ở trong khối KaTeX (đếm span lồng nhau)
@@ -69,14 +72,15 @@ const hoaDau = (x, hoa = true) => {
       return seg;
     }
     if (sau || !seg) return seg;
-    let t = seg.replace(/\p{Lu}[\p{Lu}\p{M}]+/gu, (w) => (GIU.has(w) ? w : w.toLowerCase()));
+    let t = seg.replace(/\p{Lu}[\p{Lu}\p{M}]+/gu, (w, off, s) => (GIU.has(w) || giuLaMa(w, off, s) ? w : w.toLowerCase()));
     for (const ten of TEN) t = t.replace(new RegExp(`(?<![\\p{L}])${ten}(?![\\p{L}])`, 'giu'), ten);
     if (dau && /\p{L}/u.test(t)) { t = t.replace(/\p{L}/u, (c) => c.toUpperCase()); dau = false; }
+    t = t.replace(/(\p{L}[.!?]\s+)(\p{Ll})/gu, (m, a, c) => a + c.toUpperCase());   // giữ hoa sau dấu chấm câu: "Điện trở. Định luật Ohm"
     return t;
   }).join('');
 };
-// 'BÀI 1 · SỰ CHUYỂN THỂ' → 'Bài 1. Sự chuyển thể'; 'BA CÁI BẪY · TRẢ BÀI' → 'Ba cái bẫy, trả bài'
-export const tieuDeThuong = (t) => { const [a, ...r] = t.split(' · '); if (!r.length) return hoaDau(a); return /^BÀI \d+$/i.test(a) ? `${hoaDau(a)}. ${hoaDau(r.join(', '))}` : `${hoaDau(a)}, ${hoaDau(r.join(', '), false)}`; };
+// 'BÀI 1 · SỰ CHUYỂN THỂ' → 'Bài 1. Sự chuyển thể'; 'BÀI 23 · NĂNG LƯỢNG · CÔNG CƠ HỌC' → 'Bài 23. Năng lượng. Công cơ học' (như SGK); 'BÀI 30 · THỰC HÀNH · ĐỘNG LƯỢNG…' → 'Bài 30. Thực hành: động lượng…'; 'BA CÁI BẪY · TRẢ BÀI' → 'Ba cái bẫy, trả bài'
+export const tieuDeThuong = (t) => { const [a, ...r] = t.split(' · '); if (!r.length) return hoaDau(a); return /^BÀI \d+(?:[–-]\d+)?$/i.test(a) ? `${hoaDau(a)}. ${r.map((x, i) => (i && /^THỰC HÀNH$/i.test(r[i - 1]) ? hoaDau(x, false) : hoaDau(x))).join('. ').replace(/^(Thực hành)\. /, '$1: ')}` : `${hoaDau(a)}, ${hoaDau(r.join(', '), false)}`; };
 const SAO = { 'Dễ': '★', 'Trung bình': '★★', 'Khó': '★★★', 'Nâng cao': '★★★' };
 export const BAI_DAU = 14, TRANG_MOI_BAI = 12;
 export const TRANG_DAU = Number(process.env.BOOK_PAGE_START ?? 1);
@@ -409,7 +413,14 @@ export function tachTrang({ start, bai, ghiSau, nhom, catDong, gon = false, noi 
     // trang mới: nếu phần chuyển sang không mở bằng tiêu đề trang thì thêm tiêu đề "(tiếp)" của mục đang dở (tiêu đề trang cuối còn lại ở trang cũ)
     if (moi && !dich.firstElementChild.matches('.top')) {
       const top = [...pg.querySelectorAll(':scope>.top')].at(-1);
-      if (top) { const t = top.cloneNode(true); t.querySelector('small')?.remove(); const b = t.querySelector('b'); if (b) b.textContent = b.textContent.replace(/ \(tiếp\)$/, '') + ' (tiếp)'; dich.prepend(t); }
+      if (top) {
+        const t = top.cloneNode(true); t.querySelector('small')?.remove(); const b = t.querySelector('b'); dich.prepend(t);
+        if (b) {   // tên dài: cắt bớt bằng … để "(tiếp)" giữ một dòng
+          const ten = b.textContent.replace(/ \(tiếp\)$/, ''); b.textContent = 'X'; const h1 = b.getBoundingClientRect().height;
+          b.textContent = ten + ' (tiếp)';
+          for (let n = ten.length; b.getBoundingClientRect().height > h1 * 1.5 && n > 12; n -= 2) b.textContent = ten.slice(0, n).replace(/[\s,.;:–-]+$/, '') + '… (tiếp)';
+        }
+      }
     }
     if (tran(pg)) bao.push(`! trang gốc ${pg.dataset.goc} vẫn tràn ${Math.round((bottomOf(pg) - limitOf(pg)) / MM)} mm (khối không tách được)`);
   }
@@ -466,6 +477,7 @@ export function tachTrang({ start, bai, ghiSau, nhom, catDong, gon = false, noi 
   for (let t = w.nextNode(); t; t = w.nextNode()) {
     if (t.parentElement.closest('.katex,svg,.tag,.foot')) continue;
     let v = t.textContent;
+    for (const m of v.matchAll(/\b(?:tr\.\s?|trang\s)(\d+)/g)) { const n = Number(m[1]); if (n > hi && n <= start + 11) bao.push(`! "${m[0]}" trỏ trang gốc ${n} nhưng bài chỉ có ${old.length} trang gốc (khung giả định 12) — kiểm lại`); }
     v = v.replace(/(?<![\p{L}\d,.])\d+·\d+(?!\d|,\d)/gu, (a) => tagMap[a] ?? a);   // không đụng D5·2 (đáp số bài tương tự), 1,6·10
     v = v.replace(/\b(tr\.\s?|trang\s)(\d+)(\s?[–-]\s?)?(\d+)?/g, (a, p, x, d, y) => p + doi(x, false) + (y ? d + doi(y, true) : d ?? ''));
     if (v !== t.textContent) t.textContent = v;

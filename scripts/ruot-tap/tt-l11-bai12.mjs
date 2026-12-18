@@ -85,7 +85,7 @@ ${head('ĐẾM CỰC ĐẠI, CỰC TIỂU · KHE YOUNG')}
 </ul></div>${H.vanAB()}</div>
 <div class="fx"><div class="ten">Số cực đại, cực tiểu trên đoạn AB (cùng pha, không lấy hai đầu A, B)</div>
 <div class="fxl">Cực đại: ${m('-\\dfrac{AB}{\\lambda}\\lt k\\lt \\dfrac{AB}{\\lambda}')} &nbsp;&nbsp;·&nbsp;&nbsp; Cực tiểu: ${m('-\\dfrac{AB}{\\lambda}-\\dfrac12\\lt k\\lt \\dfrac{AB}{\\lambda}-\\dfrac12')}</div>
-<div class="fxg">${m('k')} nguyên; số giá trị ${m('k')} thoả bất đẳng thức là số điểm</div></div>
+<div class="fxg">${m('k')} nguyên; số giá trị ${m('k')} thoả bất đẳng thức là số điểm cực đại (cực tiểu) trên AB.</div></div>
 <div class="vd"><b>Ví dụ:</b> ${nw(m('AB=5\\ \\mathrm{cm}'))}, ${nw(m('\\lambda=2\\ \\mathrm{cm}'))} nên ${m('\\tfrac{AB}{\\lambda}=2{,}5')}. Cực đại: ${m('k=-2,\\dots,2')}, có 5 điểm. Cực tiểu: ${m('-3\\lt k\\lt 2')}, có 4 điểm.</div>
 ${ktn([2])}
 <h3><i>2</i>Giao thoa ánh sáng: khe Young</h3>${tag('2·2')}
@@ -103,7 +103,7 @@ ${ktn([2])}
 <div class="fxl">${m('i=\\dfrac{\\lambda D}{a}')} &nbsp;&nbsp;·&nbsp;&nbsp; vân sáng: ${m('x_s=k\\,i')} &nbsp;&nbsp;·&nbsp;&nbsp; vân tối: ${m('x_t=\\left(k+\\tfrac12\\right)i')}</div>
 <ul class="dn"><li><span class="ky">${m('i')}</span><span>khoảng vân (m)</span></li><li><span class="ky">${m('D')}</span><span>khoảng cách từ hai khe đến màn (m)</span></li><li><span class="ky">${m('a')}</span><span>khoảng cách hai khe (m)</span></li></ul></div>
 <div class="tt-ly"><ul>
-<li><b>Mở rộng (ngoài SGK) · vân trùng hai bức xạ:</b> hai vân sáng trùng nhau khi ${m('k_1\\lambda_1=k_2\\lambda_2')}, tức ${m('\\tfrac{k_1}{k_2}=\\tfrac{\\lambda_2}{\\lambda_1}=\\tfrac{p}{q}')} (tối giản). Vân trùng gần vân trung tâm nhất cách nó ${m('i_{\\mathrm{tr}}=p\\,i_1=q\\,i_2')}</li>
+<li><b>Mở rộng (ngoài SGK) · vân trùng hai bức xạ:</b> hai vân sáng trùng nhau khi ${m('k_1\\lambda_1=k_2\\lambda_2')}, tức ${m('\\tfrac{k_1}{k_2}=\\tfrac{\\lambda_2}{\\lambda_1}=\\tfrac{p}{q}')} (tối giản). Vân trùng gần vân trung tâm nhất cách nó ${m('i_{\\mathrm{tr}}=p\\,i_1=q\\,i_2')}.</li>
 </ul></div>
 ${ktn([3])}
 ${foot(2)}</section>
@@ -182,7 +182,7 @@ ${foot(7)}</section>
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>3</i>Dạng 3 · Biết số dãy cực đại, tìm bước sóng và tốc độ ★★</h3>${tag('8·1')}
 ${vd('Phần III', `Trên mặt nước có hai nguồn A, B dao động cùng pha, cùng tần số ${nw('10 Hz')}, ${nw('AB = 24 cm')}. Điểm M cách A ${nw('14 cm')}, cách B ${nw('26 cm')} dao động với biên độ cực đại. Giữa M và đường trung trực của AB còn có 3 dãy cực đại khác (không kể đường trung trực). Tốc độ truyền sóng bằng bao nhiêu cm/s?`, 5)}
-${tl('Phần III', `Hai nguồn A, B cùng pha, tần số ${nw('20 Hz')}. Điểm M cách A ${nw('10 cm')}, cách B ${nw('19 cm')} là cực đại; giữa M và đường trung trực của AB còn 2 dãy cực đại khác. Tốc độ truyền sóng bằng bao nhiêu cm/s?`, lines(3) + p3())}
+${tl('Phần III', `Hai nguồn A, B cùng pha, tần số ${nw('20 Hz')}. Điểm M cách A ${nw('10 cm')}, cách B ${nw('19 cm')} là cực đại; giữa M và đường trung trực của AB còn 2 dãy cực đại khác (không kể đường trung trực). Tốc độ truyền sóng bằng bao nhiêu cm/s?`, lines(3) + p3())}
 <h3><i>4</i>Dạng 4 · Khe Young: khoảng vân, bước sóng, loại vân ★★</h3>${tag('8·2')}
 ${vd('Phần II', `Trong thí nghiệm Young về giao thoa ánh sáng đơn sắc, hai khe cách nhau ${nw('0,8 mm')}, màn cách hai khe ${nw('1,6 m')}. Khoảng cách giữa 7 vân sáng liên tiếp đo được là ${nw('6,0 mm')}. Điểm M và N ở cùng một phía vân trung tâm, cách vân trung tâm lần lượt ${nw('4,5 mm')} và ${nw('7,0 mm')}.`
   + p2([`Khoảng vân bằng ${nw('1,0 mm')}.`,

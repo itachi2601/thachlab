@@ -4,7 +4,8 @@
 // Nội dung theo bài web (book/cache/5.json, tải 12/11/2026). Đáp số mọi bài (BTM, tương tự) tính bằng Python 12/11/2026.
 // Chạy: node scripts/ruot-tap/l12-bai4.mjs [file.pdf]   → scripts/ruot-tap/out/ruot-tap-vl12-bai4.pdf
 //       node scripts/ruot-tap/l12-bai4.mjs --hinh       → chụp từng hình ở cỡ in vào out/hinh-l12-bai4/
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, MOC } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, MOC, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l12-bai4.mjs';
 // Kiểu mộc (RUOT_TAP_KIEU=moc): bỏ ô tick tự đánh giá (ô tick là lựa chọn trả lời thì giữ), nhãn viết như lời nói thường
 const ckM = MOC ? '' : ck;
 import { hinhL12b4 as H } from './hinh-l12-bai4.mjs';
@@ -223,6 +224,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [2, 2], kq: [[1, 2], [3, 4]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'dụng cụ 2·1 · đọc đồ thị 2·2 · các bước 3·1 · bẫy 3·2 · thử 3·3 · bảng số liệu 4·1 · sai số 4·4 · bẫy 4·5 · đồ thị 5·1 · dạng 1–2 → 6·1 · dạng 3–4 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'dụng cụ 2·1 · đọc đồ thị 2·2 · các bước 3·1 · bẫy 3·2 · thử 3·3 · bảng số liệu 4·1 · sai số 4·4 · bẫy 4·5 · đồ thị 5·1 · dạng 1–2 → 6·1 · dạng 3–4 → 7·1',
   out: process.argv[2],
 });

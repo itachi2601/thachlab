@@ -7,6 +7,8 @@
 //       node scripts/ruot-tap/l12-bai6.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l12-bai6/ để soát chữ/nét
 import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
 import { hinhL12b6 as H } from './hinh-l12-bai6.mjs';
+import { tomTat, traTT } from './tt-l12-bai6.mjs';
+import { TOM_TAT } from './khung.mjs';
 
 if (process.argv[2] === '--hinh') {
   const { createRequire } = await import('node:module');
@@ -34,7 +36,7 @@ if (process.argv[2] === '--hinh') {
 }
 
 
-const K = khoiTao({ bai: 6, lid: 7, ten: 'ĐỊNH LUẬT BOYLE · ĐỊNH LUẬT CHARLES', lop: 12, baiDau: 5, sub: 'Vật lí 12 · Chương 2: Khí lí tưởng' });
+const K = khoiTao({ bai: TOM_TAT ? 9 : 6, lid: 7, ten: 'ĐỊNH LUẬT BOYLE · ĐỊNH LUẬT CHARLES', lop: 12, baiDau: 5, sub: 'Vật lí 12 · Chương 2: Khí lí tưởng' });
 const { head, h3, foot } = K;
 const fs = (w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
 const tb = (s) => `<div><b>${s}</b><span class="ck" style="float:right;margin:0"></span></div>`;
@@ -241,6 +243,7 @@ await K.dung({
   trang1to5: [p1t, p2t, p3t, p4t, p5t].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'thông số, kenvin, đổi đơn vị 1·4 · Boyle 2·2 · đồ thị p–V 2·2 · Charles 3·2 · đồ thị V–T 3·2 · cột thuỷ ngân 4·1 · bẫy 4·2 · bài toán mẫu 5·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'thông số, kenvin, đổi đơn vị 1·4 · Boyle 2·2 · đồ thị p–V 2·2 · Charles 3·2 · đồ thị V–T 3·2 · cột thuỷ ngân 4·1 · bẫy 4·2 · bài toán mẫu 5·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });

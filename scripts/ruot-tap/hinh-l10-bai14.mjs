@@ -74,6 +74,19 @@ export const hinhL10b14 = {
     b += T(310, 138, 'băng', { a: 'end', c: GREY });
     return wrap('0 0 320 146', b, cap, 'Bánh khúc côn cầu trượt trên băng');
   },
+  // Bản tóm tắt · Dự đoán (theory.src.html 17/12): xe đẩy siêu thị vừa rời tay; chỉ vẽ vận tốc lúc rời tay, không vẽ gì sau đó
+  xeDay: (cap = 'Xe vừa rời tay. Sàn không ma sát, không có không khí.') => {
+    let b = defs('xd');
+    b += dat(10, 310, 150);
+    b += `<path d="M96,70 L226,70 L208,122 L112,122 Z" fill="#fff" stroke="${INK}" stroke-width="${SW}"/>`;
+    b += [128, 160, 192].map((x) => ln(x, 74, x - 4, 118, GREY, 2)).join('') + ln(104, 96, 218, 96, GREY, 2);
+    b += ln(112, 122, 116, 136) + ln(208, 122, 204, 136) + ln(108, 136, 214, 136);
+    b += ln(96, 70, 70, 50) + ln(62, 50, 78, 50, INK, 5);
+    b += `<circle cx="120" cy="143" r="7" fill="#fff" stroke="${INK}" stroke-width="${SW}"/><circle cx="200" cy="143" r="7" fill="#fff" stroke="${INK}" stroke-width="${SW}"/>`;
+    b += arr(130, 30, 210, 30, 'xd', BLUE, '6 4') + T(218, 36, 'v', { c: BLUE, w: 700 });
+    b += T(310, 178, 'sàn', { a: 'end', c: GREY });
+    return wrap('0 0 320 186', b, cap, 'Xe đẩy siêu thị vừa rời tay trên sàn ngang');
+  },
   // Trang 2 · thí nghiệm Galilei: hai máng, hạ dần máng (2)
   haiMang: (cap = 'Thả bi từ độ cao h<sub>0</sub> trên máng (1). Hạ máng (2): 30° → 15° → 5°.') => {
     let b = '';

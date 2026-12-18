@@ -29,6 +29,10 @@ h1,h2{margin:0;line-height:1.15}
 h1{font-size:2.4em} h2{font-size:1.3em}
 p{margin:0}
 ul{margin:0;padding-left:1.1em} li{margin:.12em 0}
+/* ul.cap = ý mẹ (đậm) + ý con thụt vào, gạch đầu dòng: mỗi ý một dòng, phân cấp (thầy chốt 18/12/2026) */
+/* ul.sai = giải thích phương án sai, mỗi phương án một dòng (thầy chốt 18/12/2026) */
+ul.sai{list-style:none;padding-left:0} ul.sai li{margin:.05em 0}
+ul.cap>li{font-weight:700} ul.cap ul{font-weight:400;list-style:"–  ";padding-left:1.3em}
 .giua{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.6vh}
 .hoi{font-weight:800}
 ol.opt{list-style:none;margin:0;padding:0;display:grid;gap:.7vh}
@@ -209,7 +213,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
     <button class="mo" data-mo="a2d">Mở đáp án</button>
     <div class="an" id="a2d" hidden>
       <p><b>A.</b> Cộng có dấu: $-5+1=-4$ nC, chia đều cho hai quả: $-2$ nC mỗi quả. <span class="nho">Ghi vào lề ô 2·1.</span></p>
-      <p class="nho">B: cộng độ lớn rồi chia đôi · C: lấy tổng, quên chia đôi · D: cộng độ lớn.</p>
+      <ul class="nho sai"><li><b>B:</b> cộng độ lớn rồi chia đôi</li><li><b>C:</b> lấy tổng, quên chia đôi</li><li><b>D:</b> cộng độ lớn</li></ul>
     </div>
   </div>
 </section>
@@ -298,7 +302,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
     <button class="mo" data-mo="a4c">Mở đáp án</button>
     <div class="an" id="a4c" hidden>
       <p><b>C.</b> $F\sim\dfrac{|q_1|}{r^2}$: $|q_1|$ giảm 2 thì $F$ giảm 2; $r$ tăng 2 thì $F$ giảm 4. Cả hai: giảm $2\cdot4=8$ lần.</p>
-      <p class="nho">A: chỉ tính $q_1$ · B: chỉ tính $r^2$ · D: lẫn chiều.</p>
+      <ul class="nho sai"><li><b>A:</b> chỉ tính $q_1$</li><li><b>B:</b> chỉ tính $r^2$</li><li><b>D:</b> lẫn chiều</li></ul>
     </div>
   </div>
 </section>
@@ -389,7 +393,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
     <button class="mo" data-mo="a5d">Mở đáp án</button>
     <div class="an" id="a5d" hidden>
       <p><b>B.</b> $\sqrt{3^2+3^2}=3\sqrt2\approx4{,}2$ N</p>
-      <p class="nho">A: cộng thẳng (cùng chiều) · C: trừ (ngược chiều) · D: lấy một lực.</p>
+      <ul class="nho sai"><li><b>A:</b> cộng thẳng (cùng chiều)</li><li><b>C:</b> trừ (ngược chiều)</li><li><b>D:</b> lấy một lực</li></ul>
     </div>
   </div>
 </section>
@@ -397,12 +401,25 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
 <!-- ================= 6. Cân bằng, bẫy, trả bài, đề 1211 ================= -->
 <section class="man" id="m6a">
   <div class="top"><span class="so">6/6 · Cân bằng</span><span>phút 26–30</span><span class="tap">tr.3 · ô 3·3 · dòng 1–3</span></div>
+  <p class="kw">🔑 Hợp lực bằng <span class="o">0</span> · Cùng <span class="o">phương</span> · Ngược <span class="o">chiều</span> · Bằng <span class="o">độ lớn</span></p>
   <div class="hai">
     <div class="fig f6 rong"><svg viewBox="0 0 320 146" role="img" aria-label="Ba điện tích trên một đường thẳng"><defs><marker id="cba" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L7,3.5 L0,7 z" fill="context-stroke"/></marker></defs><defs><marker id="cbb" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L7,3.5 L0,7 z" fill="context-stroke"/></marker></defs><line x1="8" y1="70" x2="312" y2="70" stroke="#8a94ad" stroke-width="2"/><circle cx="50" cy="70" r="15" fill="#fff" stroke="#1c2540" stroke-width="2.8"/><text x="50" y="77" fill="#1c2540" font-size="22" text-anchor="middle" font-weight="700">+</text><text x="50" y="40" fill="#1c2540" font-size="20" text-anchor="middle" font-weight="700">A</text><circle cx="250" cy="70" r="15" fill="#fff" stroke="#1c2540" stroke-width="2.8"/><text x="250" y="77" fill="#1c2540" font-size="22" text-anchor="middle" font-weight="700">+</text><text x="250" y="40" fill="#1c2540" font-size="20" text-anchor="middle" font-weight="700">B</text><circle cx="184" cy="70" r="12" fill="#fff" stroke="#1c2540" stroke-width="2.8"/><text x="184" y="77" fill="#1c2540" font-size="22" text-anchor="middle" font-weight="700">+</text><text x="184" y="40" fill="#1c2540" font-size="20" text-anchor="middle" font-weight="700">C</text><line x1="198" y1="70" x2="230" y2="70" stroke="#b3261e" stroke-width="2.8" marker-end="url(#cba)"/><line x1="170" y1="70" x2="138" y2="70" stroke="#1f5fa8" stroke-width="2.8" stroke-dasharray="7 4" marker-end="url(#cbb)"/><text x="218" y="100" fill="#b3261e" font-size="20" text-anchor="middle" font-weight="700">F<tspan font-size="15" dy="5">1</tspan><tspan dy="-5"> </tspan></text><text x="150" y="100" fill="#1f5fa8" font-size="20" text-anchor="middle" font-weight="700">F<tspan font-size="15" dy="5">2</tspan><tspan dy="-5"> </tspan></text><line x1="50" y1="134" x2="184" y2="134" stroke="#8a94ad" stroke-width="2"/><line x1="50" y1="128" x2="50" y2="140" stroke="#8a94ad" stroke-width="2"/><line x1="184" y1="128" x2="184" y2="140" stroke="#8a94ad" stroke-width="2"/><text x="117" y="128" fill="#1c2540" font-size="20" text-anchor="middle" font-weight="400">r<tspan font-size="15" dy="5">1</tspan><tspan dy="-5"> </tspan></text><line x1="184" y1="134" x2="250" y2="134" stroke="#8a94ad" stroke-width="2"/><line x1="184" y1="128" x2="184" y2="140" stroke="#8a94ad" stroke-width="2"/><line x1="250" y1="128" x2="250" y2="140" stroke="#8a94ad" stroke-width="2"/><text x="217" y="128" fill="#1c2540" font-size="20" text-anchor="middle" font-weight="400">r<tspan font-size="15" dy="5">2</tspan><tspan dy="-5"> </tspan></text></svg></div>
     <div class="ben">
-      <p class="kw">🔑 Hợp lực bằng <span class="o">0</span> · Cùng <span class="o">phương</span> · Ngược <span class="o">chiều</span> · Bằng <span class="o">độ lớn</span></p>
       <p>C nằm trên <b class="o">đường thẳng AB</b>.</p>
-      <p>Cùng dấu: C ở <b class="o">trong</b> đoạn AB, $r_1+r_2=$ <b class="o">AB</b> · trái dấu: C ở <b class="o">ngoài</b>, $|r_1-r_2|=$ <b class="o">AB</b></p>
+      <ul class="cap">
+        <li>Cùng dấu:
+          <ul>
+            <li>C ở <b class="o">trong</b> đoạn AB</li>
+            <li>$r_1+r_2=$ <b class="o">AB</b></li>
+          </ul>
+        </li>
+        <li>Trái dấu:
+          <ul>
+            <li>C ở <b class="o">ngoài</b> đoạn AB</li>
+            <li>$|r_1-r_2|=$ <b class="o">AB</b></li>
+          </ul>
+        </li>
+      </ul>
     </div>
   </div>
 </section>
@@ -434,7 +451,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
     <div class="an" id="t4" hidden><p>Lực giữa hai điện tích điểm: phương đường nối, tỉ lệ thuận $|q_1q_2|$, tỉ lệ nghịch $\varepsilon r^2$ · $F=k\dfrac{|q_1q_2|}{\varepsilon r^2}$ · $F$ (N), $q$ (C), $r$ (m).</p></div>
     <p class="hoi">6. Đặt $q_0$ ở đâu để cân bằng giữa $q_1$, $q_2$?</p>
     <button class="mo" data-mo="t6">Mở câu 6</button>
-    <div class="an" id="t6" hidden><p>Cùng dấu: ở giữa · trái dấu: ở ngoài · gần điện tích nhỏ hơn.</p></div>
+    <div class="an" id="t6" hidden><ul><li>Cùng dấu: ở giữa</li><li>Trái dấu: ở ngoài</li><li>Gần điện tích nhỏ hơn</li></ul></div>
   </div>
 </section>
 
@@ -446,7 +463,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
       <p class="nhin">Thanh thuỷ tinh cọ lụa: electron sang lụa, hai vật nhiễm điện trái dấu. <span class="nho">Rồi đánh dấu ô 1·1.</span></p>
       <button class="mo" data-mo="a6">Mở: đáp án</button>
       <div class="an" id="a6" hidden><p><b>B.</b> Đế giày, quần áo cọ xát làm electron dời từ vật này sang vật kia: ta nhiễm điện, chạm kệ sắt thì electron phóng qua.</p>
-        <p class="nho">A: sàn không chứa điện sẵn · C: điện tích không tự sinh ra, chỉ dời chỗ (bảo toàn).</p></div>
+        <ul class="nho sai"><li><b>A:</b> sàn không chứa điện sẵn</li><li><b>C:</b> điện tích không tự sinh ra, chỉ dời chỗ (bảo toàn)</li></ul></div>
     </div>
   </div>
 </section>

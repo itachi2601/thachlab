@@ -34,6 +34,18 @@ export const hinhL10b4 = {
     b += T(160, 168, 'cửa vào', { a: 'middle' });
     return wrap('0 0 320 176', b, cap, 'Một vòng sân băng');
   },
+  // Tóm tắt · Dự đoán: một vòng sân trường, xuất phát và dừng ở vạch (khớp mở bài web 17/12)
+  sanTruong: (cap = 'Chạy một vòng sát mép sân rồi dừng ở vạch xuất phát.') => {
+    let b = defs('st1');
+    b += `<rect x="16" y="12" width="288" height="128" rx="62" fill="#fff" stroke="${INK}" stroke-width="${SW}"/>`;
+    b += ln(160, 112, 160, 150, INK, 3.4);
+    b += `<rect x="36" y="30" width="248" height="92" rx="44" fill="none" stroke="${BLUE}" stroke-width="2.6" stroke-dasharray="7 5"/>`;
+    b += arr(150, 30, 186, 30, 'st1', BLUE, '', 2.6) + arr(196, 122, 168, 122, 'st1', BLUE, '', 2.6);
+    b += cham(160, 122);
+    b += T(160, 72, 'Đồng hồ: đi 60 m', { a: 'middle', w: 700 }) + T(160, 98, '(số liệu minh hoạ)', { a: 'middle', c: GREY });
+    b += T(160, 168, 'vạch xuất phát', { a: 'middle' });
+    return wrap('0 0 320 176', b, cap, 'Một vòng sân trường');
+  },
   // Trang 2 · toạ độ có dấu trên trục Ox
   trucToaDo: (cap = 'Mỗi vạch 1 m. Toạ độ của M? Của N?') => {
     let b = defs('tt1');

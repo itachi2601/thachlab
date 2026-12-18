@@ -7,7 +7,7 @@
 // Dùng: RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/l11-bai10.mjs → out/ruot-tap-vl11-bai10-tomtat.pdf
 import { hinhL11b10 as H } from './hinh-l11-bai10.mjs';
 
-export const traTT = 'tần số, chu kì 1·1 · dụng cụ, sơ đồ 1·2 · đọc màn dao động kí 2·1 · các bước đo 2·2 · bảng số liệu 2·3 · xử lí sai số 3·1 · nguồn sai số 3·2 · đo bằng điện thoại 3·3 · bẫy 3·4 · bài toán mẫu 3·5 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1';
+export const traTT = 'tần số, chu kì 1·1 · dụng cụ, sơ đồ 1·2 · đọc màn dao động kí 2·1 · các bước đo 2·2 · bảng số liệu 2·3 · xử lí sai số 3·1 · nguồn sai số 3·2 · đo bằng điện thoại 3·3 · bẫy 3·4 · bài toán mẫu 3·5 · dạng 1 7·1 · dạng 2 7·2 · dạng 3 8·1 · dạng 4 8·2 · dạng 5 9·1';
 
 export const tomTat = (K, T) => {
   const { m, head, foot, tag } = K;
@@ -120,7 +120,7 @@ ${head('XỬ LÍ SỐ LIỆU · SAI SỐ · BA CÁI BẪY')}
 <table class="gon"><tr><th>Lần</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
 <tr><th>${m('L')} (ô)</th><td>9,1</td><td>9,0</td><td>9,2</td><td>9,1</td><td>9,0</td></tr>
 <tr><th>${m('f_i')} (Hz)</th><td>439,6</td><td>444,4</td><td>434,8</td><td>439,6</td><td>444,4</td></tr>
-<tr><th>${m('\\Delta f_i')} (Hz)</th><td>1,0</td><td>3,8</td><td>5,8</td><td>1,0</td><td>3,8</td></tr></table>
+<tr><th>${m('\\Delta f_i')} (Hz)</th><td>1,0</td><td>3,9</td><td>5,8</td><td>1,0</td><td>3,9</td></tr></table>
 <div class="tt-ly"><ul>
 <li>${m('\\bar f\\approx440{,}6')} Hz; ${m('\\Delta\\bar f\\approx3{,}1')} Hz; ${m('\\Delta f_{dc}=440{,}6\\cdot\\tfrac{0{,}1}{9{,}1}\\approx4{,}8')} Hz.</li>
 </ul><ul>
@@ -197,7 +197,7 @@ ${foot(6)}</section>
 ${head('BÀI TẬP MẪU', 'Đề theo cấu trúc đề thi tốt nghiệp THPT: Phần I chọn A–D, Phần II Đúng/Sai, Phần III trả lời ngắn')}
 <h3><i>1</i>Dạng 1 · Đọc chu kì, tần số trên màn dao động kí ★</h3>${tag('7·1')}
 ${vd('Phần I', `<div class="fig-side" style="grid-template-columns:1fr 40mm;gap:3mm"><div>Màn dao động kí như hình, núm TIME/DIV ở ${nw('0,5 ms/ô')}. Các chấm đánh dấu những đỉnh sóng liên tiếp. Tần số của âm là</div>${H.man({ cap: 'Chấm: các đỉnh sóng liên tiếp.' })}</div>`
-  + p1([hz('1\\,250') + '.', hz('250') + '.', hz('1\\,000') + '.', hz('1{,}0') + '.']), 0)}
+  + p1([hz('1\\,250') + '.', hz('250') + '.', hz('1\\,000') + '.', hz('1{,}0') + '.']), 2)}
 ${tl('Phần III', `Núm TIME/DIV ở ${nw('2 ms/ô')}; 5 chu kì liên tiếp chiếm ${nw('9,0 ô')}. Tần số của âm bằng bao nhiêu Hz? <i>(Kết quả làm tròn đến hàng đơn vị.)</i>`, lines(3) + p3())}
 <h3><i>2</i>Dạng 2 · Chọn độ chia và số chu kì ★★</h3>${tag('7·2')}
 ${vd('Phần II', `Đo một âm đơn ${nw('500 Hz')} bằng dao động kí có màn rộng 10 ô ngang; mỗi lần đọc bề rộng có thể lệch ${nw('0,1 ô')}.`
@@ -225,9 +225,9 @@ ${vd('Phần II', `Một nhóm đo âm thoa ghi ${nw('440 Hz')}, được ${m('f
   + p2([`Khoảng giá trị đo được không chứa ${nw('440 Hz')}.`,
         'Đo thêm nhiều lần rồi lấy trung bình sẽ đưa kết quả về gần 440 Hz.',
         'Núm biến thiên chưa về CAL gây sai số hệ thống, mọi lần đo lệch cùng chiều.',
-        `Sai số tỉ đối của kết quả khoảng ${nw('1,1 %')}.`]), 2)}
+        `Sai số tỉ đối của kết quả khoảng ${nw('1,1 %')}.`]), 3)}
 ${tl('Phần I', 'Trường hợp nào sau đây gây sai số ngẫu nhiên?'
-  + p1(['Núm biến thiên của TIME/DIV chưa về CAL.', 'Mắt đọc vị trí đỉnh sóng lúc thừa lúc thiếu 0,1 ô.', 'Thang thời gian của phần mềm chạy nhanh 2 %.', 'Dùng nhầm độ chia 1 ms/ô thay cho 0,5 ms/ô suốt buổi.'], true), chon())}
+  + p1(['Núm biến thiên của TIME/DIV chưa về CAL.', 'Mắt đọc vị trí đỉnh sóng lúc thừa lúc thiếu 0,1 ô.', 'Thang thời gian của phần mềm chạy nhanh 2 %.', 'Dùng nhầm 1 ms/ô thay cho 0,5 ms/ô suốt buổi.'], true), chon())}
 <h3><i>6</i>Bài tổng hợp: đo bằng ghi âm điện thoại</h3>
 ${tl('Phần II · gộp dạng 1, 3, 5', `Ghi âm âm thoa ghi ${nw('440 Hz')}, phóng to dạng sóng, đọc thời gian ${m('t')} của 10 chu kì liên tiếp ở ba đoạn: ${nw('22,6 ms; 22,8 ms; 22,7 ms')}.`
   + p2([`Tần số tính từ đoạn thứ nhất khoảng ${nw('442 Hz')}.`,

@@ -5,7 +5,8 @@
 // thử thách ⭐–⭐⭐⭐, 5 dạng bài tập mẫu. Đáp số Bài tương tự (tuongTu.dap) tính bằng Python 12/11/2026.
 // Chạy: node scripts/ruot-tap/l12-bai5.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl12-bai5.pdf
 //       node scripts/ruot-tap/l12-bai5.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l12-bai5/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l12-bai5.mjs';
 import { hinhL12b5 as H } from './hinh-l12-bai5.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -33,7 +34,7 @@ if (process.argv[2] === '--hinh') {
   process.exit(0);
 }
 
-const K = khoiTao({ bai: 5, lid: 6, ten: 'THUYẾT ĐỘNG HỌC PHÂN TỬ CHẤT KHÍ', lop: 12, baiDau: 5, sub: 'Vật lí 12 · Chương 2: Khí lí tưởng' });
+const K = khoiTao({ bai: TOM_TAT ? 8 : 5, lid: 6, ten: 'THUYẾT ĐỘNG HỌC PHÂN TỬ CHẤT KHÍ', lop: 12, baiDau: 5, sub: 'Vật lí 12 · Chương 2: Khí lí tưởng' });
 const { head, h3, foot } = K;
 const fs = (w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
 const tb = (s) => `<div><b>${s}</b><span class="ck" style="float:right;margin:0"></span></div>`;
@@ -233,6 +234,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang: [...dang, ...dang2], tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'Brown 1·4 · Nhỏ – Loạn – Đập 2·1 · ống khói trắng 2·2 · khí lí tưởng 3·1 · mol, N<sub>A</sub>, 22,4 lít 3·2 · bẫy 4·1 · bài toán mẫu 5·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'Brown 1·4 · Nhỏ – Loạn – Đập 2·1 · ống khói trắng 2·2 · khí lí tưởng 3·1 · mol, N<sub>A</sub>, 22,4 lít 3·2 · bẫy 4·1 · bài toán mẫu 5·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });

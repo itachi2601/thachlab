@@ -6,7 +6,8 @@
 // Đáp số Bài tương tự (tuongTu.dap) tính bằng Python 13/11/2026 (bản tính ghi trong phiên; số nguyên/1 chữ số thập phân nên đối chiếu tay được).
 // Chạy: node scripts/ruot-tap/l10-bai7.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl10-bai7.pdf
 //       node scripts/ruot-tap/l10-bai7.mjs --hinh           → chụp từng hình ở cỡ in (50 mm) vào out/hinh-l10-bai7/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai7.mjs';
 import { hinhL10b7 as H } from './hinh-l10-bai7.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -247,6 +248,7 @@ await K.dung({
   trang1to5: ttCss + [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [2, 2], kq: [[1, 2], [3, 4]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: `quãng đường, độ dịch chuyển 1·4 · phương trình 2·1 · vẽ đồ thị 2·2 · độ dốc 3·1 · đọc đồ thị 3·2 · bẫy 3·3 · bài toán mẫu 4·2 · dạng 1–2 ${m('\\to')} 6·1 · dạng 3–4 ${m('\\to')} 7·1`,
+  tomTat,
+  tra: TOM_TAT ? traTT : `quãng đường, độ dịch chuyển 1·4 · phương trình 2·1 · vẽ đồ thị 2·2 · độ dốc 3·1 · đọc đồ thị 3·2 · bẫy 3·3 · bài toán mẫu 4·2 · dạng 1–2 ${m('\\to')} 6·1 · dạng 3–4 ${m('\\to')} 7·1`,
   out: process.argv[2],
 });

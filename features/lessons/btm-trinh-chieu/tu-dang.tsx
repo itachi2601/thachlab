@@ -109,7 +109,7 @@ export function tuDang(q: LessonWorkedQuestion, idx: number): ChieuBai {
     stt: idx,
     dang: ten.join(" · ") || undefined,
     de_html: q.problem_html ?? q.body_html,
-    tom_de: q.tom_de?.cho?.length || q.tom_de?.tim?.length ? q.tom_de : undefined,
+    tom_de: de?.tom_de?.cho?.length ? de.tom_de : q.tom_de?.cho?.length || q.tom_de?.tim?.length ? q.tom_de : undefined,
     kien_thuc_html: kienThuc,
     hinh: tool ? ({ layer, step }) => <Hinh tool={tool} layer={layer} step={step} /> : undefined,
     bang: de?.bang,
