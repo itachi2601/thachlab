@@ -252,6 +252,11 @@ Thầy nói "làm ruột sách chương X lớp Y" → phiên chính KHÔNG so�
 - 2026-12-18 · Cân trang cuối không đếm dòng `.dap` → chừa ~10 mm; chạy `RUOT_TAP_DO=1` ngay lần dựng đầu để thấy khối chặn; mỗi ý một `<ul>` riêng để tách được, không đặt hình nổi ở đầu mục.
 - 2026-12-18 · Cấm tách `.fx/.bay/.chot` làm 5 bài hở 40–93 mm → giữ cho tách; đổi CSS dùng chung (pa1 một cột) phải dựng lại MỌI quyển, bài 34 hở 93 mm vì vậy.
 - 2026-12-18 · `.pdf.html` giữ nhãn Tập/trang gốc, chỉ PDF được đánh số lại → soát "Xem lại ở Tập" bằng `pdftotext`; nhãn đứng trước dấu phẩy ("7·1, 7·2") từng không đánh số lại (đã sửa regex `(?!\d|,\d)`); trang 2 QR → cắt nửa trang rồi giải mã từng mã.
+- 2026-12-18 · VL11 b1–15 tóm tắt: 6 agent Opus song song × 4 phiên đốt cạn hạn mức 5 giờ giữa chừng (file dở bỏ lại) → mỗi phiên tối đa 2 agent; agent bị cắt thì `SendMessage` làm tiếp, không viết lại.
+- 2026-12-18 · Bản đầu ra 18–19 trang vì 7 câu Kiểm tra nhanh một cột (36–46 mm/câu) và hình trong mọi Ví dụ → đặt hạn ≤16 trang trong prompt; phương án ngắn xếp hai cột; chỉ giữ hình Ví dụ khi dạng là đọc hình.
+- 2026-12-18 · Hình xếp cạnh câu Kiểm tra nhanh thành khối 53 mm không tách → trang hở 50 mm; tiêu đề mục + khối <15 mm bị `gon` đẩy sang trang sau → hở 50–58 mm → hình nổi trong lý thuyết, bớt vài mm khối trên (`\tfrac`).
+- 2026-12-18 · Chữ "đ" trong KaTeX rơi phông (W_đ) → in W_d như VL10 Ch.4; `div` chưa đóng làm nhãn chân trang cũ in đè giữa trang (bắt được nhờ HS ảo, không qua bộ đo mm) → nhãn lạc thì đếm thẻ trước.
+- 2026-12-18 · `jsqr` không có trong `book/node_modules` → giải mã bằng `npx tsx scripts/ruot-tap/giai-ma-qr.mts <ảnh cắt sát mã>` (cắt nửa trang không đọc được mã thứ hai).
 
 ## Nhật ký rút kinh nghiệm
 - 2026-10-07 · Đổi `①`, `✓`, `<`, chỉ số dưới unicode bằng regex trên cả chuỗi làm vỡ KaTeX và SVG → tách token (svg / `$…$` / văn bản) rồi xử lý riêng (`bw.to_print`); trong math dùng `\boxed`, `\checkmark`, `\lt`/`\gt`.
