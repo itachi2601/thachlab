@@ -1,6 +1,7 @@
 // Ruột tập VL12 – Bài 18 · An toàn phóng xạ (lesson id 19). Khung: khung.mjs; hình: hinh-ch4.mjs.
 // Chạy: node scripts/ruot-tap/bai18.mjs [file.pdf] → scripts/ruot-tap/out/ruot-tap-vl12-bai18.pdf
-import { khoiTao, m, lines, wl, fill as f, nw, exp, ck, box, opt, chon, rkHai, hinh } from './khung.mjs';
+import { khoiTao, TOM_TAT, m, lines, wl, fill as f, nw, exp, ck, box, opt, chon, rkHai, hinh } from './khung.mjs';
+import { tomTat, traTT } from './tt-bai18.mjs';
 const K = khoiTao({ bai: 21, baiDau: 17, lid: 19, gon: true, ten: 'AN TOÀN PHÓNG XẠ' });
 const { head, h3, foot } = K;
 const fs = (w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
@@ -192,6 +193,7 @@ await K.dung({
   trang1to5: ttCss + [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 3], kq: [[1, 2, 3], [4, 5, 6]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'tác hại 1·4 · liều Gy–Sv 1·5 · mốc liều 2·1 · ba nguyên tắc 2·2 · bảng đo 2·3 · biển, y tế, chất thải 2·4 · bẫy 3·1 · dạng 1–3 → 6·1 · dạng 4–6 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'tác hại 1·4 · liều Gy–Sv 1·5 · mốc liều 2·1 · ba nguyên tắc 2·2 · bảng đo 2·3 · biển, y tế, chất thải 2·4 · bẫy 3·1 · dạng 1–3 → 6·1 · dạng 4–6 → 7·1',
   out: process.argv[2],
 });
