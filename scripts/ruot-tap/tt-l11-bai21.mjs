@@ -20,10 +20,10 @@ export const tomTat = (K, T) => {
     1: { de: `Mắc nối tiếp pin ${V(9)}, tụ ${uF(1000)} và đèn LED. LED loé lên rồi tắt hẳn dù pin vẫn còn nối. Vì sao?`, ops: ['Pin hết điện ngay sau cú loé.', 'Điện tích xuyên qua điện môi rồi mất.', 'Đèn LED cháy vì dòng quá lớn.', 'Tụ nạp đầy nên dòng ngừng hẳn.'], doc: true },
     2: { de: 'Từ bảng đo ở mục 2, nên báo điện dung của tụ là bao nhiêu?', ops: ['490 µF, lấy theo lần đo đầu tiên.', '470 µF, vì trên vỏ ghi như vậy.', 'Khoảng 480 µF, trung bình năm lần đo.', '4800 µF, lấy Q lớn nhất trong bảng.'], doc: true },
     3: { de: 'Cùng một tụ, nạp ở hiệu điện thế gấp đôi thì năng lượng của tụ', ops: ['tăng 4 lần.', 'tăng 2 lần.', 'không đổi.', 'giảm 2 lần.'] },
-    4: { de: `Một tụ đang nối nguồn ${V(6)}. Đổi sang nguồn ${V(12)} thì điện dung của tụ`, ops: ['giảm một nửa.', 'không đổi.', 'tăng gấp đôi.', 'tăng gấp bốn.'] },
-    5: { de: `Hai tụ ${uF(4)} và ${uF(12)} ghép nối tiếp. Điện dung của bộ là`, ops: [uF(16), uF(8), uF(4), uF(3)] },
+    4: { de: `Hai tụ ${uF(4)} và ${uF(12)} ghép nối tiếp. Điện dung của bộ là`, ops: [uF(16), uF(8), uF(4), uF(3)] },
+    5: { de: `Một tụ đang nối nguồn ${V(6)}. Đổi sang nguồn ${V(12)} thì điện dung của tụ`, ops: ['giảm một nửa.', 'không đổi.', 'tăng gấp đôi.', 'tăng gấp bốn.'] },
     6: { de: 'Tụ phẳng nạp xong thì ngắt khỏi nguồn, rồi kéo hai bản ra xa gấp đôi. Hiệu điện thế giữa hai bản', ops: ['tăng gấp đôi.', 'không đổi.', 'giảm một nửa.', 'tăng gấp bốn.'] },
-    7: { de: `Hai tụ ${m('C_1=2\\ \\mu\\mathrm F')} và ${m('C_2=6\\ \\mu\\mathrm F')} ghép nối tiếp vào nguồn ${V(16)}. Hiệu điện thế trên tụ ${C1} là`, ops: [V(4), V(8), V(12), V(16)] },
+    7: { de: `Hai tụ ${m('C_1=2\\ \\mu\\mathrm F')}, ${m('C_2=6\\ \\mu\\mathrm F')} nối tiếp vào nguồn ${V(16)}. Hiệu điện thế trên ${C1} là`, ops: [V(4), V(8), V(12), V(16)] },
   });
 
   return `
@@ -76,12 +76,12 @@ ${head('ĐIỆN DUNG · ĐO Q THEO U · C DO CẤU TẠO')}
 </ul></div>
 <div class="vd"><b>Ví dụ:</b> tụ đèn flash ${uF(150)} nạp tới ${V(300)} (mạch tăng áp đưa 3 V của pin lên) tích ${m('Q=150\\cdot10^{-6}\\cdot300=0{,}045\\ \\mathrm C')}.</div>
 <h3><i>2</i>Thí nghiệm đo: Q theo U của tụ ghi “470 µF – 16 V”</h3>${tag('2·2')}
-<div class="tt-ly fig-side" style="grid-template-columns:1fr 50mm"><div>
+<div class="tt-ly"><div class="fig-side" style="grid-template-columns:1fr 50mm"><div>
 <table class="gon"><tr><th>${m('U\\ (\\mathrm V)')}</th><td>2</td><td>4</td><td>6</td><td>8</td><td>10</td></tr>
 <tr><th>${m('Q\\ (\\mu\\mathrm C)')}</th><td>980</td><td>1900</td><td>2890</td><td>3820</td><td>4800</td></tr>
 <tr><th>${m('Q/U\\ (\\mu\\mathrm F)')}</th><td>490</td><td>475</td><td>482</td><td>478</td><td>480</td></tr></table>
 <ul><li><b>Rút ra:</b> ${m('Q')} tỉ lệ thuận với ${m('U')}; tỉ số ${m('Q/U')} gần như không đổi, đó là ${m('C')} của tụ.</li></ul>
-</div>${H.doThiQU()}</div>
+</div>${H.doThiQU()}</div></div>
 ${ktn([2])}
 <h3><i>3</i>Điện dung do cấu tạo quyết định</h3>${tag('2·3')}
 <div class="tt-ly"><ul style="margin-top:0">
@@ -104,13 +104,13 @@ ${foot(2)}</section>
 <section class="page">
 ${head('NĂNG LƯỢNG · GHÉP TỤ · BA CÁI BẪY')}
 <h3><i>1</i>Năng lượng của tụ</h3>${tag('3·1')}
+<div class="tt-ly"><div class="fx" style="margin-top:0"><div class="ten">Năng lượng của tụ điện</div>
+<div class="fxl">${m('W=\\tfrac12QU=\\tfrac12CU^2=\\dfrac{Q^2}{2C}')}</div></div></div>
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 40mm"><div>
-<div class="fx" style="margin-top:0"><div class="ten">Năng lượng của tụ điện</div>
-<div class="fxl">${m('W=\\tfrac12QU=\\tfrac12CU^2=\\dfrac{Q^2}{2C}')}</div></div>
-<ul><li>Năng lượng nằm trong điện trường giữa hai bản. Lúc nạp, ${m('U')} tăng dần từ 0, nên ${m('W')} là diện tích tam giác dưới đường ${m('Q')}–${m('U')}: có ${m('\\tfrac12')}.</li>
+<ul style="margin-top:0"><li>Năng lượng nằm trong điện trường giữa hai bản. Lúc nạp, ${m('U')} tăng dần từ 0, nên ${m('W')} là diện tích tam giác dưới đường ${m('Q')}–${m('U')}: có ${m('\\tfrac12')}.</li>
 <li>Còn nối nguồn (${m('U')} giữ nguyên): dùng ${m('\\tfrac12CU^2')}. Đã ngắt nguồn (${m('Q')} giữ nguyên): dùng ${m('Q^2/(2C)')}.</li></ul>
 </div>${H.tamGiac()}</div>
-<div class="vd"><b>Ví dụ:</b> tụ flash ${uF(150)} nạp tới ${V(300)}: ${m('W=\\tfrac12\\cdot150\\cdot10^{-6}\\cdot300^2\\approx6{,}75\\ \\mathrm J')}, xả trong khoảng 1 ms.</div>
+<div class="vd"><b>Ví dụ:</b> tụ flash ${uF(150)}, ${V(300)}: ${m('W=\\tfrac12\\cdot150\\cdot10^{-6}\\cdot300^2\\approx6{,}75\\ \\mathrm J')}, xả trong 1 ms.</div>
 ${ktn([3])}
 <h3><i>2</i>Ghép tụ: nối tiếp và song song</h3>${tag('3·2')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 40mm"><div>
@@ -123,12 +123,13 @@ ${ktn([3])}
 <div class="tt-ly"><ul style="margin-top:0">
 <li>Hai tụ nối tiếp: ${m('C=\\dfrac{C_1C_2}{C_1+C_2}')}. Công thức ghép đúng khi các tụ <b>chưa tích điện</b>; tụ đã tích sẵn thì dùng bảo toàn điện tích.</li>
 </ul></div>
+${ktn([4])}
 <h3><i>3</i>Ba cái bẫy hay sập</h3>${tag('3·3')}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
 <div class="trap"><span><b>“${m('C=Q/U')} nên tăng ${m('U')} thì ${m('C')} giảm.”</b> ${m('C=Q/U')} là cách tính, không phải cái làm ra ${m('C')}. Cấu tạo không đổi thì ${m('C')} không đổi, chỉ ${m('Q')} đổi theo ${m('U')}.</span></div>
 <div class="trap"><span><b>Nối tiếp mà “chia đều ${m('U')}” hay cộng thẳng ${m('C')}.</b> Nối tiếp: ${m('Q')} bằng nhau nên ${m('U_i=Q/C_i')}, tụ ${m('C')} nhỏ gánh ${m('U')} lớn; ${m('C')} bộ nhỏ hơn tụ nhỏ nhất.</span></div>
 <div class="trap"><span><b>Quên hỏi “còn nối nguồn hay đã ngắt?”.</b> Còn nối: ${m('U')} giữ nguyên, ${m('Q=CU')} đổi theo ${m('C')}. Đã ngắt: ${m('Q')} giữ nguyên, ${m('U=Q/C')} đổi theo ${m('C')}.</span></div></div>
-${ktn([4, 5, 6])}
+${ktn([5, 6])}
 <h3><i>4</i>Bài toán mẫu: hai tụ nối tiếp</h3>${tag('3·4')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 40mm"><div>
 <p style="margin-top:0">Hai tụ chưa tích điện, ${m('C_1=3\\ \\mu\\mathrm F')} và ${m('C_2=6\\ \\mu\\mathrm F')}, ghép nối tiếp rồi nối vào nguồn ${m('U=12\\ \\mathrm V')}. Tính điện dung của bộ, điện tích và hiệu điện thế mỗi tụ, năng lượng của bộ.</p>
@@ -137,6 +138,7 @@ ${ktn([4, 5, 6])}
 <li>${u('U_1=Q/C_1=8\\ \\mathrm V')}, ${u('U_2=Q/C_2=4\\ \\mathrm V')}; kiểm: ${u('U_1+U_2=12\\ \\mathrm V')}, tụ ${m('C')} nhỏ gánh ${m('U')} lớn.</li>
 <li>${m('W=\\tfrac12CU^2=\\tfrac12\\cdot2\\cdot10^{-6}\\cdot12^2=1{,}44\\cdot10^{-4}\\ \\mathrm J=144\\ \\mu\\mathrm J')}.</li>
 </ul></div>${H.baiMau()}</div>
+${ktn([7])}
 ${foot(3)}</section>
 
 <!-- TRANG 4–5: ghi chú sau buổi học (Cornell) -->
@@ -159,11 +161,11 @@ ${foot(5)}</section>
 ${head('BÀI TẬP VỀ NHÀ · THỬ THÁCH')}
 ${K.btvn()}
 <h3><i>2</i>Thử thách phân tầng</h3>
+${thuThach([['★', `Tụ ${uF(20)} nối vào nguồn ${V(10)}. Tính điện tích và năng lượng của tụ.`, 0]])}${'<div class="lg"></div>'.repeat(2)}
 <div class="fig-side" style="grid-template-columns:1fr 42mm"><div>${thuThach([
-    ['★', `Tụ ${uF(20)} nối vào nguồn ${V(10)}. Tính điện tích và năng lượng của tụ.`, 2],
     ['★★', `Tụ ${uF(2)} và tụ ${uF(4)}, mỗi tụ chịu tối đa ${V(50)}, ghép nối tiếp. Bộ chịu được hiệu điện thế tối đa bao nhiêu vôn?`, 3],
-    ['★★★', 'Tụ phẳng nạp xong rồi ngắt nguồn, kéo hai bản ra xa gấp đôi. Năng lượng của tụ tăng hay giảm? Phần chênh lệch đến từ đâu?', 4],
   ])}</div>${H.thuThach()}</div>
+${thuThach([['★★★', 'Tụ phẳng nạp xong rồi ngắt nguồn, kéo hai bản ra xa gấp đôi. Năng lượng của tụ tăng hay giảm? Phần chênh lệch đến từ đâu?', 0]])}${'<div class="lg"></div>'.repeat(3)}
 <h3><i>3</i>Mô phỏng PhET · video thí nghiệm</h3>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:4mm">${phet([
     ['capacitor-lab-basics', 'Điện dung của tụ điện', wl('Dự đoán (tăng S thì C?):', 1) + wl('Thấy:', 2)],
@@ -176,12 +178,12 @@ ${foot(6)}</section>
 ${head('BÀI TẬP MẪU', 'Đề theo cấu trúc đề thi tốt nghiệp THPT: Phần I chọn A–D, Phần II Đúng/Sai, Phần III trả lời ngắn')}
 <h3><i>1</i>Dạng 1 · Điện dung C = Q/U và đổi đơn vị ★</h3>${tag('7·1')}
 ${vd('Phần I', `Nối hai bản của tụ điện A vào nguồn có hiệu điện thế ${V('9{,}0')}. Khi nạp đầy, tụ A tích điện tích ${uC(63)}. Điện dung của tụ A là`
-  + p1([uF('7{,}0'), uF(567), uF('0{,}14'), u('7{,}0\\ \\mathrm{nF}')]), 0)}
+  + p1([uF('7{,}0'), uF(567), uF('0{,}14'), u('7{,}0\\ \\mathrm{nF}')]), 2)}
 ${tl('Phần III', `Một tụ điện có ghi “${nw('220 µF – 16 V')}”. Điện tích lớn nhất mà tụ có thể tích được là bao nhiêu milicoulomb (mC)? <i>(Kết quả làm tròn đến chữ số hàng phần trăm.)</i>`, lines(2) + p3())}
 <h3><i>2</i>Dạng 2 · Năng lượng của tụ điện ★</h3>${tag('7·2')}
 ${vd('Phần III', `Một tụ điện có điện dung ${uF(50)} được nạp tới hiệu điện thế ${V(40)}. Năng lượng của tụ bằng bao nhiêu milijun (mJ)?`, 3)}
 ${tl('Phần I', `Máy khử rung tim dùng một tụ điện ${uF(100)} nạp tới hiệu điện thế ${V(2000)}. Năng lượng của tụ là`
-  + p1([u('0{,}20\\ \\mathrm J'), u('100\\ \\mathrm J'), u('200\\ \\mathrm J'), u('400\\ \\mathrm J')]), chon())}
+  + p1([u('0{,}20\\ \\mathrm J'), u('100\\ \\mathrm J'), u('200\\ \\mathrm J'), u('400\\ \\mathrm J')]), lines(2) + chon())}
 ${foot(7)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
@@ -203,7 +205,7 @@ ${vd('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 38mm">
         `Công cần thực hiện để kéo hai bản ra xa là ${u('0{,}45\\ \\mathrm{mJ}')}.`]), 4)}
 ${tl('Phần III', `Một tụ phẳng không khí có điện dung ${u('20\\ \\mathrm{nF}')} được nạp tới ${V(100)} rồi ngắt khỏi nguồn. Kéo hai bản ra xa cho tới khi khoảng cách giữa hai bản tăng gấp đôi. Công cần thực hiện bằng bao nhiêu microjun (µJ)?`, lines(3) + p3())}
 <h3><i>6</i>Bài tổng hợp: hai tụ ghép</h3>${tag('9·2')}
-${tl('Phần II · gộp dạng 1–4', `Hai tụ chưa tích điện ${m('C_1=2\\ \\mu\\mathrm F')} và ${m('C_2=8\\ \\mu\\mathrm F')}, mỗi tụ chịu hiệu điện thế tối đa ${V(50)}.`
+${tl('Phần II · gộp dạng 1, 2, 4', `Hai tụ chưa tích điện ${m('C_1=2\\ \\mu\\mathrm F')} và ${m('C_2=8\\ \\mu\\mathrm F')}, mỗi tụ chịu hiệu điện thế tối đa ${V(50)}.`
   + p2([`Ghép song song, điện dung của bộ là ${uF(10)}.`,
         `Ghép nối tiếp rồi nối vào nguồn ${V(50)}, hiệu điện thế trên tụ ${C1} là ${V(10)}.`,
         `Ghép nối tiếp rồi nối vào nguồn ${V(50)}, năng lượng của bộ là ${u('2{,}0\\ \\mathrm{mJ}')}.`,

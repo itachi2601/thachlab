@@ -159,9 +159,9 @@ ${K.btvn()}
 <h3><i>2</i>Thử thách phân tầng</h3>
 ${thuThach([
     ['★', `Gần mặt đất có điện trường ${m('E=120\\ \\mathrm{V/m}')} hướng thẳng xuống, coi là đều. Chọn mốc điện thế ở mặt đất, tính điện thế tại điểm cao ${u('4', 'm')}.`, 2],
-    ['★★', `Ở bài toán mẫu (mục 3·2), electron rời bản âm với vận tốc bằng 0. Tính tốc độ của electron khi tới bản dương; ${e19}, ${nw(m('m_e=9{,}1\\cdot10^{-31}\\ \\mathrm{kg}'))}.`, 3],
-    ['★★★', `Hai bản của bài toán mẫu đặt nằm ngang. Một hạt bụi tích điện âm, khối lượng ${nw(m('9{,}8\\cdot10^{-13}\\ \\mathrm{kg}'))}, lơ lửng đứng yên giữa hai bản; ${nw(m('g=9{,}8\\ \\mathrm{m/s^2}'))}, ${e19}. Bản nào phải ở trên? Hạt mang khoảng bao nhiêu electron thừa?`, 4],
-  ])}
+    ['★★', `Ở bài toán mẫu hai bản song song, electron rời bản âm với vận tốc bằng 0. Tính tốc độ của electron khi tới bản dương; ${e19}, ${nw(m('m_e=9{,}1\\cdot10^{-31}\\ \\mathrm{kg}'))}.`, 3],
+    ['★★★', `Hai bản của bài toán mẫu đặt nằm ngang. Hạt bụi tích điện âm, ${nw(m('m=9{,}8\\cdot10^{-13}\\ \\mathrm{kg}'))}, lơ lửng giữa hai bản; ${nw(m('g=9{,}8\\ \\mathrm{m/s^2}'))}. Bản nào phải ở trên? Hạt thừa bao nhiêu electron?`, 0],
+  ])}${'<div class="lg"></div>'.repeat(3)}
 <h3><i>3</i>Mô phỏng PhET</h3>
 ${phet([['charges-and-fields', 'Điện tích và điện trường', `<div style="margin:.6mm 0 0">Kéo một điện tích dương vào sân, bật “Hiệu thế”. Đặt dụng cụ đo điện thế ở hai điểm A, B (A gần điện tích hơn) rồi lấy hiệu hai số chỉ.</div>${wl('Dự đoán: V<sub>A</sub> lớn hay nhỏ hơn V<sub>B</sub>?', 1)}${wl('Thấy:', 1)}`]])}
 ${foot(6)}</section>
@@ -171,9 +171,9 @@ ${foot(6)}</section>
 ${head('BÀI TẬP MẪU', 'Đề theo cấu trúc đề thi tốt nghiệp THPT: Phần I chọn A–D, Phần II Đúng/Sai, Phần III trả lời ngắn')}
 <h3><i>1</i>Dạng 1 · Công của lực điện và độ giảm thế năng ★</h3>${tag('7·1')}
 ${vd('Phần I', `<div class="fig-side" style="grid-template-columns:1fr 40mm"><div>Điện tích ${m('q=+2{,}0\\ \\mu\\mathrm C')} đi từ M đến N theo một đường cong bất kì trong điện trường đều ${m('E=3000\\ \\mathrm{V/m}')}. Hình chiếu của MN lên đường sức dài ${u('4{,}0', 'cm')}, N lệch theo chiều đường sức so với M. Công của lực điện ${AMN} là</div>${H.duongD1('Đi cong hay đi thẳng: hình chiếu vẫn là 4,0 cm.')}</div>`
-  + p1([u('2{,}4\\cdot10^{-4}', 'J'), u('-2{,}4\\cdot10^{-4}', 'J'), u('2{,}4\\cdot10^{-2}', 'J'), `0, vì đi theo đường cong.`]), 0)}
+  + p1([u('2{,}4\\cdot10^{-4}', 'J'), u('-2{,}4\\cdot10^{-4}', 'J'), u('2{,}4\\cdot10^{-2}', 'J'), `0, vì đi theo đường cong.`]), 2)}
 ${tl('Phần I', `Điện tích ${m('q=-3{,}0\\ \\mu\\mathrm C')} đi từ M đến N trong điện trường đều ${m('E=2000\\ \\mathrm{V/m}')}; N lệch <b>ngược</b> chiều đường sức ${u('5{,}0', 'cm')} so với M. Thế năng điện của ${m('q')}`
-  + p1([`tăng ${u('3{,}0\\cdot10^{-4}', 'J')}.`, `giảm ${u('3{,}0\\cdot10^{-4}', 'J')}.`, `tăng ${u('3{,}0\\cdot10^{-2}', 'J')}.`, 'không đổi.']), chon())}
+  + p1([`tăng ${u('3{,}0\\cdot10^{-4}', 'J')}.`, `giảm ${u('3{,}0\\cdot10^{-4}', 'J')}.`, `tăng ${u('3{,}0\\cdot10^{-2}', 'J')}.`, 'không đổi.']), lines(2) + chon())}
 <h3><i>2</i>Dạng 2 · Điện thế của một điểm, đổi điện tích đặt vào ★</h3>${tag('7·2')}
 ${vd('Phần II', `Quanh một quả cầu tích điện, chọn mốc điện thế ở vô cực. Điện tích thử ${m('q_1=+2{,}0\\ \\mathrm{nC}')} đặt tại M có thế năng điện ${u('3{,}0\\cdot10^{-7}', 'J')}. Điện thế tại điểm N là ${u('60', 'V')}.`
   + p2([`Điện thế tại M bằng ${u('150', 'V')}.`,
@@ -187,7 +187,7 @@ ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>3</i>Dạng 3 · Hiệu điện thế và công A = qU với electron; đơn vị eV ★★</h3>${tag('8·1')}
 ${vd('Phần III', `Chọn mốc điện thế ở Trái Đất. Điện thế tại A là ${u('+45', 'V')}, tại B là ${u('+15', 'V')}; ${e19}, ${eV}. Một electron đi từ A đến B. Công của lực điện bằng bao nhiêu eV?`, 3)}
 ${tl('Phần I', `Một electron đi từ M (${m('V_M=-20\\ \\mathrm V')}) đến N (${m('V_N=40\\ \\mathrm V')}); ${e19}. Công của lực điện là`
-  + p1([u('+9{,}6\\cdot10^{-18}', 'J'), u('-9{,}6\\cdot10^{-18}', 'J'), u('+3{,}2\\cdot10^{-18}', 'J'), u('-3{,}2\\cdot10^{-18}', 'J')]), chon())}
+  + p1([u('+9{,}6\\cdot10^{-18}', 'J'), u('-9{,}6\\cdot10^{-18}', 'J'), u('+3{,}2\\cdot10^{-18}', 'J'), u('-3{,}2\\cdot10^{-18}', 'J')]), lines(2) + chon())}
 <h3><i>4</i>Dạng 4 · U = Ed: hình chiếu dọc đường sức ★★</h3>${tag('8·2')}
 ${vd('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 40mm"><div>Hai bản kim loại phẳng song song cách nhau ${u('6{,}0', 'cm')}, hiệu điện thế ${u('240', 'V')}; điện trường giữa hai bản coi là đều. Tam giác MNP vuông tại P nằm giữa hai bản: MP song song với đường sức, đi từ M đến P cùng chiều đường sức; ${m('MN=5{,}0\\ \\mathrm{cm}')}, ${m('NP=4{,}0\\ \\mathrm{cm}')}.</div>${H.tamD4()}</div>`
   + p2([`Cường độ điện trường giữa hai bản bằng ${u('4000', 'V/m')}.`,
@@ -206,11 +206,11 @@ ${vd('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 40mm">
         `Chọn lại mốc ở bản B thì điện thế tại M bằng ${u('45', 'V')} và công ở ý c) thay đổi.`]), 5)}
 ${tl('Phần III', `Hai bản kim loại phẳng song song cách nhau ${u('4{,}0', 'cm')}, hiệu điện thế ${u('200', 'V')}. Chọn mốc điện thế ở bản dương. Điểm M giữa hai bản, cách bản âm ${u('1{,}0', 'cm')}. Điện thế tại M bằng bao nhiêu vôn?`, lines(3) + p3())}
 <h3><i>6</i>Bài tổng hợp: hai bản song song</h3>${tag('9·2')}
-${tl('Phần II · gộp dạng 2–5', `Hai bản kim loại phẳng song song cách nhau ${u('4{,}0', 'cm')}, hiệu điện thế ${u('100', 'V')}; mốc điện thế ở bản âm. Điểm M cách bản âm ${u('1{,}0', 'cm')}, điểm N cách bản âm ${u('3{,}0', 'cm')}, MN song song với đường sức; ${e19}.`
+${tl('Phần II · gộp dạng 1, 3, 4, 5', `Hai bản kim loại phẳng song song cách nhau ${u('4{,}0', 'cm')}, hiệu điện thế ${u('100', 'V')}; mốc điện thế ở bản âm. Điểm M cách bản âm ${u('1{,}0', 'cm')}, điểm N cách bản âm ${u('3{,}0', 'cm')}, MN song song với đường sức; ${e19}.`
   + p2([`Cường độ điện trường giữa hai bản bằng ${u('2500', 'V/m')}.`,
         `Điện thế tại M bằng ${u('25', 'V')}.`,
         `Công của lực điện khi một electron đi từ M đến N bằng ${u('-8{,}0\\cdot10^{-18}', 'J')}.`,
-        `Thế năng của điện tích ${m('q=+2{,}0\\ \\mathrm{nC}')} đặt tại N bằng ${u('1{,}5\\cdot10^{-7}', 'J')}.`]), lines(5))}
-<div class="dap"><b>Đáp án phần tự làm (in ngược; bài cùng dạng trên web, mã QR trang ${12 + K.off}):</b> D1: B &nbsp;|&nbsp; D2: −1,6 &nbsp;|&nbsp; D3: A &nbsp;|&nbsp; D4: 173 &nbsp;|&nbsp; D5: −150 &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Đúng · c) Sai · d) Đúng</div>
+        `Điện tích ${m('q=+2{,}0\\ \\mathrm{nC}')} đi từ N về M theo một đường cong bất kì thì thế năng điện của nó tăng ${u('1{,}0\\cdot10^{-7}', 'J')}.`]), lines(5))}
+<div class="dap"><b>Đáp án phần tự làm (in ngược; bài cùng dạng trên web, mã QR trang ${12 + K.off}):</b> D1: B &nbsp;|&nbsp; D2: −1,6 &nbsp;|&nbsp; D3: A &nbsp;|&nbsp; D4: 173 &nbsp;|&nbsp; D5: −150 &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Đúng · c) Sai · d) Sai</div>
 ${foot(9)}</section>`;
 };
