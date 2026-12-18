@@ -10,6 +10,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { chuanHoa, fontsBu } from './ky-tu-in.mjs';
 import { btmCss } from './bai14-btm.mjs';
 import { ttCss } from './bai14-tuongtu.mjs';
+import { tomTatCss, tomTatBo } from './tom-tat.mjs';
 import { hinh as hinh14 } from './hinh.mjs';
 import { hinhCh4 } from './hinh-ch4.mjs';
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -21,7 +22,7 @@ const puppeteer = require('puppeteer-core');
 
 export const hinh = { ...hinh14, ...hinhCh4 };
 export const m = (s) => katex.renderToString(s, { throwOnError: true, output: 'html' });
-const qrSvgOf = (url) => { const q = qrcode(0, 'M'); q.addData(url); q.make(); return q.createSvgTag({ cellSize: 3, margin: 0, scalable: true }); };
+export const qrSvgOf = (url) => { const q = qrcode(0, 'M'); q.addData(url); q.make(); return q.createSvgTag({ cellSize: 3, margin: 0, scalable: true }); };
 
 const F = resolve(HERE, 'fonts') + '/source-sans-3-';
 const UR = {
@@ -83,6 +84,8 @@ export const TRANG_DAU = Number(process.env.BOOK_PAGE_START ?? 1);
 // "(tiếp)", thêm trang GHI CHÉP sau phần học bài mới, rồi đánh số lại chân trang, nhãn ô (n·k) và mọi "tr. N"/"trang N" trong bài.
 // Mỗi bài không còn cố định 12 trang → RUOT_TAP_TRANG_BAI = số trang (trong quyển) của trang đầu bài này (script dựng quyển cộng dồn).
 export const CHU_TO = process.env.RUOT_TAP_CHU === 'to';
+// RUOT_TAP_BO_CUC=tom-tat (thầy chốt 17–18/12/2026, mẫu bài 17 VL12): bài nào truyền dung({ tomTat }) thì trang 1–9 thay bằng bố cục tóm tắt (tom-tat.mjs)
+export const TOM_TAT = process.env.RUOT_TAP_BO_CUC === 'tom-tat';
 const TRANG_BAI = process.env.RUOT_TAP_TRANG_BAI ? Number(process.env.RUOT_TAP_TRANG_BAI) : null;
 // lop/baiDau cho chương khác (vd L10 Ch.4: lop 10, baiDau 23 → bài 23 = tr.1–12). fig trong btm.dang: khoá của `hinh` hoặc chuỗi SVG/HTML sẵn.
 export function khoiTao({ bai, lid, ten, sub = 'Vật lí 12 · Chương 4: Vật lí hạt nhân', lop = 12, baiDau = BAI_DAU, gon = false }) {
@@ -100,6 +103,8 @@ export function khoiTao({ bai, lid, ten, sub = 'Vật lí 12 · Chương 4: Vậ
   const gioiThieu = `<div class="gt"><div class="gtq"><div class="qr">${qrSvg}</div></div><div>
 <b>Xem lại bài ${bai} trên thachlab.id.vn:</b> quét mã bên để mở đúng bài này (lý thuyết, thí nghiệm, tự kiểm tra, bài tập mẫu).</div></div>`;
 
+  // bản tóm tắt: ô chữa giống bài 17 (4 tick lí do + làm lại + dòng Mẹo nhớ)
+  const chuaTT = (k) => `<div class="chb"><div class="chh"><b>Câu ……</b> <span>sai vì: <span class="ck"></span>đọc đề <span class="ck"></span>công thức <span class="ck"></span>tính <span class="ck"></span>đơn vị</span><span><span class="ck"></span>làm lại (tr.${12 + off})</span></div>${lines(k - 1)}<div class="ln"><b>Mẹo nhớ:</b></div></div>`;
   const chua = (k) => MOC ? `<div class="chb"><div class="chh"><b>Câu ……</b> <span>sai vì (khoanh): đọc đề &nbsp;/&nbsp; công thức &nbsp;/&nbsp; tính &nbsp;/&nbsp; đơn vị</span><span>làm lại ở tr.${(TT ? 12 : 10) + off}</span></div>${lines(k)}</div>`
     : `<div class="chb"><div class="chh"><b>Câu ……</b> <span>sai vì: <span class="ck"></span>đọc đề <span class="ck"></span>công thức <span class="ck"></span>tính <span class="ck"></span>đơn vị</span><span><span class="ck"></span>làm lại (tr.${(TT ? 12 : 10) + off})</span></div>${lines(k)}</div>`;
   const fixPage = (n, tra, { title, lap = false, ks = [5, 5, 5, 4, 4] }) => `<section class="page">
@@ -107,9 +112,10 @@ ${head(title)}
 <div class="card soft" style="padding:1mm 3mm"><div style="display:flex;gap:4mm;flex-wrap:wrap"><span>Đề: ……………………………</span><span>Điểm: ……/……</span>${lap ? '<span>Lần trước: ……/……</span>' : MOC ? '' : '<span>Làm trên: <span class="ck"></span>thachlab <span class="ck"></span>Azota</span>'}</div>
 <div style="margin-top:.6mm"><b>Câu sai:</b> P.I <span class="fill" style="min-width:24mm"></span> · P.II <span class="fill" style="min-width:20mm"></span> · P.III <span class="fill" style="min-width:12mm"></span></div></div>
 <h3><i>1</i>${MOC ? 'Ghi lại lúc thầy chữa' : 'Thầy chữa'}</h3>
-${ks.map(chua).join('')}
+${ks.map(TT === 'tt' ? chuaTT : chua).join('')}
 <h3><i>2</i>Ghi nhớ sau buổi sửa</h3>
 ${box(lines(2))}
+${lap && TT === 'tt' ? `<div class="card soft" style="padding:1mm 3mm;margin-top:1.5mm"><b>Kế hoạch ôn chương:</b> dạng em còn yếu D…… · ôn bằng <span class="ck"></span>phần tự làm tr.${7 + off}–${9 + off} &nbsp;<span class="ck"></span>web &nbsp;<span class="ck"></span>hỏi thầy</div>` : ''}
 <div class="tra"><b>Xem lại ở Tập:</b> ${absAll(tra)}</div>
 ${foot(n)}</section>`;
 
@@ -210,6 +216,7 @@ th{background:var(--soft);font-weight:700;text-align:left}
 .tbl-ct td{height:6.5mm}
 ${btmCss}
 ${ttCss}
+${TOM_TAT ? tomTatCss : ''}
 .dso{display:flex;flex-wrap:wrap;align-items:flex-end;gap:1mm 3.5mm;font-size:var(--fs-sm);line-height:6mm;margin:.4mm 0 1mm}.dso .fill{height:5.5mm}${MOC ? `
 h3 i{display:none}h3{font-size:3.9mm;margin:1.5mm 0 1mm}
 .tag{background:none;color:#9aa3ba;font-weight:400;padding:0;font-size:2.5mm}
@@ -240,18 +247,24 @@ ${Array.from({ length: k[0] }, (_, i) => `<h3><i>${i + 1}</i>Câu …… <span c
 <div class="card soft" style="margin-top:1.5mm;padding:1mm 3mm"><b>Kết quả:</b> đúng ……/……${MOC ? ' · câu còn sai, mang hỏi thầy: ……………' : ' &nbsp;<span class="ck"></span>đã hỏi thầy câu còn sai'}</div>
 ${TT ? gioiThieu : ''}
 ${foot(n)}</section>`;
+  const T = tomTatBo({ m, lines, wl, qrOf: qrSvgOf });
 
-  async function dung({ trang1to5, btm, tra, tuongTu, out = resolve(HERE, `out/ruot-tap-vl${lop}-bai${bai}.pdf`), fix2 = {} }) {
-    TT = !!tuongTu;
-    const sau = TT ? `${ttTrang(8, tuongTu)}
+  async function dung({ trang1to5, btm, tra, tuongTu, tomTat, out, fix2 = {} }) {
+    // tomTat: (K, T) => HTML 9 trang gốc của bố cục tóm tắt; chỉ dùng khi RUOT_TAP_BO_CUC=tom-tat (không bật thì dựng bản cũ y nguyên)
+    const TTAT = TOM_TAT && !!tomTat;
+    out ??= resolve(HERE, `out/ruot-tap-vl${lop}-bai${bai}${TTAT ? '-tomtat' : ''}.pdf`);
+    TT = TTAT ? 'tt' : !!tuongTu;
+    const sau = TTAT ? `${fixPage(10, tra, { title: 'SỬA BÀI TRÊN LỚP', ks: [5, 3, 3, 3] })}
+${fixPage(11, tra, { title: 'SỬA BÀI KIỂM TRA CHƯƠNG', lap: true, ks: [5, 3, 3, 2] })}
+${lamLai(12, [4, 4])}` : TT ? `${ttTrang(8, tuongTu)}
 ${fixPage(10, tra, { title: 'SỬA BÀI TRÊN LỚP' })}
 ${fixPage(11, tra, { title: 'SỬA BÀI KIỂM TRA CHƯƠNG', lap: true, ks: [5, 5, 4, 4, 4], ...fix2 })}
 ${lamLai(12, [5, 3])}` : null;
     const html = `<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>Ruột tập Vật lí ${lop} – Bài ${bai}</title>
 <link rel="stylesheet" href="${pathToFileURL(BOOK + 'node_modules/katex/dist/katex.min.css').href}">
 <style>${css}</style></head><body${(off + 1) % 2 === 0 ? ' class="flip"' : ''}>
-${trang1to5}
-${btmTrang(6, btm)}
+${TTAT ? tomTat(K, T) : `${trang1to5}
+${btmTrang(6, btm)}`}
 ${sau ?? `${fixPage(8, tra, { title: 'SỬA BÀI TRÊN LỚP' })}
 ${fixPage(9, tra, { title: 'SỬA BÀI KIỂM TRA CHƯƠNG', lap: true, ks: [5, 5, 4, 4, 4], ...fix2 })}
 <section class="page">
@@ -275,20 +288,29 @@ ${foot(n)}</section>`).join('')}`}
     await p.goto(pathToFileURL(out + '.html').href, { waitUntil: 'networkidle0' });
     await p.evaluate(chuanHoa);
     await p.evaluate('document.fonts.ready');
-    if (CHU_TO) console.log(await p.evaluate(tachTrang, { start: off + 1, bai, gon, ghiSau: 5, nhom: TT ? [5, 7, 9, 10, 11, 12] : [5, 7, 8, 9, 10, 12], catDong: TT ? [10, 11, 12] : [8, 9, 10, 11, 12] }));
+    // bản tóm tắt: khối lý thuyết có hình bên phải → hình nổi phải, chữ chảy quanh, tách được từng ý khi sang trang (như bài 17)
+    if (CHU_TO && TTAT) await p.evaluate(() => document.querySelectorAll('.tt-ly.fig-side').forEach((b) => {
+      const w = getComputedStyle(b).gridTemplateColumns.split(' ').at(-1); const fig = b.lastElementChild, txt = b.firstElementChild;
+      b.classList.replace('fig-side', 'fl'); b.removeAttribute('style'); fig.style.cssText += `;float:right;width:${w};margin:0 0 1mm 3mm`;
+      b.prepend(fig); if (txt.tagName === 'DIV') txt.replaceWith(...txt.childNodes);
+    }));
+    if (CHU_TO && TTAT) console.log(await p.evaluate(tachTrang, { start: off + 1, bai, gon: true, ghiSau: 5, nhom: [0, 4, 5, 6, 9, 10, 11, 12], catDong: [5, 10, 11, 12], noi: [1, 4], nhanGhi: false }));
+    else if (CHU_TO) console.log(await p.evaluate(tachTrang, { start: off + 1, bai, gon, ghiSau: 5, nhom: TT ? [5, 7, 9, 10, 11, 12] : [5, 7, 8, 9, 10, 12], catDong: TT ? [10, 11, 12] : [8, 9, 10, 11, 12] }));
     const diag = await p.evaluate(() => [...document.querySelectorAll('.page')].map((pg, i) => {
       // ô QR (.gt) đặt tuyệt đối ở đáy 13 mm → không tính vào dòng chảy; nội dung phải dừng trên mép ô đó ≥ 1 mm
       const gt = pg.querySelector('.page>.gt');
       const lim = gt ? gt.getBoundingClientRect().top - 3.7795 : pg.getBoundingClientRect().bottom - 14 * 3.7795;
       let max = 0; pg.querySelectorAll('.page>*:not(.foot):not(.gt)').forEach((e) => { max = Math.max(max, e.getBoundingClientRect().bottom); });
-      return `trang ${i + 1}: dư ${Math.round((lim - max) / 3.7795)} mm; katexErr=${pg.querySelectorAll('.katex-error').length}`;
+      return `trang ${i + 1}: dư ${Math.round((lim - max) / 3.7795)} mm; katexErr=${pg.querySelectorAll('.katex-error').length}${pg.querySelector('.chb') ? '; dòng sửa bài ' + [...pg.querySelectorAll('.chb')].map((c) => c.querySelectorAll('.ln').length).join(',') : ''}`;
     }));
+    if (process.env.RUOT_TAP_DO) console.log(await p.evaluate(() => [...document.querySelectorAll('body>section.page')].map((pg, i) => `-- trang ${i + 1} goc=${pg.dataset.goc}\n` + [...pg.children].filter((e) => !e.matches('.foot')).map((e) => `  ${Math.round(e.getBoundingClientRect().height / 3.7795)} mm ${e.tagName.toLowerCase()}.${[...e.classList].join('.')} ${e.textContent.trim().slice(0, 40)}`).join('\n')).join('\n')));
     console.log(diag.join('\n'));
     await p.pdf({ path: out, preferCSSPageSize: true, printBackground: true });
     await b.close();
     console.log('→', out);
   }
-  return { bai, lid, tag, foot, head, h3, card, btvn, gi, dung, gioiThieu, ten, sub, hinh };
+  const K = { bai, lid, tag, foot, head, h3, card, btvn, gi, dung, gioiThieu, ten, sub, hinh, m, off, T };
+  return K;
 }
 
 // Chạy trong trang (puppeteer) khi RUOT_TAP_CHU=to. `nhom`: số trang gốc CUỐI mỗi nhóm (trang trong cùng nhóm chảy nối nhau: phần tràn

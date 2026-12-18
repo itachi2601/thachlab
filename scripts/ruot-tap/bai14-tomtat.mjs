@@ -6,58 +6,7 @@
 //    B3–B11 skill cap-nhat-ngan-hang-phong-cach-bo, E1) để trống dòng "Giải cùng thầy" — giáo viên giải mẫu trên lớp; rồi một bài TỰ LÀM cùng dạng,
 //    cùng kiểu đề, có ô trả lời như phiếu thi. Cuối phần: bài tổng hợp Phần II gộp 5 dạng; đáp án tự làm in ngược (ví dụ không in đáp án).
 // Bật: RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/bai14.mjs → out/ruot-tap-vl12-bai14-tomtat.pdf. Số liệu lấy từ theory.src.html và scripts/data/bai-tap-mau/15.json.
-export const tomTatCss = `
-.tt-ly p{margin:.5mm 0}.tt-ly ul{margin:.4mm 0 .8mm;padding-left:4.5mm}.tt-ly li{margin:.3mm 0}
-.vd{font-size:var(--fs-body);color:var(--ink);background:var(--soft);border-radius:1mm;padding:.5mm 2mm;margin:.8mm 0}
-table.gon td,table.gon th{padding:.4mm 1.5mm;font-size:var(--fs-body);line-height:1.35}
-.co{display:grid;grid-template-columns:40mm 1fr;border:.3mm solid var(--navy);border-radius:1.5mm;background:#fff;margin-bottom:1.6mm}
-.co .q{border-right:.3mm solid var(--navy);padding:1mm 2mm;font-size:var(--fs-body);line-height:1.35;color:var(--navy)}
-.co .a{padding:0 2mm}
-.mau,.tl{display:flow-root;border-radius:1.5mm;padding:1mm 3mm 1.2mm;margin-bottom:1.6mm}
-.mau{background:var(--soft);border:.3mm solid var(--grid)}
-.tl{background:#fff;border:.3mm solid var(--navy)}
-.mh{display:flex;justify-content:space-between;gap:2mm;font-weight:700;color:var(--navy);font-size:var(--fs-sm);line-height:5mm}
-.mh span:last-child{font-weight:400;color:var(--ink);white-space:nowrap}
-.mau .de,.tl .de{font-size:var(--fs-body);line-height:1.4;margin:.2mm 0 .8mm}
-.st{display:grid;grid-template-columns:5mm 1fr;gap:1mm;margin:.5mm 0;font-size:var(--fs-body);line-height:1.45}
-.st>b{color:var(--navy)}
-.ds{font-size:var(--fs-body);border-top:.3mm dashed var(--hint);margin-top:.8mm;padding-top:.5mm}
-/* dòng kẻ có nhãn: chấm chỉ chạy sau chữ, không gạch dưới chữ (thầy góp ý 17/12) */
-.ln:has(>b){display:flex;border-bottom:0}.ln:has(>b)>b{white-space:nowrap}.ln:has(>b)::after{content:"";flex:1;min-width:8mm;border-bottom:.2mm dotted var(--hint);margin-left:1.5mm}
-.pa{display:grid;grid-template-columns:1fr 1fr;gap:.3mm 4mm;font-size:var(--fs-body);margin:.6mm 0 .4mm}
-.pb{display:grid;grid-template-columns:1fr auto;gap:.6mm 3mm;align-items:center;font-size:var(--fs-body);margin:.6mm 0 .4mm}.pb>span{white-space:nowrap}.pb .ck{width:3.8mm;height:3.8mm;vertical-align:-.8mm;margin:0 .6mm 0 1.5mm}
-.pc{display:flex;gap:1.2mm;align-items:center;justify-content:flex-end;font-size:var(--fs-body);margin:.8mm 0 .4mm}.pc span{width:6.5mm;height:7.5mm;border:.3mm solid var(--navy);border-radius:.6mm;background:#fff}
-.chon{font-size:var(--fs-body);margin:.6mm 0;text-align:right}.oc{display:inline-flex;width:5.5mm;height:5.5mm;border:.3mm solid var(--navy);border-radius:50%;align-items:center;justify-content:center;font-weight:700;color:var(--navy);margin-left:1.5mm}
-.lg{height:5mm;border-bottom:.2mm dotted var(--hint);background:#fff}
-/* Dòng viết tay (thầy góp ý 17/12): chữ viết HS 15–17 tuổi cao ~2,5–3,5 mm phần thân, cả nét trên/dưới và dấu chồng tiếng Việt (ế, ộ, ẫ) ~7 mm
-   → khoảng dòng 8 mm (gần vở kẻ ngang HS THPT dùng; giấy "college ruled" 7,1 mm là mức tối thiểu cho người lớn). Ô ly 5 mm chỉ hợp để vẽ/viết số. */
-.ln,.lg{height:8mm}.ln:has(>b){align-items:flex-end}.ln:has(>b)>b{margin-bottom:.6mm}
-.fxl{margin:.6mm 0 .4mm}.fxg{font-size:var(--fs-sm);color:var(--hint);border-top:.3mm dashed var(--hint);padding-top:.6mm;margin-top:.6mm}
-.vrk{display:block;margin:.4mm 0 .4mm 3mm}.vrk>span{display:block;white-space:nowrap}
-.ktn{background:#fff;border:.3mm solid var(--grid);border-radius:1.5mm;padding:.6mm 3mm 1mm;margin:1.2mm 0 1.6mm}.ktn .kq{margin-top:.8mm;line-height:1.45}.ktn .pa1{grid-template-columns:1fr}.ktn .pa{margin-left:4mm}
-.tth{display:grid;grid-template-columns:11mm 1fr;align-items:baseline;line-height:1.45;margin-top:1mm}.tth>b{color:var(--navy);letter-spacing:-.3mm}
-.nd2{font-size:var(--fs-body);margin:.3mm 0 .6mm}
-/* 18/12 (thầy góp ý): dồn trang, ít khung. CHỈ đóng khung mục cần ghi nhớ: công thức (.fx), kết luận (.chot), lỗi thường gặp (.bay), bảng.
-   Mục tiêu, dự đoán, ví dụ, tự làm, kiểm tra nhanh, Cornell, hình: bỏ khung, tách nhau bằng nhãn đậm + một vạch mảnh (C1: khung thừa là nhiễu thị giác). */
-.page .card,.page .card.soft,.page .chb{border:0;background:none;border-radius:0;padding:0;margin-bottom:1mm}
-.mau,.tl{background:none;border:0;border-top:.2mm solid var(--grid);border-radius:0;padding:.8mm 0 .4mm;margin-bottom:1mm}
-.ktn{border:0;border-top:.2mm dashed var(--hint);border-radius:0;padding:.6mm 0 .2mm;margin:1mm 0}
-.co{border:0;border-top:.2mm solid var(--grid);border-radius:0;margin-bottom:0}.co:last-of-type{border-bottom:.2mm solid var(--grid)}
-.co .q{border-right:.2mm solid var(--grid);padding:1mm 2mm 1mm 0}
-.page .fig{border:0;padding:0}
-.tt-ly.fl{display:flow-root}.tt-ly.fl>ul{margin-top:0}
-/* PhET: mã QR mở thẳng mô phỏng (bản tiếng Việt) cạnh dòng ghi dự đoán/quan sát (18/12) */
-.phq{display:grid;grid-template-columns:22mm 1fr;gap:3mm;align-items:start;margin:1mm 0 2mm}.phq .qr{width:22mm;height:22mm;padding:0;border:0}.phq .qr svg{width:22mm;height:22mm}
-.ghi-day{margin-top:2mm}.ghi-day .ln:has(>b)>b{color:var(--hint);font-weight:400}
-.page div[style*="border:.3mm solid var(--grid)"]{border:0!important;border-radius:0!important;padding-left:0!important;padding-right:0!important}
-.page>.top:not(:first-child){margin-top:2.5mm}
-h3{margin-top:2.2mm}
-/* 18/12 (thầy chốt): câu trắc nghiệm A–D chừa chỗ nháp BÊN PHẢI phương án (dòng chấm 8 mm tự kéo theo chiều cao), không chừa dòng bên dưới */
-.tn{display:grid;grid-template-columns:1fr 44mm;gap:3mm;align-items:stretch;margin:.4mm 0 .8mm}.tn .pa{margin:0;align-content:start}
-.tn .nhap{min-height:16mm;border-left:.2mm solid var(--grid);background:linear-gradient(to right,var(--hint) 40%,transparent 0) 2mm 7.8mm/1mm .2mm repeat-x,linear-gradient(to right,var(--hint) 40%,transparent 0) 2mm 15.8mm/1mm .2mm repeat-x,linear-gradient(to right,var(--hint) 40%,transparent 0) 2mm 23.8mm/1mm .2mm repeat-x}
-/* 17/12: chú giải kí hiệu dưới công thức là nội dung cần đọc → cùng cỡ thân với lời văn (một cỡ đọc, C3) */
-.fx ul.dn{font-size:var(--fs-body)}
-`;
+export { tomTatCss } from './tom-tat.mjs';
 
 export const tomTatPages = ({ m, head, foot, tag, lines, wl, hinh, rkTable, rkRow, OFF, qrOf }) => {
   const box = (inner, extra = '') => `<div style="${extra}">${inner}</div>`;   // không khung (18/12)
