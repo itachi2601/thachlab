@@ -6,7 +6,8 @@
 // Đáp số Bài tương tự (tuongTu.dap) tính bằng Python 13/11/2026 (math.cos theo radian, làm tròn 3 chữ số có nghĩa).
 // Chạy: node scripts/ruot-tap/l11-bai1.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl11-bai1.pdf
 //       node scripts/ruot-tap/l11-bai1.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l11-bai1/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, yn } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, yn, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l11-bai1.mjs';
 import { hinhL11b1 as H } from './hinh-l11-bai1.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -248,6 +249,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'dao động cơ 1·4 · tuần hoàn 2·1 · đồ thị x–t 2·2 · phương trình 3·1 · chuyển động tròn đều 3·2 · bẫy 4·1 · bài toán mẫu 5·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'dao động cơ 1·4 · tuần hoàn 2·1 · đồ thị x–t 2·2 · phương trình 3·1 · chuyển động tròn đều 3·2 · bẫy 4·1 · bài toán mẫu 5·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });
