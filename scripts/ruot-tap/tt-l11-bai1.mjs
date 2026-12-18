@@ -15,7 +15,7 @@ export const tomTat = (K, T) => {
   const PT = m('x=A\\cos(\\omega t+\\varphi)');
   // Kiểm tra nhanh: chép các câu tự kiểm (tl-quiz) của theory.src.html theo thứ tự trong bài, không in đáp án
   const ktn = ktnTu({
-    1: { de: 'Chuyển động nào là dao động tuần hoàn?', ops: ['Lá cờ bay phần phật trong gió.', 'Quả lắc đồng hồ cứ 2 s lại qua điểm thấp nhất theo cùng chiều.', 'Quả bóng nảy trên sân, mỗi lần nảy thấp hơn lần trước.'], doc: true },
+    1: { de: 'Chuyển động nào là dao động tuần hoàn?', ops: ['Lá cờ bay phần phật trong gió.', 'Quả lắc đồng hồ cứ 2 s lại qua đáy theo cùng chiều.', 'Quả bóng nảy, mỗi lần nảy thấp hơn lần trước.', 'Chiếc lá rơi lắc lư xuống đất.'], doc: true },
     2: { de: `Dây đàn dao động ${nw('440 lần')} trong 1 s. Chu kì của nó là`, ops: [m('440\\ \\mathrm s'), m('440\\ \\mathrm{Hz}'), m('\\dfrac{1}{440}\\approx0{,}0023\\ \\mathrm s'), m('2\\pi\\cdot440\\ \\mathrm s')] },
     3: { de: `Vật dao động theo ${nw(m('x=3\\cos(4\\pi t)'))} cm. Chu kì dao động là`, ops: [m('4\\pi\\ \\mathrm s'), m('0{,}5\\ \\mathrm s'), m('2\\ \\mathrm s'), m('3\\ \\mathrm s')] },
     4: { de: `Vật dao động theo ${nw(m('x=4\\cos(\\pi t)'))} cm. Khi vật ở biên phía âm, li độ bằng`, ops: [m('4\\ \\mathrm{cm}'), m('0'), m('8\\ \\mathrm{cm}'), m('-4\\ \\mathrm{cm}')] },

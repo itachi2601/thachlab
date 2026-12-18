@@ -116,7 +116,7 @@ ${ktn([4])}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
 <div class="trap"><span><b>Lẫn vận tốc với tốc độ.</b> ${m('v')} chạy từ ${m('-A\\omega')} đến ${m('+A\\omega')}; tốc độ ${m('|v|')} chỉ từ 0 đến ${m('A\\omega')}.</span></div>
 <div class="trap"><span><b>Tưởng ${m('\\vec a')} luôn cùng chiều ${m('\\vec v')}, hoặc có chuyển động “đều”.</b> Chỉ cùng chiều khi vật đi về O; ${m('|a|')} đổi theo ${m('x')}.</span></div>
-<div class="trap"><span><b>Lẫn ${vmx} với tốc độ truyền sóng.</b> ${m('A\\omega')} là của vật; tốc độ truyền sóng do môi trường quyết định.</span></div></div>
+<div class="trap"><span><b>Tưởng ${m('v=0')} thì ${m('a=0')}.</b> Tại biên ${m('v=0')} nhưng ${m('|a|')} lớn nhất; ${m('a=0')} khi qua O.</span></div></div>
 ${ktn([5, 6])}
 <h3><i>3</i>Bài toán mẫu</h3>${tag('3·3')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 46mm"><div>

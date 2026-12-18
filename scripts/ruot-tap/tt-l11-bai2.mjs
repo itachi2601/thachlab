@@ -228,7 +228,7 @@ ${foot(8)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>5</i>Dạng 5 · Đổi mốc thời gian: pha ban đầu đổi ★★★</h3>${tag('9·1')}
-${vd('Phần I', `<div class="fig-side" style="grid-template-columns:1fr 44mm"><div>Hai bạn cùng quan sát một con lắc lò xo. Theo đồng hồ của An, ${cm('x=8\\cos\\left(2\\pi t-\\frac{5\\pi}{6}\\right)')}, ${m('t')} tính bằng giây. Bình bấm đồng hồ muộn hơn An ${nw('0,25 s')}: khi đồng hồ của Bình chỉ ${nw(m("t'=0"))} thì đồng hồ của An chỉ ${nw('t = 0,25 s')}. Phương trình li độ theo đồng hồ của Bình là</div>${H.haiDongHo()}</div>`
+${vd('Phần I', `<div class="fig-side" style="grid-template-columns:1fr 44mm"><div>Hai học sinh An và Bình cùng quan sát một con lắc lò xo. Theo đồng hồ của An, ${cm('x=8\\cos\\left(2\\pi t-\\frac{5\\pi}{6}\\right)')}, ${m('t')} tính bằng giây. Bình bấm đồng hồ muộn hơn An ${nw('0,25 s')}: khi đồng hồ của Bình chỉ ${nw(m("t'=0"))} thì đồng hồ của An chỉ ${nw('t = 0,25 s')}. Phương trình li độ theo đồng hồ của Bình là</div>${H.haiDongHo()}</div>`
   + p1([cm("x=8\\cos\\left(2\\pi t'-\\frac{\\pi}{3}\\right)"), cm("x=8\\cos\\left(2\\pi t'+\\frac{2\\pi}{3}\\right)"), cm("x=8\\cos\\left(2\\pi t'-\\frac{5\\pi}{6}\\right)"), cm("x=4\\cos\\left(2\\pi t'-\\frac{\\pi}{3}\\right)")], true), 3)}
 ${tl('Phần III', `Theo đồng hồ của An, một vật dao động với ${cm('x=6\\cos\\left(4\\pi t+\\frac{\\pi}{3}\\right)')}, ${m('t')} tính bằng giây. Bình bấm đồng hồ muộn hơn An ${nw('0,125 s')}. Lúc Bình bắt đầu bấm giờ, li độ của vật bằng bao nhiêu xentimét? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, lines(3) + p3())}
 <h3><i>6</i>Bài tổng hợp</h3>${tag('9·2')}
