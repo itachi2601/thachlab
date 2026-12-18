@@ -78,6 +78,30 @@ export const hinhL10b32 = {
     b += dot(ox, oy, 4) + T(ox + 40, 196, `${DL}v = ?`, { a: 'middle', w: 700 });
     return wrap('0 0 320 206', b, cap, 'Hiệu hai vectơ vận tốc');
   },
+  // Bản tóm tắt (tt-l10-bai32.mjs): như deltaV nhưng vẽ sẵn Δv (từ ngọn v1 tới ngọn v2) và gia tốc hướng tâm tại điểm giữa A, chĩa vào O
+  deltaVTT: (cap = 'Δv = v<sub>2</sub> − v<sub>1</sub> song song bán kính ở điểm giữa, chĩa vào tâm O.') => {
+    let b = defs('dt1') + defs('dt2') + defs('dt3');
+    const x = 88, y = 150, r = 74;
+    b += ci(x, y, r) + dot(x, y, 4.5) + T(x - 6, y + 26, 'O', { a: 'end', w: 700 });
+    const vv = [[118, 'B', '1'], [62, 'C', '2']];
+    vv.forEach(([a, nh, k]) => {
+      const [px, py] = P(x, y, r, a), tx = Math.sin(R(a)), ty = Math.cos(R(a));
+      b += dot(px, py, 5) + T(px + (a > 90 ? -10 : 6), py + 24, nh, { w: 700, a: a > 90 ? 'end' : 'start' });
+      b += arr(px, py, px + tx * 62, py + ty * 62, 'dt1', RED) + T(px + tx * 62 + (a > 90 ? -18 : 4), py + ty * 62 - 8, `v${sb(k)}`, { c: RED, w: 700 });
+    });
+    // điểm giữa A (đỉnh vòng): gia tốc hướng tâm chĩa vào O
+    b += dot(x, y - r, 5) + T(x - 8, y - r - 8, 'A', { w: 700, a: 'end' });
+    b += arr(x, y - r + 4, x, y - 22, 'dt3', BLUE) + T(x + 8, y - 30, `a${sb('ht')}`, { c: BLUE, w: 700 });
+    // chung gốc
+    const ox = 214, oy = 100;
+    const ng = vv.map(([a, , k]) => {
+      const tx = Math.sin(R(a)), ty = Math.cos(R(a)), ex = ox + tx * 86, ey = oy + ty * 86;
+      b += arr(ox, oy, ex, ey, 'dt2', RED, k === '2' ? '7 4' : '') + T(ex - 4, ey + (ty < 0 ? -8 : 22), `v${sb(k)}`, { c: RED, w: 700 });
+      return [ex, ey];
+    });
+    b += arr(ng[0][0], ng[0][1] + 4, ng[1][0], ng[1][1] - 6, 'dt3', BLUE) + T(ng[0][0] - 8, oy + 8, `${DL}v`, { c: BLUE, w: 700, a: 'end' });
+    return wrap('0 0 320 206', b, cap, 'Hiệu hai vectơ vận tốc chĩa vào tâm');
+  },
   // Trang 2 · thí nghiệm đồng xu trên bàn xoay
   dongXu: (cap = 'Quay chậm rồi nhanh dần. Lực nào giữ xu đi vòng?') => dia(cap, [{ r: 56, nhan: 'xu', goc: -20 }], { id: 'dx', R0: 80 }),
   // Trang 3 · thí nghiệm nút cao su quay trên đầu ống
