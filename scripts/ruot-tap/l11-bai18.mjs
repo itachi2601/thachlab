@@ -6,7 +6,8 @@
 // Đáp số Bài tương tự (tuongTu.dap) tính bằng Python 12/11/2026 (|e| = 1,6·10⁻¹⁹ C, mₑ = 9,1·10⁻³¹ kg).
 // Chạy: node scripts/ruot-tap/l11-bai18.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl11-bai18.pdf
 //       node scripts/ruot-tap/l11-bai18.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l11-bai18/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l11-bai18.mjs';
 import { hinhL11b18 as H } from './hinh-l11-bai18.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -241,6 +242,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: true },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'điện trường đều 1·4 · hạt bột 2·1 · E = U/d 2·2 · giấy dẫn điện 2·3 · bay vuông góc 2·4 · ống lệch tia 3·1 · bẫy 3·2 · bài toán mẫu 4·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'điện trường đều 1·4 · hạt bột 2·1 · E = U/d 2·2 · giấy dẫn điện 2·3 · bay vuông góc 2·4 · ống lệch tia 3·1 · bẫy 3·2 · bài toán mẫu 4·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });
