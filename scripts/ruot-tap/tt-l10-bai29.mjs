@@ -5,7 +5,7 @@
 // Dựng: RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/l10-bai29.mjs
 import { hinhBai29 as H } from './hinh-l10-bai29.mjs';
 
-export const traTT = 'hệ kín 1·1 · định luật, thí nghiệm 1·2 · mềm/đàn hồi 2·1 · phản lực 2·2 · bẫy 3·1 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1';
+export const traTT = 'hệ kín 1·1 · định luật, thí nghiệm 1·2 · mềm/đàn hồi 2·1 · phản lực 2·2 · bẫy 3·1 · dạng 1–2 → 7·1–7·2 · dạng 3–4 → 8·1–8·2 · dạng 5 → 9·1';
 
 export const tomTat = (K, T) => {
   const { m, head, foot, tag } = K;

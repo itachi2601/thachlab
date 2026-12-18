@@ -77,7 +77,7 @@ ${ktn([1])}
 <ul>
 <li>Hai vật, ${m('\\alpha')} là góc giữa ${m('\\vec p_1')} và ${m('\\vec p_2')}:<span class="vrk"><span>cùng hướng (${m('\\alpha=0^\\circ')}): ${m('p=p_1+p_2')}</span><span>ngược hướng (${m('\\alpha=180^\\circ')}): ${m('p=|p_1-p_2|')}</span><span>vuông góc (${m('\\alpha=90^\\circ')}): ${m('p=\\sqrt{p_1^2+p_2^2}')}</span><span>góc bất kì: ${m('p^2=p_1^2+p_2^2+2p_1p_2\\cos\\alpha')}</span></span></li>
 <li>${m('\\alpha')} là góc giữa hai vector <b>chung gốc</b> (không phải góc trong tam giác) nên trước ${m('2p_1p_2\\cos\\alpha')} là dấu ${m('+')}.</li>
-<li>Mở bài: mỗi người ${kms('120')}; cùng lướt một hướng thì ${PH} ${m('=240')}, lướt ngược hướng nhau thì ${PH} ${m('=0')}.</li>
+<li>Tình huống ở phần Dự đoán: mỗi người ${kms('120')}; cùng lướt một hướng thì ${PH} ${m('=240')}, lướt ngược hướng nhau thì ${PH} ${m('=0')}.</li>
 </ul></div>${H.binhHanh()}</div>
 ${foot(1)}</section>
 
@@ -95,7 +95,7 @@ ${head('XUNG LƯỢNG · THÍ NGHIỆM ĐO')}
 <div class="fxg">${m('\\vec F=\\Delta\\vec p/\\Delta t')}: dạng tổng quát của định luật II Newton</div></div>
 <ul>
 <li>Suy ra từ ${m('\\vec F=m\\vec a')} với ${m('\\vec a=\\Delta\\vec v/\\Delta t')}: ${m('\\vec F=\\dfrac{m\\vec v_2-m\\vec v_1}{\\Delta t}')} (khối lượng không đổi).</li>
-<li>Mở bài: dừng bạn nhỏ (${m('\\Delta p=0-120')}) trong ${u('1', 's')} cần lực độ lớn ${u('120', 'N')}; người lớn cũng vậy.</li>
+<li>Tình huống ở phần Dự đoán: dừng bạn nhỏ (${m('\\Delta p=0-120')}) trong ${u('1', 's')} cần lực độ lớn ${u('120', 'N')}; người lớn cũng vậy.</li>
 <li><b>Lực nhỏ thì phải lâu:</b> cùng một ${m('\\Delta p')}, kéo dài ${m('\\Delta t')} thì ${m('F')} nhỏ đi.</li>
 </ul>
 </div>
@@ -156,7 +156,7 @@ ${K.btvn()}
 <div class="fig-side" style="grid-template-columns:1fr 40mm"><div>${thuThach([
   ['★', `Viên đạn ${u('10', 'g')} bay ${u('800', 'm/s')} và quả bóng ${u('0{,}45', 'kg')} bay ${u('12', 'm/s')}: vật nào có động lượng lớn hơn?`, 2],
   ['★★', `Hai vật có động lượng cùng độ lớn ${kms('6')}, hợp với nhau góc ${m('120^\\circ')} (${m('\\cos120^\\circ=-0{,}5')}). Tìm độ lớn động lượng của hệ.`, 3],
-  ['★★★', `Người ${u('60', 'kg')} rơi từ độ cao ${u('5', 'm')} xuống đệm hơi, dừng hẳn sau ${u('0{,}50', 's')}; ${m('g=9{,}8\\ \\mathrm{m/s^2}')}, tốc độ chạm ${m('v=\\sqrt{2gh}')}. Tìm lực trung bình đệm tác dụng lên người. Nếu rơi xuống bê tông, dừng trong ${u('0{,}010', 's')} thì lực gấp khoảng bao nhiêu lần?`, 6],
+  ['★★★', `Người ${u('60', 'kg')} rơi từ độ cao ${u('5', 'm')} xuống đệm hơi, dừng hẳn sau ${u('0{,}50', 's')}; ${m('g=9{,}8\\ \\mathrm{m/s^2}')}, tốc độ chạm ${m('v=\\sqrt{2gh}')}. Tìm độ lớn hợp lực trung bình tác dụng lên người. Nếu rơi xuống bê tông, dừng trong ${u('0{,}010', 's')} thì hợp lực trung bình gấp khoảng bao nhiêu lần?`, 6],
 ])}</div>${H.demHoi()}</div>
 <h3><i>3</i>Mô phỏng PhET</h3>
 ${phet([['collision-lab', 'Phòng thí nghiệm va chạm · Phần giới thiệu', '<div class="nd2">Bóng nặng hơn, cùng vận tốc thì động lượng lớn hơn hay nhỏ hơn? Mỗi lần chỉ đổi một đại lượng.</div>' + wl('Dự đoán:', 1) + wl('Thấy:', 2)]])}
