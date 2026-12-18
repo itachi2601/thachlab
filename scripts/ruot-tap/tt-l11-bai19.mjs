@@ -153,8 +153,8 @@ ${K.btvn()}
 <div class="fig-side" style="grid-template-columns:1fr 38mm"><div>${thuThach([
     ['★', `Điện tích ${nw(m('5\\ \\mu\\mathrm C'))} đi một vòng kín trong điện trường. Công của lực điện bằng bao nhiêu?`, 2],
     ['★★', `Tam giác đều ABC cạnh ${nw('10 cm')}, điện trường đều ${nw(m('E=3000\\ \\mathrm{V/m}'))} song song BC, chiều từ B đến C. Tính ${m('A_{AB}')}, ${m('A_{BC}')}, ${m('A_{CA}')} với ${nw(m('q=+2\\ \\mu\\mathrm C'))}.`, 5],
-    ['★★★', 'Nếu công của lực điện phụ thuộc đường đi thì có chế được “máy chạy mãi” không? Vì sao?', 4],
-  ])}</div>${H.tamGiac()}</div>
+    ['★★★', 'Nếu công của lực điện phụ thuộc đường đi thì có chế được “máy chạy mãi” không? Vì sao?', 0],
+  ])}${'<div class="lg"></div>'.repeat(3)}</div>${H.tamGiac()}</div>
 <h3><i>3</i>Clip thí nghiệm</h3>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:4mm">${phet([
     ['https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-the-nang-dien-01-20261127.mp4', 'Khay nước muối, hai lá đồng', wl('Dự đoán:', 1) + wl('Thấy:', 2)],
@@ -190,7 +190,7 @@ ${foot(8)}</section>
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>5</i>Bài tổng hợp: proton giữa hai bản</h3>${tag('9·1')}
 ${tl('Phần II · gộp dạng 1–4', `<div class="fig-side" style="grid-template-columns:1fr 40mm"><div>Hai bản phẳng nằm ngang cách nhau ${nw('5,0 cm')}, bản trên dương, bản dưới âm, ${nw(m('E=2000\\ \\mathrm{V/m}'))}. Chọn mốc thế năng ở bản âm. Proton (${qp}, ${nw(m('m_p=1{,}67\\cdot10^{-27}\\ \\mathrm{kg}'))}) được thả nghỉ tại M cách bản âm ${nw('4,0 cm')}, chỉ chịu lực điện.</div>${H.haiBan('Mốc thế năng ở bản âm.')}</div>`
-  + p2(['Lực điện lên proton hướng xuống, proton đi về phía bản âm.',
+  + p2([`Proton đi từ M thẳng xuống ${nw('2 cm')} thì lực điện sinh công ${J('6{,}4', -18)}.`,
         `Thế năng của proton tại M bằng ${J('1{,}28', -17)}.`,
         `Proton đi từ M sang ngang ${nw('3 cm')} rồi xuống ${nw('2 cm')} thì công của lực điện lớn hơn khi đi thẳng xuống ${nw('2 cm')}.`,
         `Khi tới bản âm, tốc độ của proton xấp xỉ ${nw(m('1{,}2\\cdot10^{5}\\ \\mathrm{m/s}'))}.`]), lines(7))}
