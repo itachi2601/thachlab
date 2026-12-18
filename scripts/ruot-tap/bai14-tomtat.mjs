@@ -37,20 +37,31 @@ table.gon td,table.gon th{padding:.4mm 1.5mm;font-size:var(--fs-body);line-heigh
 .ktn{background:#fff;border:.3mm solid var(--grid);border-radius:1.5mm;padding:.6mm 3mm 1mm;margin:1.2mm 0 1.6mm}.ktn .kq{margin-top:.8mm;line-height:1.45}.ktn .pa1{grid-template-columns:1fr}.ktn .pa{margin-left:4mm}
 .tth{display:grid;grid-template-columns:11mm 1fr;align-items:baseline;line-height:1.45;margin-top:1mm}.tth>b{color:var(--navy);letter-spacing:-.3mm}
 .nd2{font-size:var(--fs-body);margin:.3mm 0 .6mm}
+/* 18/12 (thầy góp ý): dồn trang, ít khung. CHỈ đóng khung mục cần ghi nhớ: công thức (.fx), kết luận (.chot), lỗi thường gặp (.bay), bảng.
+   Mục tiêu, dự đoán, ví dụ, tự làm, kiểm tra nhanh, Cornell, hình: bỏ khung, tách nhau bằng nhãn đậm + một vạch mảnh (C1: khung thừa là nhiễu thị giác). */
+.page .card,.page .card.soft,.page .chb{border:0;background:none;border-radius:0;padding:0;margin-bottom:1mm}
+.mau,.tl{background:none;border:0;border-top:.2mm solid var(--grid);border-radius:0;padding:.8mm 0 .4mm;margin-bottom:1mm}
+.ktn{border:0;border-top:.2mm dashed var(--hint);border-radius:0;padding:.6mm 0 .2mm;margin:1mm 0}
+.co{border:0;border-top:.2mm solid var(--grid);border-radius:0;margin-bottom:0}.co:last-of-type{border-bottom:.2mm solid var(--grid)}
+.co .q{border-right:.2mm solid var(--grid);padding:1mm 2mm 1mm 0}
+.page .fig{border:0;padding:0}
+.page>.top:not(:first-child){margin-top:4mm}
+h3{margin-top:2.2mm}
 /* 17/12: chú giải kí hiệu dưới công thức là nội dung cần đọc → cùng cỡ thân với lời văn (một cỡ đọc, C3) */
 .fx ul.dn{font-size:var(--fs-body)}
 `;
 
-export const tomTatPages = ({ m, head, foot, tag, lines, wl, hinh, box, rkTable, rkRow, OFF }) => {
-  const tl = (phan, de, khung) => `<div class="tl"><div class="mh"><span>Tự làm · ${phan}</span><span></span></div><div class="de">${de}</div>${khung}</div>`;
+export const tomTatPages = ({ m, head, foot, tag, lines, wl, hinh, rkTable, rkRow, OFF }) => {
+  const box = (inner, extra = '') => `<div style="${extra}">${inner}</div>`;   // không khung (18/12)
+  const tl = (phan, de, khung) => `<div class="tl gian"><div class="mh"><span>Tự làm · ${phan}</span><span></span></div><div class="de">${de}</div>${khung}</div>`;
   // Đề theo cấu trúc đề Bộ (E1): Phần I A. B. C. D.; Phần II a) b) c) d) + Đúng/Sai; Phần III ô đáp số 4 kí tự (B10).
   const p1 = (ops) => `<div class="pa">${ops.map((x, i) => `<div><b>${'ABCD'[i]}.</b> ${x}</div>`).join('')}</div>`;
   const p2 = (ys) => `<div class="pb">${ys.map((x, i) => `<div><b>${'abcd'[i]})</b> ${x}</div><span><span class="ck"></span>Đúng <span class="ck"></span>Sai</span>`).join('')}</div>`;
   const p3 = () => `<div class="pc"><b>Đáp số:</b>${'<span></span>'.repeat(4)}</div>`;
   const o = (c) => `<span class="oc">${c}</span>`;
   const d8 = (k) => Math.max(1, Math.round(k * 0.65));   // số dòng 5 mm cũ → số dòng 8 mm, giữ gần nguyên chiều cao chỗ viết
-  const vd = (phan, de, k) => `<div class="mau"><div class="mh"><span>Ví dụ · ${phan}</span><span></span></div><div class="de">${de}</div><div class="ln"><b>Lời giải:</b></div>${'<div class="lg"></div>'.repeat(d8(k) - 1)}</div>`;   // .lg: dòng để giáo viên giải mẫu — tachTrang (gon) không bớt
-  const cot = (q, k) => `<div class="co"><div class="q">${q}</div><div class="a">${lines(d8(k))}</div></div>`;
+  const vd = (phan, de, k) => `<div class="mau gian"><div class="mh"><span>Ví dụ · ${phan}</span><span></span></div><div class="de">${de}</div><div class="ln"><b>Lời giải:</b></div>${'<div class="lg"></div>'.repeat(d8(k) - 1)}</div>`;   // .lg: dòng để giáo viên giải mẫu — tachTrang (gon) không bớt
+  const cot = (q, k) => `<div class="co"><div class="q">${q}</div><div class="a gian">${lines(d8(k))}</div></div>`;
   const P = (n) => n + OFF;
   // Kiểm tra nhanh: câu chiếu trên lớp (tl-quiz trong theory.src.html) nằm ngay sau mục lý thuyết như trên web — câu 1–2 sau Cấu tạo, 3 sau Đồng vị,
   // 4 sau Rutherford, 5 sau Kích thước và u, 6–7 sau Bẫy (thầy chốt 17/12). Mỗi câu: ô chọn A–D + 2 dòng làm.
@@ -64,7 +75,7 @@ export const tomTatPages = ({ m, head, foot, tag, lines, wl, hinh, box, rkTable,
     7: { de: `Hạt nhân urani ${m('{}^{238}_{92}\\mathrm{U}')} có`, ops: ['238 nuclôn, 238 prôtôn, 92 nơtron.', '238 nuclôn, 92 prôtôn, 92 nơtron.', '238 nuclôn, 92 prôtôn, 146 nơtron.', '330 nuclôn, 92 prôtôn, 238 nơtron.'], k: 2, doc: true },
   };
   // câu chép từ tl-quiz của theory.src.html (giữ thứ tự câu, đổi chính tả theo tập: prôtôn, nơtron, êlectron); không in đáp án; doc: phương án dài → một cột
-  const ktn = (ds) => `<div class="ktn"><div class="mh"><span>Kiểm tra nhanh</span><span></span></div>${ds.map((c) => { const q = KTN[c];
+  const ktn = (ds) => `<div class="ktn gian"><div class="mh"><span>Kiểm tra nhanh</span><span></span></div>${ds.map((c) => { const q = KTN[c];
     return `<div class="kq"><b>Câu ${c}.</b> ${q.de}</div><div class="${q.doc ? 'pa pa1' : 'pa'}">${q.ops.map((x, i) => `<div><b>${'ABCD'[i]}.</b> ${x}</div>`).join('')}</div>${lines(q.k)}`; }).join('')}</div>`;
 
   return `
@@ -162,7 +173,7 @@ ${cot('<b>5.</b> Đơn vị u là gì? Công thức bán kính hạt nhân?', 4)
 ${foot(4)}</section>
 <section class="page trong"><!-- trang ghi chép tự do: dòng chấm 8 mm phủ kín trang (thầy chốt 17/12) -->
 ${head('GHI CHÚ SAU BUỔI HỌC (TIẾP)')}
-<div class="ghi-tu-do">${lines(24)}</div>
+<div class="ghi-tu-do gian" data-gian="40">${lines(24)}</div>
 ${foot(5)}</section>
 
 <!-- TRANG 6: BTVN, thử thách, PhET -->
