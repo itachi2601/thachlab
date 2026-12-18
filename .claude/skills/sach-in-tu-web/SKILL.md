@@ -211,6 +211,7 @@ Thầy nói "làm ruột sách chương X lớp Y" → phiên chính KHÔNG so�
 - 2026-12-18 · L11 Ch.3–4: agent viết quá dài lần đầu (17–19 trang, 6 lượt dựng cắt) → ước trước theo cỡ đo: trang chữ to dùng ~212 mm, Ví dụ Phần II ~70 mm, Phần I ~40 mm; Kiểm tra nhanh 5–6 câu; chỉ thêm hình cạnh ví dụ khi trang dư >30 mm.
 - 2026-12-18 · `RUOT_TAP_DO=1` đo khối SAU khi lấp dòng; đầu mục có thể bị đẩy mồ côi cuối trang mà "dư" vẫn báo bình thường → đọc danh sách khối; thử thách/ví dụ dùng `wl()` bị khung bớt còn 1–2 dòng → dòng giải phải `.lg`.
 - 2026-12-18 · Bài thực hành: bảng số liệu + lưới đồ thị bọc `display:flow-root` để không tách; cân lý thuyết trước cho bảng+lưới đứng chung trang. Nhãn "gộp dạng …" của bài tổng hợp phải khớp ý thật (HS ảo bắt 2 bài sai).
+- 2026-12-18 · HS ảo L11 Ch.4: ô Tự làm Phần I chỉ có `chon()` thì không có chỗ nháp → câu cần tính viết `lines(2) + chon()`; đếm dòng thử thách bằng `RUOT_TAP_DO=1` thay xem ảnh; đổi lưới QR thì chụp lại trang (QR đè chữ). Khung hạ chữ hoa sau dấu chấm trong tên bài ("Điện trở. định luật Ohm") — chưa sửa khung.mjs, bài 23 lách riêng.
 - 2026-12-18 · Nhiều agent chung scratchpad ghi đè file tên chung (`do.txt`, `p-*.png`) → mỗi bài một thư mục con; 6 agent Opus song song × 4 phiên cạn hạn mức 5 giờ → tối đa 2 agent/phiên.
 
 ## Nhật ký rút kinh nghiệm (ruột tập)
