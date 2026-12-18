@@ -298,7 +298,8 @@ ${foot(n)}</section>`).join('')}`}
 // một mục; và không để tiêu đề + một dòng mồ côi ở đáy trang.
 // noi (bản tóm tắt bài 17, 18/12/2026): các nhóm (chỉ số trong `nhom`) cho chảy liền — trang gốc sau dồn lên nối tiếp trang trước, tiêu đề trang
 // thành tiêu đề mục giữa trang; hết chỗ mới sang trang "(tiếp)". Tránh nửa trang trống khi mỗi mục bắt đầu trang mới.
-export function tachTrang({ start, bai, ghiSau, nhom, catDong, gon = false, noi = [] }) {
+// ghiDong (bản tóm tắt, 18/12): chỗ trống đáy trang ≥ 20 mm thành khối "Ghi chép" có dòng chấm 8 mm kín tới đáy, thay cho nhãn trên nền ô ly.
+export function tachTrang({ start, bai, ghiSau, nhom, catDong, gon = false, noi = [], ghiDong = false }) {
   const MM = 3.7795;
   const pages = () => [...document.querySelectorAll('body>section.page')];
   const limitOf = (pg) => { const gt = pg.querySelector(':scope>.gt'); return gt ? gt.getBoundingClientRect().top - MM : pg.getBoundingClientRect().bottom - 14 * MM; };
@@ -415,7 +416,15 @@ export function tachTrang({ start, bai, ghiSau, nhom, catDong, gon = false, noi 
     const b = t.querySelector('b'); b.textContent = /^Bài|^[A-ZĐ][a-zà-ỹ]/.test(b.textContent) && /[a-zà-ỹ]/.test(b.textContent) ? 'Ghi chép' : 'GHI CHÉP';
     s.append(t, cuoiHoc.querySelector(':scope>.foot').cloneNode(true)); cuoiHoc.after(s); themTrang = true;
   }
-  pages().forEach((pg) => { if (pg.dataset.nhom !== 'ghi' && !pg.matches('.trong') && du(pg) >= 45) nhan(pg); });   // .trong: trang ghi chép tự do đã có tiêu đề
+  pages().forEach((pg) => { if (pg.dataset.nhom !== 'ghi' && !pg.matches('.trong') && du(pg) >= 45) nhan(pg); });
+  if (ghiDong) pages().forEach((pg) => {
+    if (pg.matches('.trong') || du(pg) < 20) return;
+    pg.querySelector(':scope>.ghi-nhan')?.remove();
+    const g = document.createElement('div'); g.className = 'ghi-day'; g.innerHTML = '<div class="ln"><b>Ghi chép:</b></div>';
+    pg.insertBefore(g, pg.querySelector(':scope>.gt') || pg.querySelector(':scope>.foot'));
+    for (let n = 0; n < 30; n++) { const l = document.createElement('div'); l.className = 'ln'; g.append(l); if (tran(pg)) { l.remove(); break; } }
+    if (tran(pg)) g.remove();
+  });   // .trong: trang ghi chép tự do đã có tiêu đề
   const ps = pages(), dauCua = {}, cuoiCua = {}, tagMap = {};
   ps.forEach((pg, i) => {
     const so = start + i;

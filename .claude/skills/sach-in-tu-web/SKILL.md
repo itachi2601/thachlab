@@ -145,6 +145,32 @@ chép `bai14.mjs` + `bai14-btm.mjs` thành `baiNN.mjs`, giữ nguyên các quy �
 - Cân trang bằng dòng `trang N: dư X mm` script in ra (mục tiêu 0–15 mm, âm = tràn); đo từng khối bằng
   `getBoundingClientRect` trên `.pdf.html` khi không rõ khối nào phình, rồi mới nhìn ảnh.
 
+### Bố cục tóm tắt + chữ to — quy tắc thầy chốt 17–18/12/2026 (mẫu: bài 17 VL12, `bai14-tomtat.mjs`)
+Dựng: `RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/bai14.mjs`. Áp các quy tắc này cho mọi ruột tập mới.
+- **Một thang cỡ chữ** (C3): tiêu đề 4,9 · mục 4,1 · thân 3,7 · phụ 3,3 mm. Mọi lời văn cần đọc (ví dụ, bảng, đề, phương án, chú giải kí hiệu) dùng `--fs-body`.
+  Chữ số trong công thức phải cùng phông, cùng cỡ với lời văn: `ky-tu-in.mjs` trỏ chữ số/Latin đứng của KaTeX_Main về Source Sans 3 (`size-adjust:90.9%`, `.katex{font-size:1.1em}`).
+- **Giọng trung tính như sách in**: không "Giải cùng thầy", "Theo em…". Dùng "Lời giải:", "Kết quả nào sẽ quan sát được?", "Lỗi thường gặp".
+- **Bỏ ô tự đánh giá không dẫn tới việc gì**: "chắc/không chắc", "……/5 câu", "đúng/sai, đã sửa". Chỉ giữ ô có bước làm tiếp.
+- **Kiểm tra nhanh**: in đủ đề và phương án (chép `tl-quiz` của `theory.src.html`, chính tả theo tập: prôtôn, nơtron, êlectron), không in đáp án.
+  Đặt ngay sau mục lý thuyết tương ứng, không gom thành bảng "kết quả tự kiểm tra".
+- **Câu trắc nghiệm A–D**: chỗ nháp ở **cột phải** phương án (`.tn` + `.nhap`, dòng chấm), không chừa dòng bên dưới. Phương án dài thì dùng một cột (`doc: true`).
+- **Dòng viết tay cách nhau 8 mm** (HS 15–17 tuổi: chữ cả nét và dấu chồng cao ~7 mm). Ô ly 5 mm chỉ để vẽ và viết số.
+- **Số dòng đặt theo bài làm mẫu**: cho HS ảo viết thử từng chỗ (mẫu: `scripts/ruot-tap/ra-soat-cho-viet-bai17.md`).
+  Không quy đổi theo chiều cao, vì mỗi bước tính chiếm trọn một dòng. Dòng toàn khổ 135 mm chứa ~52 kí tự; cột Cornell hoặc cạnh hình 91–93 mm chứa ~35 kí tự.
+- **Mọi chỗ trống để ghi chép đều kẻ dòng chấm**:
+  - Trang "Ghi chú sau buổi học (tiếp)" là trang trống (`.page.trong`) kẻ dòng chấm kín trang.
+  - Đáy trang còn ≥ 20 mm thì `tachTrang({ghiDong:true})` thêm khối "Ghi chép" có dòng chấm.
+- **Chỉ đóng khung mục cần ghi nhớ**: công thức (`.fx`), kết luận (`.chot`), lỗi thường gặp (`.bay`), bảng.
+  Mục tiêu, dự đoán, ví dụ, tự làm, kiểm tra nhanh, Cornell, hình, BTVN, PhET, ô làm lại: không khung, tách bằng nhãn đậm và vạch mảnh.
+- **Không để nửa trang trống**:
+  - `tachTrang({noi:[…]})`: các trang gốc trong nhóm chảy liền, tiêu đề trang thành tiêu đề mục giữa trang, bỏ tiêu đề "(tiếp)" thừa.
+  - `.gian`: dòng thêm lấp đáy trang cho khối viết gần nhất. Mặc định tối đa +4 dòng; khối cuối trang tối đa +20; `data-gian` đặt riêng.
+  - Đích: mọi trang dư ≤ 15 mm.
+- **Câu dài có nhãn** (thử thách ★): lưới `.tth` (cột sao + câu xuống dòng), không `white-space:nowrap`.
+- **Sửa bài**: 4 câu, `ks` [5,3,3,3]; trang có kế hoạch ôn [5,3,3,2].
+  Lệnh dựng in "dòng sửa bài a,b,c" của từng trang: số nhỏ hơn `ks` là `catDong` đã bớt dòng, phải giảm số câu.
+- CSS riêng của bố cục chỉ nạp khi bật bố cục đó (`${TOM_TAT ? tomTatCss : ''}`), để bản cũ dựng lại y nguyên.
+
 ## Ruột tập cả chương bằng phiên song song (quy trình VL10 Ch.4 → VL11 Ch.3, 12/11/2026)
 Thầy nói "làm ruột sách chương X lớp Y" → phiên chính KHÔNG soạn bài, chỉ dựng khung rồi mở mỗi bài một phiên:
 1. **Hồ sơ + cache (phiên chính, tab terminal)**: `npx tsx book/lay-noi-dung.mts --moi l<lớp>-ch<N>-<tên> <lớp> <một lesson_id trong chương>`
@@ -197,9 +223,14 @@ Thầy nói "làm ruột sách chương X lớp Y" → phiên chính KHÔNG so�
 - 2026-11-13 · App giới hạn 20 `SendMessage` tới phiên khác mỗi lượt thầy nhắn → HS ảo ghi lỗi từng bài ra file (`out/loi-hs-ao-*.md`), phiên chính gửi tin trỏ ngắn, xếp ≤20 phiên mỗi lượt.
 - 2026-11-13 · Agent HS ảo bị compact/giới hạn lượt giữa chừng mất chi tiết → dặn agent ghi lỗi vào file sau MỖI bài, không gom đến cuối.
 - 2026-11-13 · `pdffonts` quyển bắt Times-Roman do `<span style="font-family:KaTeX_Main">π</span>` trong chú thích hình (trang không nạp KaTeX_Main) → Source Sans 3 nhúng KHÔNG có π (bỏ span thì ra Helvetica): ký hiệu Hy Lạp trong chú thích hình viết bằng KaTeX thật hoặc diễn đạt lại bằng chữ, rồi kiểm `pdffonts` quyển ghép.
+- 2026-12-17 · Bài tập mẫu dạng "ví dụ chừa chỗ thầy giải": `tachTrang` (gon/catDong) tự bớt dòng chấm khi trang chật nên mất chỗ giải → dòng phải giữ dùng class riêng (`.lg`), không dùng `wl()`. Đề BTM in theo cấu trúc đề Bộ (E1, B3–B11), ví dụ không in đáp án.
+- 2026-12-17 · Hộp công thức chữ to trộn chữ thường + chuỗi =/≈ dài bị ngắt xấu (≈ cuối dòng, số tách khỏi mũ) → dùng `aligned` mỗi dòng một đẳng thức, chú thích chữ để dòng riêng; liệt kê nhiều giá trị thì mỗi giá trị một dòng `nowrap`.
 
 - 2026-11-16 · HS ảo lượt 2 (6 quyển, Sonnet đọc `pdftotext` + đo ô bằng puppeteer, không ảnh) vẫn bắt ~70 lỗi B sau lượt 1, phần lớn do lượt sửa trước tạo ra (thêm dòng giải → gộp ý; ô mới hẹp) → mỗi lượt sửa phải chạy lại checklist ô/dòng giải, không chỉ "dư ≥ 0". Sửa bằng subagent Opus một quyển một agent trong cùng worktree (file bài tách nhau) nhanh hơn gửi về 37 phiên bài.
 - 2026-11-16/17 · Ký tự ngoài Source Sans 3 (Hy Lạp, Δ, ≈, chỉ số trên/dưới Unicode ⁻⁵ ₀, ☐ ∛ ⅓, dấu ̊) → Chrome lấy Helvetica/Lucida/Apple Symbols → từ 17/11 `scripts/ruot-tap/ky-tu-in.mjs` tự xử lý trong `khung.mjs` và `bai14.mjs` (Hy Lạp/Δ/≈ lấy phông KaTeX qua unicode-range; ⁻⁵ ₀ đổi thành sup/sub, trong SVG thành tspan baseline-shift); ☐ ∛ ⅓ ̊ vẫn phải sửa ở nguồn (☐ → `ck`, ⅓ → `<sup>1/3</sup>`, H̊ trong SVG → vẽ circle). Kiểm: `pdffonts` từng quyển không còn Helvetica/Lucida/Symbols.
+- 2026-12-18 · Quy đổi số dòng 5 mm → 8 mm theo chiều cao (×0,65) làm 9 chỗ viết thiếu, 12 chỗ chỉ đủ nhờ dòng lấp đáy → số dòng đặt theo bài làm mẫu HS ảo; dòng lấp đáy chỉ là phần thêm.
+- 2026-12-18 · Phiên phụ HS ảo cắt từ main nên đọc mã cũ → bản giao việc cho phiên phụ phải ghi lệnh `git merge origin/<nhánh đang làm>` ngay đầu.
+- 2026-12-18 · Dồn trang chỉ bằng nối trang chưa đủ (khối lớn vẫn nhảy trang để lại 30–60 mm) → phải có thêm bước lấp đáy (`.gian`, `ghiDong`); đo bằng dòng "dư N mm" trước khi xem ảnh.
 
 ## Cuối phiên
 - Ghi memory `docs/memory/project_thachlab_sach_in_chuong2.md` (bản vN làm gì, số trang, còn treo).
@@ -214,6 +245,7 @@ Thầy nói "làm ruột sách chương X lớp Y" → phiên chính KHÔNG so�
 - 2026-11-27 · HS cầm tập in phản hồi "trông AI quá": nội dung ổn, cái lộ là khuôn (nhãn "Tập x·y" nền đậm + ô số ở mọi khối, 6–7 ô tick mỗi trang, nhãn kiểu dữ liệu "Dạng 3 · Trung bình · …", hộp bo góc y hệt nhau, không dòng nào nghe ra giọng thầy). HS ảo các lượt trước chỉ hỏi "điền được không" nên không bắt → bước HS ảo thêm câu "trang này trông giống vở thầy soạn hay biểu mẫu máy sinh, vì sao"; bản thử `RUOT_TAP_KIEU=moc node scripts/ruot-tap/l12-bai1.mjs` (khung.mjs: cờ `MOC`, mặc định bản cũ y nguyên).
 - 2026-12-01 · HS lớp 11 góp ý Tập 3 (#183–189): chữ nhỏ, ít chỗ ghi, đóng khung/in đậm nhiều nên rối, không thấy mục lục, muốn tổng hợp cuối chương → `RUOT_TAP_CHU=to` (khung.mjs `tachTrang`: thân 10,5 pt, phần tràn dồn lên đầu trang cùng nhóm hoặc sang trang "(tiếp)", trang sửa bài bớt dòng kẻ trước, nhãn "Ghi chép" ở chỗ trống ≥45 mm, đánh số lại chân trang/nhãn ô/"tr. N"; số trang đầu bài cộng dồn qua `RUOT_TAP_TRANG_BAI`) + `RUOT_TAP_KIEU=moc` + `tong-hop-l11-chuong3.mjs` + mục lục ghi từng phần của bài. VL11 Ch.3: 72 → 99 trang. Thay chữ khi đánh số lại phải chặn chữ/số đứng trước (`D5·2` từng bị đổi thành `D6·2`); kiểm mất chữ bằng so bộ đếm từ PDF cũ/mới.
 
+- 2026-12-17 · VL12 Ch.4 chữ to: `tachTrang` đẩy phần tràn vài mm sang trang mới → 11 trang "(tiếp)" chỉ một mục, tiêu đề + 1 dòng mồ côi, khối nhỏ dồn lên TRÊN tiêu đề trang sau làm mục lục bắt nhầm; bộ đo "dư mm" không báo, chỉ agent xem ảnh mới thấy → cờ `gon: true` (bớt dòng kẻ ≥3/khối khi tràn ≤40 mm, kéo tiêu đề theo khối thấp), `muc-luc.mjs` lấy tiêu đề theo cỡ chữ lớn nhất; sau mỗi lần dựng chữ to đếm trang có đáy nội dung <45 % + soát ảnh bằng agent. Bài có file riêng (bai14.mjs) phải nối `tachTrang`/`tieuDeThuong` export từ khung.
 ## Nhật ký rút kinh nghiệm
 - 2026-10-07 · Đổi `①`, `✓`, `<`, chỉ số dưới unicode bằng regex trên cả chuỗi làm vỡ KaTeX và SVG → tách token (svg / `$…$` / văn bản) rồi xử lý riêng (`bw.to_print`); trong math dùng `\boxed`, `\checkmark`, `\lt`/`\gt`.
 - 2026-10-07 · Paged.js sập (`item doesn't belong to list`) với selector có combinator `+` (`a:first-of-type+p::first-letter`) → gắn class rồi chọn theo class; tránh `+` trong `book.css`.

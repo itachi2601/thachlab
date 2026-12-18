@@ -45,9 +45,13 @@ table.gon td,table.gon th{padding:.4mm 1.5mm;font-size:var(--fs-body);line-heigh
 .co{border:0;border-top:.2mm solid var(--grid);border-radius:0;margin-bottom:0}.co:last-of-type{border-bottom:.2mm solid var(--grid)}
 .co .q{border-right:.2mm solid var(--grid);padding:1mm 2mm 1mm 0}
 .page .fig{border:0;padding:0}
+.ghi-day{margin-top:2mm}.ghi-day .ln:has(>b)>b{color:var(--hint);font-weight:400}
 .page div[style*="border:.3mm solid var(--grid)"]{border:0!important;border-radius:0!important;padding-left:0!important;padding-right:0!important}
 .page>.top:not(:first-child){margin-top:4mm}
 h3{margin-top:2.2mm}
+/* 18/12 (thầy chốt): câu trắc nghiệm A–D chừa chỗ nháp BÊN PHẢI phương án (dòng chấm 8 mm tự kéo theo chiều cao), không chừa dòng bên dưới */
+.tn{display:grid;grid-template-columns:1fr 44mm;gap:3mm;align-items:stretch;margin:.4mm 0 .8mm}.tn .pa{margin:0;align-content:start}
+.tn .nhap{min-height:16mm;border-left:.2mm solid var(--grid);background:linear-gradient(to right,var(--hint) 40%,transparent 0) 2mm 7.8mm/1mm .2mm repeat-x,linear-gradient(to right,var(--hint) 40%,transparent 0) 2mm 15.8mm/1mm .2mm repeat-x,linear-gradient(to right,var(--hint) 40%,transparent 0) 2mm 23.8mm/1mm .2mm repeat-x}
 /* 17/12: chú giải kí hiệu dưới công thức là nội dung cần đọc → cùng cỡ thân với lời văn (một cỡ đọc, C3) */
 .fx ul.dn{font-size:var(--fs-body)}
 `;
@@ -56,13 +60,13 @@ export const tomTatPages = ({ m, head, foot, tag, lines, wl, hinh, rkTable, rkRo
   const box = (inner, extra = '') => `<div style="${extra}">${inner}</div>`;   // không khung (18/12)
   const tl = (phan, de, khung) => `<div class="tl gian"><div class="mh"><span>Tự làm · ${phan}</span><span></span></div><div class="de">${de}</div>${khung}</div>`;
   // Đề theo cấu trúc đề Bộ (E1): Phần I A. B. C. D.; Phần II a) b) c) d) + Đúng/Sai; Phần III ô đáp số 4 kí tự (B10).
-  const p1 = (ops) => `<div class="pa">${ops.map((x, i) => `<div><b>${'ABCD'[i]}.</b> ${x}</div>`).join('')}</div>`;
+  const p1 = (ops) => `<div class="tn"><div class="pa">${ops.map((x, i) => `<div><b>${'ABCD'[i]}.</b> ${x}</div>`).join('')}</div><div class="nhap"></div></div>`;
   const p2 = (ys) => `<div class="pb">${ys.map((x, i) => `<div><b>${'abcd'[i]})</b> ${x}</div><span><span class="ck"></span>Đúng <span class="ck"></span>Sai</span>`).join('')}</div>`;
   const p3 = () => `<div class="pc"><b>Đáp số:</b>${'<span></span>'.repeat(4)}</div>`;
   const o = (c) => `<span class="oc">${c}</span>`;
   // 18/12 (rà chỗ viết bằng HS ảo, scripts/ruot-tap/ra-soat-cho-viet-bai17.md): k là số dòng 8 mm thật, tính theo bài làm mẫu của HS (≈ 52 kí tự/dòng toàn khổ,
   // 35 kí tự/dòng cột Cornell hay cạnh hình, phân số chồng tầng +½ dòng) — không quy đổi từ dòng 5 mm nữa. .gian vẫn lấp thêm chỗ trống đáy trang.
-  const vd = (phan, de, k) => `<div class="mau gian"><div class="mh"><span>Ví dụ · ${phan}</span><span></span></div><div class="de">${de}</div><div class="ln"><b>Lời giải:</b></div>${'<div class="lg"></div>'.repeat(k - 1)}</div>`;   // .lg: dòng để giáo viên giải mẫu — tachTrang (gon) không bớt
+  const vd = (phan, de, k) => `<div class="mau gian"><div class="mh"><span>Ví dụ · ${phan}</span><span></span></div><div class="de">${de}</div>${k ? `<div class="ln"><b>Lời giải:</b></div>${'<div class="lg"></div>'.repeat(k - 1)}` : ''}</div>`;   // k = 0: câu trắc nghiệm, nháp ở cột phải   // .lg: dòng để giáo viên giải mẫu — tachTrang (gon) không bớt
   const cot = (q, k) => `<div class="co"><div class="q">${q}</div><div class="a gian">${lines(k)}</div></div>`;
   const P = (n) => n + OFF;
   // Kiểm tra nhanh: câu chiếu trên lớp (tl-quiz trong theory.src.html) nằm ngay sau mục lý thuyết như trên web — câu 1–2 sau Cấu tạo, 3 sau Đồng vị,
@@ -72,13 +76,13 @@ export const tomTatPages = ({ m, head, foot, tag, lines, wl, hinh, rkTable, rkRo
     2: { de: 'Ra xa hơn kích thước hạt nhân, lực hạt nhân', ops: ['yếu đi rất nhanh, coi như không còn tác dụng.', 'vẫn mạnh như trong hạt nhân.', 'đổi thành lực đẩy.'], k: 1, doc: true },
     3: { de: 'Hai hạt nhân nào sau đây là đồng vị của nhau?', ops: [`${m('{}^{16}_{8}\\mathrm{O}')} và ${m('{}^{17}_{8}\\mathrm{O}')}.`, `${m('{}^{14}_{6}\\mathrm{C}')} và ${m('{}^{14}_{7}\\mathrm{N}')}.`, `${m('{}^{3}_{1}\\mathrm{H}')} và ${m('{}^{3}_{2}\\mathrm{He}')}.`, `${m('{}^{13}_{6}\\mathrm{C}')} và ${m('{}^{14}_{7}\\mathrm{N}')}.`], k: 1 },
     4: { de: 'Về thí nghiệm tán xạ hạt alpha, phát biểu nào sau đây <b>sai</b>?', ops: ['Phần lớn hạt alpha đi thẳng qua lá vàng, số ít bị lệch với các góc khác nhau.', 'Kết quả cho thấy nguyên tử không có cấu tạo như mô hình Thomson.', 'Hạt alpha tán xạ góc lớn là do tương tác điện với các êlectron.', 'Thí nghiệm không chứng minh êlectron chuyển động trên quỹ đạo dừng.'], k: 1, doc: true },
-    5: { de: `Một mol có ${m('N_A=6{,}022\\cdot10^{23}')} nguyên tử; khối lượng mol ${m('M')} (g/mol) là khối lượng của ${m('N_A')} nguyên tử ấy. Muốn tính khối lượng một nguyên tử thì`, ops: [`lấy ${m('M')} nhân với ${m('N_A')}.`, `lấy ${m('M')} chia cho ${m('N_A')}.`, `lấy số khối ${m('A')} làm khối lượng (tính bằng u).`, `lấy ${m('M')} chia cho số khối ${m('A')}.`], k: 2 },
+    5: { de: `Một mol có ${m('N_A=6{,}022\\cdot10^{23}')} nguyên tử; khối lượng mol ${m('M')} (g/mol) là khối lượng của ${m('N_A')} nguyên tử ấy. Muốn tính khối lượng một nguyên tử thì`, ops: [`lấy ${m('M')} nhân với ${m('N_A')}.`, `lấy ${m('M')} chia cho ${m('N_A')}.`, `lấy số khối ${m('A')} làm khối lượng (tính bằng u).`, `lấy ${m('M')} chia cho số khối ${m('A')}.`], k: 2, doc: true },
     6: { de: 'Theo mô hình Rutherford, phát biểu nào sau đây đúng?', ops: ['Điện tích dương rải đều khắp nguyên tử, êlectron nằm rải rác bên trong.', 'Nguyên tử gần như trống; hạt nhân rất nhỏ ở tâm mang toàn bộ điện tích dương và gần hết khối lượng.', 'Êlectron nằm trong hạt nhân, nơtron chuyển động quanh hạt nhân.'], k: 1, doc: true },
     7: { de: `Hạt nhân urani ${m('{}^{238}_{92}\\mathrm{U}')} có`, ops: ['238 nuclôn, 238 prôtôn, 92 nơtron.', '238 nuclôn, 92 prôtôn, 92 nơtron.', '238 nuclôn, 92 prôtôn, 146 nơtron.', '330 nuclôn, 92 prôtôn, 238 nơtron.'], k: 1, doc: true },
   };
   // câu chép từ tl-quiz của theory.src.html (giữ thứ tự câu, đổi chính tả theo tập: prôtôn, nơtron, êlectron); không in đáp án; doc: phương án dài → một cột
-  const ktn = (ds) => `<div class="ktn gian" data-gian="2"><div class="mh"><span>Kiểm tra nhanh</span><span></span></div>${ds.map((c) => { const q = KTN[c];
-    return `<div class="kq"><b>Câu ${c}.</b> ${q.de}</div><div class="${q.doc ? 'pa pa1' : 'pa'}">${q.ops.map((x, i) => `<div><b>${'ABCD'[i]}.</b> ${x}</div>`).join('')}</div>${lines(q.k)}`; }).join('')}</div>`;
+  const ktn = (ds) => `<div class="ktn"><div class="mh"><span>Kiểm tra nhanh</span><span></span></div>${ds.map((c) => { const q = KTN[c];
+    return `<div class="kq"><b>Câu ${c}.</b> ${q.de}</div><div class="tn"><div class="${q.doc ? 'pa pa1' : 'pa'}">${q.ops.map((x, i) => `<div><b>${'ABCD'[i]}.</b> ${x}</div>`).join('')}</div><div class="nhap"></div></div>`; }).join('')}</div>`;
 
   return `
 <!-- TRANG 1: mục tiêu, dự đoán, cấu tạo hạt nhân, đồng vị -->
@@ -201,9 +205,9 @@ ${foot(6)}</section>
 ${head('BÀI TẬP MẪU', 'Đề theo cấu trúc đề thi tốt nghiệp THPT: Phần I chọn A–D, Phần II Đúng/Sai, Phần III trả lời ngắn')}
 <h3><i>1</i>Dạng 1 · Đọc kí hiệu hạt nhân ★</h3>${tag('7·1')}
 ${vd('Phần I', `Đồng vị bền phổ biến nhất của đồng có kí hiệu ${m('{}^{63}_{29}\\mathrm{Cu}')}. Số nơtron trong hạt nhân này là`
-  + p1(['29.', '34.', '63.', '92.']), 2)}
+  + p1(['29.', '34.', '63.', '92.']), 0)}
 ${tl('Phần I', `Nhiên liệu của nhà máy điện hạt nhân chứa đồng vị ${m('{}^{235}_{92}\\mathrm{U}')}. Hạt nhân này có`
-  + p1(['92 prôtôn và 235 nơtron.', '92 prôtôn và 143 nơtron.', '143 prôtôn và 92 nơtron.', '235 prôtôn và 92 nơtron.']), lines(1) + `<div class="chon">Chọn: ${o('A')} ${o('B')} ${o('C')} ${o('D')}</div>`)}
+  + p1(['92 prôtôn và 235 nơtron.', '92 prôtôn và 143 nơtron.', '143 prôtôn và 92 nơtron.', '235 prôtôn và 92 nơtron.']), `<div class="chon">Chọn: ${o('A')} ${o('B')} ${o('C')} ${o('D')}</div>`)}
 <h3><i>2</i>Dạng 2 · Nhận ra đồng vị ★★</h3>${tag('7·2')}
 ${vd('Phần II', `Cacbon trong khí quyển có hai đồng vị ${m('{}^{12}_{6}\\mathrm{C}')} và ${m('{}^{14}_{6}\\mathrm{C}')} (đồng vị phóng xạ, dùng để xác định tuổi cổ vật); nitơ trong khí quyển chủ yếu là ${m('{}^{14}_{7}\\mathrm{N}')}.`
   + p2([`Hai hạt nhân ${m('{}^{12}_{6}\\mathrm{C}')} và ${m('{}^{14}_{6}\\mathrm{C}')} có cùng số prôtôn.`,
