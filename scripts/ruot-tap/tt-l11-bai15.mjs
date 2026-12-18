@@ -7,7 +7,7 @@
 // Dùng: RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/l11-bai15.mjs → out/ruot-tap-vl11-bai15-tomtat.pdf
 import { hinhL11b15 as H } from './hinh-l11-bai15.mjs';
 
-export const traTT = 'độ cao, độ to, âm sắc 1·1 · v = λf 1·2 · cột khí cộng hưởng 2·1 · dụng cụ 2·2 · các bước đo 2·3 · bảng số liệu 2·4 · xử lí sai số 3·1 · nguồn sai số 3·2 · bẫy 3·3 · bài toán mẫu 3·4 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1';
+export const traTT = 'độ cao, độ to, âm sắc 1·1 · v = λf 1·2 · cột khí cộng hưởng 2·1 · dụng cụ 2·2 · các bước đo 2·3 · bảng số liệu 2·4 · xử lí sai số 3·1 · nguồn sai số 3·2 · bẫy 3·3 · bài toán mẫu 3·4 · dạng 1 → 7·1 · dạng 2 → 7·2 · dạng 3 → 8·1 · dạng 4 → 8·2 · dạng 5 → 9·1';
 
 export const tomTat = (K, T) => {
   const { m, head, foot, tag } = K;
@@ -24,9 +24,9 @@ export const tomTat = (K, T) => {
 
   // Kiểm tra nhanh: chép 7 câu tl-quiz của theory.src.html theo thứ tự; không in đáp án
   const ktn = ktnTu({
-    1: { de: `Đàn ghi-ta và sáo cùng chơi nốt La ${hz('440')}, cùng độ to, tai vẫn phân biệt được. Hai âm khác nhau ở đặc trưng vật lí nào?`, ops: ['Dạng đồ thị dao động âm.', 'Tần số của âm cơ bản.', 'Mức cường độ âm.', 'Tốc độ truyền âm.'] },
+    1: { de: `Đàn ghi-ta và sáo cùng chơi nốt La ${hz('440')}, cùng độ to, tai vẫn phân biệt được. Hai âm khác nhau ở đặc trưng vật lí nào?`, ops: ['Dạng đồ thị dao động.', 'Tần số của âm cơ bản.', 'Mức cường độ âm.', 'Tốc độ truyền âm.'] },
     2: { de: `Âm ${hz('500')} trong không khí ${dC('20')} (${mps('v\\approx343')}). Chiều dài cột khí ${l1} của lần cộng hưởng đầu tiên gần bằng`, ops: [cm('69') + '.', cm('34') + '.', cm('8{,}6') + '.', cm('17') + '.'] },
-    3: { de: `Bảng số liệu ở mục 3·1 cho ${m('v=341{,}6\\pm2{,}0')} m/s. Giá trị tham khảo ở ${dC('20')} là ${mps('343')}. Nhận xét nào hợp lí?`, ops: [`Sai, vì ${m('341{,}6')} khác ${m('343')} ở hàng đơn vị.`, `Phù hợp, vì ${m('343')} nằm trong khoảng ${m('339{,}6')}–${m('343{,}6')} m/s.`, 'Phù hợp, vì năm lần đo cho cùng một giá trị.', `Không phù hợp, vì ${m('343')} lớn hơn ${m('341{,}6')}.`], doc: true },
+    3: { de: `Chỉ tính sai số ngẫu nhiên, bảng minh hoạ ở mục Trung bình và sai số cho ${m('v=341{,}6\\pm2{,}0')} m/s. Giá trị tham khảo ở ${dC('20')} là ${mps('343')}. Nhận xét nào hợp lí?`, ops: [`Sai, vì ${m('341{,}6')} khác ${m('343')} ở hàng đơn vị.`, `Phù hợp, vì ${m('343')} nằm trong khoảng ${m('339{,}6')}–${m('343{,}6')} m/s.`, 'Phù hợp, vì năm lần đo cho cùng một giá trị.', `Không phù hợp, vì ${m('343')} lớn hơn ${m('341{,}6')}.`], doc: true },
     4: { de: `${hz('f=400')}, ${cm('l_1=20{,}9')}, ${cm('l_2=63{,}8')}. An tính ${u('v=4l_1f\\approx334')} m/s; Bình tính ${u('v=2(l_2-l_1)f\\approx343')} m/s. Nhận xét đúng là`, ops: [`Bình đúng, vì hiệu ${m('l_2-l_1')} loại được ${e}.`, `An đúng, vì ${l1} đúng bằng ${m('\\tfrac{\\lambda}{4}')}.`, 'Cả hai đúng, chênh do làm tròn số.', `Cả hai sai, phải lấy ${m('\\lambda=2l_1')}.`], doc: true },
     5: { de: `Với ${hz('f=1000')}, các vị trí nghe to liên tiếp ở ${nw('8,1; 25,2; 42,4; 59,5 cm')}. Bước sóng gần bằng`, ops: [cm('17') + '.', cm('8') + '.', cm('68') + '.', cm('34') + '.'] },
     6: { de: `Giữ nguyên ống và căn phòng, đổi máy phát từ ${hz('500')} lên ${hz('800')}. Điều nào đúng?`, ops: [`${lam} không đổi, ${v} tăng lên.`, `${lam} giảm, ${v} gần như không đổi.`, `Cả ${lam} và ${v} đều giảm.`, `Cả ${lam} và ${v} đều tăng.`] },
@@ -136,7 +136,7 @@ ${tbDe(['16,8', '16,7', '16,8', '16,6', '16,7'], ['50,8', '50,9', '50,9', '50,8'
 </ul><ul>
 <li>Giá trị tham khảo ${m('v_{tk}=331+0{,}6\\,t')} nằm trong khoảng đo thì phép đo phù hợp.</li>
 </ul></div>
-<div><b>Kết quả của nhóm:</b> ${m('\\bar\\lambda=')} ${f(14)} cm · ${m('\\Delta\\lambda=')} ${f(12)} cm · ${m('\\bar v=')} ${f(14)} m/s</div>
+<div><b>Kết quả của nhóm:</b> ${m('\\Delta l_1=')} ${f(10)} · ${m('\\Delta l_2=')} ${f(10)} cm (đã cộng ${m('\\Delta l_{dc}')}) · ${m('\\bar\\lambda=')} ${f(12)} · ${m('\\Delta\\lambda=')} ${f(10)} cm</div>
 <div style="margin-top:1mm">${m('v=')} ${f(14)} ${m('\\pm')} ${f(10)} m/s · ${m('v_{tk}=')} ${f(12)} m/s · trong khoảng đo? <span class="ck"></span>có <span class="ck"></span>không</div>
 ${ktn([3])}
 <h3><i>2</i>Sai số đến từ đâu, khắc phục thế nào</h3>${tag('3·2')}
@@ -148,11 +148,11 @@ ${ktn([3])}
 <ul><li><b>Đo nhiều lần</b> rồi lấy trung bình: giảm sai số ngẫu nhiên, không sửa được sai số hệ thống.</li></ul>
 <ul><li><b>Phương án hai</b> (mở rộng): hai micro nối cùng một máy ghi, cách nhau ${m('d')}; đọc độ trễ ${m('\\Delta t')}, ${m('v=\\tfrac{d}{\\Delta t}')}.</li></ul></div>
 <h3><i>3</i>Ba cái bẫy hay gặp</h3>${tag('3·3')}
-${ktn([4, 5, 6])}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
 <div class="trap"><span><b>Lấy ${m('\\lambda=4l_1')}:</b> thiếu ${m('4e')}, ${v} nhỏ hơn thật. Dùng ${m('\\lambda=2(l_2-l_1)')}.</span></div>
 <div class="trap"><span><b>Hai lần to liên tiếp cách nhau ${m('\\tfrac{\\lambda}{2}')}</b>, không phải ${lam}.</span></div>
 <div class="trap"><span><b>Nguồn quyết định ${m('f')}, môi trường quyết định ${v}</b>; âm cao không truyền nhanh hơn.</span></div></div>
+${ktn([4, 5, 6])}
 <h3><i>4</i>Bài toán mẫu: xử lí một bộ số liệu</h3>${tag('3·4')}
 <div class="tt-ly"><p style="margin-top:0">Máy phát ${m('f=500\\pm1')} Hz; nghe to nhất lần một khi ${cm('l_1=16{,}6')}, lần hai khi ${cm('l_2=50{,}8')}, mỗi số đọc sai ${cm('\\pm0{,}2')}. a) Tính ${lam}, ${v}. b) Ước lượng ${m('\\Delta v')}, viết ${m('v=\\bar v\\pm\\Delta v')}, so với ${mps('343')}.</p>
 <ul><li>a) ${m('\\lambda=2(50{,}8-16{,}6)=68{,}4')} cm; ${m('v=0{,}684\\cdot500=342')} m/s.</li></ul>
@@ -201,14 +201,14 @@ ${foot(6)}</section>
 ${head('BÀI TẬP MẪU', 'Đề theo cấu trúc đề thi tốt nghiệp THPT: Phần I chọn A–D, Phần II Đúng/Sai, Phần III trả lời ngắn')}
 <h3><i>1</i>Dạng 1 · Mức cường độ âm và đặc trưng của âm ★</h3>${tag('7·1')}
 ${vd('Phần I', `Loa trong phòng thực hành phát âm ${nw('800 Hz')}. Máy đo tại bàn nhóm ghi ${u('I=4{,}0\\cdot10^{-7}\\ \\mathrm{W/m^2}')}; ${u('I_0=10^{-12}\\ \\mathrm{W/m^2}')}. Mức cường độ âm tại bàn nhóm là`
-  + p1([nw('66 dB') + '.', nw('5,6 dB') + '.', nw('56 dB') + '.', nw('76 dB') + '.']), 0)}
-${tl('Phần III', `Ở một bàn khác, máy đo hiện ${nw('L = 85 dB')}; ${u('I_0=10^{-12}\\ \\mathrm{W/m^2}')}. Cường độ âm tại bàn đó bằng bao nhiêu ${u('10^{-4}\\ \\mathrm{W/m^2}')}? <i>(Kết quả làm tròn đến hai chữ số sau dấu phẩy.)</i>`, lines(3) + p3())}
+  + p1([nw('66 dB') + '.', nw('5,6 dB') + '.', nw('56 dB') + '.', nw('76 dB') + '.']), 1)}
+${tl('Phần III', `Ở một bàn khác, máy đo hiện ${nw('L = 85 dB')}; ${u('I_0=10^{-12}\\ \\mathrm{W/m^2}')}. Cường độ âm tại bàn đó bằng bao nhiêu ${u('10^{-4}\\ \\mathrm{W/m^2}')}? <i>(Kết quả làm tròn đến hai chữ số sau dấu phẩy.)</i>`, lines(2) + p3())}
 <h3><i>2</i>Dạng 2 · Dự đoán các vị trí cộng hưởng ★★</h3>${tag('7·2')}
 ${vd('Phần II', `Ống cộng hưởng dài ${nw('67 cm')}, đáy có nước; loa sát miệng ống phát âm ${nw('600 Hz')}; phòng ${nw('15 °C')} (${m('v\\approx331+0{,}6\\,t')}). Bụng sóng cao hơn miệng ống ${cm('e=0{,}5')}. Mặt nước hạ dần từ miệng ống xuống đáy.`
   + p2([`Tốc độ truyền âm trong phòng khoảng ${nw('340 m/s')}.`,
         `Bước sóng của âm khoảng ${nw('28 cm')}.`,
         `Lần nghe to nhất đầu tiên khi cột khí dài khoảng ${nw('13,7 cm')}.`,
-        'Trong ống này nghe được ba lần to nhất.']), 4)}
+        'Trong ống này nghe được ba lần to nhất.']), 3)}
 ${tl('Phần III', `Âm thoa ${nw('440 Hz')}, phòng ${nw('25 °C')}, bỏ qua ${e}. Chiều dài cột khí ở lần nghe to nhất thứ hai bằng bao nhiêu cm? <i>(Kết quả làm tròn đến hàng đơn vị.)</i>`, lines(3) + p3())}
 ${foot(7)}</section>
 <section class="page">
@@ -217,8 +217,8 @@ ${head('BÀI TẬP MẪU (TIẾP)')}
 ${vd('Phần III', `Âm thoa ${nw('640 Hz')} (coi chính xác). Hạ nước từ từ, nghe to nhất lần thứ nhất khi ${cm('l_1=13{,}0')}, lần thứ hai khi ${cm('l_2=39{,}9')}. Tốc độ truyền âm đo được bằng bao nhiêu m/s? <i>(Kết quả làm tròn đến hàng đơn vị.)</i>`, 4)}
 ${tl('Phần I', `Máy phát ${nw('1 000 Hz')}; nghe to nhất ở ${cm('l_1=8{,}3')} và ${cm('l_2=25{,}2')}. Bụng sóng nằm cao hơn miệng ống một đoạn ${e} gần bằng`
   + p1([cm('8{,}5') + '.', cm('0{,}30') + '.', cm('0{,}15') + '.', cm('1{,}2') + '.']), lines(2) + chon())}
-<h3><i>4</i>Dạng 4 · Bảng số liệu: trung bình, sai số, so với giá trị tham khảo ★★★</h3>${tag('8·2')}
-${vd('Phần II', `Phòng ${nw('30 °C')}, máy phát ${m('f=400\\pm1')} Hz, ${m('\\Delta l_{dc}=0{,}1')} cm; sai số mỗi ${m('\\bar l')} bằng độ lệch trung bình cộng ${m('\\Delta l_{dc}')}.${tbDe(['21,5', '21,7', '21,6', '21,8', '21,4'], ['65,2', '65,1', '65,3', '65,2', '65,2'])}`
+<h3><i>4</i>Dạng 4 · Bảng số liệu: trung bình và sai số ★★★</h3>${tag('8·2')}
+${vd('Phần II', `Phòng ${nw('30 °C')}, máy phát ${m('f=400\\pm1')} Hz, ${m('\\Delta l_{dc}=0{,}1')} cm; sai số của mỗi ${m('\\bar l')} bằng độ lệch trung bình cộng thêm ${m('\\Delta l_{dc}')}.${tbDe(['21,5', '21,7', '21,6', '21,8', '21,4'], ['65,2', '65,1', '65,3', '65,2', '65,2'])}`
   + p2([`Bước sóng trung bình ${m('\\bar\\lambda=87{,}2')} cm.`,
         `Tốc độ truyền âm trung bình khoảng ${nw('174 m/s')}.`,
         `Sai số tuyệt đối của bước sóng là ${nw('0,36 cm')}.`,
@@ -232,15 +232,15 @@ ${vd('Phần II', `Một nhóm đo trong phòng ${nw('35 °C')}. Cả năm lần
   + p2(['Đây là sai số hệ thống.',
         `Bước sóng tính bằng ${m('2(l_2-l_1)')} không bị ảnh hưởng bởi sai số này.`,
         'Hạ nước thật nhanh giúp giảm sai số ngẫu nhiên.',
-        `Giá trị tham khảo để so sánh là ${nw('343 m/s')}.`]), 3)}
+        `Giá trị tham khảo để so sánh là ${nw('343 m/s')}.`]), 2)}
 ${tl('Phần I', 'Trường hợp nào sau đây gây sai số ngẫu nhiên?'
   + p1(['Máy phát chỉnh lệch thêm 5 Hz suốt buổi.', 'Mắt đọc thước lúc cao lúc thấp so với mặt nước.', 'Luôn đọc vạch ở mép bình thay vì mặt nước.', 'Thước gắn trên ống lệch 0,5 cm so với miệng ống.'], true), chon())}
 <h3><i>6</i>Bài tổng hợp: một buổi đo với âm thoa</h3>
-${tl('Phần II · gộp dạng 2, 3, 4', `Âm thoa ${nw('512 Hz')} (coi chính xác), phòng ${nw('25 °C')}, ống dài ${nw('70 cm')}. Ba lần đo: ${l1} ${nw('= 16,4; 16,3; 16,5 cm')}; ${l2} ${nw('= 50,2; 50,1; 50,3 cm')}.`
+${tl('Phần II · gộp dạng 2, 3, 4', `Âm thoa ${nw('512 Hz')} (coi chính xác), phòng ${nw('25 °C')}, ống dài ${nw('70 cm')}. Ba lần đo: ${nw(l1 + ' = 16,4; 16,3; 16,5 cm')}; ${nw(l2 + ' = 50,2; 50,1; 50,3 cm')}.`
   + p2([`Bước sóng trung bình khoảng ${nw('67,6 cm')}.`,
         `Bụng sóng cao hơn miệng ống khoảng ${nw('0,5 cm')}.`,
         'Trong ống này nghe được lần to nhất thứ ba.',
-        `Nếu mỗi số đọc trung bình sai ${nw('0,2 cm')} thì ${m('\\Delta v')} khoảng ${nw('2 m/s')}.`]), lines(2))}
+        `Nếu mỗi số đọc trung bình sai ${nw('0,2 cm')} thì ${m('\\Delta v')} khoảng ${nw('2 m/s')}.`]), lines(3))}
 <div class="dap"><b>Đáp án phần tự làm (in ngược; bài cùng dạng trên web, mã QR trang ${12 + K.off}):</b> D1: 3,16 &nbsp;|&nbsp; D2: 59 &nbsp;|&nbsp; D3: C &nbsp;|&nbsp; D4: 5 &nbsp;|&nbsp; D5: B &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Đúng · c) Sai · d) Sai</div>
 ${foot(9)}</section>`;
 };
