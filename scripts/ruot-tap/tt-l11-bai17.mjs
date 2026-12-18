@@ -180,7 +180,7 @@ ${head('BÀI TẬP MẪU', 'Đề theo cấu trúc đề thi tốt nghiệp THPT
 <p style="margin:0 0 .6mm">Dùng cho cả phần bài tập: ${kk1}; ${ee}.</p>
 <h3><i>1</i>Dạng 1 · Từ lực trên điện tích thử tìm ${m('E')} ★</h3>${tag('7·1')}
 ${vd('Phần I', `<div class="fig-side" style="grid-template-columns:1fr 44mm"><div>Tại điểm M trong một điện trường, đặt điện tích thử ${m('q_1=-4\\ \\mathrm{nC}')} thì nó chịu lực điện ${m('6\\cdot10^{-4}\\ \\mathrm N')} hướng về phía bắc. Cường độ điện trường tại M</div>${H.d1('')}</div>`
-  + p1([`có độ lớn ${Vm('1{,}5\\cdot10^{5}')}, hướng về phía bắc.`, `có độ lớn ${Vm('1{,}5\\cdot10^{5}')}, hướng về phía nam.`, `có độ lớn ${Vm('2{,}4\\cdot10^{-12}')}, hướng về phía nam.`, `có độ lớn ${Vm('6{,}7\\cdot10^{-6}')}, hướng về phía bắc.`], true), 0)}
+  + p1([`có độ lớn ${Vm('1{,}5\\cdot10^{5}')}, hướng về phía bắc.`, `có độ lớn ${Vm('1{,}5\\cdot10^{5}')}, hướng về phía nam.`, `có độ lớn ${Vm('2{,}4\\cdot10^{-12}')}, hướng về phía nam.`, `có độ lớn ${Vm('6{,}7\\cdot10^{-6}')}, hướng về phía bắc.`], true), 3)}
 ${tl('Phần III', `Tại M, điện tích thử ${m('q_1=+3\\ \\mathrm{nC}')} chịu lực điện ${nw(m('1{,}0\\cdot10^{-3}\\ \\mathrm N'))}. Bỏ ${m('q_1')}, đặt vào M điện tích thử ${m('q_2=-2\\ \\mathrm{nC}')}. Lực điện lên ${m('q_2')} bằng ${m('x\\cdot10^{-4}\\ \\mathrm N')}. Tìm ${m('x')} <i>(làm tròn kết quả đến chữ số hàng phần mười)</i>.`, lines(3) + p3())}
 <h3><i>2</i>Dạng 2 · Điện trường của một điện tích điểm ★</h3>${tag('7·2')}
 ${vd('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 44mm"><div>Một điện tích điểm ${m('Q=-6\\ \\mathrm{nC}')} đặt cố định trong không khí. Điểm M cách ${m('Q')} một đoạn ${cm(3)}. Đặt tại M điện tích thử ${m('q=+2\\ \\mathrm{nC}')}.</div>${H.d2('')}</div>`
@@ -211,7 +211,7 @@ ${vd('Phần III', `<div class="fig-side" style="grid-template-columns:1fr 44mm"
 ${tl('Phần I', `Trong không khí, hai điện tích ${m('Q=+4\\ \\mathrm{nC}')} đặt tại A và B, ${m('AB=6\\ \\mathrm{cm}')}. Điểm M nằm trên đường trung trực của AB, cách trung điểm H của AB một đoạn ${cm(4)}. Cường độ điện trường tổng hợp tại M có độ lớn xấp xỉ`
   + p1([Vm('2{,}9\\cdot10^{4}'), Vm('2{,}3\\cdot10^{4}'), Vm('1{,}7\\cdot10^{4}'), m('0')]), chon())}
 <h3><i>6</i>Bài tổng hợp: hai điện tích trái dấu</h3>${tag('9·2')}
-${tl('Phần II · gộp dạng 1–5', `<div class="fig-side" style="grid-template-columns:1fr 44mm"><div>Trong không khí, đặt ${m('q_1=+8\\ \\mathrm{nC}')} tại A và ${m('q_2=-8\\ \\mathrm{nC}')} tại B, ${m('AB=8\\ \\mathrm{cm}')}. H là trung điểm AB; M nằm trên đường trung trực của AB, cách H ${cm(3)}.</div>${H.ttTH('')}</div>`
+${tl('Phần II · gộp dạng 1, 2, 4, 5', `<div class="fig-side" style="grid-template-columns:1fr 44mm"><div>Trong không khí, đặt ${m('q_1=+8\\ \\mathrm{nC}')} tại A và ${m('q_2=-8\\ \\mathrm{nC}')} tại B, ${m('AB=8\\ \\mathrm{cm}')}. H là trung điểm AB; M nằm trên đường trung trực của AB, cách H ${cm(3)}.</div>${H.ttTH('')}</div>`
   + p2([`Điện trường do ${m('q_1')} gây ra tại H có độ lớn ${Vm('4{,}5\\cdot10^{4}')}.`,
         'Điện trường tổng hợp tại H bằng 0 vì hai điện tích trái dấu, cùng độ lớn.',
         'Điện trường tổng hợp tại M song song với AB, hướng từ A sang B.',

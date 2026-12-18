@@ -139,6 +139,20 @@ export const hinhL11b16 = {
     tamGiac(cap, { ca: 3, cb: 6, s: 30, qa: '+', qb: '−', la: '3,0 cm', lb: '6,0 cm', id: 'tg5' }),
   // ===== Bố cục tóm tắt (tt-l11-bai16.mjs, 18/12/2026) =====
   tamGiacTT: (cap = 'Vuông tại C: CA = 3 cm, CB = 4 cm.') => tamGiac(cap, { id: 'tgtt' }),
+  // Ví dụ 3·1 (tóm tắt): tam giác đều, q1 = q2 = q0 > 0 → hai lực đẩy tại C hợp góc 60°, hợp lực theo phân giác, ra xa AB
+  deuLuc: (cap = 'Hai lực đẩy, hợp góc 60°.') => {
+    const A = [40, 35], B = [40, 165], C = [152.6, 100], L = 60, e1 = [204.6, 130], e2 = [204.6, 70], R = [256.6, 100];
+    let b = defs('dl1') + defs('dl2') + defs('dl3');
+    b += ln(...A, ...B) + ln(...A, ...C) + ln(...B, ...C);
+    b += ln(...e1, ...R, GREY, 1.8, '4 4') + ln(...e2, ...R, GREY, 1.8, '4 4');
+    b += arr(...C, ...e1, 'dl1', RED) + T(e1[0] - 4, e1[1] + 26, `F${sb('1')}`, { c: RED, w: 700, a: 'middle' });
+    b += arr(...C, ...e2, 'dl2', BLUE, '7 4') + T(e2[0] - 4, e2[1] - 12, `F${sb('2')}`, { c: BLUE, w: 700, a: 'middle' });
+    b += arr(...C, ...R, 'dl3', INK) + T(R[0] + 4, R[1] - 12, 'F', { w: 700, a: 'middle' });
+    b += `<path d="M${C[0] - 24.2},${C[1] - 14} A28,28 0 0 0 ${C[0] - 24.2},${C[1] + 14}" fill="none" stroke="${INK}" stroke-width="2"/>` + T(C[0] - 34, C[1] + 7, '60°', { a: 'end' });
+    b += q(...A, '+') + T(14, A[1] + 7, 'A', { w: 700, a: 'middle' }) + q(...B, '+') + T(14, B[1] + 7, 'B', { w: 700, a: 'middle' });
+    b += q(...C, '+') + T(C[0] - 4, C[1] - 22, 'C', { w: 700, a: 'end' });
+    return wrap('0 0 280 190', b, cap, 'Hai lực đẩy tại đỉnh C của tam giác đều và hợp lực');
+  },
   // ===== Bài tương tự =====
   baQuaTT: (cap = 'Ba quả giống hệt chạm cùng lúc rồi tách.') => chamTach(cap, ['+6 nC', '−3 nC', '+9 nC'], 'bq'),
   deuTT: (cap = 'CA = CB = AB = 6,0 cm.') => {

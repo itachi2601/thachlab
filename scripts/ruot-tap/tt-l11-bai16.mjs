@@ -107,7 +107,7 @@ ${head('TỔNG HỢP LỰC · CÂN BẰNG · BẪY')}
 <tr><td>Vuông góc</td><td>${m('F=\\sqrt{F_1^2+F_2^2}')}</td></tr>
 <tr><td>Góc ${al} bất kì</td><td>${m('F^2=F_1^2+F_2^2+2F_1F_2\\cos\\alpha')}</td></tr>
 <tr><td>${m('F_1=F_2')}, góc ${al}</td><td>${m('F=2F_1\\cos\\dfrac{\\alpha}{2}')}</td></tr></table>
-</div>${H.tongHop('A hút, B đẩy q<sub>0</sub> &gt; 0.')}</div>
+</div>${H.deuLuc()}</div>
 <div class="tt-ly"><ul style="margin-top:0">
 <li>Cùng hút hoặc cùng đẩy: ${nw(m('\\alpha=\\widehat{ACB}'))} · một hút, một đẩy: ${nw(m('\\alpha=180^\\circ-\\widehat{ACB}'))} (${q1} tại A, ${q2} tại B, ${q0} tại C).</li>
 </ul></div>
@@ -211,11 +211,11 @@ ${vd('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 40mm">
         `Góc giữa hợp lực và ${m('\\vec F_1')} xấp xỉ ${m('37^\\circ')}.`]), 4)}
 ${tl('Phần III', `Trong không khí, ${m('q_1=+6{,}0')} nC tại A, ${m('q_2=+16')} nC tại B, ${m('q_0=+1{,}0')} nC tại C; ${m('CA=3{,}0')} cm, ${m('CB=4{,}0')} cm, CA vuông góc CB; ${kC}. Hợp lực tác dụng lên ${q0} bằng ${m('x\\cdot10^{-5}\\ \\mathrm N')}. Tìm ${m('x')} <i>(làm tròn kết quả đến chữ số hàng phần mười)</i>.`, lines(3) + p3())}
 <h3><i>6</i>Bài tổng hợp: hai quả cầu chạm nhau</h3>${tag('9·2')}
-${tl('Phần II · gộp dạng 1–4', `Hai quả cầu kim loại nhỏ giống hệt nhau đặt tại A và B trong không khí, ${m('AB=3{,}0')} cm, mang ${m('q_A=+6{,}0')} nC và ${m('q_B=-2{,}0')} nC; ${kC}.`
+${tl('Phần II · gộp dạng 1–5', `Hai quả cầu kim loại nhỏ giống hệt nhau đặt tại A và B trong không khí, ${m('AB=3{,}0')} cm, mang ${m('q_A=+6{,}0')} nC và ${m('q_B=-2{,}0')} nC; ${kC}.`
   + p2([`Ban đầu hai quả hút nhau với lực ${nw(m('1{,}2\\cdot10^{-4}\\ \\mathrm N'))}.`,
-        `Cho hai quả chạm nhau rồi đặt lại chỗ cũ, mỗi quả mang ${nC('+4{,}0')}.`,
-        'Sau khi chạm, hai quả đẩy nhau với lực bằng một phần ba lực ban đầu.',
-        `Sau khi chạm, đặt điện tích ${nC('+1{,}0')} tại trung điểm AB thì điện tích này nằm cân bằng.`]), lines(4))}
-<div class="dap"><b>Đáp án phần tự làm (in ngược; bài cùng dạng trên web, mã QR trang ${12 + K.off}):</b> D1: A &nbsp;|&nbsp; D2: 0,60 &nbsp;|&nbsp; D3: 4,2 &nbsp;|&nbsp; D4: A &nbsp;|&nbsp; D5: 10,8 &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Sai · c) Đúng · d) Đúng</div>
+        'Cho hai quả chạm nhau rồi đặt lại chỗ cũ, hai quả đẩy nhau với lực bằng một phần ba lực ban đầu.',
+        `Sau khi chạm, đặt điện tích ${nC('+1{,}0')} tại trung điểm AB thì điện tích này nằm cân bằng.`,
+        `Sau khi chạm, đặt điện tích ${nC('+1{,}0')} tại C sao cho tam giác ABC đều thì hợp lực tác dụng lên nó có độ lớn ${nw(m('4{,}0\\cdot10^{-5}\\ \\mathrm N'))}.`]), lines(4))}
+<div class="dap"><b>Đáp án phần tự làm (in ngược; bài cùng dạng trên web, mã QR trang ${12 + K.off}):</b> D1: A &nbsp;|&nbsp; D2: 0,60 &nbsp;|&nbsp; D3: 4,2 &nbsp;|&nbsp; D4: A &nbsp;|&nbsp; D5: 10,8 &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Đúng · c) Đúng · d) Sai</div>
 ${foot(9)}</section>`;
 };

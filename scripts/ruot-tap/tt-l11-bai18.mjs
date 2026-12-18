@@ -178,9 +178,9 @@ ${foot(8)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>5</i>Dạng 5 · Bài ngược: hiệu điện thế lớn nhất để còn ra khỏi hai bản ★★★</h3>${tag('9·1')}
-${vd('Phần III', `Một electron bay vào chính giữa hai bản phẳng nằm ngang, song song với bản, ${nw(m('v_0=1{,}6\\cdot10^{7}\\ \\mathrm{m/s}'))}. Hai bản dài ${nw('4,0 cm')}, cách nhau ${nw('2,0 cm')}; bản trên dương. Hiệu điện thế lớn nhất giữa hai bản để electron còn bay ra khỏi khoảng giữa hai bản bằng bao nhiêu vôn?`, 3)}
+${vd('Phần III', `Một electron bay vào chính giữa hai bản phẳng nằm ngang, song song với bản, ${nw(m('v_0=1{,}6\\cdot10^{7}\\ \\mathrm{m/s}'))}. Hai bản dài ${nw('4,0 cm')}, cách nhau ${nw('2,0 cm')}; bản trên dương. Hiệu điện thế lớn nhất giữa hai bản để electron còn bay ra khỏi khoảng giữa hai bản bằng bao nhiêu vôn?`, 6)}
 ${tl('Phần I', `Electron bay vào chính giữa hai bản dài ${nw('5,0 cm')}, cách nhau ${nw('1,0 cm')}, song song với bản, ${nw(m('v_0=2{,}0\\cdot10^{7}\\ \\mathrm{m/s}'))}. Hiệu điện thế lớn nhất giữa hai bản để electron còn ra khỏi hai bản là`
-  + p1(['45,5 V.', '91 V.', '182 V.', '364 V.']), chon())}
+  + p1(['45,5 V.', '91 V.', '182 V.', '364 V.']), lines(4) + chon())}
 <h3><i>6</i>Bài tổng hợp: electron qua hai bản lái tia</h3>${tag('9·2')}
 ${tl('Phần II · gộp dạng 1, 3, 5', `Hai bản kim loại phẳng nằm ngang dài ${nw('5,0 cm')}, cách nhau ${nw('2,0 cm')}, ${nw(m('U=182\\ \\mathrm V'))}, bản trên tích điện dương. Một electron bay vào chính giữa hai bản, song song với bản, ${nw(m('v_0=4{,}0\\cdot10^{7}\\ \\mathrm{m/s}'))}.`
   + p2([`Cường độ điện trường giữa hai bản là ${nw('9100 V/m')}.`,
