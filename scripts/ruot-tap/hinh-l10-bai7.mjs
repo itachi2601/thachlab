@@ -103,6 +103,10 @@ export const hinhL10b7 = {
   d4: (cap = 'Vẽ hai đường vào hệ trục này.') => doThi({
     t: [0, 2, 0.25], d: [0, 10, 1], moiT: 2, moiD: 2, tl: 't (h)', dl: 'x (km)', id: 'g4', h: 200,
   }, cap),
+  // Bản tóm tắt · thử thách ★★★: hệ trục trống để vẽ đồ thị xe đồ chơi (cm, s)
+  luoiTT: (cap = 'Hệ trục để vẽ đồ thị câu ★★★.') => doThi({
+    t: [0, 9, 1], d: [0, 120, 10], moiD: 2, dl: 'd (cm)', id: 'ltt', h: 220, ml: 52,
+  }, cap),
   // ---- Bài tương tự (trang 8–9) ----
   tt1a: (cap = '') => doThi({
     t: [0, 10, 1], d: [-2, 6, 1], moiT: 2, id: 't1', h: 236,
