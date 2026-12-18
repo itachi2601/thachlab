@@ -180,6 +180,7 @@ FILES=(
   "supabase/migrations/20261215140000_mon_gcpt_en_song_ngu_1.sql|Môn mới gcpt-en (GCPT song ngữ): academic_subjects/subjects/classes (vào tự do)/10 chương + bài 1–5 (published=false, is_preview) + đề 20 câu không gán lớp; chuyển lesson 238/đề 1614 sang chương 7; tắt 2 trigger sync ngân hàng; rollback cuối file|lúc nào cũng được (chỉ chèn dữ liệu)"
   "supabase/migrations/20261215140100_mon_gcpt_en_song_ngu_2.sql|Môn gcpt-en phần 2: bài 6, 8, 9, 10 + đề; chạy SAU phần 1; rollback cuối file phần 1|lúc nào cũng được (chỉ chèn dữ liệu)"
   "supabase/migrations/20261216100000_health_checkups.sql|Bảng health_checkups (kết quả khám sức khoẻ, chỉ chủ sở hữu xem, RLS); rollback perf/rollback/20261216100000_health_checkups.down.sql|lúc nào cũng được (bảng mới)"
+  "supabase/migrations/20261218160000_ta_ra_soat_hieu_suat.sql|Rà soát trợ giảng ngày 15 + cuối tháng: ta_settings.perf_review_mode (mặc định draft), bảng ta_perf_review_runs/ta_perf_reviews (RLS, revoke), RPC preview/build/list/update/send/set_mode, pg_cron ta-perf-review mỗi giờ (chỉ ngày 15 và ngày cuối tháng, 8h tạo nháp + báo GV, chế độ auto gửi 17h); rollback cuối file|lúc nào cũng được (bảng mới + hàm; lượt tạo nháp đọc ~45 ngày ta_sessions + kết quả bài làm, nhẹ)"
 )
 # ĐÃ CHẠY 12/12/2026 (chạy tay từ worktree, sau dry-run rollback; 823 đề theo 70%, so với 9/11: 48 cặp HS–đề khoá, 229 mở thêm): 20261212140000_mo_dap_an_70_chi_de_truong_so
 # ĐÃ CHẠY 12/12/2026 (chạy tay từ worktree, sau dry-run rollback; 363 cặp HS–đề bị khoá mới, 673 được mở thêm): 20261212100000_mo_dap_an_khi_dat_70

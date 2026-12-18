@@ -3,6 +3,12 @@
 Lịch sử các đợt migration đã chạy xong trên production, chuyển sang đây để STATE.md chỉ còn việc
 đang chờ/đang treo. Log chạy thực tế ở `scripts/logs/`, rollback ở `perf/rollback/`.
 
+## Chuyển từ STATE.md 18/12/2026 (đã chạy/đã deploy, còn chờ thử thật)
+- **Bẫy của lớp (14/12)**: `20261214150000_bay_cua_lop.sql` ĐÃ CHẠY 14/12 . GV chọn bẫy ở bảng chữa bài → HS luyện câu tương tự ở /luyen-tap; ĐÃ DEPLOY 14/12, chưa thử TK HS thật.
+- **Câu chùm kiểu đề Bộ (3/12)**: migration đã chạy + giao diện đã deploy 3/12; chưa có đề chùm thật trên DB, chưa thử với HS thật. Thử: `/dev/cau-chum` (máy dev).
+- **Nhóm thuyết trình GCPT (4/12)**: migration `20261204150000` ĐÃ CHẠY 4/12 06:51, giao diện ĐÃ DEPLOY 06:53 (`/lop-hoc/nhom-thuyet-trinh` 200); chưa thử bằng tài khoản GV/SV thật → GV tạo nhóm, mở chọn ở tab "Nhóm thuyết trình".
+- **Môn gcpt-en — GCPT song ngữ (15/12)**: migration `20261215140000` + `20261215140100` ĐÃ CHẠY 15/12 — lớp `gcpt-en` (vào tự do), 10 chương; bài 1–6, 8–10 = lesson 249–253, 259, 260, 261, 258 (is_preview), đề 1625–1629, 1634–1637 (không gán lớp, 0 câu lọt ngân hàng); lesson 238/đề 1614 chuyển thành Bài 7. ĐÃ BẬT HIỆN 16/12; 16/12 thêm 26 video YouTube (kênh hãng máy) + sửa B2/B5, đã ghi DB. Treo: xem nhanh video (agent chọn theo kênh/mô tả), thử TK SV ngoài lớp, nghe mp3 thật. Nguồn `content/lesson-samples/gcpt-en-*`, mp3 `public/assets/gcpt-en/`.
+
 ## Migration — 05/12/2026 22:16 (đã chạy, log `scripts/logs/20261205-*-20261205090000_bank_apply_explanation_fix.log`)
 - `20261205090000_bank_apply_explanation_fix` — RPC `bank_apply_explanation_fix(p_bank_id, p_new)` ghi lời giải/ghi chú nhiễu vào ngân hàng + mọi bản sao cùng hash trong `exams.questions`; `trg_exams_sync_bank` bỏ qua khi `app.skip_bank_sync = '1'` (chỉ hàm này bật, trong giao dịch). Thử trong giao dịch trước khi chạy: chặn người không có quyền, sửa đúng 1 bản sao, 0 dòng mới. Sau khi chạy: anon không gọi được; đợt `l12-c5-cd73` đồng bộ 6 bản sao đề + ghi lại 2 câu, dry-run 0 câu. Đã sinh lại DATABASE-RPC.md. Rollback: `perf/rollback/20261205090000_bank_apply_explanation_fix.down.sql`.
 

@@ -9,15 +9,11 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - Nền SÁNG mặc định (11/10): token `app/globals.css`, `docs/MAU-NEN-SANG.md`.
 
 ## Migration — ĐANG CHỜ (nguồn đúng: `bash scripts/run-migrations.sh --list` + `scripts/logs/`; sau migration chạy `node scripts/gen-database-doc.mjs`)
-- **Bẫy của lớp (14/12)**: `20261214150000_bay_cua_lop.sql` ĐÃ CHẠY 14/12 . GV chọn bẫy ở bảng chữa bài → HS luyện câu tương tự ở /luyen-tap; ĐÃ DEPLOY 14/12, chưa thử TK HS thật.
 - **Mở đáp án khi đạt 70% (12/12)**: `20261212100000` + `20261212140000` ĐÃ CHẠY — chỉ đề Kiểm tra kho giữa/cuối kì các trường + thi thử trường/sở (823 đề, `exam_reveal_at_70`); mục khác giữ quy tắc 9/11. Web (ExamDoneLocked, nút Làm lại bài) chưa deploy.
 - Chuyển lương trợ giảng (11/12): đã chạy + deploy; còn mở thử bằng tài khoản admin thật (chi tiết: STATE-archive 12/12).
 - **Bài đọc SHCN dạng thẻ + câu tự chấm (10/12)**: DB đã chạy + nạp 6 câu hk1/b02; web CHƯA deploy. Chờ thầy duyệt mẫu b02 (`/dev/shcn-bai-doc?bai=hk1/b02`, thêm `&gv=1`) rồi soạn `bNN.cau-hoi.json` các bài HK1 còn lại.
 - **Thi thăng hạng khối 9 (7/12)**: bước A ĐÃ CHẠY 7/12 (`20261207200000`, mùa 29 lớp 15+19, kho 595 câu; 2 em 409/368 RP đã `can_start`). Chờ bước B: pool riêng lớp HSG 19 (từ mức TB, câu luyện tập HSG 931–940, thêm câu Khó cho Cao Thủ/Thách Đấu) — memory `project_thachlab_rank_gate_adaptive`.
-- **Câu chùm kiểu đề Bộ (3/12)**: migration đã chạy + giao diện đã deploy 3/12; chưa có đề chùm thật trên DB, chưa thử với HS thật. Thử: `/dev/cau-chum` (máy dev).
 - **Trang giảng viên Ca thực hành `/giang-vien` (30/11)**: điểm danh · máy · cuối ca (`attendance_machine_scores.equipment_status`) · chấm rubric dùng chung (`practicum_rubrics/_sc… (đủ: STATE-archive 7/12)
-- **Nhóm thuyết trình GCPT (4/12)**: migration `20261204150000` ĐÃ CHẠY 4/12 06:51, giao diện ĐÃ DEPLOY 06:53 (`/lop-hoc/nhom-thuyet-trinh` 200); chưa thử bằng tài khoản GV/SV thật → GV tạo nhóm, mở chọn ở tab "Nhóm thuyết trình".
-- **Môn gcpt-en — GCPT song ngữ (15/12)**: migration `20261215140000` + `20261215140100` ĐÃ CHẠY 15/12 — lớp `gcpt-en` (vào tự do), 10 chương; bài 1–6, 8–10 = lesson 249–253, 259, 260, 261, 258 (is_preview), đề 1625–1629, 1634–1637 (không gán lớp, 0 câu lọt ngân hàng); lesson 238/đề 1614 chuyển thành Bài 7. ĐÃ BẬT HIỆN 16/12; 16/12 thêm 26 video YouTube (kênh hãng máy) + sửa B2/B5, đã ghi DB. Treo: xem nhanh video (agent chọn theo kênh/mô tả), thử TK SV ngoài lớp, nghe mp3 thật. Nguồn `content/lesson-samples/gcpt-en-*`, mp3 `public/assets/gcpt-en/`.
 - **GCPT (26/11)**: lớp `gcpt` id 24, 12 bài id 216–227 đã đăng và BẬT HIỆN (26/11); còn: thầy đối chiếu số liệu "tham khảo".
 - GCPT lớp học phần 25B (27/11): đã chạy + deploy; chờ thầy mở tab lớp môn GCPT kiểm bảng điểm 10 SV.
 - **CNCTM 2 (27/11)**: đã đăng 6 bài (lesson 229–234, đề 1424–1429); còn thiếu course_offering (chờ thầy báo lớp/năm học).
@@ -34,6 +30,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - **Ôn 5 phút (25/11)**: cả 2 migration đã chạy; 81 bài có thẻ + dòng ở /lop-hoc đã vào main, CHƯA deploy (chi tiết `docs/memory/project_thachlab_on_5_phut.md`).
 - Gọi tên ngẫu nhiên (26/11): 2 migration đã chạy bằng `db query -f` (chưa log, chưa gen-database-doc), đã deploy; chưa thử bằng GV với lớp thật.
 - **Giọng văn thông báo lỗi (1/12)**: `20261201120000_giong_van_thong_bao_loi` CHƯA CHẠY — đổi chuỗi raise exception sang ngôi thứ ba (không đổi logic); rollback `perf/rollback/20261201120000_*.down.sql`.
+- **Rà soát trợ giảng ngày 15 + cuối tháng (18/12)**: `20261218160000_ta_ra_soat_hieu_suat` CHƯA CHẠY (nhánh `claude/project-thread-ifuyc2`, chưa vào main) — pg_cron mỗi giờ, mặc định chỉ bản nháp; duyệt/gửi ở `/quan-tri/tro-giang/ra-soat` (chưa deploy); rollback cuối file.
 - Sau mỗi migration: `node scripts/gen-database-doc.mjs`.
 
 ## Chờ deploy / chờ thử thật
