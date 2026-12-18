@@ -3,7 +3,8 @@
 // Nguồn nội dung: bài web lesson 74 (book/cache/74.json): lý thuyết I–VI + 5 dạng bài tập mẫu; số liệu bài mẫu, thí nghiệm, thử thách
 // lấy đúng bài web. Đáp số bài tương tự tính bằng Python (phiên 12/11/2026).
 // Chạy: node scripts/ruot-tap/l10-bai29.mjs [file.pdf] → scripts/ruot-tap/out/ruot-tap-vl10-bai29.pdf
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, dapSo, TRANG_DAU } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, dapSo, TRANG_DAU, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai29.mjs';
 import { hinhBai29 as H } from './hinh-l10-bai29.mjs';
 const K = khoiTao({ bai: 29, lid: 74, ten: 'ĐỊNH LUẬT BẢO TOÀN ĐỘNG LƯỢNG', lop: 10, baiDau: 28, sub: 'Vật lí 10 · Chương 5: Động lượng' });
 const { head, h3, foot } = K;
@@ -222,6 +223,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]] },
   tuongTu,
-  tra: 'hệ kín 1·4 · định luật 2·1 · thí nghiệm ray đệm khí 2·2 · mềm/đàn hồi 2·3 · phản lực 3·1 · bẫy 3·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'hệ kín 1·4 · định luật 2·1 · thí nghiệm ray đệm khí 2·2 · mềm/đàn hồi 2·3 · phản lực 3·1 · bẫy 3·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });
