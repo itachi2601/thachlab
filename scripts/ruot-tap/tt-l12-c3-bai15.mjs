@@ -150,10 +150,10 @@ ${ktn([3])}
 <li>Nhiệt sinh ngay trong đáy nồi; mặt kính chỉ ấm do nồi truyền xuống.</li>
 </ul></div>${H.bepCat()}</div>
 <div class="tt-ly"><ul>
-<li><b>Đo hiệu suất:</b> cùng nồi thép có nắp, 1,0&nbsp;kg nước, đun ${u('\\tau=120', 's')}; ${nw(m('c=4\\,180\\ \\mathrm{J/(kg\\cdot K)}'))}; ${m('H=\\dfrac{mc\\Delta t}{P\\tau}')}.</li>
+<li><b>Đo hiệu suất:</b> cùng nồi thép có nắp, 1,0&nbsp;kg nước, đun ${u('\\tau=120', 's')}; ${nw(m('c=4\\,180\\ \\mathrm{J/(kg\\cdot K)}'))}; ${m('H=\\dfrac{mc\\Delta t}{P\\tau}')}. Tự tính ô ${m('H')} của bếp từ rồi so với bếp điện trở.</li>
 </ul>
 <table class="gon"><tr><th>Bếp</th><th>${m('P')} đo (W)</th><th>Nước (°C)</th><th>Mặt bếp (°C)</th><th>${m('H')}</th></tr>
-<tr><td>Bếp từ</td><td>1&nbsp;950</td><td>${nw('25,0 → 72,6')}</td><td>38</td><td>0,85</td></tr>
+<tr><td>Bếp từ</td><td>1&nbsp;950</td><td>${nw('25,0 → 72,6')}</td><td>38</td><td>……</td></tr>
 <tr><td>Bếp điện trở</td><td>1&nbsp;980</td><td>${nw('25,0 → 60,2')}</td><td>260</td><td>0,62</td></tr></table>
 <div class="hint">Số liệu minh hoạ, không phải số đo thật.</div>
 <ul>

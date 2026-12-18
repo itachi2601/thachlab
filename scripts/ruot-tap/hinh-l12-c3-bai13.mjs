@@ -56,8 +56,8 @@ export const hinhL12c3b13 = {
     b += `<rect x="132" y="22" width="160" height="150" rx="6" fill="#fff" stroke="${INK}" stroke-width="${SW}"/>`;
     b += ln(142, 97, 282, 97, GREY, 1.6) + song(142, 97, 140, 52, 70, 0, BLUE, '', 3);
     b += ln(142, 45, 282, 45, GREY, 1.6, '5 4') + T(287, 52, '?', { w: 700, c: RED, size: 24, a: 'end' });
-    b += T(212, 194, 'dao động ký', { a: 'middle' });
-    return wrap('0 0 300 202', b, cap, 'Dao động ký nối vào ổ điện, đỉnh sóng chưa biết');
+    b += T(212, 194, 'dao động kí', { a: 'middle' });
+    return wrap('0 0 300 202', b, cap, 'Dao động kí nối vào ổ điện, đỉnh sóng chưa biết');
   },
   // II.1: khung quay nhìn dọc trục, B ngang, pháp tuyến n hợp B góc α
   khungQuay: (cap = `Nhìn dọc trục quay. Khung quay đều thì ${gH('α')} = ${gH('ω')}t + ${gH('φ')} tăng đều.`) => {
@@ -77,8 +77,8 @@ export const hinhL12c3b13 = {
     b += `<rect x="140" y="24" width="152" height="140" rx="6" fill="#fff" stroke="${INK}" stroke-width="${SW}"/>`;
     b += ln(150, 94, 282, 94, GREY, 1.6) + song(150, 94, 132, 44, 66, 0, BLUE, '', 3);
     b += ln(160, 50, 160, 94, RED, 2) + ln(154, 50, 166, 50, RED, 2) + T(170, 72, `U${sb('0')}`, { c: RED, w: 700 });
-    b += T(216, 188, 'dao động ký', { a: 'middle' });
-    return wrap('0 0 300 196', b, cap, 'Máy phát mini quay tay nối dao động ký');
+    b += T(216, 188, 'dao động kí', { a: 'middle' });
+    return wrap('0 0 300 196', b, cap, 'Máy phát mini quay tay nối dao động kí');
   },
   // Thí nghiệm hai LED mắc song song ngược chiều
   haiLed: (cap = 'Hai LED song song, ngược chiều, qua điện trở bảo vệ R.') => {

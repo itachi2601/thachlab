@@ -44,7 +44,7 @@ export const tomTat = (K, T) => {
   return `
 <!-- TRANG 1: mục tiêu, dự đoán, nguyên tắc, máy phát một pha -->
 <section class="page">
-${head('BÀI 17 (III–IV) · BÀI 18 (I) · MÁY PHÁT ĐIỆN · MÁY BIẾN ÁP', K.sub)}
+${head('Bài 17 (III–IV) và Bài 18 (I). Máy phát điện, máy biến áp', K.sub)}
 <h3><i>1</i>Mục tiêu</h3>
 <div class="card soft">
 <div style="margin:.3mm 0"><span class="ck"></span>Nêu cấu tạo, nguyên tắc hoạt động của <b>máy phát điện xoay chiều</b> một pha, ba pha</div>
@@ -137,7 +137,7 @@ ${head('MÁY BIẾN ÁP · TRUYỀN TẢI ĐIỆN NĂNG')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 42mm"><div><ul style="margin-top:0">
 <li>Hai cuộn dây ${nw(m('N_1\\ne N_2'))} quấn trên một lõi kín bằng lá thép silic; từ thông qua mỗi vòng của hai cuộn như nhau.</li>
 <li>Cuộn <b>sơ cấp</b> ${m('N_1')} nối nguồn xoay chiều; cuộn <b>thứ cấp</b> ${m('N_2')} nối tải.</li>
-<li>Lõi ghép từ lá mỏng sơn cách điện để giảm dòng Fu-cô (dòng xoáy) làm nóng lõi.</li>
+<li>Lõi ghép từ lá mỏng sơn cách điện để giảm dòng Foucault (dòng xoáy) làm nóng lõi.</li>
 </ul></div>${H.bienAp()}</div>
 <div class="tt-ly">
 <div class="fx"><div class="ten">Máy biến áp lí tưởng</div>

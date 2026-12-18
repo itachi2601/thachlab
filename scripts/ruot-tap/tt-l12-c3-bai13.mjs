@@ -81,7 +81,7 @@ ${H.oDien()}</div>
 <ul>
 <li><b>Rút ra:</b> ${m('U_0/n')} gần như không đổi (khoảng 0,47) nên ${m('U_0')} tỉ lệ với ${m('n')}, tức với ${m('\\omega')}, đúng với ${m('E_0=NBS\\omega')}. Mỗi vòng quay cho một chu kì điện: ${m('f=n')}.</li>
 </ul><ul>
-<li><b>Sai số:</b> đếm vòng trong 1&nbsp;s có thể lệch ±1 vòng (ở 2 vòng/s là lệch 50&nbsp;%); đếm trong 10&nbsp;s rồi chia 10 thì còn 5&nbsp;%. Đọc đỉnh sóng lệch nửa ô: đọc khoảng đỉnh – đỉnh rồi chia 2.</li>
+<li><b>Sai số:</b> đếm vòng trong 1&nbsp;s có thể lệch ±1 vòng (ở 2 vòng/s là lệch 50&nbsp;%); đếm trong 10&nbsp;s rồi chia 10 thì còn 5&nbsp;%. Đọc đỉnh sóng lệch nửa ô: đọc khoảng đỉnh – đỉnh rồi chia&nbsp;2.</li>
 <li>Tần số máy phát do tốc độ quay quyết định, không cố định 50&nbsp;Hz như lưới điện.</li>
 </ul></div>
 ${ktn([1])}

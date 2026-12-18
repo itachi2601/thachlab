@@ -5,7 +5,7 @@
 // Kiểm tra nhanh: câu 1–6 chép tl-quiz của bài; không in đáp án. Bài không có PhET → QR mở hai clip thí nghiệm dựng lại của bài (lesson-clips).
 // Đáp số tự làm / tổng hợp tính bằng Python 18/12/2026:
 //   D1 C (điện trường xoáy: đường sức kín bao quanh đường cảm ứng từ) · D2 3,53 (3·10⁸ / 850·10⁻⁹ = 3,53·10¹⁴ Hz) · D3 10,5 (15 · 35/50)
-//   · D4 1,05 (2,1·10⁸ / 2,0·10⁸) · D5 24 (3·10⁸ · 160·10⁻⁶ / 2 = 24 km) · D6 87,5 (pha π/4 → 2π: Δ = 7π/4; t = (7/8)·10⁻⁷ s)
+//   · D4 1,05 (2,1·10⁸ / 2,0·10⁸) · D5 24 (3·10⁸ · 160·10⁻⁶ / 2 = 24 km) · D6 87,5 (cực đại dương, B cùng pha E; nếu hỏi độ lớn cực đại thì 37,5; pha π/4 → 2π: Δ = 7π/4; t = (7/8)·10⁻⁷ s)
 //   · tổng hợp Đ Đ S S (λ = 3 m; B = 30 · 4,5/9 = 15 nT; E cực đại thì B cực đại; 2 · 36 000 km / c = 0,24 s).
 //   Ví dụ (không in đáp án): D1 Đ S Đ S · D2 A (3,30 m) · D3 20 · D4 Đ S Đ S (f = 5,56·10¹⁴ Hz; v = 2,25·10⁸ m/s; λ' = 405 nm)
 //   · D5 3,75 (3·10⁸ · 2,50 / 2 = 3,75·10⁸ m) · D6 0,83 (pha π/3 → π/2: t = (1/12)·10⁻⁸ s ≈ 0,83 ns).
@@ -230,7 +230,7 @@ ${foot(8)}</section>
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>6</i>Dạng 6 · Thời điểm đầu tiên ${m('E')} bằng 0 hoặc cực đại ★★★</h3>${tag('9·1')}
 ${vd('Phần III', fsd(40, `Tại một điểm có sóng điện từ truyền qua, cảm ứng từ biến thiên theo phương trình ${nw(m('B=B_0\\cos\\left(2\\pi\\cdot10^8t+\\tfrac{\\pi}{3}\\right)'))}, với ${nw(m('B_0>0'))}, ${m('t')} tính bằng giây. Kể từ ${nw(m('t=0'))}, thời điểm đầu tiên cường độ điện trường tại điểm đó bằng 0 là bao nhiêu nano giây?${tron('chữ số hàng phần trăm')}`, H.vongPha()), 5)}
-${tl('Phần III', `Tại một điểm có sóng điện từ truyền qua, cường độ điện trường biến thiên theo phương trình ${nw(m('E=E_0\\cos\\left(2\\pi\\cdot10^7t+\\tfrac{\\pi}{4}\\right)'))}, với ${nw(m('E_0>0'))}, ${m('t')} tính bằng giây. Kể từ ${nw(m('t=0'))}, thời điểm đầu tiên cảm ứng từ tại điểm đó đạt giá trị cực đại là bao nhiêu nano giây?${tron('chữ số hàng phần mười')}`, lines(4) + p3())}
+${tl('Phần III', `Tại một điểm có sóng điện từ truyền qua, cường độ điện trường biến thiên theo phương trình ${nw(m('E=E_0\\cos\\left(2\\pi\\cdot10^7t+\\tfrac{\\pi}{4}\\right)'))}, với ${nw(m('E_0>0'))}, ${m('t')} tính bằng giây. Kể từ ${nw(m('t=0'))}, thời điểm đầu tiên cảm ứng từ tại điểm đó đạt giá trị cực đại dương là bao nhiêu nano giây?${tron('chữ số hàng phần mười')}`, lines(4) + p3())}
 <h3><i>7</i>Bài tổng hợp: sóng FM và vệ tinh</h3>${tag('9·2')}
 ${gT(tl('Phần II · gộp dạng 2, 3, 5', `Một đài phát sóng điện từ tần số ${u('100', 'MHz')}. Tại điểm M có sóng truyền qua, cường độ điện trường và cảm ứng từ có giá trị cực đại ${u('E_0=9{,}0', 'V/m')}, ${u('B_0=30', 'nT')}. Coi sóng truyền trong chân không, ${cC}.`
   + p2([`Bước sóng của sóng này là ${u('3', 'm')}.`,
