@@ -9,6 +9,8 @@ import { khoiTao, m, lines, wl, fill as f, nw, ck as ckGoc, box, opt, chon, rkHa
 // Kiểu mộc (RUOT_TAP_KIEU=moc): bỏ ô tick ngoài phần Dự đoán, nhãn viết như lời nói thường
 const ck = MOC ? '' : ckGoc;
 import { hinhL12b1 as H } from './hinh-l12-bai1.mjs';
+import { tomTat, traTT } from './tt-l12-bai1.mjs';
+import { TOM_TAT } from './khung.mjs';
 
 if (process.argv[2] === '--hinh') {
   const { createRequire } = await import('node:module');
@@ -236,6 +238,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'động học phân tử 1·4 · ba thể 2·1 · chuyển thể 2·2 · đun nước đá 3·1 · bay hơi, sôi 3·2 · kết tinh 3·3 · bẫy 4·1 · bài toán mẫu 5·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'động học phân tử 1·4 · ba thể 2·1 · chuyển thể 2·2 · đun nước đá 3·1 · bay hơi, sôi 3·2 · kết tinh 3·3 · bẫy 4·1 · bài toán mẫu 5·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });

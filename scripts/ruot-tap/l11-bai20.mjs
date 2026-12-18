@@ -6,7 +6,8 @@
 // Đáp số Bài tương tự (tuongTu.dap) tính bằng Python 12/11/2026.
 // Chạy: node scripts/ruot-tap/l11-bai20.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl11-bai20.pdf
 //       node scripts/ruot-tap/l11-bai20.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l11-bai20/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l11-bai20.mjs';
 import { hinhL11b20 as H } from './hinh-l11-bai20.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -251,6 +252,7 @@ await K.dung({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'công lực điện 1·4 · điện thế 2·1 · hiệu điện thế 2·3 · vôn kế 3·1 · U = Ed 3·2 · bẫy 2·4, 4·1 · thí nghiệm nước muối 3·3 · bài toán mẫu 5·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'công lực điện 1·4 · điện thế 2·1 · hiệu điện thế 2·3 · vôn kế 3·1 · U = Ed 3·2 · bẫy 2·4, 4·1 · thí nghiệm nước muối 3·3 · bài toán mẫu 5·1 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });

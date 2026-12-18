@@ -6,7 +6,8 @@
 // điền bước, thử thách, lợi – hại, mang về, 5 dạng bài tập mẫu. Đáp số Bài tương tự tính bằng Python 13/11/2026 (mô hình A(f) và e^(−βt) như bài web).
 // Chạy: node scripts/ruot-tap/l11-bai6.mjs [file.pdf]   → scripts/ruot-tap/out/ruot-tap-vl11-bai6.pdf
 //       node scripts/ruot-tap/l11-bai6.mjs --hinh       → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l11-bai6/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l11-bai6.mjs';
 import { hinhL11b6 as H } from './hinh-l11-bai6.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -246,6 +247,7 @@ await K.dung({
   trang1to5: ttCss + [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang: dang.map((d) => (d.fig ? { ...d, de: deH(d.de, d.fig, d.fw), fig: null } : d)), tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'tắt dần 1·4 · ba môi trường 1·5 · duy trì 2·1 · cưỡng bức 2·2 · cộng hưởng 2·3 · quét tần số 3·1 · ba loại 3·2 · bẫy 3·3 · bài toán mẫu 4·3 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'tắt dần 1·4 · ba môi trường 1·5 · duy trì 2·1 · cưỡng bức 2·2 · cộng hưởng 2·3 · quét tần số 3·1 · ba loại 3·2 · bẫy 3·3 · bài toán mẫu 4·3 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });

@@ -138,4 +138,10 @@ export const hinhL11b18 = {
   d5SuotMep: (cap = 'Giới hạn: vừa sượt mép bản ở cuối đường bay.') =>
     fig({ x1: 60, x2: 250, yT: 44, yB: 124, hatS: MINUS, quy: { dy: -40, c: BLUE, dash: '7 5' }, L: 'L', H: 190, id: 'd5',
       them: kt(264, 44, 264, 84, 'd5k') + T(272, 72, 'd/2', { w: 700 }) }, cap, 'Electron vừa sượt mép bản trên'),
+
+  // ===== Bố cục tóm tắt (tt-l11-bai18.mjs, 18/12/2026): lý thuyết viết đủ nên hình vẽ sẵn đường sức / quỹ đạo =====
+  duongSucTT: (cap = 'Xa mép: đường sức thẳng, song song, cách đều.') =>
+    fig({ x1: 40, x2: 280, yT: 34, yB: 140, duongSuc: true, H: 172, id: 'dstt' }, cap, 'Đường sức giữa hai bản song song'),
+  quyDaoTT: (cap = 'Hạt dương bay vuông góc đường sức: parabol cong về bản âm.') =>
+    fig({ x1: 60, x2: 270, yT: 34, yB: 150, duongSuc: true, hatS: '+', quy: { dy: 44, c: RED }, H: 182, id: 'qdtt' }, cap, 'Quỹ đạo parabol của hạt mang điện dương giữa hai bản'),
 };

@@ -5,7 +5,8 @@
 // bài toán mẫu u_O = 2cos(40πt), thử thách phân tầng, 5 dạng bài tập mẫu. Đáp số Bài tập mẫu + Bài tương tự tính bằng Python 13/11/2026 (math, radian).
 // Chạy: node scripts/ruot-tap/l11-bai8.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl11-bai8.pdf
 //       node scripts/ruot-tap/l11-bai8.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l11-bai8/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l11-bai8.mjs';
 import { hinhL11b8 as H } from './hinh-l11-bai8.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -249,6 +250,7 @@ await K.dung(nbU({
   trang1to5: [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'sóng cơ 1·4 · khay nước 1·5 · năm đại lượng 2·1 · lệch pha, đổi môi trường 2·2 · phương trình sóng 3·1 · đồ thị u–t, u–x 3·2 · bẫy 3·3 · bài toán mẫu 4·3 · dạng 1–3 ở 6·1 · dạng 4–5 ở 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'sóng cơ 1·4 · khay nước 1·5 · năm đại lượng 2·1 · lệch pha, đổi môi trường 2·2 · phương trình sóng 3·1 · đồ thị u–t, u–x 3·2 · bẫy 3·3 · bài toán mẫu 4·3 · dạng 1–3 ở 6·1 · dạng 4–5 ở 7·1',
   out: process.argv[2],
 }));

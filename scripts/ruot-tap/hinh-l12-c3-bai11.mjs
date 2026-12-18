@@ -11,6 +11,13 @@ const dot = (x, y, r = 4.5, c = INK) => `<circle cx="${x}" cy="${y}" r="${r}" fi
 const rect = (x, y, w, h, fill = '#fff') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}" stroke="${INK}" stroke-width="${SW}"/>`;
 const head = (x, y, dir = 'r', c = INK) => (dir === 'r' ? `<path d="M${x},${y} l-10,-5 v10 z" fill="${c}"/>` : dir === 'u' ? `<path d="M${x},${y} l-5,10 h10 z" fill="${c}"/>` : `<path d="M${x},${y} l10,-5 v10 z" fill="${c}"/>`);
 
+// ---- (bố cục tóm tắt 18/12/2026) đầu mũi tên chữ V 30° (chép hinh-l12-c3-bai9.mjs / svg_lib.py chevron) + đường sức nét đứt
+const chev = (x, y, dx, dy, c = INK, w = 2.4, L = 12, ang = 30) => {
+  const n = Math.hypot(dx, dy) || 1, ux = dx / n, uy = dy / n, a = (ang * Math.PI) / 180;
+  const p = [1, -1].map((s) => { const bx = ux * Math.cos(a) - uy * Math.sin(s * a), by = ux * Math.sin(s * a) + uy * Math.cos(a); return [x - L * bx, y - L * by]; });
+  return `<path d="M${p[0][0].toFixed(1)},${p[0][1].toFixed(1)} L${x},${y} L${p[1][0].toFixed(1)},${p[1][1].toFixed(1)}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="miter" stroke-miterlimit="10"/>`;
+};
+
 export const hinhL12c3b11 = {
   // Bố trí cân dòng điện. tua = true: chân giá đứng đặt lên chính đĩa cân (lỗi).
   soDo: (cap = 'Cân dòng điện: nam châm chữ U trên đĩa cân, khung dây treo trên giá đứng riêng.', tua = false) => {
@@ -67,5 +74,26 @@ export const hinhL12c3b11 = {
     b += ln(x0, y0, 258, 44, INK, SW) + T(262, 50, '(1)', { w: 700 });
     b += ln(x0, y0, 276, 96, INK, SW, '8 5') + T(279, 108, '(2)', { w: 700 });
     return wrap('0 0 320 186', b, cap, 'Hai đường thẳng Δm theo I cùng đi qua gốc toạ độ');
+  },
+  // (tóm tắt) Dây hợp với đường sức góc θ, nhìn từ trên xuống: đường sức nét đứt, đầu mũi tên chữ V
+  gocV: (cap = 'Nhìn từ trên xuống: đường sức (nét đứt) và dây cùng nằm trên mặt giấy.') => {
+    let b = '';
+    for (const y of [34, 95, 156]) b += ln(24, y, 290, y, GREY, 2.2, '7 5') + chev(292, y, 1, 0, GREY, 2.2);
+    b += T(24, 24, `${gk('B')}`, { w: 700 });
+    b += ln(125, 156, 195, 34, INK, 5.5) + T(204, 56, `dây dài ${gk('l')}`, {});
+    b += `<path d="M205,95 A44,44 0 0 0 188,67" fill="none" stroke="${RED}" stroke-width="3"/>`;
+    b += T(214, 80, `${gk('θ')}`, { c: RED, w: 700 }) + dot(160, 95, 4);
+    return wrap('0 0 320 186', b, cap, 'Dây nghiêng góc θ so với đường sức từ');
+  },
+  // (tóm tắt) Đồ thị Δm–I đi qua gốc, một điểm có toạ độ ghi sẵn (đề Dạng 6); trục có đầu mũi tên chữ V
+  doThi: (Ix = '5,0', Dy = '2,04', cap = 'Đồ thị Δm theo I của một nhóm.') => {
+    const x0 = 58, y0 = 176, xe = 300, ye = 16, px = 220, py = 72;
+    let b = ln(x0, y0, xe, y0) + chev(xe, y0, 1, 0) + ln(x0, y0, x0, ye) + chev(x0, ye, 0, -1);
+    b += T(xe, y0 + 26, `${gk('I')} (A)`, { a: 'end' }) + T(x0 + 10, ye + 10, `${gk('Δ')}${gk('m')} (g)`);
+    b += T(x0 - 8, y0 + 22, 'O', { a: 'end' });
+    b += ln(x0, y0, 282, 32, INK, SW);
+    b += ln(px, py, px, y0, GREY, 2, '5 4') + ln(x0, py, px, py, GREY, 2, '5 4') + dot(px, py, 5);
+    b += T(px, y0 + 26, Ix, { a: 'middle' }) + T(x0 - 6, py + 7, Dy, { a: 'end' });
+    return wrap('0 0 320 210', b, cap, 'Đồ thị Δm theo I là đường thẳng qua gốc toạ độ');
   },
 };

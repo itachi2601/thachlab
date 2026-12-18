@@ -7,7 +7,8 @@
 // Đáp số Bài tương tự (tuongTu.dap) tính bằng Python 13/11/2026.
 // Chạy: node scripts/ruot-tap/l11-bai14.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl11-bai14.pdf
 //       node scripts/ruot-tap/l11-bai14.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l11-bai14/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l11-bai14.mjs';
 import { hinhL11b14 as H } from './hinh-l11-bai14.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -251,6 +252,7 @@ await K.dung({
   trang1to5: ttHaiCot + [p1, p2, p3, p4(), p5].join('\n'),
   btm: { dang: [...dang, ...dang2], tach: [3, 3], kq: [[1, 2, 3], [4, 5, 6]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo), dap: tuongTu.dap.map((x) => x.replace(/(\d|π) (?=(mm|m\/s|m|Hz|cm|s|rad|nút|bụng)(?![a-zà-ỹ]))/g, '$1&nbsp;').replace(/bậc /g, 'bậc&nbsp;').replace(/vân (sáng|tối)/g, 'vân&nbsp;$1').replace(/(ngược|vuông) pha/g, '$1&nbsp;pha').replace(/cực (đại|tiểu)/g, 'cực&nbsp;$1').replaceAll('π', m('\\pi'))) },
-  tra: 'bốn họ 1·4 · chậu nước 1·5 · họ A 2·1 · họ B 2·2 · khe Young 3·1–3·2 · sóng dừng 3·3, 4·1 · bẫy 4·2 · trả bài 4·3 · bài toán mẫu 5·2 · dạng 1–3 → 6·1 · dạng 4–6 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'bốn họ 1·4 · chậu nước 1·5 · họ A 2·1 · họ B 2·2 · khe Young 3·1–3·2 · sóng dừng 3·3, 4·1 · bẫy 4·2 · trả bài 4·3 · bài toán mẫu 5·2 · dạng 1–3 → 6·1 · dạng 4–6 → 7·1',
   out: process.argv[2],
 });

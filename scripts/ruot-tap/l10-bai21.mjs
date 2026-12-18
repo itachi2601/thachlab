@@ -5,7 +5,8 @@
 // bài toán mẫu thanh gỗ + túi gạo, thử sức đổi chiều, thử thách ⭐–⭐⭐⭐, 5 dạng bài tập mẫu. Đáp số Bài tương tự tính bằng Python 13/11/2026.
 // Chạy: node scripts/ruot-tap/l10-bai21.mjs [file.pdf]       → scripts/ruot-tap/out/ruot-tap-vl10-bai21.pdf
 //       node scripts/ruot-tap/l10-bai21.mjs --hinh           → chụp từng hình ở cỡ in (46 mm) vào out/hinh-l10-bai21/ để soát chữ/nét
-import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai } from './khung.mjs';
+import { khoiTao, m, lines, wl, fill as f, nw, ck, box, opt, chon, rkHai, TOM_TAT } from './khung.mjs';
+import { tomTat, traTT } from './tt-l10-bai21.mjs';
 import { hinhL10b21 as H } from './hinh-l10-bai21.mjs';
 
 if (process.argv[2] === '--hinh') {
@@ -245,6 +246,7 @@ await K.dung({
   trang1to5: ttCss + [p1, p2, p3, p4, p5].join('\n'),
   btm: { dang, tach: [3, 2], kq: [[1, 2, 3], [4, 5]], khoNhat: false },
   tuongTu: { ...tuongTu, trang: tuongTu.trang.map(vaoVo) },
-  tra: 'moment 1·5 · lực xiên 2·1 · quy tắc moment 2·3 · cân bằng 3·1 · ngẫu lực 3·2 · bẫy 3·3 · bài mẫu 4·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
+  tomTat,
+  tra: TOM_TAT ? traTT : 'moment 1·5 · lực xiên 2·1 · quy tắc moment 2·3 · cân bằng 3·1 · ngẫu lực 3·2 · bẫy 3·3 · bài mẫu 4·2 · dạng 1–3 → 6·1 · dạng 4–5 → 7·1',
   out: process.argv[2],
 });

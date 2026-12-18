@@ -81,7 +81,7 @@ export const hinhL12c3b14 = {
     b += T(214, 92, 'cuộn') + T(214, 114, 'dây') + ln(212, 86, 128, 16, GREY, 1.8);
     return wrap('0 0 280 204', b, cap, 'Máy phát có rô-to nam châm nhiều cực quay trong stato');
   },
-  baPha: (cap = 'Ba cuộn giống nhau đặt lệch nhau trên stato; nam châm quay ở giữa.') => {
+  baPha: (cap = 'Ba cuộn giống nhau đặt lệch nhau trên stato; nam châm quay ở giữa.', o = {}) => {
     const cx = 130, cy = 124, R = 88;
     let b = `<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="${INK}" stroke-width="${SW}"/>`;
     [0, 120, 240].forEach((a, i) => {
@@ -91,7 +91,7 @@ export const hinhL12c3b14 = {
     // hai bán kính tới cuộn 1 và cuộn 2 + cung góc
     const r2 = 30 * Math.PI / 180;
     b += ln(cx, cy, cx, cy - R + 14, GREY, 1.8, '5 4') + ln(cx, cy, cx + (R - 14) * Math.cos(r2), cy + (R - 14) * Math.sin(r2), GREY, 1.8, '5 4');
-    b += `<path d="M${cx},${cy - 62} A62,62 0 0 1 ${(cx + 62 * Math.cos(r2)).toFixed(1)},${(cy + 62 * Math.sin(r2)).toFixed(1)}" fill="none" stroke="${GREY}" stroke-width="2"/>` + T(cx + 68, cy - 42, '?', { w: 700 });
+    b += `<path d="M${cx},${cy - 62} A62,62 0 0 1 ${(cx + 62 * Math.cos(r2)).toFixed(1)},${(cy + 62 * Math.sin(r2)).toFixed(1)}" fill="none" stroke="${GREY}" stroke-width="2"/>` + (o.goc ? T(cx + 20, cy - 46, o.goc, { w: 700, size: 18 }) : T(cx + 68, cy - 42, '?', { w: 700 }));
     b += `<rect x="${cx - 12}" y="${cy - 40}" width="24" height="40" fill="#e9ecf4" stroke="${INK}" stroke-width="2.4"/><rect x="${cx - 12}" y="${cy}" width="24" height="40" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`;
     b += T(cx, cy - 14, 'N', { a: 'middle', w: 700, size: 18 }) + T(cx, cy + 28, 'S', { a: 'middle', w: 700, size: 18 });
     b += `<path d="M${cx - 30},${cy + 22} A36,36 0 0 1 ${cx - 30},${cy - 22}" fill="none" stroke="${RED}" stroke-width="2.4"/>` + T(cx - 52, cy + 7, gk('ω'), { c: RED });
