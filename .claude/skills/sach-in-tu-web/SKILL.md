@@ -208,6 +208,10 @@ Thầy nói "làm ruột sách chương X lớp Y" → phiên chính KHÔNG so�
    ("sửa theo `out/loi-hs-ao/l11-b6.md` + `chung.md`, xong commit theo đường dẫn, vào main") — ≤20 `SendMessage` mỗi lượt.
    Bài 0 lỗi A/B thì không gửi. Mỗi phiên bài ở worktree riêng nên HS ảo phải commit thư mục `loi-hs-ao/` vào main TRƯỚC khi
    phiên chính gửi tin (phiên bài `git merge origin/main` là đọc được); lượt HS ảo sau ghi đè file cùng tên.
+- 2026-12-18 · L11 Ch.3–4: agent viết quá dài lần đầu (17–19 trang, 6 lượt dựng cắt) → ước trước theo cỡ đo: trang chữ to dùng ~212 mm, Ví dụ Phần II ~70 mm, Phần I ~40 mm; Kiểm tra nhanh 5–6 câu; chỉ thêm hình cạnh ví dụ khi trang dư >30 mm.
+- 2026-12-18 · `RUOT_TAP_DO=1` đo khối SAU khi lấp dòng; đầu mục có thể bị đẩy mồ côi cuối trang mà "dư" vẫn báo bình thường → đọc danh sách khối; thử thách/ví dụ dùng `wl()` bị khung bớt còn 1–2 dòng → dòng giải phải `.lg`.
+- 2026-12-18 · Bài thực hành: bảng số liệu + lưới đồ thị bọc `display:flow-root` để không tách; cân lý thuyết trước cho bảng+lưới đứng chung trang. Nhãn "gộp dạng …" của bài tổng hợp phải khớp ý thật (HS ảo bắt 2 bài sai).
+- 2026-12-18 · Nhiều agent chung scratchpad ghi đè file tên chung (`do.txt`, `p-*.png`) → mỗi bài một thư mục con; 6 agent Opus song song × 4 phiên cạn hạn mức 5 giờ → tối đa 2 agent/phiên.
 
 ## Nhật ký rút kinh nghiệm (ruột tập)
 - 2026-11-10 · Lỗi "chữ đậm lẫn Helvetica": khai báo `@font-face` nhiều tệp con (latin/vietnamese) mà không có `unicode-range` thì tệp sau đè tệp trước, ký tự thiếu rơi về font hệ thống → mỗi tệp con PHẢI kèm `unicode-range` (đã có ở `bai14.mjs`). Kiểm bằng `pdffonts <pdf>`: không được còn Helvetica/Lucida/Hiragino (còn sót ★, φ, chỉ số trên ở bài 14 tr.1/5/6).
