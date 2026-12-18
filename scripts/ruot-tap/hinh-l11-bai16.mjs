@@ -137,6 +137,8 @@ export const hinhL11b16 = {
   mienD4: (cap = 'Xét chiều hai lực lên q<sub>0</sub> ở từng miền (1), (2), (3).') => thangHang(cap, { xa: 80, xb: 200, qb: '−', ab: '9,0 cm', id: 'md4' }),
   tamGiacD5: (cap = 'Vẽ F<sub>1</sub>, F<sub>2</sub> tại C (hút hay đẩy?) rồi cộng.') =>
     tamGiac(cap, { ca: 3, cb: 6, s: 30, qa: '+', qb: '−', la: '3,0 cm', lb: '6,0 cm', id: 'tg5' }),
+  // ===== Bố cục tóm tắt (tt-l11-bai16.mjs, 18/12/2026) =====
+  tamGiacTT: (cap = 'Vuông tại C: CA = 3 cm, CB = 4 cm.') => tamGiac(cap, { id: 'tgtt' }),
   // ===== Bài tương tự =====
   baQuaTT: (cap = 'Ba quả giống hệt chạm cùng lúc rồi tách.') => chamTach(cap, ['+6 nC', '−3 nC', '+9 nC'], 'bq'),
   deuTT: (cap = 'CA = CB = AB = 6,0 cm.') => {
