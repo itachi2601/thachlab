@@ -318,3 +318,6 @@ Thầy nói "làm ruột sách chương X lớp Y" → phiên chính KHÔNG so�
 - 2026-11-12 · `bw.to_print` đổi ⚠ thành `<span class="ico"><svg>` TRƯỚC `conv_quiz` → regex tìm "⚠" không khớp; nhận gợi ý theo phần tử con đầu là `span.ico`. Kiểm bằng đếm `q-hint` trong `src/lesson-*.html`.
 - 2026-11-12 · Lộ đáp án trong sách in: "Bấm xem nhận xét", lời giải Thử thách, công thức in lại cạnh ô điền → đổi thành ô tự hỏi/đáp số ngắn ở bảng cuối/ô điền cùng số (`no_repeat_blanks`). Hình sim chỉ giữ khi chữ nhắc tới (`fig_needed`).
 - 2026-11-17 · `pdffonts | grep helvetica` bỏ sót AppleSymbols (ℰ ở L11 b24 rơi phông, Type 3) → grep kiểm phông luôn gồm `symbols|Unnamed`; ruột tập in theo học kì dùng `dung-hoc-ki.sh`.
+- 2026-12-18 · VL11 Ch.2 HS ảo: dòng "Xem lại ở Tập" gộp "dạng 1–2 → X·1" trỏ sai khi dạng sau sang trang khác (b10, b15); tiêu đề Dạng dài + ★★★ đè mã trang (b14, b15) → ghi mã riêng từng dạng, tiêu đề Dạng một dòng ngắn.
+- 2026-12-18 · Khung giữ "VI" hoa như số La Mã → tiêu đề in "lò VI sóng" (b11, lách trong file bài; đề xuất sửa khung ở `out/loi-hs-ao-tt/chung.md`).
+- 2026-12-18 · Cách chạy không cạn hạn mức: 1 agent soạn + 2 agent HS ảo cùng lúc; dựng quyển tạm (`BOOK_PAGE_START`) trước để HS ảo có số trang tuyệt đối, sửa xong dựng lại cả quyển một lần.

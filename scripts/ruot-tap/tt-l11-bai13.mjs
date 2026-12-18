@@ -130,7 +130,7 @@ ${head('BIÊN ĐỘ · BA CÁI BẪY · BÀI TOÁN MẪU')}
 ${ktn([3])}
 <h3><i>2</i>Ba cái bẫy hay gặp</h3>${tag('3·2')}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
-<div class="trap"><span><b>“Nút là chỗ sóng không tới.”</b> Hai sóng đều tới nhưng ngược pha, cộng lại bằng ${m('0')}; năng lượng nằm lại trong từng bó.</span></div>
+<div class="trap"><span><b>“Nút là chỗ sóng không tới.”</b> Hai sóng đều tới nhưng ngược pha, cộng lại bằng ${nw(m('0') + ';')} năng lượng nằm lại trong từng bó.</span></div>
 <div class="trap"><span><b>Dây một đầu tự do vẫn dùng ${m('l=k\\tfrac{\\lambda}{2}')}.</b> Đếm số đầu cố định trước: một đầu tự do thì ${m('l=(2k+1)\\tfrac{\\lambda}{4}')}.</span></div>
 <div class="trap"><span><b>“Bao nhiêu bó thì bấy nhiêu nút.”</b> Hai đầu cố định: ${m('k')} bó có ${m('k+1')} nút (kể cả hai đầu).</span></div></div>
 ${ktn([4, 5, 6])}
@@ -141,6 +141,9 @@ ${ktn([4, 5, 6])}
 <ul><li>c) ${m('\\tfrac{l}{\\lambda/4}=\\tfrac{1{,}0}{0{,}125}=8')}, số chẵn: <b>không có sóng dừng</b>.</li></ul>
 </div>
 ${ktn([7])}
+<!-- chỗ ghi chép lấp đáy trang cuối phần học (bản chữ to) để khung Cornell sang trang mới, không vắt hai trang (HS ảo 18/12) -->
+<div class="ghi-nhan">Ghi chép</div>
+<div class="ghi-tu-do gian gi" data-gian="20">${lines(6)}</div>
 ${foot(3)}</section>
 
 <!-- TRANG 4–5: ghi chú sau buổi học (Cornell) -->
