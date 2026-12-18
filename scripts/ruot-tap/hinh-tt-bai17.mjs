@@ -17,7 +17,7 @@ export const hinhTT = {
       const x = X(k), y = Y(2 ** -k);
       if (k) b += `<line x1="${x}" y1="${y}" x2="${x}" y2="150" stroke="${GREY}" stroke-width="2" stroke-dasharray="4 4"/>`;
       b += `<circle cx="${x}" cy="${y}" r="5" fill="${INK}"/>` + T(x, 174, moc[k], { a: 'middle' });
-      b += k ? T(x + 8, y - 10, nhan[k], { size: 18, w: 700 }) : T(44, y + 7, nhan[0], { size: 18, a: 'end' });
+      b += k === 3 ? T(x - 4, y - 14, nhan[k], { size: 18, w: 700, a: 'middle' }) : k ? T(x + 8, y - 10, nhan[k], { size: 18, w: 700 }) : T(44, y + 7, nhan[0], { size: 18, a: 'end' });
     });
     b += T(306, 140, 't', { a: 'end' }) + T(56, 18, 'N', {});
     return wrap('0 0 312 182', b, cap, 'Đường phân rã mũ: N₀, N₀/2, N₀/4, N₀/8 ở các mốc 0, T, 2T, 3T');

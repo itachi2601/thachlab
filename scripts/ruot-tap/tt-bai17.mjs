@@ -151,7 +151,7 @@ ${head('BÀI TẬP VỀ NHÀ · THỬ THÁCH')}
 ${K.btvn()}
 <h3><i>2</i>Thử thách phân tầng</h3>
 ${thuThach([
-    ['★', `Mẫu có ${m('N_0=6\\cdot10^{20}')} hạt nhân, ${m('T=5')} năm. Sau 10 năm còn bao nhiêu hạt nhân chưa phân rã?`, 1],
+    ['★', `Mẫu có ${m('N_0=6\\cdot10^{20}')} hạt nhân, ${m('T=5')} năm. Sau 10 năm còn bao nhiêu hạt nhân chưa phân rã?`, 2],
     ['★★', 'Vì sao không thể dùng nhiệt độ hay axit để xử lí chất thải phóng xạ?', 2],
     ['★★★', `Mẫu xương cổ còn ${m('1/8')} lượng ${m('{}^{14}\\mathrm{C}')} so với xương tươi (${m('T=5730')} năm). Tính tuổi mẫu và nêu một giả thiết của phép tính có thể không đúng.`, 4]])}
 <h3><i>3</i>Mô phỏng PhET <span class="hint">(đọc thêm)</span></h3>
@@ -172,12 +172,12 @@ ${vd('Phần II', `Một mẫu chứa ${m('N_0=6{,}4\\cdot10^{18}')} hạt nhân
   + p2([`Hạt nhân con là ${he([206, 82, 'Pb'])}.`,
         `Sau 552 ngày, trong mẫu còn ${m('4{,}0\\cdot10^{17}')} hạt nhân poloni.`,
         'Sau 552 ngày, 75 % số hạt nhân poloni ban đầu đã phân rã.',
-        'Sau 759 ngày, số hạt nhân poloni còn lại bằng khoảng 2,2 % số ban đầu.']), 4)}
+        'Sau 759 ngày, số hạt nhân poloni còn lại bằng khoảng 2,2 % số ban đầu.']), 5)}
 ${tl('Phần II', `Một mẫu chứa ${m('N_0=8{,}0\\cdot10^{16}')} hạt nhân radon ${he([222, 86, 'Rn'])}, chu kì bán rã ${m('T=3{,}8')} ngày. Lấy 1 ngày = 86 400 s, ${m('\\ln2=0{,}693')}.`
   + p2(['Sau 7,6 ngày, một nửa số hạt nhân radon ban đầu đã phân rã.',
         `Sau 15,2 ngày, trong mẫu còn ${m('5{,}0\\cdot10^{15}')} hạt nhân radon.`,
         `Sau 15,2 ngày, số hạt nhân radon đã phân rã là ${m('7{,}0\\cdot10^{16}')}.`,
-        `Hằng số phóng xạ của radon 222 xấp xỉ ${m('2{,}1\\cdot10^{-6}\\ \\mathrm{s}^{-1}')}.`]), lines(3))}
+        `Hằng số phóng xạ của radon 222 xấp xỉ ${m('2{,}1\\cdot10^{-6}\\ \\mathrm{s}^{-1}')}.`]), lines(4))}
 ${foot(7)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}

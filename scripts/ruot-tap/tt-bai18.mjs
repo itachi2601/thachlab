@@ -32,7 +32,8 @@ ${head('BÀI 21 · AN TOÀN PHÓNG XẠ', K.sub)}
 <div class="card soft">
 <div style="margin:.3mm 0"><span class="ck"></span>Nêu được <b>tác hại</b> của tia phóng xạ và các yếu tố quyết định mức hại</div>
 <div style="margin:.3mm 0"><span class="ck"></span>Phân biệt <b>liều hấp thụ</b> (Gy) với <b>liều tương đương</b> (Sv); tính liều từ suất liều</div>
-<div style="margin:.3mm 0"><span class="ck"></span>Dùng ba nguyên tắc <b>thời gian – khoảng cách – che chắn</b> để tính liều; nêu ứng dụng y tế, biển cảnh báo, xử lí chất thải</div>
+<div style="margin:.3mm 0"><span class="ck"></span>Tính liều theo ba nguyên tắc <b>thời gian – khoảng cách – che chắn</b></div>
+<div style="margin:.3mm 0"><span class="ck"></span>Nêu ứng dụng y tế, biển cảnh báo và cách xử lí chất thải phóng xạ</div>
 </div>
 <h3><i>2</i>Dự đoán trước khi học</h3>
 <div class="card fig-side" style="grid-template-columns:1fr 40mm"><div>
@@ -158,7 +159,7 @@ ${head('BÀI TẬP MẪU', 'Đề theo cấu trúc đề thi tốt nghiệp THPT
 <h3><i>1</i>Dạng 1 · Liều hấp thụ và liều tương đương ★</h3>${tag('7·1')}
 ${vd('Phần I', `Khi chụp X-quang ngực, khối mô vùng ngực có khối lượng 12 kg hấp thụ năng lượng 1,2 mJ từ chùm tia X (${m('w_R=1')}), coi năng lượng chia đều trong khối mô. Liều tương đương của khối mô là`
   + p1(['0,1 mSv.', '0,1 Sv.', '10 mSv.', '14,4 mSv.']), 0)}
-${tl('Phần I', `Khi chụp CT bụng, khối mô có khối lượng 20 kg hấp thụ năng lượng 0,16 J từ chùm tia X (${m('w_R=1')}), coi năng lượng chia đều. Liều tương đương của khối mô là`
+${tl('Phần I', `Khi chụp CT bụng, khối mô có khối lượng 20 kg hấp thụ năng lượng 0,16 J từ chùm tia X <span class="nw">(${m('w_R=1')}),</span> coi năng lượng chia đều. Liều tương đương của khối mô là`
   + p1(['8,0 mSv.', '3,2 Sv.', '0,8 mSv.', '8,0 Sv.']), chon())}
 <h3><i>2</i>Dạng 2 · Cùng năng lượng hấp thụ, khác loại tia ★★</h3>${tag('7·2')}
 ${vd('Phần II', `Hai mẫu mô giống nhau, mỗi mẫu 0,50 kg. Mẫu A bị chiếu tia ${m('\\gamma')} (${m('w_R=1')}), mẫu B bị chiếu tia ${m('\\alpha')} (${m('w_R=20')}). Mỗi mẫu hấp thụ cùng năng lượng 2,0 mJ, chia đều trong mẫu.`

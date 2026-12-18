@@ -52,7 +52,7 @@ ${head('BÀI 19 · PHẢN ỨNG PHÂN HẠCH, PHẢN ỨNG NHIỆT HẠCH VÀ �
 <li><b>Phản ứng hạt nhân</b> là quá trình biến đổi hạt nhân này thành hạt nhân khác.</li>
 <li><b>Tự phát:</b> hạt nhân không bền tự biến đổi, ví dụ phân rã phóng xạ. <b>Kích thích:</b> hạt nhân tương tác với hạt khác rồi biến đổi, ví dụ phân hạch, nhiệt hạch.</li>
 </ul>
-<div class="fx"><div class="ten">Phản ứng ${m('X_1+X_2\\to X_3+X_4')} luôn có</div><div class="fxl">${m('\\begin{aligned}Z_1+Z_2&=Z_3+Z_4\\quad\\text{(bảo toàn điện tích)}\\\\A_1+A_2&=A_3+A_4\\quad\\text{(bảo toàn số nuclôn)}\\end{aligned}')}</div>
+<div class="fx"><div class="ten">Phản ứng ${m('X_1+X_2\\to X_3+X_4')} luôn có</div><div class="fxl" style="display:grid;grid-template-columns:auto 1fr;gap:.4mm 4mm;align-items:baseline"><span>${m('Z_1+Z_2=Z_3+Z_4')}</span><span>(bảo toàn điện tích)</span><span>${m('A_1+A_2=A_3+A_4')}</span><span>(bảo toàn số nuclôn)</span></div>
 <ul class="dn"><li><span class="ky">${m('Z_i')}</span><span>điện tích của hạt thứ ${m('i')}, tính theo ${m('e')}</span></li><li><span class="ky">${m('A_i')}</span><span>số nuclôn của hạt thứ ${m('i')}</span></li></ul></div>
 <ul>
 <li>Còn bảo toàn <b>năng lượng toàn phần</b> và <b>động lượng</b>.</li>
@@ -113,7 +113,7 @@ ${ktn([4])}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 46mm"><div><ul style="margin-top:0">
 <li><b>Nhiệt hạch</b>: các hạt nhân rất nhẹ kết hợp thành hạt nhân nặng hơn.</li>
 <li>Ví dụ: ${m(`{}^{2}_{1}\\mathrm{H}+{}^{2}_{1}\\mathrm{H}\\to{}^{3}_{2}\\mathrm{He}+${n0}`)}, toả vài MeV. Đề hay dùng: ${m(`{}^{2}_{1}\\mathrm{H}+{}^{3}_{1}\\mathrm{H}\\to{}^{4}_{2}\\mathrm{He}+${n0}`)}, toả cỡ ${m('17{,}6\\ \\mathrm{MeV}')}.</li>
-<li><b>Điều kiện</b>: nhiệt độ rất cao (thực tế ${m('10^7')}–${m('10^8')} K), mật độ đủ lớn, duy trì đủ lâu, vì các hạt nhân cùng dấu đẩy nhau.</li>
+<li><b>Điều kiện</b>: nhiệt độ rất cao (thực tế ${m('10^7')}–${m('10^8')} K; tính theo lí thuyết cỡ ${m('10^9')} K), mật độ đủ lớn, duy trì đủ lâu, vì các hạt nhân cùng dấu đẩy nhau.</li>
 <li>Mặt Trời và các sao sáng nhờ nhiệt hạch; trên Trái Đất chưa phát điện bằng nhiệt hạch.</li>
 </ul></div>${hinh.nhietHach('Đơteri và triti kết hợp thành He-4, bay ra một nơtron.')}</div>
 ${ktn([5])}
