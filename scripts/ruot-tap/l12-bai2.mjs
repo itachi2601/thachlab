@@ -37,7 +37,7 @@ if (process.argv[2] === '--hinh') {
   process.exit(0);
 }
 
-const K = khoiTao({ bai: 2, lid: 3, ten: 'THANG NHIỆT ĐỘ', lop: 12, baiDau: 1, sub: 'Vật lí 12 · Chương 1: Vật lí nhiệt' });
+const K = khoiTao({ bai: TOM_TAT ? 3 : 2, lid: 3, ten: 'THANG NHIỆT ĐỘ', lop: 12, baiDau: 1, sub: 'Vật lí 12 · Chương 1: Vật lí nhiệt' });
 const { head, h3, foot } = K;
 const fs = (w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
 const tb = (s) => `<div><b>${s}</b>${MOC ? '' : '<span class="ck" style="float:right;margin:0"></span>'}</div>`;
