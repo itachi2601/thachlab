@@ -3,6 +3,8 @@
 // sao lưu từng bài vào scripts/logs/ trước khi ghi.
 //   npx tsx scripts/gan-tom-de-trinh-chieu-lo.mts <id> <id> ...          # xem thử
 //   npx tsx scripts/gan-tom-de-trinh-chieu-lo.mts <id> ... --apply      # ghi (nghỉ 1 s giữa các bài)
+//   --nguon <thư mục con>: đọc scripts/data/bai-tap-mau/<thư mục con>/<id>.json (bài không có file nguồn đầy đủ,
+//   vd. trinh-chieu-bo-sung/ chỉ chứa label + trinh_chieu)
 import fs from "node:fs";
 import path from "node:path";
 import { createClient } from "@supabase/supabase-js";
@@ -11,6 +13,8 @@ const root = path.resolve(import.meta.dirname, "..");
 const envTxt = fs.readFileSync(path.join(root, ".env.local"), "utf8");
 const env = (k: string) => envTxt.match(new RegExp(`^${k}=(.*)$`, "m"))?.[1]?.trim().replace(/^["']|["']$/g, "");
 const apply = process.argv.includes("--apply");
+const iNguon = process.argv.indexOf("--nguon");
+const nguon = iNguon > 0 ? process.argv[iNguon + 1] : "";
 const ids = process.argv.slice(2).filter((a) => /^\d+$/.test(a)).map(Number);
 if (!ids.length) throw new Error("thiếu lesson_id");
 
@@ -21,7 +25,7 @@ const tong = { bai: 0, dang: 0, loi: [] as string[] };
 for (const id of ids) {
   const t0 = Date.now();
   try {
-    const src = JSON.parse(fs.readFileSync(path.join(root, `scripts/data/bai-tap-mau/${id}.json`), "utf8")) as { dang_bai: Dang[] };
+    const src = JSON.parse(fs.readFileSync(path.join(root, "scripts/data/bai-tap-mau", nguon, `${id}.json`), "utf8")) as { dang_bai: Dang[] };
     const moi = new Map(src.dang_bai.filter((d) => d.trinh_chieu && d.label).map((d) => [d.label!, d.trinh_chieu!]));
     const { data: rows, error } = await sb.from("lesson_items").select("id, questions").eq("lesson_id", id).eq("kind", "bai_tap_mau");
     if (error) throw error;

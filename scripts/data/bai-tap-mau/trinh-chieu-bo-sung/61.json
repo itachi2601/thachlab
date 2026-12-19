@@ -1,0 +1,56 @@
+{
+ "_ghi_chu": "Chỉ trinh_chieu.tom_de cho bản chiếu (bài không có file nguồn bai-tap-mau/<id>.json). Gán: scripts/gan-tom-de-trinh-chieu-lo.mts --nguon trinh-chieu-bo-sung",
+ "dang_bai": [
+  {
+   "label": "Dạng 1 · Dễ · Đẩy tường trên giày trượt: lực của tường và gia tốc người",
+   "trinh_chieu": {
+    "tom_de": {
+     "cho": [
+      "$m=60$ kg (giày patin)",
+      "Đẩy tường: $F=90$ N (ngang)",
+      "Bỏ qua ma sát giày – sàn"
+     ],
+     "tim": [
+      "$F_t=?$ (tường → người)",
+      "$a=?$ (lúc đang đẩy)"
+     ]
+    }
+   }
+  },
+  {
+   "label": "Dạng 2 · Trung bình · Ngựa kéo xe: lực xe kéo ngựa và gia tốc của xe",
+   "trinh_chieu": {
+    "tom_de": {
+     "cho": [
+      "$m_{\\text{xe}}=300$ kg",
+      "Ngựa kéo xe: $F=800$ N",
+      "$F_{ms}=200$ N (đường ngang)"
+     ],
+     "tim": [
+      "$F_{xn}=?$ (xe kéo ngựa)",
+      "$a_{\\text{xe}}=?$"
+     ]
+    }
+   }
+  },
+  {
+   "label": "Dạng 3 · Khá · Hai xe tương tác trên đường ray nhẵn: lực tương tác và độ giảm vận tốc",
+   "trinh_chieu": {
+    "tom_de": {
+     "cho": [
+      "Ray nhẵn, nằm ngang",
+      "$m_A=1{,}5$ kg (chạy tới)",
+      "$m_B=0{,}5$ kg (đứng yên)",
+      "$\\Delta t=0{,}2$ s",
+      "B: $0\\to2{,}4$ m/s",
+      "Lực tương tác không đổi"
+     ],
+     "tim": [
+      "$F=?$",
+      "$\\Delta v_A=?$"
+     ]
+    }
+   }
+  }
+ ]
+}
