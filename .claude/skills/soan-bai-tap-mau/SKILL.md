@@ -19,6 +19,7 @@ Mục **Bài tập mẫu** (`lesson_items.kind='bai_tap_mau'`, cột `questions`
 5. **Retrieval** (9.3): web đã đặt chữ "gấp lại, tự trình bày từ đầu" trước nút bài tương tự; trong lời giải, dòng cuối nhắc "3 ngày sau che lời giải, giải lại".
 6. **Nền trước, kỹ năng sau** (9.2): các dạng trong một bài xếp **từ cơ bản → kết hợp**, dạng sau dùng lại cách làm dạng trước. Dạng khó nhất là dạng 3–4.
 7. **KHÔNG dùng vai "thầy/cô"** trong nội dung (feedback 2/10/2026, validator chặn). Giọng trung tính, câu ngắn, đánh số khi nhiều ý, không mở bằng lời khen.
+8. **Trình bày như bảng của thầy** (AI-TUTOR 9.6): số ghi thẳng lên hình; một đại lượng một màu từ hình sang `\color` công thức (màu theo `svg_lib.py`/`MAU-NEN-SANG.md`); bài khí có bảng trạng thái ①② ô "?"; bước "Hướng dễ nghĩ tới nhưng không dùng được vì…" khi có định luật hay bị chọn nhầm (đưa vào `chon_buoc_ke`); hai trường hợp đối xứng thì trình bày song song cùng khuôn; chỉ đóng khung công thức lõi. Khác bảng phấn: viết đủ chữ, đơn vị cùng từng phép thế số, có bước kiểm.
 
 ## Mô phỏng dưới đề + Phân tích đề thay gợi ý (thầy chốt 7/10/2026)
 > **Đang thay (5/11/2026, chờ thầy duyệt ở L12 Ch.3):** "một dạng — một hình" — không vẽ `<figure>` mô phỏng trong `problem_html` / hình dữ kiện trong `analysis_html` nữa; hình duy nhất là `cong_cu` với `"de": true` (lớp 0 hiện dưới đề), chuyển động bằng `cong_cu.dong` chỉ ở dạng mà một bước cần. Lý do + bảng đánh giá: `docs/RA-SOAT-HINH-BTM-TU-TRUONG.md`. Thầy duyệt xong thì viết lại mục này.
