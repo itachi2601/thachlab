@@ -323,6 +323,15 @@ md.push("## Giả định", "", ...report.giaDinh.map((g) => `- ${g}`), "");
 const dong = [monday, `${lamBai}/${dangHocTong}`, `${pct(lamBai, dangHocTong)}%`, ...lop.map((l) => `${l.nhom} ${pct(l.lamBai, l.dangHoc)}%`), tienBo.tb ?? "—", gioiThieu, phDaNoi.size, `+${phMoi.size}`].join("\t");
 md.push("## Dòng dán bảng điều hành", "", "Tuần · làm bài/đang theo học · % · theo lớp · Δ chương · PH giới thiệu · PH đã nối · mới", "", "```", dong, "```", "");
 
+// Dòng cho tab "Ba số tuần" của Sheet bảng điều hành (cột A–H, L–P, R; I, J, K, Q là công thức — skill ghi).
+const L = (cid: number) => lop.find((x) => x.classId === cid)!;
+const sheetRow = {
+  "A-H": [monday, vnNow, L(16).lamBai, L(16).dangHoc, L(17).lamBai, L(17).dangHoc, L(18).lamBai, L(18).dangHoc],
+  "L-P": [tienBo.tb ?? "", tienBo.soCap, gioiThieu, phDaNoi.size, phMoi.size],
+  R: `Ghi danh ${siSo}, đang theo học ${dangHocTong}. ${pl.length} mã mời phụ huynh.${vnNow <= sunday ? " Chạy khi tuần chưa hết." : ""}`,
+};
+(report as Record<string, unknown>).sheetRow = sheetRow;
+
 const logDir = path.resolve(d, "logs");
 fs.mkdirSync(logDir, { recursive: true });
 const base = path.join(logDir, `hoc-tap-${monday}`);
@@ -331,3 +340,4 @@ fs.writeFileSync(`${base}.md`, md.join("\n"));
 console.log(AS_JSON ? JSON.stringify(report, null, 1) : md.join("\n"));
 console.error(`\nĐã ghi ${base}.md và .json`);
 console.error(`BA SỐ\t${dong}`);
+console.error(`SHEET\t${JSON.stringify(sheetRow)}`);
