@@ -13,6 +13,9 @@ npx tsx scripts/bao-cao-tuan.mts --tuan 2026-12-14     # ngày bất kỳ trong 
 ```
 Chỉ đọc DB (mỗi bảng một lượt quét theo cột, vài nghìn dòng — chạy giờ nào cũng được). Ghi `scripts/logs/hoc-tap-<thứ Hai>.md` + `.json` (gitignore, có tên HS — không commit, không gửi ra ngoài). Dòng cuối stderr `BA SỐ<TAB>…` để dán bảng điều hành. `--json` in JSON thay Markdown. Worktree thiếu `node_modules` → `cp -c -R ~/Projects/thachlab/node_modules .`.
 
+### Ghi ba số vào Sheet bảng điều hành (thầy chốt 19/12/2026)
+Sheet `1VVj1Blb_Qu6evEnFf2HoKqWFXDqO5oYzL8ZbLdgzM_g`, tab **Ba số tuần**, mỗi tuần một dòng (tuần đã có dòng thì ghi đè dòng đó, không thêm dòng trùng). Lấy `sheetRow` trong `.json` (hoặc dòng `SHEET` ở stderr): ghi `A:H`, `L:P`, `R` bằng connector Google Sheets (`update_values`, số để dạng số). Cột I, J, K, Q là công thức — chép công thức dòng trên xuống, Sheet locale vi nên **dấu phân cách là `;`** (`=IF(J2=0;0;I2/J2)`), dấu `,` ra `#ERROR!`. Đọc lại dòng sau khi ghi. Không ghi tên/điểm từng HS vào Sheet.
+
 ## Ba số tuần (điều kiện gỡ đóng băng, AGENTS.md)
 1. **Tỉ lệ HS làm bài** = HS có `exam_results` (course_id null) trong tuần / HS **đang theo học** (hoạt động trong 30 ngày trước đầu tuần hoặc quay lại trong tuần); kèm tỉ lệ trên toàn bộ ghi danh. Sĩ số = `user_classes` active lớp 16/17/18, role student, không `is_test`; HS ghi danh nhiều lớp tính vào lớp cao nhất. Mốc so sánh: 19/12 đo tay 135/210 (14 ngày).
 2. **Tiến bộ đầu–cuối chương** (giả định, chờ thầy chốt): mỗi cặp (HS, chương) có bài nộp trong tuần và ≥2 bài nộp ở chương (đề gắn `lesson_items` luyen_tap/kiem_tra) → Δ = điểm bài mới nhất trong tuần − điểm bài đầu tiên của chương. Số tuần = Δ TB (kèm trung vị, % cặp tăng).
