@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import ContentHtml from "@/components/exams/ContentHtml";
-import StepwiseSolution from "@/components/lessons/StepwiseSolution";
+import StepwiseSolution, { danhDauCongThucLoi } from "@/components/lessons/StepwiseSolution";
 import DoThi from "@/components/lessons/cong-cu/DoThi";
 import GiaoThoaHaiNguon from "@/components/lessons/cong-cu/GiaoThoaHaiNguon";
 import ThanhNangLuong from "@/components/lessons/cong-cu/ThanhNangLuong";
@@ -215,7 +215,7 @@ export default function GiaiCungHinh({
         </button>
         {full && (
           <div className="bt-meo-body">
-            <ContentHtml html={q.solution_html ?? ""} className="block leading-relaxed" />
+            <ContentHtml html={danhDauCongThucLoi(q.solution_html ?? "")} className="block leading-relaxed" />
           </div>
         )}
       </div>

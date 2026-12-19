@@ -206,11 +206,11 @@
       "qua": [
        [
         0.3,
-        6.0
+        6
        ],
        [
         6.5,
-        6.0
+        6
        ]
       ],
       "mau": "max"
@@ -231,11 +231,11 @@
        "qua": [
         [
          6.5,
-         6.0
+         6
         ],
         [
          8.65,
-         6.0
+         6
         ]
        ],
        "mau": "max"
@@ -244,7 +244,7 @@
        "loai": "phap_tuyen",
        "tai": [
         8.65,
-        6.0
+        6
        ],
        "huong": -25,
        "dai": 2.4
@@ -253,13 +253,13 @@
        "loai": "goc",
        "tai": [
         8.65,
-        6.0
+        6
        ],
        "tu": -180,
        "den": -205,
        "nhan": "i",
        "r": 1.5,
-       "r_nhan": 1.0
+       "r_nhan": 1
       },
       {
        "loai": "ghi",
@@ -272,7 +272,7 @@
        "qua": [
         [
          8.65,
-         6.0
+         6
         ],
         [
          19.4,
@@ -285,13 +285,13 @@
        "loai": "goc",
        "tai": [
         8.65,
-        6.0
+        6
        ],
        "tu": -25,
        "den": 16.89,
        "nhan": "r",
        "r": 1.5,
-       "r_nhan": 1.0
+       "r_nhan": 1
       },
       {
        "loai": "ghi",
@@ -304,11 +304,11 @@
        "qua": [
         [
          8.65,
-         6.0
+         6
         ],
         [
          19.4,
-         6.0
+         6
         ]
        ],
        "dut": true,
@@ -318,13 +318,13 @@
        "loai": "goc",
        "tai": [
         8.65,
-        6.0
+        6
        ],
        "tu": 0,
        "den": 16.89,
        "nhan": "D",
        "r": 2.7,
-       "r_nhan": 1.0
+       "r_nhan": 1
       },
       {
        "loai": "ghi",
@@ -367,7 +367,7 @@
    "label": "Dạng 2 · Trung bình · Tia có ló ra không? So góc tới với góc tới hạn",
    "topic": "Đường truyền tia sáng qua lăng kính",
    "problem_html": "<p>Một loại thuỷ tinh có chiết suất $n=1{,}60$ đối với một ánh sáng đơn sắc. Lăng kính làm bằng thuỷ tinh này có tiết diện thẳng là tam giác $ABC$ vuông tại $B$, đặt trong không khí. Chiếu tia sáng đơn sắc đó vuông góc vào mặt bên $AB$. Dùng máy tính cầm tay.</p><ol type=\"a\"><li>Tính góc tới hạn $i_{th}$ khi ánh sáng đi từ thuỷ tinh này ra không khí.</li><li>Góc chiết quang $A=35^\\circ$. Tia sáng có ló ra khỏi mặt $AC$ không? Nếu có, tính góc ló $r$ và góc lệch $D$.</li><li>Thay bằng lăng kính cùng loại thuỷ tinh, góc chiết quang $A=40^\\circ$. Tia sáng có ló ra khỏi mặt $AC$ không?</li></ol>",
-   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><strong>Góc tới hạn</strong> (thuỷ tinh ra không khí): $\\sin i_{th}=\\dfrac1n$.</li><li><strong>Phản xạ toàn phần</strong> khi $i\\ge i_{th}$ ; nếu $i\\lt i_{th}$ tia ló ra theo $\\sin r=n\\sin i$.</li><li><strong>Tia vuông góc $AB$:</strong> góc tới ở $AC$ bằng $A$ ; góc lệch $D=r-A$.</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Góc tới hạn</span></p>$$\\sin i_{th}=\\dfrac1n=\\dfrac1{1{,}60}=0{,}625$$<div class=\"bt-ans\">$$i_{th}\\approx38{,}7^\\circ$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Với $A=35^\\circ$: tia có ló ra không ?</span></p><p>Tia vuông góc $AB$ nên góc tới ở $AC$ bằng $A$ :</p>$$i=35^\\circ\\lt i_{th}\\approx38{,}7^\\circ$$<div class=\"bt-ans\"><p>Tia <strong>ló ra</strong> khỏi $AC$.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Góc ló</span></p>$$\\sin r=n\\sin i=1{,}60\\cdot\\sin35^\\circ\\approx0{,}918$$<div class=\"bt-ans\">$$r\\approx66{,}6^\\circ$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Góc lệch</span></p>$$D=r-A=66{,}6^\\circ-35^\\circ$$<div class=\"bt-ans\">$$D\\approx31{,}6^\\circ$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">5</span><span>Với $A=40^\\circ$: tia có ló ra không ?</span></p>$$i=40^\\circ\\gt i_{th}\\approx38{,}7^\\circ$$<p>Thử khúc xạ : $1{,}60\\cdot\\sin40^\\circ\\approx1{,}03\\gt1$, không có góc $r$ nào thoả mãn.</p><div class=\"bt-ans\"><p>Phản xạ toàn phần ở $AC$, tia <strong>không ló</strong> ra khỏi $AC$.</p></div></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) $i_{th}\\approx38{,}7^\\circ$</p><p>b) tia <strong>ló ra</strong> ; $r\\approx66{,}6^\\circ$, $D\\approx31{,}6^\\circ$</p><p>c) $A=40^\\circ$ : <strong>không ló</strong> (phản xạ toàn phần)</p></div><p class=\"bt-note\">Nhận dạng: trước khi tính góc ló, so góc tới $i=A$ với $i_{th}$ ; nếu $n\\sin i$ vượt $1$ thì không có tia ló.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
+   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><strong>Góc tới hạn</strong> (thuỷ tinh ra không khí): $\\sin i_{th}=\\dfrac1n$.</li><li><strong>Phản xạ toàn phần</strong> khi $i\\ge i_{th}$ ; nếu $i\\lt i_{th}$ tia ló ra theo $\\sin r=n\\sin i$.</li><li><strong>Tia vuông góc $AB$:</strong> góc tới ở $AC$ bằng $A$ ; góc lệch $D=r-A$.</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Góc tới hạn</span></p>$$\\sin i_{th}=\\dfrac1n=\\dfrac1{1{,}60}=0{,}625$$<div class=\"bt-ans\">$$i_{th}\\approx38{,}7^\\circ$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Với $A=35^\\circ$: tia có ló ra không ?</span></p><p>Tia vuông góc $AB$ nên góc tới ở $AC$ bằng $A$ :</p>$$i=35^\\circ\\lt i_{th}\\approx38{,}7^\\circ$$<div class=\"bt-ans\"><p>Tia <strong>ló ra</strong> khỏi $AC$.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Góc ló</span></p>$$\\sin r=n\\sin i=1{,}60\\cdot\\sin35^\\circ\\approx0{,}918$$<div class=\"bt-ans\">$$r\\approx66{,}6^\\circ$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Góc lệch</span></p>$$D=r-A=66{,}6^\\circ-35^\\circ$$<div class=\"bt-ans\">$$D\\approx31{,}6^\\circ$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">5</span><span>Với $A=40^\\circ$: tia có ló ra không ?</span></p>$$i=40^\\circ\\gt i_{th}\\approx38{,}7^\\circ$$<p>Thử khúc xạ : $1{,}60\\cdot\\sin40^\\circ\\approx1{,}03\\gt1$, không có góc $r$ nào thoả mãn.</p><div class=\"bt-ans\"><p>Phản xạ toàn phần ở $AC$, tia <strong>không ló</strong> ra khỏi $AC$.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">6</span><span>Kiểm tra</span></p><p>Tính ngược góc tới từ góc ló ở câu b:</p>$$\\sin i=\\dfrac{\\sin66{,}6^\\circ}{1{,}60}\\approx0{,}574\\approx\\sin35^\\circ\\ ✓$$<p>Ra không khí tia lệch xa pháp tuyến nên $r\\gt i$, góc lệch $D\\gt0$: hợp lí ✓</p></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) $i_{th}\\approx38{,}7^\\circ$</p><p>b) tia <strong>ló ra</strong> ; $r\\approx66{,}6^\\circ$, $D\\approx31{,}6^\\circ$</p><p>c) $A=40^\\circ$ : <strong>không ló</strong> (phản xạ toàn phần)</p></div><p class=\"bt-note\">Nhận dạng: trước khi tính góc ló, so góc tới $i=A$ với $i_{th}$ ; nếu $n\\sin i$ vượt $1$ thì không có tia ló.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
    "analysis_html": "<p>Mỗi câu của đề: <strong>cho dữ liệu gì, gọi kiến thức nào?</strong> Hàng có ⚠ là <strong>điều kiện áp dụng</strong> — kiểm tra trước khi dùng công thức.</p><div class=\"table-scroll\"><table class=\"tl-table tl-table--data\"><thead><tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr></thead><tbody><tr><td>\"chiết suất $n=1{,}60$ … đặt trong không khí\"</td><td>$n=1{,}60$ ; ngoài là không khí</td><td>Ở mặt $AC$, tia đi từ môi trường chiết quang hơn hay kém hơn ?</td></tr><tr><td>\"góc tới hạn $i_{th}$\"</td><td>$i_{th}=\\,?$</td><td>Khi góc tới bằng góc tới hạn, góc khúc xạ bằng bao nhiêu ?</td></tr><tr><td>\"chiếu … vuông góc vào mặt bên $AB$\"</td><td>tia tới $\\perp AB$</td><td>⚠ Góc tới ở $AC$ bằng góc nào của lăng kính ?</td></tr><tr><td>\"$A=35^\\circ$ … có ló ra … góc ló $r$ và góc lệch $D$\"</td><td>$A=35^\\circ$ ; $r=\\,?$ ; $D=\\,?$</td><td>⚠ Trước khi dùng định luật khúc xạ ở $AC$, cần so góc tới với đại lượng nào ?</td></tr><tr><td>\"cùng loại thuỷ tinh, góc chiết quang $A=40^\\circ$\"</td><td>$A=40^\\circ$ ; cùng $n$</td><td>Góc tới ở $AC$ đổi thế nào ? Góc tới hạn có đổi không ?</td></tr></tbody></table></div>",
    "nhan_dang": "Thấy hỏi <b>tia có ló ra không</b> → so <b>góc tới ở mặt ra</b> với <b>góc tới hạn</b> trước khi tính",
    "cap_do": 2,
@@ -516,6 +516,9 @@
        "vi_sao": "Góc lệch đo từ phương tia tới, không phải góc tới ở AC ; điều kiện ló chỉ phụ thuộc góc tới."
       }
      ]
+    },
+    {
+     "tieu_de": "Kiểm tra"
     }
    ],
    "cong_cu": {
@@ -531,11 +534,11 @@
         "loai": "vung",
         "diem": [
          [
-          7.0,
+          7,
           2.2
          ],
          [
-          7.0,
+          7,
           10.6
          ],
          [
@@ -549,7 +552,7 @@
        {
         "loai": "diem",
         "tai": [
-         7.0,
+         7,
          2.2
         ],
         "vi": "t",
@@ -558,7 +561,7 @@
        {
         "loai": "diem",
         "tai": [
-         7.0,
+         7,
          10.6
         ],
         "vi": "b",
@@ -595,7 +598,7 @@
           5.2
          ],
          [
-          7.0,
+          7,
           5.2
          ]
         ],
@@ -617,11 +620,11 @@
         "loai": "vung",
         "diem": [
          [
-          7.0,
+          7,
           2.2
          ],
          [
-          7.0,
+          7,
           10.6
          ],
          [
@@ -635,7 +638,7 @@
        {
         "loai": "diem",
         "tai": [
-         7.0,
+         7,
          2.2
         ],
         "vi": "t",
@@ -644,7 +647,7 @@
        {
         "loai": "diem",
         "tai": [
-         7.0,
+         7,
          10.6
         ],
         "vi": "b",
@@ -681,7 +684,7 @@
           5.2
          ],
          [
-          7.0,
+          7,
           5.2
          ]
         ],
@@ -709,7 +712,7 @@
        "loai": "tia",
        "qua": [
         [
-         7.0,
+         7,
          5.2
         ],
         [
@@ -738,7 +741,7 @@
        "den": 215,
        "nhan": "i",
        "r": 1.5,
-       "r_nhan": 1.0
+       "r_nhan": 1
       },
       {
        "loai": "ghi",
@@ -770,7 +773,7 @@
        "den": -29.99,
        "nhan": "r",
        "r": 1.5,
-       "r_nhan": 1.0
+       "r_nhan": 1
       },
       {
        "loai": "ghi",
@@ -803,7 +806,7 @@
        "den": -29.99,
        "nhan": "D",
        "r": 2.7,
-       "r_nhan": 1.0
+       "r_nhan": 1
       },
       {
        "loai": "ghi",
@@ -815,7 +818,7 @@
        "loai": "tia",
        "qua": [
         [
-         7.0,
+         7,
          5.2
         ],
         [
@@ -844,7 +847,7 @@
        "den": 220,
        "nhan": "i",
        "r": 1.5,
-       "r_nhan": 1.0
+       "r_nhan": 1
       },
       {
        "loai": "tia",
@@ -889,7 +892,7 @@
    "label": "Dạng 3 · Trung bình · Đọc thứ tự vệt màu trên màn: đoán vị trí đáy lăng kính",
    "topic": "Tán sắc ánh sáng qua lăng kính",
    "problem_html": "<p>Trong phòng tối, một chùm sáng hẹp gồm ba ánh sáng đơn sắc đỏ, lục, tím (trộn từ ba đèn LED) đi theo phương nằm ngang, chiếu vào một mặt bên của lăng kính thuỷ tinh. Lăng kính bị một tấm bìa che khuất; chỉ biết cạnh của nó nằm ngang, đáy hoặc quay lên trên, hoặc quay xuống dưới. Cả ba màu đều ló ra và rọi lên một màn thẳng đứng. Trên màn, ba vệt sáng xếp thành một cột: trên cùng là vệt tím, ở giữa là vệt lục, dưới cùng là vệt đỏ.</p><ol type=\"a\"><li>Màu nào bị lăng kính làm lệch nhiều nhất? Đáy lăng kính quay lên trên hay xuống dưới?</li><li>Giữ nguyên lăng kính, thay chùm ba màu bằng một chùm sáng trắng hẹp đi đúng đường cũ. Trên màn, ánh sáng vàng nằm ở đâu so với chỗ ba vệt cũ?</li><li>Đặt thêm một kính lọc màu vàng chắn chùm sáng trắng ngay trước lăng kính. Trên màn còn thấy gì, ở đâu?</li></ol>",
-   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><strong>Tán sắc:</strong> chiết suất của thuỷ tinh tăng dần theo dãy đỏ, cam, vàng, lục, lam, chàm, tím.</li><li><strong>Lăng kính</strong> bẻ mọi tia về phía đáy ; chiết suất càng lớn tia càng lệch nhiều.</li><li><strong>Kính lọc màu</strong> chỉ cho ánh sáng cùng màu đi qua ; lăng kính không tạo ra màu.</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Màu lệch nhiều nhất</span></p><p>Ba màu cùng góc tới. Tím có chiết suất lớn nhất trong ba màu nên bị bẻ mạnh nhất :</p><div class=\"bt-ans\"><p><strong>Tím</strong> lệch nhiều nhất, đỏ lệch ít nhất.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Vị trí đáy</span></p><p>Màu lệch nhiều nhất nằm gần đáy nhất. Vệt tím ở trên cùng, vệt đỏ (lệch ít nhất) ở dưới cùng :</p><div class=\"bt-ans\"><p>Đáy lăng kính quay <strong>lên trên</strong>.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Vị trí ánh sáng vàng</span></p><p>Trong dãy màu, vàng đứng sau đỏ và trước lục : $n_{\\text{đ}}\\lt n_{\\text{vàng}}\\lt n_{\\text{lục}}$. Vàng lệch nhiều hơn đỏ, ít hơn lục :</p><div class=\"bt-ans\"><p>Vàng nằm <strong>giữa chỗ vệt đỏ và vệt lục</strong>.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Kính lọc vàng</span></p><p>Kính lọc chỉ cho ánh sáng vàng đi qua. Ánh sáng vàng vẫn khúc xạ hai lần như trước, lệch đúng góc của nó ở câu b :</p><div class=\"bt-ans\"><p>Chỉ còn <strong>một vệt vàng</strong>, giữa chỗ vệt đỏ và vệt lục cũ.</p></div></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) <strong>tím</strong> lệch nhiều nhất ; đáy quay <strong>lên trên</strong></p><p>b) vàng nằm giữa chỗ vệt đỏ và vệt lục</p><p>c) chỉ một vệt vàng, đúng chỗ vàng ở câu b (giữa vệt đỏ và vệt lục cũ)</p></div><p class=\"bt-note\">Nhận dạng: từ thứ tự vệt màu suy ra đáy — màu có chiết suất lớn nhất luôn nằm phía đáy, dù đáy ở trên hay ở dưới.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
+   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><strong>Tán sắc:</strong> chiết suất của thuỷ tinh tăng dần theo dãy đỏ, cam, vàng, lục, lam, chàm, tím.</li><li><strong>Lăng kính</strong> bẻ mọi tia về phía đáy ; chiết suất càng lớn tia càng lệch nhiều.</li><li><strong>Kính lọc màu</strong> chỉ cho ánh sáng cùng màu đi qua ; lăng kính không tạo ra màu.</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Màu lệch nhiều nhất</span></p><p>Ba màu cùng góc tới. Tím có chiết suất lớn nhất trong ba màu nên bị bẻ mạnh nhất :</p><div class=\"bt-ans\"><p><strong>Tím</strong> lệch nhiều nhất, đỏ lệch ít nhất.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Vị trí đáy</span></p><p>Màu lệch nhiều nhất nằm gần đáy nhất. Vệt tím ở trên cùng, vệt đỏ (lệch ít nhất) ở dưới cùng :</p><div class=\"bt-ans\"><p>Đáy lăng kính quay <strong>lên trên</strong>.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Vị trí ánh sáng vàng</span></p><p>Trong dãy màu, vàng đứng sau đỏ và trước lục : $n_{\\text{đ}}\\lt n_{\\text{vàng}}\\lt n_{\\text{lục}}$. Vàng lệch nhiều hơn đỏ, ít hơn lục :</p><div class=\"bt-ans\"><p>Vàng nằm <strong>giữa chỗ vệt đỏ và vệt lục</strong>.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Kính lọc vàng</span></p><p>Kính lọc chỉ cho ánh sáng vàng đi qua. Ánh sáng vàng vẫn khúc xạ hai lần như trước, lệch đúng góc của nó ở câu b :</p><div class=\"bt-ans\"><p>Chỉ còn <strong>một vệt vàng</strong>, giữa chỗ vệt đỏ và vệt lục cũ.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">5</span><span>Kiểm tra</span></p><p>Giả sử đáy quay xuống: tím lệch nhiều nhất sẽ nằm dưới cùng.</p><p>Trái với vệt tím ở trên cùng, nên đáy quay lên trên ✓</p><p>Thứ tự chiết suất:</p>$$n_{\\text{đ}}\\lt n_{\\text{vàng}}\\lt n_{\\text{lục}}\\lt n_{\\text{tím}}$$<p>Vệt vàng phải nằm giữa vệt đỏ và vệt lục, khớp câu b và câu c ✓</p></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) <strong>tím</strong> lệch nhiều nhất ; đáy quay <strong>lên trên</strong></p><p>b) vàng nằm giữa chỗ vệt đỏ và vệt lục</p><p>c) chỉ một vệt vàng, đúng chỗ vàng ở câu b (giữa vệt đỏ và vệt lục cũ)</p></div><p class=\"bt-note\">Nhận dạng: từ thứ tự vệt màu suy ra đáy — màu có chiết suất lớn nhất luôn nằm phía đáy, dù đáy ở trên hay ở dưới.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
    "analysis_html": "<p>Mỗi câu của đề: <strong>cho dữ liệu gì, gọi kiến thức nào?</strong> Hàng có ⚠ là <strong>điều kiện áp dụng</strong> — kiểm tra trước khi dùng công thức.</p><div class=\"table-scroll\"><table class=\"tl-table tl-table--data\"><thead><tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr></thead><tbody><tr><td>\"ba ánh sáng đơn sắc đỏ, lục, tím … đi theo phương nằm ngang\"</td><td>ba màu, cùng đường tới</td><td>Cùng góc tới, ba màu khác nhau ở đại lượng nào của thuỷ tinh ?</td></tr><tr><td>\"đáy hoặc quay lên trên, hoặc quay xuống dưới\"</td><td>chưa biết vị trí đáy</td><td>⚠ Lăng kính bẻ mọi tia về phía cạnh hay phía đáy ?</td></tr><tr><td>\"trên cùng là vệt tím … dưới cùng là vệt đỏ\"</td><td>từ trên xuống : tím, lục, đỏ</td><td>Màu nào có chiết suất lớn nhất ? Nó bị bẻ nhiều nhất về phía nào ?</td></tr><tr><td>\"chùm sáng trắng hẹp đi đúng đường cũ\"</td><td>ánh sáng trắng</td><td>Ánh sáng trắng gồm những màu nào ? Chiết suất của vàng đứng ở đâu trong dãy màu ?</td></tr><tr><td>\"kính lọc màu vàng … ngay trước lăng kính\"</td><td>lọc vàng</td><td>Ánh sáng nào qua được kính lọc ? Qua lăng kính nó còn bị lệch không ?</td></tr></tbody></table></div>",
    "nhan_dang": "Thấy <b>thứ tự các vệt màu</b> trên màn → màu <b>lệch nhiều nhất nằm phía đáy</b>",
    "cap_do": 2,
@@ -1040,6 +1043,9 @@
        "vi_sao": "Kính lọc vàng cho phần ánh sáng vàng trong chùm trắng đi qua."
       }
      ]
+    },
+    {
+     "tieu_de": "Kiểm tra"
     }
    ],
    "cong_cu": {
@@ -1086,11 +1092,11 @@
         1.6
        ],
        [
-        11.0,
+        11,
         1.6
        ],
        [
-        11.0,
+        11,
         7.8
        ],
        [
@@ -1120,19 +1126,19 @@
       "loai": "vung",
       "diem": [
        [
-        14.0,
-        1.0
+        14,
+        1
        ],
        [
         18.6,
-        1.0
+        1
        ],
        [
         18.6,
         8.8
        ],
        [
-        14.0,
+        14,
         8.8
        ]
       ],
@@ -1329,7 +1335,7 @@
       {
        "loai": "chu",
        "x": 3.85,
-       "y": 7.0,
+       "y": 7,
        "text": "lọc vàng",
        "a": "middle"
       },
@@ -1381,7 +1387,7 @@
    "label": "Dạng 4 · Khá · Hai màu qua lăng kính: góc lệch từng màu và khoảng cách hai vệt",
    "topic": "Tán sắc ánh sáng qua lăng kính",
    "problem_html": "<p>Một khối thuỷ tinh trang trí đặt trên bậu cửa sổ có tiết diện thẳng là tam giác $ABC$ vuông tại $B$, góc chiết quang $A=32^\\circ$, đáy $BC$ nằm ngang ở phía dưới. Chiết suất của thuỷ tinh này (giả định) với ánh sáng đỏ là $n_{\\text{đ}}=1{,}620$, với ánh sáng tím là $n_t=1{,}660$. Một chùm nắng hẹp nằm ngang chiếu vuông góc vào mặt $AB$. Coi các tia ló ra khỏi mặt $AC$ cùng xuất phát từ điểm $I$ trên $AC$. Một bức tường thẳng đứng, vuông góc với phương chùm tia tới, cách $I$ một đoạn $L=1{,}50\\ \\text{m}$ (đo theo phương tia tới). Dùng máy tính cầm tay.</p><ol type=\"a\"><li>Tia đỏ và tia tím có cùng ló ra khỏi mặt $AC$ không? Tính góc lệch của mỗi tia và góc hợp bởi hai tia ló.</li><li>Tính khoảng cách $\\ell$ giữa vệt đỏ và vệt tím trên tường (theo cm).</li></ol>",
-   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><strong>Tia vuông góc $AB$:</strong> góc tới ở $AC$ bằng $A$ cho mọi màu ; màu ló ra khi $A\\lt i_{th}$ của màu đó, $\\sin i_{th}=\\dfrac1n$.</li><li><strong>Ra không khí:</strong> $\\sin r=n\\sin A$ ; góc lệch $D=r-A$, mỗi màu một giá trị.</li><li><strong>Tam giác vuông:</strong> cạnh đối $=$ cạnh kề $\\times\\tan$ góc.</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Góc tới hạn của tia tím</span></p><p>Chiết suất lớn nhất thì góc tới hạn nhỏ nhất, nên tím khó ló nhất :</p>$$\\sin i_{th,t}=\\dfrac1{1{,}660}$$<div class=\"bt-ans\">$$i_{th,t}\\approx37{,}0^\\circ$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Hai tia có ló ra không ?</span></p>$$i=A=32^\\circ\\lt i_{th,t}\\approx37{,}0^\\circ$$<p>Tím ló được thì đỏ (góc tới hạn lớn hơn) cũng ló :</p><div class=\"bt-ans\"><p>Cả tia đỏ và tia tím <strong>đều ló ra</strong>.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Góc lệch của tia đỏ</span></p>$$\\sin r_{\\text{đ}}=1{,}620\\cdot\\sin32^\\circ\\approx0{,}8585\\ \\Rightarrow\\ r_{\\text{đ}}\\approx59{,}15^\\circ$$$$D_{\\text{đ}}=r_{\\text{đ}}-A=59{,}15^\\circ-32^\\circ$$<div class=\"bt-ans\">$$D_{\\text{đ}}\\approx27{,}15^\\circ$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Góc lệch của tia tím</span></p>$$\\sin r_t=1{,}660\\cdot\\sin32^\\circ\\approx0{,}8797\\ \\Rightarrow\\ r_t\\approx61{,}60^\\circ$$$$D_t=r_t-A=61{,}60^\\circ-32^\\circ$$<div class=\"bt-ans\">$$D_t\\approx29{,}60^\\circ$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">5</span><span>Góc hợp bởi hai tia ló</span></p><p>Hai tia cùng lệch về phía đáy so với phương tia tới :</p>$$\\Delta=D_t-D_{\\text{đ}}$$<p>Lấy hiệu từ các giá trị chưa làm tròn ($29{,}602^\\circ-27{,}145^\\circ$) :</p><div class=\"bt-ans\">$$\\Delta\\approx2{,}46^\\circ$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">6</span><span>Khoảng cách hai vệt</span></p><p>Mỗi vệt nằm dưới đường kéo dài của tia tới một đoạn $L\\tan D$ ($L$ là cạnh kề). Hai vệt cùng phía nên lấy hiệu :</p>$$\\ell=L\\,(\\tan D_t-\\tan D_{\\text{đ}})$$$$\\ell\\approx1{,}50\\cdot(0{,}5681-0{,}5128)\\approx0{,}083\\ \\text{m}$$<div class=\"bt-ans\">$$\\ell\\approx8{,}3\\ \\text{cm}$$</div></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) cả hai ló ra ; $D_{\\text{đ}}\\approx27{,}15^\\circ$, $D_t\\approx29{,}60^\\circ$ ; góc giữa hai tia $\\approx2{,}46^\\circ$</p><p>b) $\\ell\\approx8{,}3\\ \\text{cm}$ (vệt tím ở dưới, gần phía đáy hơn)</p></div><p class=\"bt-note\">Nhận dạng: hai màu cùng góc tới nhưng khác chiết suất → tính riêng góc lệch từng màu ; khoảng cách trên tường là hiệu hai đoạn $L\\tan D$, không phải $L\\tan\\Delta$.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
+   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><strong>Tia vuông góc $AB$:</strong> góc tới ở $AC$ bằng $A$ cho mọi màu ; màu ló ra khi $A\\lt i_{th}$ của màu đó, $\\sin i_{th}=\\dfrac1n$.</li><li><strong>Ra không khí:</strong> $\\sin r=n\\sin A$ ; góc lệch $D=r-A$, mỗi màu một giá trị.</li><li><strong>Tam giác vuông:</strong> cạnh đối $=$ cạnh kề $\\times\\tan$ góc.</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Góc tới hạn của tia tím</span></p><p>Chiết suất lớn nhất thì góc tới hạn nhỏ nhất, nên tím khó ló nhất :</p>$$\\sin i_{th,t}=\\dfrac1{1{,}660}$$<div class=\"bt-ans\">$$i_{th,t}\\approx37{,}0^\\circ$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Hai tia có ló ra không ?</span></p>$$i=A=32^\\circ\\lt i_{th,t}\\approx37{,}0^\\circ$$<p>Tím ló được thì đỏ (góc tới hạn lớn hơn) cũng ló :</p><div class=\"bt-ans\"><p>Cả tia đỏ và tia tím <strong>đều ló ra</strong>.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Góc lệch của tia đỏ</span></p>$$\\sin r_{\\text{đ}}=1{,}620\\cdot\\sin32^\\circ\\approx0{,}8585\\ \\Rightarrow\\ r_{\\text{đ}}\\approx59{,}15^\\circ$$$$D_{\\text{đ}}=r_{\\text{đ}}-A=59{,}15^\\circ-32^\\circ$$<div class=\"bt-ans\">$$D_{\\text{đ}}\\approx27{,}15^\\circ$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Góc lệch của tia tím</span></p>$$\\sin r_t=1{,}660\\cdot\\sin32^\\circ\\approx0{,}8797\\ \\Rightarrow\\ r_t\\approx61{,}60^\\circ$$$$D_t=r_t-A=61{,}60^\\circ-32^\\circ$$<div class=\"bt-ans\">$$D_t\\approx29{,}60^\\circ$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">5</span><span>Góc hợp bởi hai tia ló</span></p><p>Hai tia cùng lệch về phía đáy so với phương tia tới :</p>$$\\Delta=D_t-D_{\\text{đ}}$$<p>Lấy hiệu từ các giá trị chưa làm tròn ($29{,}602^\\circ-27{,}145^\\circ$) :</p><div class=\"bt-ans\">$$\\Delta\\approx2{,}46^\\circ$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">6</span><span>Khoảng cách hai vệt</span></p><p>Mỗi vệt nằm dưới đường kéo dài của tia tới một đoạn $L\\tan D$ ($L$ là cạnh kề). Hai vệt cùng phía nên lấy hiệu :</p>$$\\ell=L\\,(\\tan D_t-\\tan D_{\\text{đ}})$$$$\\ell\\approx1{,}50\\cdot(0{,}5681-0{,}5128)\\approx0{,}083\\ \\text{m}$$<div class=\"bt-ans\">$$\\ell\\approx8{,}3\\ \\text{cm}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">7</span><span>Kiểm tra</span></p><p>Tính ngược góc tới của tia tím:</p>$$\\sin A=\\dfrac{\\sin61{,}60^\\circ}{1{,}660}\\approx0{,}530\\approx\\sin32^\\circ\\ ✓$$<p>Ước lượng nhanh: góc nhỏ $\\Delta\\approx2{,}46^\\circ\\approx0{,}0429$ rad, $D_{tb}\\approx28{,}4^\\circ$:</p>$$\\ell\\approx\\dfrac{L\\,\\Delta}{\\cos^2D_{tb}}=\\dfrac{1{,}50\\ \\text{m}\\cdot0{,}0429}{0{,}774}\\approx0{,}083\\ \\text{m}\\ ✓$$</div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) cả hai ló ra ; $D_{\\text{đ}}\\approx27{,}15^\\circ$, $D_t\\approx29{,}60^\\circ$ ; góc giữa hai tia $\\approx2{,}46^\\circ$</p><p>b) $\\ell\\approx8{,}3\\ \\text{cm}$ (vệt tím ở dưới, gần phía đáy hơn)</p></div><p class=\"bt-note\">Nhận dạng: hai màu cùng góc tới nhưng khác chiết suất → tính riêng góc lệch từng màu ; khoảng cách trên tường là hiệu hai đoạn $L\\tan D$, không phải $L\\tan\\Delta$.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
    "analysis_html": "<p>Mỗi câu của đề: <strong>cho dữ liệu gì, gọi kiến thức nào?</strong> Hàng có ⚠ là <strong>điều kiện áp dụng</strong> — kiểm tra trước khi dùng công thức.</p><div class=\"table-scroll\"><table class=\"tl-table tl-table--data\"><thead><tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr></thead><tbody><tr><td>\"$A=32^\\circ$ … chiếu vuông góc vào mặt $AB$\"</td><td>$A=32^\\circ$ ; tia tới $\\perp AB$</td><td>⚠ Góc tới ở $AC$ bằng bao nhiêu ? Có khác nhau giữa đỏ và tím không ?</td></tr><tr><td>\"$n_{\\text{đ}}=1{,}620$ … $n_t=1{,}660$\"</td><td>$n_{\\text{đ}}=1{,}620$ ; $n_t=1{,}660$</td><td>Màu nào có góc tới hạn nhỏ hơn, tức khó ló ra hơn ?</td></tr><tr><td>\"có cùng ló ra khỏi mặt $AC$ không\"</td><td>điều kiện ló</td><td>⚠ So góc tới với góc tới hạn của màu nào thì đủ kết luận cho cả hai ?</td></tr><tr><td>\"góc lệch của mỗi tia và góc hợp bởi hai tia ló\"</td><td>$D_{\\text{đ}}=\\,?$ ; $D_t=\\,?$ ; $\\Delta=\\,?$</td><td>Hai tia lệch về cùng một phía hay hai phía của phương tia tới ?</td></tr><tr><td>\"cách $I$ một đoạn $L=1{,}50\\ \\text{m}$ (đo theo phương tia tới)\"</td><td>$L=1{,}50\\ \\text{m}$</td><td>Trong tam giác vuông tạo bởi tia ló, phương tia tới và tường, $L$ là cạnh nào ?</td></tr><tr><td>\"khoảng cách $\\ell$ giữa vệt đỏ và vệt tím (theo cm)\"</td><td>$\\ell=\\,?$ (cm)</td><td>Hai vệt nằm cùng phía so với đường kéo dài của tia tới không ? Đổi đơn vị lúc nào ?</td></tr></tbody></table></div>",
    "nhan_dang": "Thấy <b>hai màu, chiết suất khác nhau</b>, hỏi <b>vệt trên tường</b> → tính <b>riêng từng màu</b> rồi mới so",
    "cap_do": 3,
@@ -1541,6 +1547,9 @@
        "vi_sao": "L là cạnh kề (đo theo phương tia tới), không phải cạnh huyền dọc tia ló, nên dùng tan."
       }
      ]
+    },
+    {
+     "tieu_de": "Kiểm tra"
     }
    ],
    "cong_cu": {
@@ -1553,11 +1562,11 @@
       "loai": "vung",
       "diem": [
        [
-        7.0,
+        7,
         1.8
        ],
        [
-        7.0,
+        7,
         9.4
        ],
        [
@@ -1571,7 +1580,7 @@
      {
       "loai": "diem",
       "tai": [
-       7.0,
+       7,
        1.8
       ],
       "vi": "t",
@@ -1580,7 +1589,7 @@
      {
       "loai": "diem",
       "tai": [
-       7.0,
+       7,
        9.4
       ],
       "vi": "b",
@@ -1626,7 +1635,7 @@
         5.8
        ],
        [
-        7.0,
+        7,
         5.8
        ]
       ]
@@ -1655,7 +1664,7 @@
       ],
       "den": [
        18.2,
-       13.0
+       13
       ],
       "kieu": "vat"
      },
@@ -1714,7 +1723,7 @@
        "loai": "tia",
        "qua": [
         [
-         7.0,
+         7,
          5.8
         ],
         [
@@ -1742,7 +1751,7 @@
        "den": 212,
        "nhan": "i",
        "r": 1.5,
-       "r_nhan": 1.0
+       "r_nhan": 1
       },
       {
        "loai": "ghi",
@@ -2024,11 +2033,11 @@
       "loai": "vung",
       "diem": [
        [
-        6.0,
+        6,
         2.4
        ],
        [
-        6.0,
+        6,
         9.4
        ],
        [
@@ -2042,7 +2051,7 @@
      {
       "loai": "diem",
       "tai": [
-       6.0,
+       6,
        2.4
       ],
       "vi": "t",
@@ -2051,7 +2060,7 @@
      {
       "loai": "diem",
       "tai": [
-       6.0,
+       6,
        9.4
       ],
       "vi": "b",
@@ -2078,11 +2087,11 @@
       "qua": [
        [
         0.3,
-        5.0
+        5
        ],
        [
-        6.0,
-        5.0
+        6,
+        5
        ]
       ]
      },
@@ -2096,7 +2105,7 @@
      {
       "loai": "chu",
       "x": 14.6,
-      "y": 1.0,
+      "y": 1,
       "text": "n: đỏ 1,48",
       "a": "start",
       "mau": "max"
@@ -2144,12 +2153,12 @@
        "loai": "tia",
        "qua": [
         [
-         6.0,
-         5.0
+         6,
+         5
         ],
         [
          8.3,
-         5.0
+         5
         ]
        ]
       },
@@ -2157,7 +2166,7 @@
        "loai": "phap_tuyen",
        "tai": [
         8.3,
-        5.0
+        5
        ],
        "huong": 41.5,
        "dai": 2.4
@@ -2166,13 +2175,13 @@
        "loai": "goc",
        "tai": [
         8.3,
-        5.0
+        5
        ],
        "tu": 180,
        "den": 221.5,
        "nhan": "i",
        "r": 1.5,
-       "r_nhan": 1.0
+       "r_nhan": 1
       },
       {
        "loai": "ghi",
@@ -2185,7 +2194,7 @@
        "qua": [
         [
          8.3,
-         5.0
+         5
         ],
         [
          16.8,
@@ -2199,7 +2208,7 @@
        "qua": [
         [
          8.3,
-         5.0
+         5
         ],
         [
          16.8,
@@ -2228,7 +2237,7 @@
        "qua": [
         [
          8.3,
-         5.0
+         5
         ],
         [
          7.76,
@@ -2236,7 +2245,7 @@
         ],
         [
          7.46,
-         11.0
+         11
         ]
        ]
       },

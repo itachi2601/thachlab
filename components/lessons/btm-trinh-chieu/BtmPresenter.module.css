@@ -537,13 +537,19 @@
 .dong {
   animation: vao 0.3s ease-out;
 }
+/* Như bảng của thầy (AI-TUTOR 9.6): kết quả gạch chân, chỉ công thức lõi (khung Kiến thức) đóng khung. */
 .ket_qua {
   justify-self: start;
-  padding: 2px 18px;
-  border: 2px solid var(--ok);
-  border-radius: 10px;
-  background: var(--ok-nhat);
+  padding: 2px 6px 4px;
+  border-bottom: 3px solid var(--ok);
   font-weight: 700;
+}
+.kienThuc :global(.bt-loi) {
+  display: inline-block;
+  margin: 2px 0;
+  padding: 1px 8px;
+  border: 2px solid currentColor;
+  border-radius: 6px;
 }
 .ket_qua :global(.katex-display),
 .dapSo :global(.katex-display),

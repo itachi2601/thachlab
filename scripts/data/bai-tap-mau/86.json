@@ -314,7 +314,7 @@
    "topic": "Dựng ảnh của vật qua thấu kính",
    "problem_html": "<p>Thấu kính hội tụ có tiêu cự $f=6\\ \\text{cm}$. Vật sáng $AB$ cao $2\\ \\text{cm}$ đặt vuông góc với trục chính, $A$ nằm trên trục chính.</p><ol type=\"a\"><li>$AB$ cách thấu kính $15\\ \\text{cm}$. Dựng ảnh $A'B'$ bằng hai tia đặc biệt và nêu tính chất ảnh.</li><li>Dịch $AB$ lại gần, cách thấu kính $4\\ \\text{cm}$. Nêu tính chất ảnh và cách xác định ảnh trên hình vẽ.</li><li>Thay thấu kính hội tụ bằng thấu kính phân kì có $|f|=6\\ \\text{cm}$, đặt $AB$ cách thấu kính $15\\ \\text{cm}$. Nêu tính chất ảnh và vị trí của ảnh so với $O$ và $F'$.</li></ol>",
    "analysis_html": "<p>Mỗi câu của đề: <strong>cho dữ liệu gì, gọi kiến thức nào?</strong> Hàng có ⚠ là <strong>điều kiện áp dụng</strong> — kiểm tra trước khi dùng công thức.</p><div class=\"table-scroll\"><table class=\"tl-table tl-table--data\"><thead><tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr></thead><tbody><tr><td>\"hội tụ có tiêu cự $f=6\\ \\text{cm}$\"</td><td>$f=6$ cm; $2f=12$ cm</td><td>⚠ Điều kiện để dùng bảng tính chất ảnh: cần so $d$ với những giá trị nào của kính?</td></tr><tr><td>\"$AB$ cách thấu kính $15\\ \\text{cm}$\"</td><td>$d=15$ cm</td><td>$d$ nằm ngoài $2f$, giữa $f$ và $2f$, hay trong $f$?</td></tr><tr><td>\"Dựng ảnh ... bằng hai tia đặc biệt\"</td><td>Hai trong ba tia</td><td>Chọn hai tia nào dễ vẽ nhất? Hai tia ló cắt nhau ở đâu?</td></tr><tr><td>\"Dịch $AB$ lại gần, cách thấu kính $4\\ \\text{cm}$\"</td><td>$d=4$ cm</td><td>So lại $d$ với $f$: hai tia ló lúc này còn cắt nhau sau kính không?</td></tr><tr><td>\"Thay bằng thấu kính phân kì ... $|f|=6\\ \\text{cm}$\"</td><td>phân kì, $d=15$ cm</td><td>Tia song song trục qua kính phân kì có đường kéo dài đi qua điểm nào?</td></tr><tr><td>\"vị trí của ảnh so với $O$ và $F'$\"</td><td>Cần so $|d'|$ với $|f|$</td><td>Vật thật qua kính phân kì cho ảnh loại nào, lớn hay nhỏ hơn vật?</td></tr></tbody></table></div>",
-   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><b>Ảnh thật</b>: tia ló gặp nhau; <b>ảnh ảo</b>: đường kéo dài gặp nhau (nét đứt).</li><li><b>Kính hội tụ</b>: $d\\gt2f$ thật, ngược, nhỏ; $f\\lt d\\lt2f$ thật, ngược, lớn; $d\\lt f$ ảo, cùng chiều, lớn.</li><li><b>Kính phân kì</b>: luôn ảo, cùng chiều, nhỏ hơn vật, giữa $O$ và $F'$.</li><li><b>Hai tia</b>: qua $O$ đi thẳng; song song trục ló qua $F'$ (phân kì: kéo dài qua $F'$).</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Câu a: tính chất ảnh</span></p><p>So sánh: $f=6\\ \\text{cm}$, $2f=12\\ \\text{cm}$, $d=15\\ \\text{cm}$ nên $d\\gt2f$.</p><p>Dựng: tia từ $B$ qua $O$ đi thẳng; tia từ $B$ song song trục ló qua $F'$. Hai tia ló cắt nhau thật sau kính tại $B'$, hạ vuông góc xuống trục được $A'$.</p><div class=\"bt-ans\"><p>Ảnh thật, ngược chiều, nhỏ hơn vật.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Câu b: vật trong tiêu cự</span></p><p>$d=4\\ \\text{cm}\\lt f=6\\ \\text{cm}$: vật nằm trong khoảng $OF$. Tia từ $B$ qua $O$ đi thẳng; tia song song trục vẫn ló qua $F'$. Hai tia ló <b>loe ra</b>.</p><div class=\"bt-ans\"><p>Ảnh ảo, cùng chiều, lớn hơn vật.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Câu b: xác định ảnh ảo trên hình</span></p><p>Các tia ló không gặp nhau; <b>đường kéo dài ngược</b> của chúng (nét đứt) gặp nhau tại $B'$. Hạ vuông góc từ $B'$ xuống trục được $A'$.</p><div class=\"bt-ans\"><p>Ảnh ảo vẽ nét đứt, nằm cùng phía với vật.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Câu c: tia song song trục qua kính phân kì</span></p><p>Kính phân kì: tia tới song song trục có tia ló loe ra, đường kéo dài ngược đi qua $F'$ nằm <b>cùng phía với vật</b>.</p><div class=\"bt-ans\"><p>Kéo dài tia ló (nét đứt) qua $F'$.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">5</span><span>Câu c: tính chất ảnh qua kính phân kì</span></p><p>Hai tia ló loe ra; đường kéo dài ngược gặp nhau tại $B'$ nằm trong khoảng từ $O$ đến $F'$.</p><div class=\"bt-ans\"><p>Ảnh ảo, cùng chiều, nhỏ hơn vật, nằm giữa $O$ và $F'$.</p></div></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) Ảnh thật, ngược chiều, nhỏ hơn vật</p><p>b) Ảnh ảo, cùng chiều, lớn hơn vật; B′ là giao của hai đường kéo dài</p><p>c) Ảnh ảo, cùng chiều, nhỏ hơn vật, nằm giữa $O$ và $F'$</p></div><p class=\"bt-note\">Dạng này nhận ra khi: đề hỏi 'tính chất ảnh' hoặc 'dựng ảnh' → so $d$ với $f$, $2f$ của kính hội tụ; kính phân kì luôn ảnh ảo nhỏ.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
+   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><b>Ảnh thật</b>: tia ló gặp nhau; <b>ảnh ảo</b>: đường kéo dài gặp nhau (nét đứt).</li><li><b>Kính hội tụ</b>: $d\\gt2f$ thật, ngược, nhỏ; $f\\lt d\\lt2f$ thật, ngược, lớn; $d\\lt f$ ảo, cùng chiều, lớn.</li><li><b>Kính phân kì</b>: luôn ảo, cùng chiều, nhỏ hơn vật, giữa $O$ và $F'$.</li><li><b>Hai tia</b>: qua $O$ đi thẳng; song song trục ló qua $F'$ (phân kì: kéo dài qua $F'$).</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Câu a: tính chất ảnh</span></p><p>So sánh: $f=6\\ \\text{cm}$, $2f=12\\ \\text{cm}$, $d=15\\ \\text{cm}$ nên $d\\gt2f$.</p><p>Dựng: tia từ $B$ qua $O$ đi thẳng; tia từ $B$ song song trục ló qua $F'$. Hai tia ló cắt nhau thật sau kính tại $B'$, hạ vuông góc xuống trục được $A'$.</p><div class=\"bt-ans\"><p>Ảnh thật, ngược chiều, nhỏ hơn vật.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Câu b: vật trong tiêu cự</span></p><p>$d=4\\ \\text{cm}\\lt f=6\\ \\text{cm}$: vật nằm trong khoảng $OF$. Tia từ $B$ qua $O$ đi thẳng; tia song song trục vẫn ló qua $F'$. Hai tia ló <b>loe ra</b>.</p><div class=\"bt-ans\"><p>Ảnh ảo, cùng chiều, lớn hơn vật.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Câu b: xác định ảnh ảo trên hình</span></p><p>Các tia ló không gặp nhau; <b>đường kéo dài ngược</b> của chúng (nét đứt) gặp nhau tại $B'$. Hạ vuông góc từ $B'$ xuống trục được $A'$.</p><div class=\"bt-ans\"><p>Ảnh ảo vẽ nét đứt, nằm cùng phía với vật.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Câu c: tia song song trục qua kính phân kì</span></p><p>Kính phân kì: tia tới song song trục có tia ló loe ra, đường kéo dài ngược đi qua $F'$ nằm <b>cùng phía với vật</b>.</p><div class=\"bt-ans\"><p>Kéo dài tia ló (nét đứt) qua $F'$.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">5</span><span>Câu c: tính chất ảnh qua kính phân kì</span></p><p>Hai tia ló loe ra; đường kéo dài ngược gặp nhau tại $B'$ nằm trong khoảng từ $O$ đến $F'$.</p><div class=\"bt-ans\"><p>Ảnh ảo, cùng chiều, nhỏ hơn vật, nằm giữa $O$ và $F'$.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">6</span><span>Kiểm tra</span></p><p>Đối chiếu bằng công thức thấu kính $\\dfrac1{d'}=\\dfrac1f-\\dfrac1d$. Câu a:</p>$$\\dfrac1{d'}=\\dfrac1{6\\ \\text{cm}}-\\dfrac1{15\\ \\text{cm}}\\ \\Rightarrow\\ d'=10\\ \\text{cm}\\gt0,\\ \\ \\dfrac{|d'|}{d}=\\dfrac23\\ ✓$$<p>Ảnh thật, nhỏ hơn vật. Câu b:</p>$$\\dfrac1{d'}=\\dfrac1{6\\ \\text{cm}}-\\dfrac1{4\\ \\text{cm}}\\ \\Rightarrow\\ d'=-12\\ \\text{cm}\\lt0,\\ \\ \\dfrac{|d'|}{d}=3\\ ✓$$<p>Ảnh ảo, lớn hơn vật. Câu c, $f=-6$ cm:</p>$$\\dfrac1{d'}=-\\dfrac1{6\\ \\text{cm}}-\\dfrac1{15\\ \\text{cm}}\\ \\Rightarrow\\ d'\\approx-4{,}3\\ \\text{cm},\\ \\ |d'|\\lt6\\ \\text{cm}\\ ✓$$</div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) Ảnh thật, ngược chiều, nhỏ hơn vật</p><p>b) Ảnh ảo, cùng chiều, lớn hơn vật; B′ là giao của hai đường kéo dài</p><p>c) Ảnh ảo, cùng chiều, nhỏ hơn vật, nằm giữa $O$ và $F'$</p></div><p class=\"bt-note\">Dạng này nhận ra khi: đề hỏi 'tính chất ảnh' hoặc 'dựng ảnh' → so $d$ với $f$, $2f$ của kính hội tụ; kính phân kì luôn ảnh ảo nhỏ.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
    "nhan_dang": "Thấy <b>nêu tính chất ảnh theo vị trí vật</b> → so <b>$d$ với $f$ và $2f$</b>, rồi dựng hai tia từ $B$",
    "cap_do": 2,
    "fading": "giau_buoc_cuoi",
@@ -490,6 +490,9 @@
        "vi_sao": "Ảnh thật cần tia ló gặp nhau thật; kính phân kì không làm được điều đó."
       }
      ]
+    },
+    {
+     "tieu_de": "Kiểm tra"
     }
    ],
    "tom_de": {
@@ -542,7 +545,7 @@
        {
         "loai": "chu",
         "x": -13.6,
-        "y": 1.0,
+        "y": 1,
         "text": "AB = 2 cm",
         "a": "start"
        }
@@ -575,7 +578,7 @@
         "loai": "thuoc",
         "tu": -4,
         "den": 0,
-        "o": -2.0,
+        "o": -2,
         "nhan": "d = 4 cm",
         "ben": "duoi"
        }
@@ -647,7 +650,7 @@
          2
         ],
         [
-         10.0,
+         10,
          -1.3333333333333333
         ]
        ],
@@ -655,7 +658,7 @@
       },
       {
        "loai": "vat",
-       "x": 10.0,
+       "x": 10,
        "h": -1.3333333333333333,
        "mau": "max",
        "ten": [
@@ -841,7 +844,7 @@
    "topic": "Công thức thấu kính và số phóng đại",
    "problem_html": "<p>Thấu kính hội tụ có tiêu cự $16\\ \\text{cm}$. Vật sáng $AB$ cao $3\\ \\text{cm}$ đặt vuông góc với trục chính, $A$ nằm trên trục chính. Dùng quy ước: $d'\\gt0$ ảnh thật, $d'\\lt0$ ảnh ảo.</p><ol type=\"a\"><li>$AB$ cách thấu kính $24\\ \\text{cm}$. Tìm vị trí và chiều cao của ảnh.</li><li>Dịch $AB$ lại cách thấu kính $10\\ \\text{cm}$. Tìm vị trí (có dấu) và chiều cao của ảnh; ảnh có tính chất gì?</li></ol>",
    "analysis_html": "<p>Mỗi câu của đề: <strong>cho dữ liệu gì, gọi kiến thức nào?</strong> Hàng có ⚠ là <strong>điều kiện áp dụng</strong> — kiểm tra trước khi dùng công thức.</p><div class=\"table-scroll\"><table class=\"tl-table tl-table--data\"><thead><tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr></thead><tbody><tr><td>\"Dùng quy ước: $d'\\gt0$ ảnh thật, $d'\\lt0$ ảnh ảo\"</td><td>Quy ước dấu</td><td>⚠ Công thức thấu kính chỉ đúng khi $f$ và $d'$ mang dấu theo quy ước nào?</td></tr><tr><td>\"thấu kính hội tụ có tiêu cự $16\\ \\text{cm}$\"</td><td>$f=+16$ cm</td><td>Kính hội tụ thì $f$ mang dấu gì?</td></tr><tr><td>\"$AB$ cao $3\\ \\text{cm}$\"</td><td>$h=3$ cm</td><td>$h'$ tính từ đại lượng nào của đề?</td></tr><tr><td>\"cách thấu kính $24\\ \\text{cm}$. Tìm vị trí và chiều cao của ảnh\"</td><td>$d=24$ cm</td><td>$d$ so với $f$ thì ảnh thuộc loại nào? Tìm $d'$ rồi $h'$ theo thứ tự nào?</td></tr><tr><td>\"cách thấu kính $10\\ \\text{cm}$ ... (có dấu)\"</td><td>$d=10$ cm</td><td>Đổi $d$ thì $f$ có đổi không? Dấu của $d'$ lần này cho biết điều gì?</td></tr></tbody></table></div>",
-   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><b>Công thức thấu kính</b>: $\\dfrac1f=\\dfrac1d+\\dfrac1{d'}$; $f\\gt0$ hội tụ, $f\\lt0$ phân kì; $d\\gt0$.</li><li><b>Dấu của $d'$</b>: $d'\\gt0$ ảnh thật; $d'\\lt0$ ảnh ảo (cùng phía vật).</li><li><b>Số phóng đại</b>: $k=\\dfrac{h'}{h}=\\dfrac{|d'|}{d}$; $k\\gt1$ ảnh lớn hơn vật.</li><li>Cùng đơn vị độ dài cho $f$, $d$, $d'$.</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Câu a: loại ảnh</span></p><p>$d=24\\ \\text{cm}\\gt f=16\\ \\text{cm}$: vật ngoài tiêu điểm nên ảnh thật, $d'\\gt0$.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Câu a: vị trí ảnh</span></p>$$\\dfrac{1}{d'}=\\dfrac1f-\\dfrac1d$$$$\\dfrac{1}{d'}=\\dfrac1{16}-\\dfrac1{24}=\\dfrac{1}{48}$$<div class=\"bt-ans\">$$d'=48\\ \\text{cm}$$</div><p>Kiểm tra: $d'\\gt0$ khớp bước 1.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Câu a: chiều cao ảnh</span></p>$$k=\\dfrac{|d'|}{d}=\\dfrac{48}{24}=2$$$$h'=kh=2\\cdot3$$<div class=\"bt-ans\">$$h'=6\\ \\text{cm}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Câu b: loại ảnh khi đổi d</span></p><p>$d=10\\ \\text{cm}\\lt f=16\\ \\text{cm}$: vật trong tiêu điểm nên ảnh ảo, cùng chiều, lớn hơn vật; dự đoán $d'\\lt0$.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">5</span><span>Câu b: vị trí ảnh (có dấu)</span></p>$$\\dfrac{1}{d'}=\\dfrac1{16}-\\dfrac1{10}=-\\dfrac{3}{80}$$<div class=\"bt-ans\">$$d'=-\\dfrac{80}{3}\\approx-26{,}7\\ \\text{cm}$$</div><p>$d'\\lt0$: ảnh ảo, nằm cùng phía với vật, khớp bước 4.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">6</span><span>Câu b: chiều cao ảnh</span></p>$$k=\\dfrac{|d'|}{d}=\\dfrac{80/3}{10}=\\dfrac83$$$$h'=kh=\\dfrac83\\cdot3$$<div class=\"bt-ans\">$$h'=8\\ \\text{cm}$$</div></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) $d'=48\\ \\text{cm}$ (ảnh thật), $h'=6\\ \\text{cm}$</p><p>b) $d'\\approx-26{,}7\\ \\text{cm}$ (ảnh ảo, cùng chiều, lớn hơn vật), $h'=8\\ \\text{cm}$</p></div><p class=\"bt-note\">Dạng này nhận ra khi: đề cho $f$, $d$, $h$ → so $d$ với $f$ để đoán loại ảnh, tìm $d'$ bằng nghịch đảo, rồi $k=\\dfrac{|d'|}{d}$.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
+   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><b>Công thức thấu kính</b>: $\\dfrac1f=\\dfrac1d+\\dfrac1{d'}$; $f\\gt0$ hội tụ, $f\\lt0$ phân kì; $d\\gt0$.</li><li><b>Dấu của $d'$</b>: $d'\\gt0$ ảnh thật; $d'\\lt0$ ảnh ảo (cùng phía vật).</li><li><b>Số phóng đại</b>: $k=\\dfrac{h'}{h}=\\dfrac{|d'|}{d}$; $k\\gt1$ ảnh lớn hơn vật.</li><li>Cùng đơn vị độ dài cho $f$, $d$, $d'$.</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Câu a: loại ảnh</span></p><p>$d=24\\ \\text{cm}\\gt f=16\\ \\text{cm}$: vật ngoài tiêu điểm nên ảnh thật, $d'\\gt0$.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Câu a: vị trí ảnh</span></p>$$\\dfrac{1}{d'}=\\dfrac1f-\\dfrac1d$$$$\\dfrac{1}{d'}=\\dfrac1{16}-\\dfrac1{24}=\\dfrac{1}{48}$$<div class=\"bt-ans\">$$d'=48\\ \\text{cm}$$</div><p>Kiểm tra: $d'\\gt0$ khớp bước 1.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Câu a: chiều cao ảnh</span></p>$$k=\\dfrac{|d'|}{d}=\\dfrac{48}{24}=2$$$$h'=kh=2\\cdot3$$<div class=\"bt-ans\">$$h'=6\\ \\text{cm}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Câu b: loại ảnh khi đổi d</span></p><p>$d=10\\ \\text{cm}\\lt f=16\\ \\text{cm}$: vật trong tiêu điểm nên ảnh ảo, cùng chiều, lớn hơn vật; dự đoán $d'\\lt0$.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">5</span><span>Câu b: vị trí ảnh (có dấu)</span></p>$$\\dfrac{1}{d'}=\\dfrac1{16}-\\dfrac1{10}=-\\dfrac{3}{80}$$<div class=\"bt-ans\">$$d'=-\\dfrac{80}{3}\\approx-26{,}7\\ \\text{cm}$$</div><p>$d'\\lt0$: ảnh ảo, nằm cùng phía với vật, khớp bước 4.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">6</span><span>Câu b: chiều cao ảnh</span></p>$$k=\\dfrac{|d'|}{d}=\\dfrac{80/3}{10}=\\dfrac83$$$$h'=kh=\\dfrac83\\cdot3$$<div class=\"bt-ans\">$$h'=8\\ \\text{cm}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">7</span><span>Kiểm tra</span></p><p>Thế ngược $d'$ của câu b vào công thức thấu kính:</p>$$\\dfrac1{10\\ \\text{cm}}+\\dfrac1{-80/3\\ \\text{cm}}=\\dfrac{8-3}{80}=\\dfrac1{16}\\ \\text{cm}^{-1}\\ ✓$$<p>Tính lại độ phóng đại bằng $k=\\dfrac{f}{|d-f|}$:</p>$$k_a=\\dfrac{16}{24-16}=2,\\ \\ h'=6\\ \\text{cm}\\ ✓$$$$k_b=\\dfrac{16}{|10-16|}=\\dfrac83,\\ \\ h'=8\\ \\text{cm}\\ ✓$$</div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) $d'=48\\ \\text{cm}$ (ảnh thật), $h'=6\\ \\text{cm}$</p><p>b) $d'\\approx-26{,}7\\ \\text{cm}$ (ảnh ảo, cùng chiều, lớn hơn vật), $h'=8\\ \\text{cm}$</p></div><p class=\"bt-note\">Dạng này nhận ra khi: đề cho $f$, $d$, $h$ → so $d$ với $f$ để đoán loại ảnh, tìm $d'$ bằng nghịch đảo, rồi $k=\\dfrac{|d'|}{d}$.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
    "nhan_dang": "Thấy <b>cho $f$, $d$, $h$; tìm ảnh</b> → <b>$\\dfrac1{d'}=\\dfrac1f-\\dfrac1d$</b>, rồi $k=\\dfrac{|d'|}{d}$ và đọc dấu $d'$",
    "cap_do": 2,
    "fading": "giau_buoc_cuoi",
@@ -1002,6 +1005,9 @@
        "vi_sao": "$\\dfrac fd$ không phải số phóng đại; $k=\\dfrac{|d'|}{d}$."
       }
      ]
+    },
+    {
+     "tieu_de": "Kiểm tra"
     }
    ],
    "tom_de": {
@@ -1092,7 +1098,7 @@
        {
         "loai": "chu",
         "x": -8.6,
-        "y": 2.0,
+        "y": 2,
         "text": "h = 3 cm",
         "a": "start"
        }
@@ -1460,7 +1466,7 @@
        {
         "loai": "chu",
         "x": -34.5,
-        "y": 3.0,
+        "y": 3,
         "text": "AB = 6 cm",
         "a": "start"
        }
