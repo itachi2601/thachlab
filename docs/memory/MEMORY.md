@@ -6,6 +6,7 @@
 - [Thương hiệu cá nhân trong + ngoài trường](user_thach_thuong_hieu_ca_nhan.md) — chờ 9 câu hỏi, cổng 3/1
 - [Định hướng học lên](user_thach_dinh_huong_hoc_len.md) — ThS PPDH Vật lý 2027
 - [Chiến lược 2027–2029](user_thach_chien_luoc_2027_2029.md) — chốt 19/12
+- [Claude Docs chiến lược + việc chờ](project_thachlab_claude_docs_chien_luoc.md) — đồng bộ khi chốt phiên
 ## Cách làm việc (feedback)
 - [Token discipline](feedback_token_discipline.md) — ảnh vào subagent
 - [Giảm token](project_thachlab_token_hygiene.md) — 87k/request cố định
