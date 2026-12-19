@@ -178,3 +178,32 @@ Từ hai tình huống thật: thầy **không Socratic mọi lúc**.
 Áp vào tutor: phân loại câu hỏi trước khi chọn tầng gợi ý. Câu hỏi khái niệm mà tutor cũng hỏi ngược ("Em nghĩ G là
 gì?") là **sai phong cách** — HS đã hỏi vì không biết. Câu hỏi về bài làm mà tutor sửa hộ ("r phải là khoảng cách hai tâm")
 cũng sai. Giọng: xưng "thầy – con", câu ngắn, đánh số khi có nhiều ý, không mở đầu bằng khen.
+
+### 9.6 Cách thầy trình bày lời giải trên bảng (rút từ 8 ảnh bảng phấn, 19/12/2026)
+
+Nguồn: 8 ảnh bảng lớp 11–12 (sóng dừng, giao thoa, dao động, cộng vectơ, khí + pittông, ống thuỷ ngân, chưng cất rượu).
+Phân tích ảnh do agent làm; ảnh không lưu vào repo.
+
+1. **Hình trước, số ghi thẳng lên hình.** Hình chiếm 1/3–1/2 bảng; dữ kiện (L = 1 m, m = 6,31 kg) ghi cạnh vật, không
+   khối "Cho/Tìm" tách rời — giảm nhìn qua lại (Mayer, kề cận).
+2. **Một đại lượng — một màu, giữ từ hình sang công thức** (x/v/a/F; ethanol vàng/nước xanh; vectơ a, b, c).
+3. **Bài khí: bảng trạng thái** hàng p (đơn vị) · V · T(K) × cột ①②, ô ẩn ghi "?", rồi MỘT dòng phương trình.
+4. **Đánh số hướng tiếp cận ①②③④; hướng không dùng được thì gạch chéo, không xoá** — HS thấy vì sao bỏ
+   (vd. "đẳng tích" bị gạch vì V đổi do pittông).
+5. **Dẫn công thức từ dãy quan sát** (λ/2 − λ/4, 2λ/2 − λ/4, … ⇒ L = (2n−1)λ/4) và **trình bày hai trường hợp song
+   song cùng khuôn** để đối chiếu (2 đầu cố định ↔ 1 đầu tự do).
+6. **Chỉ đóng khung công thức lõi**; hệ quả gom bằng ngoặc nhọn (f_min, f_n, Δf liên tiếp); đáp số gạch chân.
+7. **Chuỗi nhân quả bằng ⇒**: cùng pha ⇒ tăng cường ⇒ cực đại.
+8. **Hệ thống hoá thành danh mục đánh số** (công thức độc lập ①–⑤ kèm cột "dạng đồ thị": elip / đoạn thẳng ↗↘;
+   "phụ thuộc mấy yếu tố" tách nhánh).
+9. **Bẫy ghi ngay cạnh chỗ dễ nhầm** (cực tiểu thứ nhất ứng k = 0; "cùng mức → cùng p").
+10. **Thay số đủ một dòng rồi để HS tự bấm** (bỏ trống "⇒ t₂ ="), retrieval ngay trên lớp (9.3).
+
+Khi đưa lên web (bảng phấn có lời giảng đi kèm, web thì không) — bù 4 chỗ:
+- Viết đủ chữ, không viết tắt (dđCB, PTCB, lt) — tải nhận thức HS yếu.
+- Đơn vị đi cùng từng phép thế số, không chỉ ở đầu bảng (QUY-TAC-LOI-GIAI mục 1).
+- Thêm bước kiểm đơn vị/độ hợp lí và nối kết quả với A–D / ô đáp số.
+- Thống nhất một chiều quy ước (d₂ − d₁, không lẫn d₁ − d₂).
+
+Áp vào tutor: gợi ý đầu cho bài khí là "lập bảng trạng thái ①②, ô nào chưa biết?"; khi HS chọn sai định luật,
+tutor nói rõ vì sao hướng đó bị gạch (điều kiện, 9.1) thay vì chỉ đưa hướng đúng.
