@@ -157,7 +157,7 @@
      {
       "loai": "chu",
       "x": 12,
-      "y": 8.0,
+      "y": 8,
       "text": "R = ?",
       "a": "start",
       "het": 1
@@ -179,7 +179,7 @@
      {
       "loai": "chu",
       "x": 1,
-      "y": 5.0,
+      "y": 5,
       "text": "Đồng (cùng l, R)",
       "a": "start"
      },
@@ -188,11 +188,11 @@
       "diem": [
        [
         1,
-        3.0
+        3
        ],
        [
         11,
-        3.0
+        3
        ],
        [
         11,
@@ -204,7 +204,7 @@
        ],
        [
         1,
-        3.0
+        3
        ]
       ],
       "dut": true,
@@ -231,7 +231,7 @@
       {
        "loai": "chu",
        "x": 12,
-       "y": 8.0,
+       "y": 8,
        "text": "R = 11,2 Ω",
        "a": "start",
        "mau": "max"
@@ -543,7 +543,7 @@
        ],
        [
         3,
-        4.0
+        4
        ]
       ]
      },
@@ -556,7 +556,7 @@
        ],
        [
         9,
-        4.0
+        4
        ]
       ]
      },
@@ -591,11 +591,11 @@
       "diem": [
        [
         3,
-        4.0
+        4
        ],
        [
         9,
-        4.0
+        4
        ]
       ]
      },
@@ -612,7 +612,7 @@
      {
       "loai": "dien_tro",
       "x": 6.5,
-      "y": 4.0
+      "y": 4
      },
      {
       "loai": "day",
@@ -669,7 +669,7 @@
      },
      {
       "loai": "nguon",
-      "x": 7.0,
+      "x": 7,
       "y": 1.4,
       "huong": "ngang",
       "ten": "U = 6 V",
@@ -678,7 +678,7 @@
      {
       "loai": "chu",
       "x": 11.5,
-      "y": 4.0,
+      "y": 4,
       "text": "d) R_{td} = 0,9 Ω",
       "a": "start"
      }
@@ -702,7 +702,7 @@
       {
        "loai": "chu",
        "x": 11.5,
-       "y": 7.0,
+       "y": 7,
        "text": "R_{td} = 10 Ω",
        "a": "start",
        "mau": "max"
@@ -720,7 +720,7 @@
         1.4
        ],
        "den": [
-        2.0,
+        2,
         1.4
        ],
        "nhan": "0,6 A",
@@ -762,11 +762,11 @@
        "loai": "dong",
        "tu": [
         3.4,
-        4.0
+        4
        ],
        "den": [
         4.8,
-        4.0
+        4
        ],
        "nhan": "",
        "vi": "t"
@@ -984,7 +984,7 @@
      {
       "loai": "chu",
       "x": 1,
-      "y": 7.0,
+      "y": 7,
       "text": "a) l tăng 50 %",
       "a": "start"
      },
@@ -1019,7 +1019,7 @@
      {
       "loai": "chu",
       "x": 10.6,
-      "y": 6.0,
+      "y": 6,
       "text": "ρ = 1,7·10⁻⁸ Ω·m",
       "a": "start"
      },
@@ -1099,7 +1099,7 @@
       {
        "loai": "chu",
        "x": 11,
-       "y": 3.0,
+       "y": 3,
        "text": "R ≈ 1,36 Ω",
        "a": "start",
        "mau": "max"
@@ -1550,7 +1550,7 @@
    "label": "Dạng 5 · Trung bình · Biến trở mắc nối tiếp: khoảng dòng điều chỉnh, vị trí con chạy, quấn biến trở",
    "topic": "Định luật Ohm cho một điện trở",
    "problem_html": "<p>Nguồn có hiệu điện thế không đổi $U=24\\ \\text{V}$. Một biến trở con chạy có điện trở lớn nhất $R_{max}=50\\ \\Omega$, chịu được dòng tối đa $1{,}5\\ \\text{A}$, mắc nối tiếp với điện trở $R=30\\ \\Omega$. Ampe kế coi là lí tưởng.</p><ol type=\"a\"><li>Tính khoảng giá trị cường độ dòng điện có thể điều chỉnh được trong mạch.</li><li>Muốn dòng điện bằng $0{,}6\\ \\text{A}$ thì biến trở phải có giá trị bao nhiêu? Con chạy cách đầu đã mắc bao nhiêu phần trăm chiều dài cuộn dây (cuộn dây quấn đều)?</li><li>Biến trở được quấn bằng dây nicrom, điện trở suất $1{,}1\\cdot10^{-6}\\ \\Omega\\cdot\\text{m}$, đường kính dây $0{,}4\\ \\text{mm}$, trên ống sứ đường kính $2\\ \\text{cm}$. Tính chiều dài dây và số vòng dây (coi mỗi vòng dài $\\pi D$ với $D$ là đường kính ống sứ).</li></ol>",
-   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><strong>Khái niệm:</strong> biến trở mắc nối tiếp : $R_b$ tăng thì $I$ giảm.</li><li><strong>Công thức:</strong> $I=\\dfrac U{R_b+R}$ ; $I_{max}=\\dfrac UR$ ; $I_{min}=\\dfrac U{R_{max}+R}$ ; $R=\\dfrac{\\rho l}{S}$.</li><li>Cuộn dây quấn đều : $R_b$ tỉ lệ với chiều dài phần dây dùng ; số vòng $N=\\dfrac l{\\pi D}$.</li><li>⚠ <strong>Điều kiện:</strong> $0\\le R_b\\le R_{max}$ và $I$ không vượt dòng định mức của biến trở.</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Dòng nhỏ nhất</span></p><p>Con chạy ở $R_b=R_{max}$ :</p>$$I_{min}=\\dfrac U{R_{max}+R}=\\dfrac{24}{50+30}$$<div class=\"bt-ans\">$$I_{min}=0{,}3\\ \\text{A}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Dòng lớn nhất</span></p><p>Con chạy ở $R_b=0$ :</p>$$I_{max}=\\dfrac UR=\\dfrac{24}{30}$$<div class=\"bt-ans\">$$I_{max}=0{,}8\\ \\text{A}$$</div><p>$0{,}8\\lt1{,}5\\ \\text{A}$ nên biến trở an toàn. Dòng chỉnh được từ $0{,}3$ đến $0{,}8\\ \\text{A}$.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Giá trị biến trở cho dòng $0{,}6\\ \\text{A}$</span></p>$$R_{mach}=\\dfrac U{I_0}=\\dfrac{24}{0{,}6}=40\\ \\Omega$$$$R_b=R_{mach}-R=40-30$$<div class=\"bt-ans\">$$R_b=10\\ \\Omega$$</div><p>$0\\lt10\\lt50$ : đặt được ✓.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Vị trí con chạy</span></p><p>Cuộn dây quấn đều nên $R_b$ tỉ lệ với chiều dài phần dây có dòng :</p>$$\\dfrac{R_b}{R_{max}}=\\dfrac{10}{50}$$<div class=\"bt-ans\">$$20\\%\\ \\text{chiều dài cuộn dây}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">5</span><span>Chiều dài dây quấn biến trở</span></p>$$S=\\dfrac{\\pi d^2}4=\\dfrac{3{,}14\\cdot(4\\cdot10^{-4})^2}4\\approx1{,}26\\cdot10^{-7}\\ \\text{m}^2$$$$l=\\dfrac{R_{max}S}{\\rho}=\\dfrac{50\\cdot1{,}26\\cdot10^{-7}}{1{,}1\\cdot10^{-6}}$$<div class=\"bt-ans\">$$l\\approx5{,}7\\ \\text{m}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">6</span><span>Số vòng dây</span></p><p>Mỗi vòng dài $\\pi D=3{,}14\\cdot2\\cdot10^{-2}=0{,}0628\\ \\text{m}$ :</p>$$N=\\dfrac{l}{\\pi D}=\\dfrac{5{,}7}{0{,}0628}$$<div class=\"bt-ans\">$$N\\approx91\\ \\text{vòng}$$</div><p>Thực tế mỗi vòng dài hơn một chút ($\\pi(D+d)$) nên số vòng ít hơn khoảng $2\\%$ ; làm tròn lên khi quấn.</p></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) $I$ từ $0{,}3\\ \\text{A}$ đến $0{,}8\\ \\text{A}$</p><p>b) $R_b=10\\ \\Omega$ ; con chạy ở $20\\%$</p><p>c) $l\\approx5{,}7\\ \\text{m}$ ; $N\\approx91$ vòng</p></div><p class=\"bt-note\">Nhận dạng: thấy <strong>biến trở nối tiếp, khoảng dòng điều chỉnh</strong> → tính hai đầu mút $R_b=0$ và $R_b=R_{max}$ ; thấy <strong>dòng cho trước</strong> → $R_b=U/I_0-R$ rồi kiểm $0\\le R_b\\le R_{max}$.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
+   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><strong>Khái niệm:</strong> biến trở mắc nối tiếp : $R_b$ tăng thì $I$ giảm.</li><li><strong>Công thức:</strong> $I=\\dfrac U{R_b+R}$ ; $I_{max}=\\dfrac UR$ ; $I_{min}=\\dfrac U{R_{max}+R}$ ; $R=\\dfrac{\\rho l}{S}$.</li><li>Cuộn dây quấn đều : $R_b$ tỉ lệ với chiều dài phần dây dùng ; số vòng $N=\\dfrac l{\\pi D}$.</li><li>⚠ <strong>Điều kiện:</strong> $0\\le R_b\\le R_{max}$ và $I$ không vượt dòng định mức của biến trở.</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Dòng nhỏ nhất</span></p><p>Con chạy ở $R_b=R_{max}$ :</p>$$I_{min}=\\dfrac U{R_{max}+R}=\\dfrac{24}{50+30}$$<div class=\"bt-ans\">$$I_{min}=0{,}3\\ \\text{A}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Dòng lớn nhất</span></p><p>Con chạy ở $R_b=0$ :</p>$$I_{max}=\\dfrac UR=\\dfrac{24}{30}$$<div class=\"bt-ans\">$$I_{max}=0{,}8\\ \\text{A}$$</div><p>$0{,}8\\lt1{,}5\\ \\text{A}$ nên biến trở an toàn. Dòng chỉnh được từ $0{,}3$ đến $0{,}8\\ \\text{A}$.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Giá trị biến trở cho dòng $0{,}6\\ \\text{A}$</span></p>$$R_{mach}=\\dfrac U{I_0}=\\dfrac{24}{0{,}6}=40\\ \\Omega$$$$R_b=R_{mach}-R=40-30$$<div class=\"bt-ans\">$$R_b=10\\ \\Omega$$</div><p>$0\\lt10\\lt50$ : đặt được ✓.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Vị trí con chạy</span></p><p>Cuộn dây quấn đều nên $R_b$ tỉ lệ với chiều dài phần dây có dòng :</p>$$\\dfrac{R_b}{R_{max}}=\\dfrac{10}{50}$$<div class=\"bt-ans\">$$20\\%\\ \\text{chiều dài cuộn dây}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">5</span><span>Chiều dài dây quấn biến trở</span></p>$$S=\\dfrac{\\pi d^2}4=\\dfrac{3{,}14\\cdot(4\\cdot10^{-4})^2}4\\approx1{,}26\\cdot10^{-7}\\ \\text{m}^2$$$$l=\\dfrac{R_{max}S}{\\rho}=\\dfrac{50\\cdot1{,}26\\cdot10^{-7}}{1{,}1\\cdot10^{-6}}$$<div class=\"bt-ans\">$$l\\approx5{,}7\\ \\text{m}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">6</span><span>Số vòng dây</span></p><p>Mỗi vòng dài $\\pi D=3{,}14\\cdot2\\cdot10^{-2}=0{,}0628\\ \\text{m}$ :</p>$$N=\\dfrac{l}{\\pi D}=\\dfrac{5{,}7}{0{,}0628}$$<div class=\"bt-ans\">$$N\\approx91\\ \\text{vòng}$$</div><p>Thực tế mỗi vòng dài hơn một chút ($\\pi(D+d)$) nên số vòng ít hơn khoảng $2\\%$ ; làm tròn lên khi quấn.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">7</span><span>Kiểm tra</span></p><p>Tính ngược điện trở từ chiều dây vừa tìm:</p>$$R=\\dfrac{\\rho l}{S}=\\dfrac{1{,}1\\cdot10^{-6}\\cdot5{,}7}{1{,}26\\cdot10^{-7}}\\approx50\\ \\Omega=R_{max}\\ ✓$$<p>Thế lại số vòng:</p>$$91\\cdot0{,}0628\\ \\text{m}\\approx5{,}7\\ \\text{m}\\ ✓$$<p>Cuộn dài cỡ $91\\cdot0{,}4\\ \\text{mm}\\approx3{,}6$ cm, cỡ một biến trở thật: hợp lí ✓</p></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) $I$ từ $0{,}3\\ \\text{A}$ đến $0{,}8\\ \\text{A}$</p><p>b) $R_b=10\\ \\Omega$ ; con chạy ở $20\\%$</p><p>c) $l\\approx5{,}7\\ \\text{m}$ ; $N\\approx91$ vòng</p></div><p class=\"bt-note\">Nhận dạng: thấy <strong>biến trở nối tiếp, khoảng dòng điều chỉnh</strong> → tính hai đầu mút $R_b=0$ và $R_b=R_{max}$ ; thấy <strong>dòng cho trước</strong> → $R_b=U/I_0-R$ rồi kiểm $0\\le R_b\\le R_{max}$.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
    "analysis_html": "<p>Mỗi câu của đề: <strong>cho dữ liệu gì, gọi kiến thức nào?</strong> Hàng có ⚠ là <strong>điều kiện áp dụng</strong> — kiểm tra trước khi dùng công thức.</p><div class=\"table-scroll\"><table class=\"tl-table tl-table--data\"><thead><tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr></thead><tbody><tr><td>\"biến trở mắc nối tiếp với $R=30\\ \\Omega$\"</td><td>$R=30\\ \\Omega$ ; $R_{max}=50\\ \\Omega$ ; $U=24$ V</td><td>$R_{mach}=R_b+R$ ; ⚠ biến trở nối tiếp, ampe kế lí tưởng không có điện trở</td></tr><tr><td>\"khoảng giá trị cường độ dòng điện điều chỉnh được\"</td><td>Hai đầu mút : $R_b=0$ và $R_b=R_{max}$</td><td>$I_{max}=\\dfrac UR$ ; $I_{min}=\\dfrac U{R_{max}+R}$</td></tr><tr><td>\"chịu được dòng tối đa $1{,}5$ A\"</td><td>$I_{dm}=1{,}5$ A</td><td>⚠ dòng trong mạch không được vượt $I_{dm}$ của biến trở</td></tr><tr><td>\"dòng điện bằng $0{,}6$ A … giá trị biến trở\"</td><td>$I_0=0{,}6$ A</td><td>$R_b=\\dfrac U{I_0}-R$</td></tr><tr><td>\"cách đầu đã mắc bao nhiêu phần trăm … quấn đều\"</td><td>Cần $\\dfrac{R_b}{R_{max}}$</td><td>⚠ cuộn dây quấn đều thì $R_b$ tỉ lệ với chiều dài phần dây có dòng đi qua</td></tr><tr><td>\"nicrom, $d=0{,}4$ mm, ống sứ $D=2$ cm, $R_{max}=50\\ \\Omega$\"</td><td>$\\rho=1{,}1\\cdot10^{-6}$ ; $d=4\\cdot10^{-4}$ m ; $D=2\\cdot10^{-2}$ m</td><td>$S=\\dfrac{\\pi d^2}4$ ; $l=\\dfrac{R_{max}S}{\\rho}$ ; $N=\\dfrac l{\\pi D}$</td></tr></tbody></table></div>",
    "nhan_dang": "Thấy <b>biến trở nối tiếp, khoảng dòng điều chỉnh</b> → nghĩ tới <b>hai đầu mút $R_b=0$ và $R_b=R_{max}$</b>.",
    "cap_do": 3,
@@ -1686,6 +1686,9 @@
        "vi_sao": "Thiếu $\\pi$ : chu vi vòng tròn là $\\pi D$."
       }
      ]
+    },
+    {
+     "tieu_de": "Kiểm tra"
     }
    ],
    "tom_de": {
@@ -1709,23 +1712,23 @@
       "diem": [
        [
         1.5,
-        5.0
+        5
        ],
        [
         1.5,
-        9.0
+        9
        ],
        [
         9.5,
-        9.0
+        9
        ],
        [
         9.5,
-        8.0
+        8
        ],
        [
         10.6,
-        8.0
+        8
        ]
       ]
      },
@@ -1797,11 +1800,11 @@
       "loai": "day",
       "diem": [
        [
-        13.0,
+        13,
         7.6
        ],
        [
-        13.0,
+        13,
         8.4
        ]
       ]
@@ -1862,11 +1865,11 @@
       "loai": "day",
       "diem": [
        [
-        16.0,
+        16,
         7.6
        ],
        [
-        16.0,
+        16,
         8.4
        ]
       ]
@@ -1912,7 +1915,7 @@
        ],
        [
         1.5,
-        5.0
+        5
        ]
       ]
      },
@@ -1927,13 +1930,13 @@
      {
       "loai": "dong_ho",
       "x": 3.5,
-      "y": 9.0,
+      "y": 9,
       "kieu": "A"
      },
      {
       "loai": "dien_tro",
       "x": 6.8,
-      "y": 9.0,
+      "y": 9,
       "ten": "R = 30 Ω",
       "vi": "t"
      },
@@ -2124,7 +2127,7 @@
    "label": "Dạng 6 · Khó · Ampe kế và vôn kế có điện trở: số chỉ, độ lệch so với giá trị thật, sai số dụng cụ",
    "topic": "Định luật Ohm cho một điện trở",
    "problem_html": "<p>Nguồn có hiệu điện thế không đổi $U=12\\ \\text{V}$. Ampe kế có điện trở $R_A=0{,}5\\ \\Omega$ mắc nối tiếp với $R_1=6\\ \\Omega$ và $R_2=18\\ \\Omega$. Vôn kế có điện trở $R_V=4000\\ \\Omega$ mắc song song với $R_1$.</p><ol type=\"a\"><li>Tính số chỉ của ampe kế và của vôn kế.</li><li>Thay vôn kế bằng một vôn kế khác có $R_V=6\\ \\Omega$. Tính số chỉ của vôn kế đó và độ lệch (theo phần trăm) so với hiệu điện thế thật giữa hai đầu $R_1$ khi <em>không</em> mắc vôn kế.</li><li>Vôn kế $4000\\ \\Omega$ ở câu a có $30$ vạch chia đều, thang $0$–$6\\ \\text{V}$, cấp chính xác $1{,}0$. Tính độ chia nhỏ nhất, sai số tuyệt đối lớn nhất của phép đo và sai số tương đối của số chỉ ở câu a.</li></ol>",
-   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><strong>Khái niệm:</strong> ampe kế, vôn kế thực có điện trở ; chúng là một phần của mạch.</li><li><strong>Công thức:</strong> $R_P=\\dfrac{R_1R_V}{R_1+R_V}$ ; $R_{mach}=R_P+R_2+R_A$ ; $I_A=\\dfrac U{R_{mach}}$ ; $U_V=I_AR_P$.</li><li>Dụng cụ chia vạch : ĐCNN $=\\dfrac{A_{max}}N$ ; $\\Delta A=x\\%\\cdot A_{max}$ ; $\\delta=\\dfrac{\\Delta A}{A}$.</li><li>⚠ <strong>Điều kiện:</strong> $\\Delta A$ tính theo giá trị lớn nhất của <strong>thang</strong> đang dùng, không theo số chỉ.</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Điện trở đoạn $R_1$ song song vôn kế</span></p>$$R_P=\\dfrac{R_1R_V}{R_1+R_V}=\\dfrac{6\\cdot4000}{4006}$$<div class=\"bt-ans\">$$R_P\\approx5{,}99\\ \\Omega$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Số chỉ ampe kế</span></p>$$R_{mach}=R_P+R_2+R_A\\approx5{,}99+18+0{,}5=24{,}49\\ \\Omega$$$$I_A=\\dfrac U{R_{mach}}=\\dfrac{12}{24{,}49}$$<div class=\"bt-ans\">$$I_A\\approx0{,}490\\ \\text{A}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Số chỉ vôn kế</span></p>$$U_V=I_AR_P\\approx0{,}490\\cdot5{,}99$$<div class=\"bt-ans\">$$U_V\\approx2{,}94\\ \\text{V}$$</div><p>Bỏ vôn kế : $I'=\\dfrac{12}{24{,}5}\\approx0{,}4898\\ \\text{A}$ và $U_1=I'R_1\\approx2{,}94\\ \\text{V}$ : vôn kế $4000\\ \\Omega$ hầu như không ảnh hưởng.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Số chỉ của vôn kế $6\\ \\Omega$</span></p>$$R_P'=\\dfrac{6\\cdot6}{12}=3\\ \\Omega$$$$R_{mach}'=3+18+0{,}5=21{,}5\\ \\Omega$$$$I_A'=\\dfrac{12}{21{,}5}\\approx0{,}558\\ \\text{A}$$$$U_V'=I_A'R_P'\\approx0{,}558\\cdot3$$<div class=\"bt-ans\">$$U_V'\\approx1{,}67\\ \\text{V}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">5</span><span>Độ lệch so với giá trị thật</span></p><p>Giá trị thật (không mắc vôn kế) : $U_1=\\dfrac{12\\cdot6}{24{,}5}\\approx2{,}94\\ \\text{V}$.</p>$$\\dfrac{U_1-U_V'}{U_1}=\\dfrac{2{,}94-1{,}67}{2{,}94}$$<div class=\"bt-ans\">$$\\approx43\\%$$</div><p>Vôn kế phải có điện trở rất lớn so với điện trở đoạn mạch cần đo.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">6</span><span>Độ chia nhỏ nhất của vôn kế</span></p>$$\\text{ĐCNN}=\\dfrac{A_{max}}N=\\dfrac6{30}$$<div class=\"bt-ans\">$$\\text{ĐCNN}=0{,}2\\ \\text{V}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">7</span><span>Sai số dụng cụ</span></p><p>Sai số tính theo giá trị lớn nhất của <strong>thang</strong> $6\\ \\text{V}$, không theo số chỉ :</p>$$\\Delta U=1{,}0\\%\\cdot6$$<div class=\"bt-ans\">$$\\Delta U=0{,}06\\ \\text{V}$$</div>$$\\delta=\\dfrac{\\Delta U}{U_V}=\\dfrac{0{,}06}{2{,}94}\\approx2{,}0\\%$$<p>Kết quả ghi : $U=(2{,}94\\pm0{,}06)\\ \\text{V}$, $\\delta\\approx2{,}0\\%$.</p></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) $I_A\\approx0{,}490\\ \\text{A}$ ; $U_V\\approx2{,}94\\ \\text{V}$</p><p>b) $U_V'\\approx1{,}67\\ \\text{V}$ ; lệch khoảng $43\\%$</p><p>c) ĐCNN $=0{,}2\\ \\text{V}$ ; $\\Delta U=0{,}06\\ \\text{V}$ ; $\\delta\\approx2{,}0\\%$</p></div><p class=\"bt-note\">Nhận dạng: thấy <strong>ampe kế, vôn kế có điện trở</strong> → vẽ chúng thành điện trở trong mạch rồi tính ; thấy <strong>cấp chính xác</strong> → $\\Delta A=x\\%\\cdot A_{max}$ của thang.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
+   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><strong>Khái niệm:</strong> ampe kế, vôn kế thực có điện trở ; chúng là một phần của mạch.</li><li><strong>Công thức:</strong> $R_P=\\dfrac{R_1R_V}{R_1+R_V}$ ; $R_{mach}=R_P+R_2+R_A$ ; $I_A=\\dfrac U{R_{mach}}$ ; $U_V=I_AR_P$.</li><li>Dụng cụ chia vạch : ĐCNN $=\\dfrac{A_{max}}N$ ; $\\Delta A=x\\%\\cdot A_{max}$ ; $\\delta=\\dfrac{\\Delta A}{A}$.</li><li>⚠ <strong>Điều kiện:</strong> $\\Delta A$ tính theo giá trị lớn nhất của <strong>thang</strong> đang dùng, không theo số chỉ.</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Điện trở đoạn $R_1$ song song vôn kế</span></p>$$R_P=\\dfrac{R_1R_V}{R_1+R_V}=\\dfrac{6\\cdot4000}{4006}$$<div class=\"bt-ans\">$$R_P\\approx5{,}99\\ \\Omega$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Số chỉ ampe kế</span></p>$$R_{mach}=R_P+R_2+R_A\\approx5{,}99+18+0{,}5=24{,}49\\ \\Omega$$$$I_A=\\dfrac U{R_{mach}}=\\dfrac{12}{24{,}49}$$<div class=\"bt-ans\">$$I_A\\approx0{,}490\\ \\text{A}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Số chỉ vôn kế</span></p>$$U_V=I_AR_P\\approx0{,}490\\cdot5{,}99$$<div class=\"bt-ans\">$$U_V\\approx2{,}94\\ \\text{V}$$</div><p>Bỏ vôn kế : $I'=\\dfrac{12}{24{,}5}\\approx0{,}4898\\ \\text{A}$ và $U_1=I'R_1\\approx2{,}94\\ \\text{V}$ : vôn kế $4000\\ \\Omega$ hầu như không ảnh hưởng.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Số chỉ của vôn kế $6\\ \\Omega$</span></p>$$R_P'=\\dfrac{6\\cdot6}{12}=3\\ \\Omega$$$$R_{mach}'=3+18+0{,}5=21{,}5\\ \\Omega$$$$I_A'=\\dfrac{12}{21{,}5}\\approx0{,}558\\ \\text{A}$$$$U_V'=I_A'R_P'\\approx0{,}558\\cdot3$$<div class=\"bt-ans\">$$U_V'\\approx1{,}67\\ \\text{V}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">5</span><span>Độ lệch so với giá trị thật</span></p><p>Giá trị thật (không mắc vôn kế) : $U_1=\\dfrac{12\\cdot6}{24{,}5}\\approx2{,}94\\ \\text{V}$.</p>$$\\dfrac{U_1-U_V'}{U_1}=\\dfrac{2{,}94-1{,}67}{2{,}94}$$<div class=\"bt-ans\">$$\\approx43\\%$$</div><p>Vôn kế phải có điện trở rất lớn so với điện trở đoạn mạch cần đo.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">6</span><span>Độ chia nhỏ nhất của vôn kế</span></p>$$\\text{ĐCNN}=\\dfrac{A_{max}}N=\\dfrac6{30}$$<div class=\"bt-ans\">$$\\text{ĐCNN}=0{,}2\\ \\text{V}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">7</span><span>Sai số dụng cụ</span></p><p>Sai số tính theo giá trị lớn nhất của <strong>thang</strong> $6\\ \\text{V}$, không theo số chỉ :</p>$$\\Delta U=1{,}0\\%\\cdot6$$<div class=\"bt-ans\">$$\\Delta U=0{,}06\\ \\text{V}$$</div>$$\\delta=\\dfrac{\\Delta U}{U_V}=\\dfrac{0{,}06}{2{,}94}\\approx2{,}0\\%$$<p>Kết quả ghi : $U=(2{,}94\\pm0{,}06)\\ \\text{V}$, $\\delta\\approx2{,}0\\%$.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">8</span><span>Kiểm tra</span></p><p>Tổng hiệu điện thế các đoạn phải bằng $U$ nguồn. Câu a:</p>$$2{,}94\\ \\text{V}+0{,}490\\ \\text{A}\\cdot18{,}5\\ \\Omega\\approx2{,}94+9{,}06=12\\ \\text{V}\\ ✓$$<p>Câu b:</p>$$1{,}67\\ \\text{V}+0{,}558\\ \\text{A}\\cdot18{,}5\\ \\Omega\\approx1{,}67+10{,}33=12\\ \\text{V}\\ ✓$$<p>Dòng qua vôn kế $4000\\ \\Omega$ chỉ $\\dfrac{2{,}94}{4000}\\approx0{,}0007$ A, rất nhỏ so với $0{,}49$ A: hợp lí ✓</p></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) $I_A\\approx0{,}490\\ \\text{A}$ ; $U_V\\approx2{,}94\\ \\text{V}$</p><p>b) $U_V'\\approx1{,}67\\ \\text{V}$ ; lệch khoảng $43\\%$</p><p>c) ĐCNN $=0{,}2\\ \\text{V}$ ; $\\Delta U=0{,}06\\ \\text{V}$ ; $\\delta\\approx2{,}0\\%$</p></div><p class=\"bt-note\">Nhận dạng: thấy <strong>ampe kế, vôn kế có điện trở</strong> → vẽ chúng thành điện trở trong mạch rồi tính ; thấy <strong>cấp chính xác</strong> → $\\Delta A=x\\%\\cdot A_{max}$ của thang.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
    "analysis_html": "<p>Mỗi câu của đề: <strong>cho dữ liệu gì, gọi kiến thức nào?</strong> Hàng có ⚠ là <strong>điều kiện áp dụng</strong> — kiểm tra trước khi dùng công thức.</p><div class=\"table-scroll\"><table class=\"tl-table tl-table--data\"><thead><tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr></thead><tbody><tr><td>\"ampe kế có điện trở $R_A=0{,}5\\ \\Omega$ mắc nối tiếp\"</td><td>$R_A=0{,}5\\ \\Omega$</td><td>⚠ dụng cụ đo là một điện trở trong mạch : đưa $R_A$ vào $R_{mach}$</td></tr><tr><td>\"vôn kế $R_V=4000\\ \\Omega$ song song với $R_1$\"</td><td>$R_V=4000\\ \\Omega$ ; $R_1=6\\ \\Omega$</td><td>$R_P=\\dfrac{R_1R_V}{R_1+R_V}$ ; ⚠ vôn kế song song làm điện trở đoạn đó nhỏ đi</td></tr><tr><td>\"số chỉ của ampe kế và của vôn kế\" (câu a)</td><td>Cần $I_A$ và $U_V$</td><td>$I_A=\\dfrac U{R_P+R_2+R_A}$ ; $U_V=I_AR_P$</td></tr><tr><td>\"thay vôn kế có $R_V=6\\ \\Omega$ … so với khi không mắc vôn kế\"</td><td>$R_V=6\\ \\Omega$ ; giá trị thật : bỏ vôn kế</td><td>Giá trị thật $U_1=\\dfrac{U\\,R_1}{R_1+R_2+R_A}$ ; độ lệch $=\\dfrac{U_1-U_V}{U_1}$</td></tr><tr><td>\"$30$ vạch chia, thang $0$–$6$ V, cấp $1{,}0$\"</td><td>$N=30$ ; $A_{max}=6$ V ; $x=1{,}0$</td><td>ĐCNN $=\\dfrac{A_{max}}N$ ; $\\Delta U=x\\%\\cdot A_{max}$ ; ⚠ lấy theo <strong>thang</strong>, không theo số chỉ</td></tr><tr><td>\"sai số tương đối của số chỉ\"</td><td>$U_{doc}$ ở câu a</td><td>$\\delta=\\dfrac{\\Delta U}{U_{doc}}$</td></tr></tbody></table></div>",
    "nhan_dang": "Thấy <b>ampe kế, vôn kế có điện trở</b> → nghĩ tới <b>coi dụng cụ là một điện trở trong mạch rồi tính $R_{td}$</b>.",
    "cap_do": 4,
@@ -2284,6 +2287,9 @@
        "vi_sao": "ĐCNN và sai số dụng cụ là hai đại lượng khác nhau (một là khoảng chia, một là mức sai)."
       }
      ]
+    },
+    {
+     "tieu_de": "Kiểm tra"
     }
    ],
    "cong_cu": {
@@ -2295,11 +2301,11 @@
       "diem": [
        [
         2,
-        2.0
+        2
        ],
        [
         18,
-        2.0
+        2
        ],
        [
         18,
@@ -2311,7 +2317,7 @@
        ],
        [
         2,
-        2.0
+        2
        ]
       ]
      },
@@ -2424,11 +2430,11 @@
        "loai": "dong",
        "tu": [
         15,
-        2.0
+        2
        ],
        "den": [
         11,
-        2.0
+        2
        ],
        "nhan": "I_A ≈ 0,490 A",
        "vi": "t",

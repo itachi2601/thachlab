@@ -6,7 +6,7 @@ import { ChevronDown, MonitorPlay } from "lucide-react";
 import ContentHtml from "@/components/exams/ContentHtml";
 import SimilarBankPractice from "@/components/lessons/SimilarBankPractice";
 import VariantPractice from "@/components/lessons/VariantPractice";
-import StepwiseSolution from "@/components/lessons/StepwiseSolution";
+import StepwiseSolution, { danhDauCongThucLoi } from "@/components/lessons/StepwiseSolution";
 import GiaiCungHinh, { HinhDe } from "@/components/lessons/cong-cu/GiaiCungHinh";
 import { TomDeKhung } from "@/components/lessons/TomDe";
 import type { LessonWorkedQuestion } from "@/features/lessons/types";
@@ -117,7 +117,7 @@ function StructuredBody({
               <StepwiseSolution q={q} color={color} jump={jump} onAllOpen={markAllOpen} />
             </TomDeKhung>
           ) : (
-            <ContentHtml html={q.solution_html ?? ""} className="block leading-relaxed" />
+            <ContentHtml html={danhDauCongThucLoi(q.solution_html ?? "")} className="block leading-relaxed" />
           )}
           {q.meo && (allOpen || !stepwise) && (
             <div className="bt-meo" id={meoAnchor}>

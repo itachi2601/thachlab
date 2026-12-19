@@ -3610,7 +3610,10 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-step > p { margin: 0 0 6px; padding-left: 36px; }
 .exam-content .bt-step .katex-display { margin: 10px 0 10px 36px; text-align: left; overflow-x: auto; overflow-y: hidden; }
 .exam-content .bt-step .katex-display > .katex { text-align: left; }
-.exam-content .bt-ans { margin: 8px 0 0 36px; padding: 8px 12px; border-radius: 8px; background: rgba(52,211,153,.10); }
+/* Trình bày như bảng của thầy (AI-TUTOR 9.6, 19/12/2026): kết quả từng bước GẠCH CHÂN (không nền) — vẫn một cấp nhấn N7;
+   chỉ công thức lõi ở khung Kiến thức được ĐÓNG KHUNG (span.bt-loi, gắn lúc hiển thị bởi danhDauCongThucLoi). */
+.exam-content .bt-ans { display: table; margin: 8px 0 0 36px; padding: 2px 4px 4px; border-bottom: 2px solid #34d399; }
+.exam-content .bt-loi { display: inline-block; margin: 2px 0; padding: 1px 6px; border: 1.5px solid currentColor; border-radius: 4px; }
 .exam-content .bt-ans .katex-display { margin: 0; }
 /* Công thức khối dài trong lời giải bước: cho ngắt dòng sau dấu "=", "+", "·" (KaTeX đã chia sẵn các .base tại đó; chỉ
    .katex-display > .katex bị nowrap) thay vì cuộn ngang ngầm — điện thoại ẩn thanh cuộn nên HS tưởng bị cắt mất kết quả
@@ -3621,7 +3624,7 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-final p:last-child { margin-bottom: 0; }
 .exam-content .bt-note { margin: 0 0 6px; font-size: 14px; color: #94a3b8; }
 html[data-theme="light"] .exam-content .bt-step-n { border-color: rgba(15,23,42,.3); color: #475569; }
-html[data-theme="light"] .exam-content .bt-ans { background: rgba(5,150,105,.10); }
+html[data-theme="light"] .exam-content .bt-ans { border-bottom-color: #059669; }
 html[data-theme="light"] .exam-content .bt-final { background: rgba(217,119,6,.10); }
 html[data-theme="light"] .exam-content .bt-note { color: #475569; }
 /* Nút chạy mô phỏng dưới hình SVG có hoạt hình (skill soan-bai-tap-mau): D — đích chạm ≥44px; B4 — chỉ chạy khi bấm. */

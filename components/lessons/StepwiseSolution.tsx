@@ -22,7 +22,23 @@ export function hiddenSteps(fading: WorkedFading | undefined, steps: WorkedStep[
 
 const STEP = '<div class="bt-step">', FINAL = '<div class="bt-final">';
 
+/**
+ * Trình bày như bảng của thầy (AI-TUTOR 9.6, thầy chốt 19/12/2026): chỉ đóng khung CÔNG THỨC LÕI — các công thức có dấu
+ * "=" ở dòng "Công thức:" / "Định luật:" của khung "Kiến thức cần gọi lại" được bọc `span.bt-loi` (CSS vẽ khung).
+ * Làm lúc hiển thị nên áp cho mọi dạng đã đăng, không ghi lại DB. Chạy hai lần không bọc lồng.
+ */
+export function danhDauCongThucLoi(html: string): string {
+  if (!html.includes("</strong>") || html.includes('class="bt-loi"')) return html;
+  return html.replace(/<li>(\s*<strong>(?:Công thức|Định luật):<\/strong>)([\s\S]*?)<\/li>/g, (_m, nhan: string, than: string) => {
+    const boc = than.replace(/(^|[^$\\])\$([^$]+?)\$(?!\$)/g, (m, truoc: string, tex: string) =>
+      tex.includes("=") ? `${truoc}<span class="bt-loi">$${tex}$</span>` : m,
+    );
+    return `<li>${nhan}${boc.replace(/(<\/span>)\.\s*$/, "$1")}</li>`; // dấu chấm cuối dòng sau khung thừa
+  });
+}
+
 export function splitSolution(html: string): { head: string; steps: string[]; tail: string } | null {
+  html = danhDauCongThucLoi(html);
   const inner = html.replace(/^\s*<div class="bt-sol">/, "").replace(/<\/div>\s*$/, "");
   const a = inner.indexOf(STEP), b = inner.indexOf(FINAL);
   if (a < 0 || b < a) return null;
@@ -370,9 +386,12 @@ export default function StepwiseSolution({
     onProgress?.(usable ? opened : steps.length);
   }, [usable, opened, steps.length, onProgress]);
 
-  if (!usable) return <ContentHtml html={q.solution_html ?? ""} className="block leading-relaxed" />;
+  if (!usable) return <ContentHtml html={danhDauCongThucLoi(q.solution_html ?? "")} className="block leading-relaxed" />;
 
   const reveal = (i: number) => setRevealed((r) => r.map((v, k) => v || k === i));
+  // Bước không có câu hỏi (Kiểm tra…) chỉ hiện khi mọi bước trước đã mở — trước đây hiện ngay, lộ số liệu/đáp số của
+  // bước còn giấu (kiem-code 19/12/2026). Bước chưa tới hiện dạng tiêu đề khoá như mọi bước khác.
+  const shown = revealed.map((v, i) => v && (!!steps[i]?.hoi || revealed.slice(0, i).every(Boolean)));
 
   return (
     <div className="exam-content block leading-relaxed">
@@ -380,7 +399,7 @@ export default function StepwiseSolution({
       {only === undefined && <ContentHtml html={parts!.head} className="block" />}
       {steps.map((s, i) => only !== undefined && i !== only ? null : (
         <div key={i} ref={(el) => { refs.current[i] = el; }} className={flash === i ? "bt-flash" : undefined}>
-          {revealed[i] ? (
+          {shown[i] ? (
             <ContentHtml html={parts!.steps[i]} className="block" />
           ) : i === current ? (
             <StepAsk step={s} index={i} color={color} onDone={() => reveal(i)} />
