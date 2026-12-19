@@ -199,3 +199,10 @@ ngôi thứ ba ("Học sinh…", "Giáo viên…", "Phụ huynh…") hoặc lư�
 
 # Chấm điểm CTTC phải theo Quy chế đào tạo trường (thầy chốt 10/12/2026)
 Mọi phiếu chấm/rubric/công thức/bảng điểm SV CTTC: đối chiếu `docs/QUY-CHE-CHAM-DIEM-CTTC.md` (bài TH = Kỹ thuật 6 + Thành phần 4, ngưỡng 3; chuyên cần theo bảng, nghỉ >20% không dự thi; không điểm cộng; làm tròn 1 chữ số; xếp loại Điều 8.4), dùng `services/quy-che-diem.ts`, ghi số Điều vào commit. Đổi cách tính điểm đã gửi SV: bảng cũ ↔ mới, thầy duyệt rồi mới ghi.
+
+# Đóng băng soạn nội dung & tính năng mới (thầy chốt 19/12/2026)
+Thachlab là công cụ cho lớp thầy đang dạy, không phải sản phẩm để bán. Tới khi thầy báo gỡ (điều kiện: 4 tuần liên tục gửi báo cáo phụ huynh + ghi đủ ba số tuần):
+- **Dừng**: soạn mới lý thuyết/bài tập mẫu/quiz/câu chùm; nạp thêm đề, ngân hàng câu; tính năng web mới, AI Tutor, gói thu phí; video thí nghiệm, sách in, sơ đồ tư duy cho chương chưa dạy; đưa thầy duyệt từng câu trong hàng chờ.
+- **Vẫn làm**: sửa lỗi sai HS/thầy phát hiện; đề/bài cho lớp đang dạy trong 2 tuần tới; bảo trì, vá bảo mật, sao lưu; việc Cao Thắng (chấm điểm CTTC, SHCN, ABET, CNC); báo cáo tuần + liên hệ phụ huynh.
+- Hàng chờ duyệt: lô nghi sai giữ ẩn, không giục thầy duyệt; chỉ câu đang Hiện mà nghi sai khoá mới đưa thầy xem.
+- Thầy yêu cầu việc thuộc nhóm "Dừng": nhắc MỘT lần về mục này rồi làm theo ý thầy. Không tự đề xuất việc nhóm "Dừng".
