@@ -1,14 +1,26 @@
 ---
 name: bao-cao-hoc-tap-tuan
-description: Báo cáo học tập tuần theo lớp, phân nhóm HS không làm bài để nhắc (web, trợ giảng gọi, phụ huynh khi thầy đồng ý), dọn tài khoản bỏ >30 ngày. Dùng khi thầy nói "báo cáo học tập tuần này", "em nào bỏ học", "nhắc học sinh không làm bài", "dọn tài khoản không hoạt động", "/bao-cao-hoc-tap-tuan".
+description: Báo cáo học tập tuần theo lớp + BA SỐ tuần (tỉ lệ làm bài, tiến bộ đầu–cuối chương, phụ huynh giới thiệu/đã nối) bằng scripts/bao-cao-tuan.mts; phân nhóm HS không làm bài để nhắc. Dùng khi thầy nói "báo cáo học tập tuần này", "em nào bỏ học", "nhắc học sinh không làm bài", "dọn tài khoản không hoạt động", "/bao-cao-hoc-tap-tuan".
 ---
 
 # Báo cáo học tập tuần + kéo học sinh quay lại + dọn tài khoản bỏ
 
-**Trạng thái: THIẾT KẾ (11/10/2026), chưa có script.** Thầy chốt: 3 bước dọn tài khoản; "hoạt động" = làm bài hoặc mở bài học (đăng nhập suông không tính); báo cáo bản tuần cho thầy chạy theo lệnh, kèm danh sách cho trợ giảng, nhắc học sinh trong web, và phụ huynh (chỉ khi thầy đồng ý từng đợt).
+**Trạng thái:** báo cáo + ba số chạy được (`scripts/bao-cao-tuan.mts`, 19/12/2026). Nhắc HS và dọn tài khoản vẫn là thiết kế. Thầy chốt: 3 bước dọn tài khoản; "hoạt động" = làm bài hoặc mở bài học (đăng nhập suông không tính); báo cáo bản tuần cho thầy chạy theo lệnh, kèm danh sách cho trợ giảng, nhắc học sinh trong web, và phụ huynh (chỉ khi thầy đồng ý từng đợt).
+
+## Cách chạy (phiên Mac, tab terminal — Bash sandbox chặn supabase.co)
+```
+npx tsx scripts/bao-cao-tuan.mts --tuan 2026-12-14     # ngày bất kỳ trong tuần; tuần = Thứ Hai–CN giờ VN
+```
+Chỉ đọc DB (mỗi bảng một lượt quét theo cột, vài nghìn dòng — chạy giờ nào cũng được). Ghi `scripts/logs/hoc-tap-<thứ Hai>.md` + `.json` (gitignore, có tên HS — không commit, không gửi ra ngoài). Dòng cuối stderr `BA SỐ<TAB>…` để dán bảng điều hành. `--json` in JSON thay Markdown. Worktree thiếu `node_modules` → `cp -c -R ~/Projects/thachlab/node_modules .`.
+
+## Ba số tuần (điều kiện gỡ đóng băng, AGENTS.md)
+1. **Tỉ lệ HS làm bài** = HS có `exam_results` (course_id null) trong tuần / HS **đang theo học** (hoạt động trong 30 ngày trước đầu tuần hoặc quay lại trong tuần); kèm tỉ lệ trên toàn bộ ghi danh. Sĩ số = `user_classes` active lớp 16/17/18, role student, không `is_test`; HS ghi danh nhiều lớp tính vào lớp cao nhất. Mốc so sánh: 19/12 đo tay 135/210 (14 ngày).
+2. **Tiến bộ đầu–cuối chương** (giả định, chờ thầy chốt): mỗi cặp (HS, chương) có bài nộp trong tuần và ≥2 bài nộp ở chương (đề gắn `lesson_items` luyen_tap/kiem_tra) → Δ = điểm bài mới nhất trong tuần − điểm bài đầu tiên của chương. Số tuần = Δ TB (kèm trung vị, % cặp tăng).
+3. **Phụ huynh giới thiệu** = `referrals` (≠ void) + `trial_requests` có source ≠ 'web' trong tuần. Kèm **phụ huynh đã nối TK** (`parent_links.claimed_at` not null): tổng và mới trong tuần.
+Lớp con (12L1, 11L4/L5, 10L3/L4) không có trong DB (`profiles.class_name` phần lớn rỗng) → báo theo khối. Chạy giữa tuần thì số tuần đó chưa đủ 7 ngày.
 
 ## Nguồn hoạt động (một em "hoạt động" nếu có ít nhất một trong)
-`exam_results.created_at`, `lesson_progress.done_at`, `student_learning_presence.last_seen_at`. Ngày hoạt động cuối = lớn nhất của ba nguồn. Chưa có nguồn nào → "chưa từng làm bài", tính mốc từ `profiles.created_at`.
+`exam_results.created_at`, `lesson_progress.done_at`, `theory_sessions.opened_at`, `student_learning_presence.last_seen_at`. Ngày hoạt động cuối = lớn nhất của ba nguồn. Chưa có nguồn nào → "chưa từng làm bài", tính mốc từ `profiles.created_at`.
 
 ## Nội dung báo cáo (mỗi lớp một mục)
 1. **Tóm tắt**: số em hoạt động 7 ngày / sĩ số, số bài nộp, điểm TB, so với tuần trước.
@@ -33,8 +45,10 @@ description: Báo cáo học tập tuần theo lớp, phân nhóm HS không làm
 
 ## Việc còn lại để skill chạy được
 - [ ] Migration (agent không tự chạy production): `profiles.disabled_at`, `hoc_sinh_dong_bang`, `hoc_tap_reminders` (lịch sử nhắc), RLS bật + revoke anon/authenticated; chặn đăng nhập khi `disabled_at` có giá trị.
-- [ ] `scripts/bao-cao-tuan.mts` (chỉ đọc, ghi `scripts/logs/hoc-tap-<thứ Hai>.json` + Markdown), `scripts/nhac-hoc-sinh.mts`, `scripts/don-tai-khoan.mts`.
+- [x] `scripts/bao-cao-tuan.mts` — có mục 1–3 + ba số; chưa có mục 4–7 (YCCĐ hay sai, nổi bật, trợ giảng, chân báo cáo) và "số lần đã nhắc" (chờ bảng `hoc_tap_reminders`).
+- [ ] `scripts/nhac-hoc-sinh.mts`, `scripts/don-tai-khoan.mts`.
 - [ ] Lịch tự động (nếu có) chỉ tạo bản nháp, không tự `--yes`.
 
 ## Nhật ký rút kinh nghiệm
+- 2026-12-19 · sĩ số ghi danh (293) gồm ~75 TK bỏ ≥30 ngày/chưa từng vào nên tỉ lệ thấp giả (47%) → mẫu số chính là HS đang theo học (223, gần mốc tay 210). Đối chiếu tay lớp 11 bằng `supabase db query --linked` (chạy ở checkout chính, worktree không có link): khớp 99/59/134.
 - 2026-10-11 · tạo thiết kế · xoá cứng ở ngày 30 sẽ mất điểm/rank khi nghỉ hè → chọn 3 bước có hoàn tác.
