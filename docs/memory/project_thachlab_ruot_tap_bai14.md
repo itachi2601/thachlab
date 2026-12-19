@@ -48,3 +48,4 @@ Dựng: `node scripts/ruot-tap/bai14.mjs` (+ module `bai14-btm.mjs` cho 2 trang 
   Còn treo:
   - in thử giấy;
   - các điểm nội dung chờ thầy quyết, ghi trong báo cáo các phiên con (VL10: bài thiếu bài tập mẫu web 11/14/16/19/20/22, sai số đồng hồ `51.json`, bài 17 lực căng > sức chịu cáp; VL11: 15–18 tr/bài, W_d, bài 14 "15 dạng").
+- 2026-12-19 · chép 15 quyển tóm tắt (dựng 18/12, từ worktree keen-euclid) vào kho `~/Documents/THPT/Lop<lớp>/NamHoc/2026-2027/02_Bai_giang/Ruot_tap_in/Lop<lớp>_RuotTap_Chuong<N>_2026-2027.pdf` (VL10 nay theo chương, không theo HK); bản cũ 17/11 + bản thử chữ to/tóm tắt bài 17 cất ở `ban-cu-2026-11/`. Còn: in thử giấy.
