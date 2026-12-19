@@ -30,7 +30,6 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - **Ôn 5 phút (25/11)**: cả 2 migration đã chạy; 81 bài có thẻ + dòng ở /lop-hoc đã vào main, CHƯA deploy (chi tiết `docs/memory/project_thachlab_on_5_phut.md`).
 - Gọi tên ngẫu nhiên (26/11): 2 migration đã chạy bằng `db query -f` (chưa log, chưa gen-database-doc), đã deploy; chưa thử bằng GV với lớp thật.
 - **Giọng văn thông báo lỗi (1/12)**: `20261201120000_giong_van_thong_bao_loi` CHƯA CHẠY — đổi chuỗi raise exception sang ngôi thứ ba (không đổi logic); rollback `perf/rollback/20261201120000_*.down.sql`.
-- **Rà soát trợ giảng ngày 15 + cuối tháng (18/12)**: `20261218160000_ta_ra_soat_hieu_suat` CHƯA CHẠY (đã vào main 18/12, chờ chạy trên Mac) — pg_cron mỗi giờ, mặc định chỉ bản nháp; duyệt/gửi ở `/quan-tri/tro-giang/ra-soat` (chưa deploy); rollback cuối file.
 - Sau mỗi migration: `node scripts/gen-database-doc.mjs`.
 
 ## Chờ deploy / chờ thử thật
