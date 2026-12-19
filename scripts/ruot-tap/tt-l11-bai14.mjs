@@ -49,7 +49,7 @@ ${H.namNgon('Năm ngọn sóng liên tiếp trên mặt nước.')}</div>
 <div class="fx"><div class="ten">Họ A: công thức chủ chốt</div>
 <div class="fxl"><b>D1</b> ${m('f=\\tfrac{1}{T}')}, ${m('\\lambda=vT=\\tfrac{v}{f}')} &nbsp;·&nbsp; <b>D2</b> sóng cầu ${m('I=\\tfrac{P}{S}=\\tfrac{P}{4\\pi R^2}')}: xa gấp đôi, ${m('I')} giảm 4 lần</div>
 <div class="fxl"><b>D3</b> ${m('\\Delta\\varphi=\\tfrac{2\\pi d}{\\lambda}')}: cùng pha ${m('d=k\\lambda')} · ngược pha ${m('d=\\left(k+\\tfrac12\\right)\\lambda')} · vuông pha ${m('d=(2k+1)\\tfrac{\\lambda}{4}')}</div>
-<div class="fxl"><b>D4</b> ${m('u_M=A\\cos\\left(\\omega t-\\tfrac{2\\pi d}{\\lambda}\\right)')}, M trễ pha hơn nguồn &nbsp;·&nbsp; <b>D5</b> ${m('f=\\tfrac{c}{\\lambda}')}, ${u('c=3\\cdot10^8\\ \\mathrm{m/s}')}</div>
+<div class="fxl"><b>D4</b> (mở rộng) ${m('u_M=A\\cos\\left(\\omega t-\\tfrac{2\\pi d}{\\lambda}\\right)')}, M trễ pha hơn nguồn &nbsp;·&nbsp; <b>D5</b> ${m('f=\\tfrac{c}{\\lambda}')}, ${u('c=3\\cdot10^8\\ \\mathrm{m/s}')}</div>
 <div class="fxg">Đổi về cùng đơn vị trước khi thay số. ${m('v')}: tốc độ truyền sóng; ${m('I')}: cường độ (W/m²); ${m('P')}: công suất nguồn; ${m('d')}: khoảng cách hai điểm trên phương truyền sóng; ${m('k')} nguyên.</div></div>
 <div class="vd"><b>Ví dụ:</b> đài FM ${u('f=100\\ \\mathrm{MHz}')} có ${u('\\lambda=\\tfrac{3\\cdot10^8}{10^8}=3\\ \\mathrm m')}. Ánh sáng nhìn thấy: ${nw('0,38–0,76')} ${m('\\mu\\mathrm m')}.</div>
 ${ktn([1])}
@@ -64,7 +64,7 @@ ${head('HỌ B: GIAO THOA SÓNG CƠ · HỌ C: KHE YOUNG')}
 <div class="tt-ly"><ul style="margin-top:0"><li><b>Hai loa</b> nối cùng một máy phát âm ${nw('340 Hz')} (${u('\\lambda=1\\ \\mathrm m')}): điểm cách hai loa ${nw('4,0 m')} và ${nw('4,5 m')} âm gần như tắt (hiệu đường ${m('\\tfrac12\\lambda')}); điểm cách đều hai loa âm to nhất.</li></ul></div>
 <div class="fx"><div class="ten">Họ B: hai nguồn cùng pha</div>
 <div class="fxl"><b>D6</b> cực đại ${m('d_2-d_1=k\\lambda')} &nbsp;·&nbsp; cực tiểu ${m('d_2-d_1=\\left(k+\\tfrac12\\right)\\lambda')}</div>
-<div class="fxl"><b>D7</b> biên độ: ${m('A_M=2A\\left|\\cos\\left(\\pi\\tfrac{d_2-d_1}{\\lambda}\\right)\\right|')}; nguồn ngược pha đổi ${m('\\cos')} thành ${m('\\sin')}</div>
+<div class="fxl"><b>D7</b> biên độ (mở rộng): ${m('A_M=2A\\left|\\cos\\left(\\pi\\tfrac{d_2-d_1}{\\lambda}\\right)\\right|')}; nguồn ngược pha đổi ${m('\\cos')} thành ${m('\\sin')}</div>
 <div class="fxl"><b>D8</b> đếm trên AB: cực đại ${m('-\\tfrac{AB}{\\lambda}\\lt k\\lt\\tfrac{AB}{\\lambda}')} &nbsp;·&nbsp; cực tiểu ${m('-\\tfrac{AB}{\\lambda}\\lt k+\\tfrac12\\lt\\tfrac{AB}{\\lambda}')}</div>
 <div class="fxg">${m('d_1,\\,d_2')}: khoảng cách từ M tới hai nguồn; ${m('A')}: biên độ sóng mỗi nguồn gửi tới M; “&lt;”: không tính A, B.</div></div>
 <div class="tt-ly fl">${fr(H.giaoThoaAB())}
@@ -74,9 +74,9 @@ ${ktn([2])}
 <h3><i>2</i>Họ C: giao thoa ánh sáng, khe Young (Dạng 9–12)</h3>${tag('2·2')}
 <div class="fx"><div class="ten">Họ C: khe Young</div>
 <div class="fxl"><b>D9</b> ${m('i=\\tfrac{\\lambda D}{a}')} &nbsp;·&nbsp; vân sáng ${m('x_s=ki')} &nbsp;·&nbsp; vân tối ${m('x_t=\\left(k+\\tfrac12\\right)i')}</div>
-<div class="fxl"><b>D10</b> trường rộng ${m('L')} đối xứng: ${m('N_s=2\\left[\\tfrac{L}{2i}\\right]+1')} (lẻ) &nbsp;·&nbsp; ${m('N_t=2\\left[\\tfrac{L}{2i}+0{,}5\\right]')} (chẵn)</div>
+<div class="fxl"><b>D10</b> trường rộng ${m('L')} đối xứng (mở rộng): ${m('N_s=2\\left[\\tfrac{L}{2i}\\right]+1')} (lẻ) &nbsp;·&nbsp; ${m('N_t=2\\left[\\tfrac{L}{2i}+0{,}5\\right]')} (chẵn)</div>
 <div class="fxl"><b>D11</b> trùng vân: ${m('k_1\\lambda_1=k_2\\lambda_2')}, rút gọn ${m('\\tfrac{k_1}{k_2}=\\tfrac{\\lambda_2}{\\lambda_1}')} đến tối giản</div>
-<div class="fxl"><b>D12</b> ánh sáng trắng: ${m('0{,}38\\le\\tfrac{ax}{kD}\\le0{,}76')} (${m('\\mu\\mathrm m')})</div>
+<div class="fxl"><b>D12</b> ánh sáng trắng (mở rộng): ${m('0{,}38\\le\\tfrac{ax}{kD}\\le0{,}76')} (${m('\\mu\\mathrm m')})</div>
 <div class="fxg">${m('a')}: khoảng cách hai khe; ${m('D')}: từ hai khe tới màn; ${m('x')}: toạ độ tính từ vân trung tâm; ${m('[\\ ]')}: phần nguyên. ${m('L')} ở D10 là bề rộng trường giao thoa, khác ${m('L')} chiều dài dây ở họ D.</div></div>
 <div class="tt-ly fl">${fr(H.vanYoung('Vân sáng trung tâm ở O.'), 46)}
 <ul style="margin-top:0"><li><b>Đo bước sóng laser</b> (${u('a=0{,}50\\ \\mathrm{mm}')}, ${u('D=1{,}50\\ \\mathrm m')}): đoạn ${m('\\ell')} chứa 6 vân sáng liên tiếp, đo 5 lần, ${u('\\bar\\ell=9{,}74\\ \\mathrm{mm}')}; ${u('i=\\tfrac{\\bar\\ell}{5}=1{,}95\\ \\mathrm{mm}')}; ${um('\\lambda=\\tfrac{ia}{D}=0{,}65')}.</li></ul></div>
@@ -90,7 +90,7 @@ ${head('HỌ D: SÓNG DỪNG · BẪY · BÀI TOÁN MẪU')}
 <div class="fx"><div class="ten">Họ D: điều kiện sóng dừng</div>
 <div class="fxl"><b>D13</b> hai đầu cố định ${m('L=n\\tfrac{\\lambda}{2}')}: ${m('n')} bụng, ${m('n+1')} nút &nbsp;·&nbsp; một đầu tự do ${m('L=(2n+1)\\tfrac{\\lambda}{4}')}: ${m('n+1')} bụng, ${m('n+1')} nút</div>
 <div class="fxl"><b>D14</b> hai đầu nút ${m('f_n=nf_1')}, ${m('f_1=\\tfrac{v}{2L}')} &nbsp;·&nbsp; một đầu nút, một đầu bụng ${m('f_m=mf_1')}, ${m('f_1=\\tfrac{v}{4L}')}, ${m('m')} lẻ</div>
-<div class="fxl"><b>D15</b> biên độ: ${m('A_M=2A\\left|\\sin\\tfrac{2\\pi x}{\\lambda}\\right|')}</div>
+<div class="fxl"><b>D15</b> biên độ (mở rộng): ${m('A_M=2A\\left|\\sin\\tfrac{2\\pi x}{\\lambda}\\right|')}</div>
 <div class="fxg">Đầu cố định, đầu kín là <b>nút</b>; đầu tự do, đầu hở là <b>bụng</b>; ống hở hai đầu cũng có ${m('f_1=\\tfrac{v}{2L}')}. ${m('L')}: chiều dài dây hoặc cột khí; ${m('x')}: khoảng cách từ M tới nút gần nhất; hai đầu cố định ${m('n\\ge1')}, một đầu tự do ${m('n\\ge0')}.</div></div>
 <div class="tt-ly fl">${fr(H.motDauTuDo())}
 <ul style="margin-top:0"><li><b>Thổi vào ống nhựa:</b> bịt kín một đầu ống dài ${u('0{,}17\\ \\mathrm m')}, thổi ngang miệng đầu còn lại; ${u('v=340\\ \\mathrm{m/s}')}. Ống kêu một nốt trầm ổn định.</li></ul>

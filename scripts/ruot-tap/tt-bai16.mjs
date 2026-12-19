@@ -1,4 +1,4 @@
-// Bố cục TÓM TẮT ruột tập VL12 Bài 19 (SGK KNTT) · Phản ứng phân hạch, phản ứng nhiệt hạch và ứng dụng (lesson 17) — theo BRIEF-tom-tat.md, mẫu bai14-tomtat.mjs.
+// Bố cục TÓM TẮT ruột tập VL12 Bài 22 mục IV và Bài 24 (SGK KNTT; bản cũ in Bài 19) · Phản ứng phân hạch, phản ứng nhiệt hạch và ứng dụng (lesson 17) — theo BRIEF-tom-tat.md, mẫu bai14-tomtat.mjs.
 // Nguồn: content/lesson-samples/l12-phan-hach-nhiet-hach/theory.src.html (bản khớp SGK 17/12) + scripts/data/bai-tap-mau/17.json (5 dạng).
 // Bài không có PhET → mã QR trỏ hai video thí nghiệm của bài (bẫy chuột + bóng bàn; bàn ghim + tấm bìa).
 // Đáp số phần tự làm tính bằng Python 18/12/2026 (1 u = 931,5 MeV/c², 1 MeV = 1,6·10⁻¹³ J, N_A = 6,02·10²³ mol⁻¹):
@@ -6,8 +6,9 @@
 //   D4: 0,1 mol T → 6,02·10²² · 17,6 · 1,6·10⁻¹³ = 1,695·10¹¹ J → /2,7·10⁷ = 6 279 kg → 6,3 tấn
 //   D5: 1200/0,3 = 4000 MW · 86 400 s = 3,456·10¹⁴ J → /3,2·10⁻¹¹ = 1,08·10²⁵ → 17,94 mol → 4,2 kg
 //   Tổng hợp: x = 2 (a sai); Δm = 0,1982 u → W = 184,6 MeV (b đúng); 1,0 g → 2,562·10²¹ · 184,6 · 1,6·10⁻¹³ = 7,57·10¹⁰ J (c đúng); k = 1,02 > 1 nên công suất tăng (d sai)
+//   Bài toán mẫu (web mục V, thêm 19/12): x = 3; Δm = 0,1859 u → W = 173,2 MeV; 1 g → 2,562·10²¹ hạt → 7,10·10¹⁰ J → /2,7·10⁷ = 2 629 kg ≈ 2,6 tấn.
 //   Ví dụ (không in): D1 k = 1,004 · D2 X = nơtron · D3 W₁ = 17,59 MeV, W₂ = −1,19 MeV · D4 8,48·10¹¹ J → 8,5 · D5 28,46 kg → 28
-export const traTT = 'bảo toàn 1·1 · năng lượng toả ra 1·2 · phân hạch 2·1 · hệ số k 2·2 · lò phản ứng 2·3 · nhiệt hạch 2·4 · bẫy 3·1 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1';
+export const traTT = 'bảo toàn 1·1 · năng lượng toả ra 1·2 · phân hạch 2·1 · hệ số k 2·2 · lò phản ứng 2·3 · nhiệt hạch 2·4 · bẫy 3·1 · bài toán mẫu 3·2 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1';
 
 export const tomTat = (K, T) => {
   const { m, head, foot, tag, hinh } = K;
@@ -30,7 +31,7 @@ export const tomTat = (K, T) => {
   return `
 <!-- TRANG 1: mục tiêu, dự đoán, phản ứng hạt nhân, năng lượng toả ra -->
 <section class="page">
-${head('BÀI 19 · PHẢN ỨNG PHÂN HẠCH, PHẢN ỨNG NHIỆT HẠCH VÀ ỨNG DỤNG', K.sub)}
+${head('Bài 22 (IV) và Bài 24. Phản ứng phân hạch, phản ứng nhiệt hạch', K.sub)}
 <h3><i>1</i>Mục tiêu</h3>
 <div class="card soft">
 <div style="margin:.3mm 0"><span class="ck"></span>Viết phản ứng hạt nhân; tính <b>năng lượng</b> phản ứng</div>
@@ -119,9 +120,9 @@ ${ktn([4])}
 ${ktn([5])}
 ${foot(2)}</section>
 
-<!-- TRANG 3: bẫy, so sánh hai phản ứng -->
+<!-- TRANG 3: bẫy, so sánh hai phản ứng, bài toán mẫu -->
 <section class="page">
-${head('BA CÁI BẪY')}
+${head('BA CÁI BẪY · BÀI TOÁN MẪU')}
 <h3><i>1</i>Ba cái bẫy hay sập</h3>${tag('3·1')}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
 <div class="trap"><span><b>“U-235 tự vỡ như chất phóng xạ”.</b> Sai: phân hạch hầu như không tự xảy ra, phải có nơtron bắn vào. Phóng xạ là tự phát; phân hạch điều khiển được bằng ${m('k')}. Lò không nổ như bom vì nhiên liệu làm giàu thấp và luôn giữ ${m('k=1')}.</span></div>
@@ -133,6 +134,14 @@ ${head('BA CÁI BẪY')}
 <tr><td>Ở đâu</td><td>lò phản ứng, nhà máy điện</td><td>Mặt Trời, các sao</td></tr>
 <tr><td>Năng lượng</td><td colspan="2" style="text-align:center">cả hai đều toả, vì sản phẩm bền hơn</td></tr></table>
 ${ktn([6, 7])}
+<h3><i>2</i>Bài toán mẫu: một gam urani bằng mấy tấn than?</h3>${tag('3·2')}
+<div class="tt-ly">
+<p style="margin:0 0 1mm">${m(`${U}+${n0}\\to{}^{144}_{56}\\mathrm{Ba}+{}^{89}_{36}\\mathrm{Kr}+x\\,${n0}`)}; <span class="nw">${m('m_{\\mathrm U}=235{,}0439\\ \\mathrm u')},</span> <span class="nw">${m('m_{\\mathrm n}=1{,}0087\\ \\mathrm u')},</span> <span class="nw">${m('m_{\\mathrm{Ba}}=143{,}9230\\ \\mathrm u')},</span> <span class="nw">${m('m_{\\mathrm{Kr}}=88{,}9176\\ \\mathrm u')};</span> ${uMeV}, ${MeVJ}, ${NA}; than toả <span class="nw">${m('2{,}7\\cdot10^{7}\\ \\mathrm{J/kg}')}.</span> Tìm ${m('x')}, năng lượng một phân hạch, năng lượng 1 g U-235 phân hạch hết toả ra và khối lượng than tương đương.</p>
+<p style="margin:0"><b>Lời giải:</b></p>
+<ul style="margin-top:0"><li>Bảo toàn ${m('A')}: ${m('235+1=144+89+x')} nên ${m('x=3')}; bảo toàn ${m('Z')}: ${m('92=56+36')}, khớp.</li>
+<li>${m('\\Delta m=235{,}0439+1{,}0087-143{,}9230-88{,}9176-3\\cdot1{,}0087=0{,}1859\\ \\mathrm u')}; ${m('W=0{,}1859\\cdot931{,}5\\approx173\\ \\mathrm{MeV}')}.</li>
+<li>${m('N=\\tfrac{1}{235}\\cdot6{,}02\\cdot10^{23}\\approx2{,}56\\cdot10^{21}')} hạt nhân; ${m('E\\approx2{,}56\\cdot10^{21}\\cdot173\\cdot1{,}6\\cdot10^{-13}\\approx7{,}1\\cdot10^{10}\\ \\mathrm J')}, bằng đốt ${m('\\approx2{,}6\\cdot10^{3}')} kg (khoảng 2,6 tấn) than.</li></ul>
+</div>
 ${foot(3)}</section>
 
 <!-- TRANG 4–5: ghi chú sau buổi học (Cornell) -->

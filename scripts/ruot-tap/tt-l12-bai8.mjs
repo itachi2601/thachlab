@@ -85,7 +85,7 @@ ${head('ÁP SUẤT CỦA KHÍ · ĐỘNG NĂNG VÀ NHIỆT ĐỘ')}
 <li>Dùng trung bình của các bình phương tốc độ: ${m('\\overline{v^2}=\\dfrac{v_1^2+v_2^2+\\dots+v_N^2}{N}')}.</li>
 </ul></div>
 <div class="tt-ly"><div class="fx"><div class="ten">Áp suất của khí (N phân tử)</div><div class="fxl">${m('p=\\dfrac13\\rho\\,\\overline{v^2}=\\dfrac23\\mu\\,\\overline{E_d}')}</div>
-<ul class="dn"><li><span class="ky">${mu}</span><span>mật độ phân tử, ${m('\\mu=N/V')} (m⁻³)</span></li><li><span class="ky">${m('\\rho')}</span><span>khối lượng riêng, ${m('\\rho=\\mu m')} (kg/m³)</span></li><li><span class="ky">${Ed}</span><span>động năng tịnh tiến trung bình, ${m('\\overline{E_d}=\\tfrac12m\\overline{v^2}')} (J)</span></li><li><span class="ky">${v2}</span><span>trung bình bình phương tốc độ (m²/s²)</span></li></ul></div></div>
+<ul class="dn"><li><span class="ky">${mu}</span><span>mật độ phân tử, ${m('\\mu=N/V')} (m⁻³)</span></li><li><span class="ky">${m('\\rho')}</span><span>khối lượng riêng, ${m('\\rho=\\mu m')} (kg/m³); dạng theo ${m('\\rho')} là mở rộng</span></li><li><span class="ky">${Ed}</span><span>động năng tịnh tiến trung bình, ${m('\\overline{E_d}=\\tfrac12m\\overline{v^2}')} (J)</span></li><li><span class="ky">${v2}</span><span>trung bình bình phương tốc độ (m²/s²)</span></li></ul></div></div>
 <div class="tt-ly"><ul>
 <li><b>Ví dụ:</b> bình 2,0&nbsp;lít chứa ${m('6{,}02\\cdot10^{22}')} phân tử ${ch('N', 2)}: ${nw(m('\\rho=1{,}4')+' kg/m³')}; với ${nw(m('\\overline{v^2}=2{,}5\\cdot10^5')+' m²/s²')} thì ${nw(m('p\\approx1{,}2\\cdot10^5')+' Pa')}.</li>
 </ul></div>
@@ -102,10 +102,10 @@ ${ktn([3])}
 </div>
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 44mm"><div><ul style="margin-top:0">
 <li><b>Ví dụ:</b> khí trong bóng ở ${dC('80')} (${nw(m('T=353')+' K')}): ${nw(m('\\overline{E_d}=\\tfrac32\\cdot1{,}38\\cdot10^{-23}\\cdot353\\approx7{,}3\\cdot10^{-21}')+' J')}.</li>
-<li>Hệ số ${m('\\tfrac32')}: ba phương tịnh tiến, mỗi phương góp ${m('\\tfrac12kT')}.</li>
+<li>Hệ số ${m('\\tfrac32')}: ba phương tịnh tiến, mỗi phương góp ${m('\\tfrac12kT')} (mở rộng).</li>
 <li>${Ed} chỉ phụ thuộc ${m('T')}: mọi khí ở cùng nhiệt độ có cùng ${Ed}. Nhiệt độ tuyệt đối là số đo động năng trung bình của phân tử.</li>
 </ul></div>${H.phanBo()}</div>
-<div class="chot"><b>Tốc độ căn quân phương:</b> ${m('v_{rms}=\\sqrt{\\overline{v^2}}=\\sqrt{\\dfrac{3kT}{m}}')}. Cùng ${m('T')}, khí nhẹ hơn bay nhanh hơn; nhiệt độ cao hơn, phân tử chạy nhanh hơn.</div>
+<div class="chot"><b>Tốc độ căn quân phương (mở rộng):</b> ${m('v_{rms}=\\sqrt{\\overline{v^2}}=\\sqrt{\\dfrac{3kT}{m}}')}. Cùng ${m('T')}, khí nhẹ hơn bay nhanh hơn; nhiệt độ cao hơn, phân tử chạy nhanh hơn.</div>
 <div class="tt-ly"><ul><li><b>Ví dụ:</b> ở 300&nbsp;K, phân tử helium (${nw(m('m=6{,}64\\cdot10^{-27}')+' kg')}) có ${nw(m('v_{rms}=\\sqrt{3kT/m}\\approx1{,}37\\cdot10^3')+' m/s')}.</li></ul></div>
 <div class="card soft" style="padding:.8mm 3mm"><b>Hằng số dùng trong bài:</b> ${kB}; ${NA}; ${RR}; ${nw(m('T=t+273'))}</div>
 ${foot(2)}</section>

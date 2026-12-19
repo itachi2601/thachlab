@@ -99,7 +99,7 @@ ${head('BA CÁI BẪY · BÀI TOÁN MẪU')}
 <h3><i>1</i>Ba cái bẫy hay sập</h3>${tag('3·1')}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
 <div class="trap"><span><b>“Lực điện luôn cùng chiều đường sức.”</b> Đường sức chỉ chiều lực lên điện tích <b>dương</b>; lực lên electron ngược chiều ${vE}. Xét dấu điện tích trước khi vẽ lực.</span></div>
-<div class="trap"><span><b>“Ra khỏi hai bản vẫn cong tiếp.”</b> Ra khỏi khe thì hết lực: hạt đi <b>thẳng</b> theo vận tốc lúc ra khỏi bản. Góc lệch: ${m('\\tan\\alpha=v_y/v_0')}; màn cách mép ra ${m('D')} thì độ lệch trên màn ${m('Y=y+D\\tan\\alpha')}.</span></div>
+<div class="trap"><span><b>“Ra khỏi hai bản vẫn cong tiếp.”</b> (mở rộng) Ra khỏi khe thì hết lực: hạt đi <b>thẳng</b> theo vận tốc lúc ra khỏi bản. Góc lệch: ${m('\\tan\\alpha=v_y/v_0')}; màn cách mép ra ${m('D')} thì độ lệch trên màn ${m('Y=y+D\\tan\\alpha')}.</span></div>
 <div class="trap"><span><b>Thay ${m('d')} bằng cm hay mm.</b> Đổi ${m('d')} ra mét, ví dụ ${nw('2,0 cm = 0,020 m')}. ${m('E=U/d')} chỉ dùng cho trường đều, không dùng gần mép bản hay cho điện tích điểm.</span></div></div>
 ${ktn([3, 4, 5])}
 <h3><i>2</i>Bài toán mẫu: electron bay qua hai bản</h3>${tag('3·2')}
@@ -136,7 +136,7 @@ ${K.btvn()}
 <div class="fig-side" style="${fs(44)}"><div>${thuThach([
     ['★', `Hai bản cách nhau ${nw('30 cm')}, ${nw(m('U=1500\\ \\mathrm V'))}. Hạt bụi mịn mang điện tích ${nw(m('3{,}2\\cdot10^{-18}\\ \\mathrm C'))}. Tính lực điện lên hạt.`, 2],
     ['★★', `Trong bài toán mẫu ở phần lý thuyết, tính ${m('v_y')} lúc electron ra khỏi bản và góc lệch ${m('\\alpha')} của vận tốc so với ${v0}.`, 4],
-    ['★★★', `Đặt màn cách mép ra của hai bản ${nw(m('D=20\\ \\mathrm{cm}'))}. Vệt sáng trên màn lệch khỏi điểm giữa màn bao nhiêu mm?`, 4],
+    ['★★★', `(Mở rộng) Đặt màn cách mép ra của hai bản ${nw(m('D=20\\ \\mathrm{cm}'))}. Vệt sáng trên màn lệch khỏi điểm giữa màn bao nhiêu mm?`, 4],
   ])}</div>${H.manHinh('Ngoài hai bản không có điện trường.')}</div>
 <h3><i>3</i>Video thí nghiệm</h3>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:0 4mm">${phet([

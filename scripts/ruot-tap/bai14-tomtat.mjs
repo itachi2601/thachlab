@@ -1,4 +1,4 @@
-// BẢN THỬ bố cục "tóm tắt đủ + ghi chú + mẫu/tự làm" cho ruột tập bài 14 (Bài 17 · Hạt nhân và nguyên tử) — thầy đặt hướng 17/12/2026:
+// BẢN THỬ bố cục "tóm tắt đủ + ghi chú + mẫu/tự làm" cho ruột tập bài 14 (in là Bài 21 theo SGK KNTT · Hạt nhân và nguyên tử; bản cũ Bài 17) — thầy đặt hướng 17/12/2026:
 // 1) Lý thuyết viết ĐẦY ĐỦ dạng tóm tắt, không điền khuyết (HS chép từ màn chiếu nên điền khuyết không tạo hiệu ứng tự sinh; bản đủ = chỗ tra đáng tin ở nhà).
 // 2) Trang ghi chú sau buổi học kiểu Cornell: cột trái là câu Trả bài (gấp phần tóm tắt lại, tự trả lời rồi mới mở ra đối chiếu), cột phải dòng kẻ;
 //    trang hai có gợi ý đầu mục (điều thầy nhấn mạnh, chỗ chưa hiểu, bẫy suýt mắc) — trang trắng trơn thì HS 14–18 tuổi thường bỏ không.
@@ -39,7 +39,7 @@ export const tomTatPages = ({ m, head, foot, tag, lines, wl, hinh, rkTable, rkRo
   return `
 <!-- TRANG 1: mục tiêu, dự đoán, cấu tạo hạt nhân, đồng vị -->
 <section class="page">
-${head('BÀI 17 · HẠT NHÂN VÀ NGUYÊN TỬ', 'Vật lí 12 · Chương 4: Vật lí hạt nhân')}
+${head('BÀI 21 · HẠT NHÂN VÀ NGUYÊN TỬ', 'Vật lí 12 · Chương 4: Vật lí hạt nhân')}
 <h3><i>1</i>Mục tiêu</h3>
 <div class="card soft">
 <div style="margin:.3mm 0"><span class="ck"></span>Nêu được hạt nhân gồm <b>prôtôn, nơtron</b> và lực giữ chúng lại</div>
@@ -86,7 +86,7 @@ ${head('MÔ HÌNH RUTHERFORD · KÍCH THƯỚC HẠT NHÂN')}
 <h3><i>1</i>Thí nghiệm tán xạ hạt alpha (1909–1911)</h3>${tag('2·1')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 22mm"><div><ul style="margin-top:0">
 <li><b>Làm:</b> bắn chùm hạt alpha (${m('+2e')}) vào lá vàng mỏng trong buồng chân không; đếm chớp sáng trên màn kẽm sunfua ở nhiều góc lệch.</li>
-<li><b>Thấy:</b> phần lớn hạt đi thẳng; số ít lệch với các góc khác nhau; khoảng 1/8 000 hạt lệch quá ${m('90^\\circ')}; vài hạt bật ngược.</li>
+<li><b>Thấy:</b> phần lớn hạt đi thẳng; số ít lệch với các góc khác nhau; khoảng 1/10 000 hạt lệch quá ${m('90^\\circ')}; vài hạt bật ngược.</li>
 <li><b>Rút ra:</b> mô hình Thomson bị bác bỏ. Điện tích dương và gần hết khối lượng dồn vào một vùng rất nhỏ ở tâm: <b>hạt nhân</b>. Êlectron quá nhẹ (nhẹ hơn hạt alpha hơn 7 000 lần), không làm hạt alpha đổi hướng được.</li>
 </ul></div>${hinh.anh('rutherford-alpha-qua-la-vang.png')}</div>
 <div class="chot"><div class="nhan">Mô hình Rutherford</div>Hạt nhân rất nhỏ mang điện dương ở giữa, êlectron ở vỏ; nguyên tử gần như trống rỗng.</div>
@@ -147,7 +147,7 @@ ${wl('Ghi chú về đề:', 2)}
 <h3><i>2</i>Thử thách phân tầng</h3>
 <div class="fig-side" style="grid-template-columns:1fr 42mm">${box(`<div class="tth"><b>★</b><span>Hạt nhân ${m('{}^{4}_{2}\\mathrm{He}')}: <span class="nw">số prôtôn <span class="fill" style="min-width:10mm"></span>,</span> <span class="nw">số nơtron <span class="fill" style="min-width:10mm"></span></span></span></div>`
   + `<div class="tth"><b>★★</b><span>Vì sao nơtron làm hạt nhân bền hơn?</span></div>` + lines(3)
-  + `<div class="tth"><b>★★★</b><span>Hạt nhân vàng ${m('{}^{197}_{79}\\mathrm{Au}')} chiếm bao nhiêu phần thể tích nguyên tử? <span class="nw">(Bán kính nguyên tử cỡ ${m('10^{-10}')} m.)</span></span></div>` + lines(6))}${hinh.kichThuoc()}</div>
+  + `<div class="tth"><b>★★★</b><span>Hạt nhân vàng ${m('{}^{197}_{79}\\mathrm{Au}')} chiếm bao nhiêu phần thể tích nguyên tử vàng? Cho bán kính hạt nhân vàng <span class="nw">${m('7{,}0\\cdot10^{-15}')} m,</span> bán kính nguyên tử vàng <span class="nw">${m('1{,}4\\cdot10^{-10}')} m.</span></span></div>` + lines(6))}${hinh.kichThuoc()}</div>
 <h3><i>3</i>Mô phỏng PhET</h3>
 ${[['rutherford-scattering', 'Tán xạ Rutherford', wl('Dự đoán:', 1) + wl('Thấy:', 2)], ['isotopes-and-atomic-mass', 'Đồng vị và khối lượng nguyên tử (neon)', wl('Dự đoán:', 1) + wl('Thấy, vì sao 20,18 u:', 2)]]
   .map(([sim, ten, o]) => `<div class="phq"><div class="qr">${qrOf(`https://phet.colorado.edu/sims/html/${sim}/latest/${sim}_all.html?locale=vi`)}</div><div><b>${ten}</b> <span class="hint">· quét mã để mở mô phỏng</span>${o}</div></div>`).join('')}

@@ -20,7 +20,7 @@ export const tomTat = (K, T) => {
   const u = (x, d) => nw(m(`${x}\\ \\mathrm{${d}}`));
   // Kiểm tra nhanh: chép tl-quiz của theory.src.html (Câu 1–7), không in đáp án
   const ktn = ktnTu({
-    1: { de: `Một người trượt thẳng ${u(25, 'm')} theo chiều dương rồi quay lại ${u(15, 'm')} trên cùng đường. Quãng đường ${m('s')} và độ dịch chuyển ${m('d')} là`, ops: [`${m('s=40\\ \\mathrm m')}; ${m('d=10\\ \\mathrm m')}`, `${m('s=10\\ \\mathrm m')}; ${m('d=40\\ \\mathrm m')}`, `${m('s=40\\ \\mathrm m')}; ${m('d=40\\ \\mathrm m')}`, `${m('s=10\\ \\mathrm m')}; ${m('d=10\\ \\mathrm m')}`] },
+    1: { de: `Một người chạy thẳng ${u(25, 'm')} theo chiều dương rồi quay lại ${u(15, 'm')} trên cùng đường. Quãng đường ${m('s')} và độ dịch chuyển ${m('d')} là`, ops: [`${m('s=40\\ \\mathrm m')}; ${m('d=10\\ \\mathrm m')}`, `${m('s=10\\ \\mathrm m')}; ${m('d=40\\ \\mathrm m')}`, `${m('s=40\\ \\mathrm m')}; ${m('d=40\\ \\mathrm m')}`, `${m('s=10\\ \\mathrm m')}; ${m('d=10\\ \\mathrm m')}`] },
     2: { de: `Theo hình trên, vận tốc của xe ${so(4)} là`, ops: [u(3, 'm/s'), u('-3{,}5', 'm/s'), u('0{,}5', 'm/s'), u(-3, 'm/s')] },
     3: { de: 'Đồ thị d–t của một người gồm: đoạn 1 xiên lên, dốc ít; đoạn 2 nằm ngang; đoạn 3 xiên xuống, dốc hơn đoạn 1. Mô tả đúng là', ops: ['đi lên dốc, đi trên đường bằng, rồi xuống dốc.', 'đi chậm ra xa, đứng lại, rồi quay về nhanh hơn.', 'đi chậm, đều, rồi nhanh, cùng một chiều.', 'đi nhanh ra xa, đứng lại, rồi quay về chậm hơn.'], doc: true },
     4: { de: 'Xe chạy trên đường thẳng nằm ngang; đồ thị d–t của xe là một đường thẳng xiên lên. Câu nào đúng?', ops: ['Xe đang leo dốc.', 'Xe đi theo chiều dương, vận tốc không đổi.', 'Xe đang tăng tốc, vì đồ thị đi lên.', 'Xe đi ngược chiều dương.'], doc: true },

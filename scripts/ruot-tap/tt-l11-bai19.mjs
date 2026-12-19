@@ -68,7 +68,7 @@ ${head('LỰC THẾ · THẾ NĂNG ĐIỆN · ĐO THỬ')}
 <li>Đi gấp khúc M → P → N: MP vuông góc đường sức nên ${m('A_{MP}=0')}; PN dọc đường sức dài đúng ${m('d')} nên ${m('A_{PN}=qEd')}: bằng công đi thẳng MN.</li>
 <li>Đường cong chia thành rất nhiều bậc nhỏ: bậc ngang cho công bằng 0, bậc dọc cộng lại đúng bằng ${m('d')}.</li>
 </ul></div>${H.baDuong()}</div>
-<div class="chot"><div class="nhan">Kết luận</div>Công của lực điện chỉ phụ thuộc <b>điểm đầu và điểm cuối</b>, không phụ thuộc đường đi (đúng cho mọi điện trường tĩnh). Đi một vòng kín: ${m('A=0')}. Lực có tính chất này là <b>lực thế</b>: trọng lực, lực đàn hồi, lực điện; lực ma sát không phải lực thế.</div>
+<div class="chot"><div class="nhan">Kết luận</div>Công của lực điện chỉ phụ thuộc <b>điểm đầu và điểm cuối</b>, không phụ thuộc đường đi (đúng cho mọi điện trường tĩnh). Đi một vòng kín: ${m('A=0')}. Lực có tính chất này là <b>lực thế</b> (mở rộng): trọng lực, lực đàn hồi, lực điện; lực ma sát không phải lực thế.</div>
 <h3><i>2</i>Thế năng điện</h3>${tag('2·2')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 42mm"><div><ul style="margin-top:0">
 <li>Thế năng điện của ${m('q')} tại M đặc trưng cho khả năng sinh công của điện trường khi đặt ${m('q')} tại M.</li>

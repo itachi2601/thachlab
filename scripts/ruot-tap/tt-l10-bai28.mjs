@@ -5,7 +5,7 @@
 // Dựng: RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/l10-bai28.mjs → out/ruot-tap-vl10-bai28-tomtat.pdf
 import { hinhL10b28 as H } from './hinh-l10-bai28.mjs';
 
-export const traTT = 'động lượng 1·1 · hệ hai vật 1·2 · xung lượng 2·1 · đo Δp 2·2 · bẫy 3·1 · dạng 1–2 → 7·1–7·2 · dạng 3–4 → 8·1–8·2 · dạng 5 → 9·1';
+export const traTT = 'động lượng 1·1 · hệ hai vật 1·2 · xung lượng 2·1 · đo Δp 2·2 · bẫy 3·1 · bài toán mẫu 3·2 · dạng 1–2 → 7·1–7·2 · dạng 3–4 → 8·1–8·2 · dạng 5 → 9·1';
 
 export const tomTat = (K, T) => {
   const { m, head, foot, tag, off } = K;
@@ -16,7 +16,7 @@ export const tomTat = (K, T) => {
   const kms = (s) => nw(m(`${s}\\ ${KMS}`));
   const P = (n) => n + off;
   // Kiểm tra nhanh: chép tl-quiz của theory.src.html (giữ thứ tự câu), không in đáp án.
-  // Câu 1 sau Động lượng một vật, 2 sau Xung lượng, 3–5 sau ba Bẫy, 6 sau bẫy (câu của bài toán mẫu lực hãm).
+  // Câu 1 sau Động lượng một vật, 2 sau Xung lượng, 3–5 sau ba Bẫy, 6 sau bài toán mẫu (như web).
   const ktn = ktnTu({
     1: { de: `Hành khách ${u('60', 'kg')} ngồi yên trên tàu đang chạy thẳng đều ${u('15', 'm/s')}. Động lượng của hành khách đối với toa tàu và đối với sân ga lần lượt là`,
       ops: [`${m('0')} và ${kms('900')}.`, `${m('900')} và ${kms('900')}.`, `${m('0')} và ${kms('0')}.`, `${m('900')} và ${kms('0')}.`] },
@@ -61,7 +61,7 @@ ${head('BÀI 28 · ĐỘNG LƯỢNG', K.sub)}
 <ul class="dn"><li><span class="ky">${vp}</span><span>động lượng, vector <b>cùng hướng</b> ${vv} (${m(KMS)})</span></li><li><span class="ky">${m('m')}</span><span>khối lượng (kg)</span></li><li><span class="ky">${vv}</span><span>vận tốc (m/s)</span></li></ul></div>
 <ul>
 <li>Động lượng đặc trưng cho khả năng <b>truyền chuyển động</b> khi tương tác với vật khác.</li>
-<li>Động lượng phụ thuộc <b>hệ quy chiếu</b>, vì vận tốc phụ thuộc hệ quy chiếu.</li>
+<li>Động lượng phụ thuộc <b>hệ quy chiếu</b> (mở rộng), vì vận tốc phụ thuộc hệ quy chiếu.</li>
 </ul>
 <div class="vd"><b>Ví dụ:</b> bóng đá ${u('0{,}45', 'kg')} bay ${u('20', 'm/s')} có ${m('p=9')} ${m(KMS)}; xe tải 10 tấn bò ${u('1', 'm/s')} có ${m('p=10\\,000')} ${m(KMS)}.</div>
 </div>
@@ -75,7 +75,7 @@ ${ktn([1])}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 42mm"><div>
 <div class="fx"><div class="ten">Động lượng của hệ</div>${PHv} ${m('=\\vec p_1+\\vec p_2+\\dots')}<div class="fxg">Cộng vector, không cộng số.</div></div>
 <ul>
-<li>Hai vật, ${m('\\alpha')} là góc giữa ${m('\\vec p_1')} và ${m('\\vec p_2')}:<span class="vrk"><span>cùng hướng (${m('\\alpha=0^\\circ')}): ${m('p=p_1+p_2')}</span><span>ngược hướng (${m('\\alpha=180^\\circ')}): ${m('p=|p_1-p_2|')}</span><span>vuông góc (${m('\\alpha=90^\\circ')}): ${m('p=\\sqrt{p_1^2+p_2^2}')}</span><span>góc bất kì: ${m('p^2=p_1^2+p_2^2+2p_1p_2\\cos\\alpha')}</span></span></li>
+<li>Hai vật, ${m('\\alpha')} là góc giữa ${m('\\vec p_1')} và ${m('\\vec p_2')}:<span class="vrk"><span>cùng hướng (${m('\\alpha=0^\\circ')}): ${m('p=p_1+p_2')}</span><span>ngược hướng (${m('\\alpha=180^\\circ')}): ${m('p=|p_1-p_2|')}</span><span>vuông góc (${m('\\alpha=90^\\circ')}): ${m('p=\\sqrt{p_1^2+p_2^2}')}</span><span>góc bất kì (mở rộng): ${m('p^2=p_1^2+p_2^2+2p_1p_2\\cos\\alpha')}</span></span></li>
 <li>${m('\\alpha')} là góc giữa hai vector <b>chung gốc</b> (không phải góc trong tam giác) nên trước ${m('2p_1p_2\\cos\\alpha')} là dấu ${m('+')}.</li>
 <li>Tình huống ở phần Dự đoán: mỗi người ${kms('120')}; cùng lướt một hướng thì ${PH} ${m('=240')}, lướt ngược hướng nhau thì ${PH} ${m('=0')}.</li>
 </ul></div>${H.binhHanh()}</div>
@@ -117,16 +117,22 @@ ${ktn([2])}
 </ul></div>${H.ftDoThi()}</div>
 ${foot(2)}</section>
 
-<!-- TRANG 3: ba cái bẫy + kiểm tra nhanh -->
+<!-- TRANG 3: ba cái bẫy, bài toán mẫu (mục V web) + kiểm tra nhanh -->
 <section class="page">
-${head('BA CÁI BẪY')}
+${head('BA CÁI BẪY · BÀI TOÁN MẪU')}
 <h3><i>1</i>Ba cái bẫy hay sập</h3>${tag('3·1')}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
 <div class="trap"><span><b>Tính ${m('\\Delta p')} bằng hiệu hai độ lớn.</b> Bật ngược lại thì hai vận tốc trái dấu. Xe tới ${u('1', 'm/s')}, bật lại ${u('1', 'm/s')}, chiều dương là chiều tới: ${m('\\Delta p=m(-1-1)=-2m')}, không phải 0.</span></div>
 <div class="trap"><span><b>Cộng động lượng như cộng số.</b> Hai xe giống nhau chạy ngược chiều cùng tốc độ: ${PHv} ${m('=\\vec 0')}, không phải ${m('2mv')}. Góc ${m('\\alpha')} quyết định công thức.</span></div>
 <div class="trap"><span><b>“Đệm mềm làm giảm ${m('\\Delta p')}.”</b> Sai: cùng vật, cùng tốc độ chạm, cùng dừng hẳn thì ${m('\\Delta p')} như nhau; đệm kéo dài ${m('\\Delta t')} nhiều lần nên hợp lực ${m('F')} nhỏ đi đúng ngần ấy lần.</span></div></div>
-${ktn([3, 4, 5, 6])}
-<h3><i>2</i>Trong đời sống</h3>
+${ktn([3, 4, 5])}
+<h3><i>2</i>Bài toán mẫu: bóng đập tường</h3>${tag('3·2')}
+<div class="tt-ly">
+<p style="margin-top:0">Quả bóng đá ${u('0{,}45', 'kg')} bay theo phương ngang ${u('12', 'm/s')}, đập vuông góc vào tường rồi bật ngược lại theo phương cũ với ${u('8', 'm/s')}; thời gian chạm tường ${u('0{,}05', 's')}. Tìm ${m('\\Delta p')} của bóng và lực trung bình do tường tác dụng lên bóng.</p>
+<p><b>Đáp số:</b> chiều dương là chiều bóng bay tới tường: ${m('v_1=12')}, ${m('v_2=-8')} (m/s). ${m('\\Delta p=m(v_2-v_1)=0{,}45\\cdot(-20)=-9{,}0')} ${m(KMS)}; ${m('F=\\Delta p/\\Delta t=-180\\ \\mathrm N')} (tường đẩy bóng ${u('180', 'N')}, hướng ra xa tường).</p>
+</div>
+${ktn([6])}
+<h3><i>3</i>Trong đời sống</h3>
 <div class="tt-ly"><ul>
 <li>Túi khí, đai an toàn, găng đấm bốc, thủ môn thu tay theo đà bóng: kéo dài ${m('\\Delta t')}, lực nhỏ đi.</li>
 <li>Búa đóng đinh làm ngược lại: mặt búa cứng, ${m('\\Delta t')} rất ngắn nên lực lên đinh rất lớn.</li>
@@ -156,7 +162,7 @@ ${K.btvn()}
 <div class="fig-side" style="grid-template-columns:1fr 40mm"><div>${thuThach([
   ['★', `Viên đạn ${u('10', 'g')} bay ${u('800', 'm/s')} và quả bóng ${u('0{,}45', 'kg')} bay ${u('12', 'm/s')}: vật nào có động lượng lớn hơn?`, 2],
   ['★★', `Hai vật có động lượng cùng độ lớn ${kms('6')}, hợp với nhau góc ${m('120^\\circ')} (${m('\\cos120^\\circ=-0{,}5')}). Tìm độ lớn động lượng của hệ.`, 3],
-  ['★★★', `Người ${u('60', 'kg')} rơi từ độ cao ${u('5', 'm')} xuống đệm hơi, dừng hẳn sau ${u('0{,}50', 's')}; ${m('g=9{,}8\\ \\mathrm{m/s^2}')}, tốc độ chạm ${m('v=\\sqrt{2gh}')}. Tìm độ lớn hợp lực trung bình tác dụng lên người. Nếu rơi xuống bê tông, dừng trong ${u('0{,}010', 's')} thì hợp lực trung bình gấp khoảng bao nhiêu lần?`, 6],
+  ['★★★', `Người ${u('60', 'kg')} rơi từ độ cao ${u('5', 'm')} xuống đệm hơi, dừng hẳn sau ${u('0{,}50', 's')}; ${m('g=9{,}8\\ \\mathrm{m/s^2}')}, tốc độ chạm ${m('v=\\sqrt{2gh}')}. Tìm lực trung bình đệm tác dụng lên người. Nếu rơi xuống bê tông, dừng trong ${u('0{,}010', 's')} thì lực trung bình mặt bê tông tác dụng lên người gấp khoảng bao nhiêu lần?`, 6],
 ])}</div>${H.demHoi()}</div>
 <h3><i>3</i>Mô phỏng PhET</h3>
 ${phet([['collision-lab', 'Phòng thí nghiệm va chạm · Phần giới thiệu', '<div class="nd2">Bóng nặng hơn, cùng vận tốc thì động lượng lớn hơn hay nhỏ hơn? Mỗi lần chỉ đổi một đại lượng.</div>' + wl('Dự đoán:', 1) + wl('Thấy:', 2)]])}

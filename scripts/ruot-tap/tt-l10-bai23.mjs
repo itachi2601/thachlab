@@ -203,7 +203,7 @@ ${head('BÀI TẬP MẪU (TIẾP)')}
         `Góc ${m('150^\\circ')}: công của ${vF} xấp xỉ −433 J, là công cản.`,
         `Giảm góc từ ${m('30^\\circ')} về ${m('0^\\circ')} thì công của ${vF} giảm.`]), lines(2))}${H.baGocTT('F = 50 N, s = 10 m.')}</div>
 <h3><i>4</i>Dạng 4 · Công của trọng lực và của ma sát trên dốc ★★</h3>${tag('8·2')}
-<div class="fig-side" style="grid-template-columns:1fr 44mm">${vd('Phần III', `Kéo đều một thùng 20 kg lên dốc nghiêng ${m('30^\\circ')}, thùng đi được 6,0 m dọc dốc; lực ma sát trượt 40 N; lấy ${g10}. Tổng công của trọng lực và lực ma sát tác dụng lên thùng là bao nhiêu jun?`, 5)}${H.docD4('Kéo đều lên dốc.')}</div>
+<div class="fig-side" style="grid-template-columns:1fr 44mm">${vd('Phần III', `Kéo đều một thùng 40 kg lên dốc nghiêng ${m('30^\\circ')}, thùng đi được 6,0 m dọc dốc; lực ma sát trượt 40 N; lấy ${g10}. Tổng công của trọng lực và lực ma sát tác dụng lên thùng là bao nhiêu jun?`, 5)}${H.docD4('Kéo đều lên dốc.')}</div>
 <div class="fig-side" style="grid-template-columns:1fr 44mm">${tl('Phần III', `Một vật 5,0 kg trượt xuống hết dốc dài 8,0 m nghiêng ${m('30^\\circ')}; lực ma sát trượt 6,0 N; lấy ${g10}. Tổng công của trọng lực và lực ma sát tác dụng lên vật là bao nhiêu jun?`, lines(4) + p3())}${H.docTT('Dốc dài 8,0 m, nghiêng 30°.')}</div>
 ${foot(8)}</section>
 <section class="page">

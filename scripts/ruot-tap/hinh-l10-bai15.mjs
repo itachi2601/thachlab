@@ -25,16 +25,19 @@ const oto = (x, y) => `<path d="M${x},${y + 34} L${x},${y + 14} L${x + 18},${y +
 const anhThat = (file, cap) => `<figure class="fig"><img src="${pathToFileURL(resolve(dirname(fileURLToPath(import.meta.url)), '../../book/assets/anh-that', file)).href}" alt="" style="display:block;width:100%;height:auto">${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`;
 
 export const hinhL10b15 = {
-  // Trang 1 · Dự đoán: cùng lực 80 N đẩy hai người khác khối lượng — KHÔNG vẽ gia tốc, không vẽ quãng đường
-  sanBang: (cap = 'Cùng một lực đẩy 80 N vào lưng; băng trơn, ma sát coi bằng 0.') => {
+  // Trang 1 · Dự đoán: cùng lực 80 N đẩy hai người đứng trên ván trượt có bánh xe (sân trường, không dùng sân băng — 19/12/2026)
+  // — KHÔNG vẽ gia tốc, không vẽ quãng đường. Tên khoá giữ "sanBang" để l10-bai15.mjs cũ vẫn gọi được.
+  sanBang: (cap = 'Cùng một lực đẩy 80 N vào lưng; ma sát ở bánh xe coi bằng 0.') => {
     let b = defs('sb1');
+    const van = (x, w) => `<rect x="${x - w / 2}" y="152" width="${w}" height="6" rx="3" fill="#fff" stroke="${INK}" stroke-width="${SW}"/>`
+      + banh(x - w / 2 + 8, 162, 6) + banh(x + w / 2 - 8, 162, 6);
     b += dat(6, 314, 168);
-    b += nguoi(78, 92, 0.72) + T(78, 70, '40 kg', { a: 'middle', w: 700 });
-    b += arr(18, 120, 64, 120, 'sb1', RED) + T(16, 108, '80 N', { c: RED, w: 700 });
-    b += ln(160, 20, 160, 160, GREY, 2, '4 4');
-    b += nguoi(256, 56, 1.08) + T(256, 34, '80 kg', { a: 'middle', w: 700 });
-    b += arr(186, 120, 240, 120, 'sb1', RED) + T(184, 108, '80 N', { c: RED, w: 700 });
-    return wrap('0 0 320 180', b, cap, 'Cùng lực đẩy hai người khối lượng khác nhau');
+    b += nguoi(78, 77, 0.72) + van(78, 44) + T(78, 55, '40 kg', { a: 'middle', w: 700 });
+    b += arr(18, 105, 64, 105, 'sb1', RED) + T(16, 93, '80 N', { c: RED, w: 700 });
+    b += ln(160, 12, 160, 160, GREY, 2, '4 4');
+    b += nguoi(256, 40, 1.08) + van(256, 52) + T(256, 19, '80 kg', { a: 'middle', w: 700 });
+    b += arr(186, 105, 240, 105, 'sb1', RED) + T(184, 93, '80 N', { c: RED, w: 700 });
+    return wrap('0 0 320 180', b, cap, 'Cùng lực đẩy hai người đứng trên ván trượt có bánh xe');
   },
   // Trang 1 · ảnh thực tế (chú thích không nêu kết luận a = F/m)
   xeTruotBang: (cap = 'Xuất phát xe trượt băng: cả đội đẩy thật mạnh trong vài giây đầu rồi mới nhảy lên xe.') =>

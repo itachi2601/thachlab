@@ -6,7 +6,7 @@
 //   A_P = +75 kJ (S); v_B² = 100 + 2·10·15 = 400 → 20 m/s (Đ).
 import { hinhB25 as H } from './hinh-l10-bai25.mjs';
 
-export const traTT = 'động năng 1·1 · định lí động năng 1·2 · khúc gỗ trượt 1·3 · thế năng 2·1 · công trọng lực 2·2 · con lắc 2·3 · bẫy 3·1 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1';
+export const traTT = 'động năng 1·1 · định lí động năng 1·2 · khúc gỗ trượt 1·3 · thế năng 2·1 · công trọng lực 2·2 · con lắc 2·3 · bẫy 3·1 · bài toán mẫu 3·2 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1';
 
 export const tomTat = (K, T) => {
   const { head, foot, tag } = K;
@@ -16,7 +16,7 @@ export const tomTat = (K, T) => {
   const u = (s) => nw(K.m(s));   // số + đơn vị không gãy dòng
   const g10 = u('g=10\\ \\mathrm{m/s^2}');
   const Wd = m('W_\\mathrm{d}'), Wt = m('W_\\mathrm{t}');
-  // Kiểm tra nhanh: chép tl-quiz của theory.src.html (câu 1–7), không in đáp án; câu 7 viết lại đủ dữ kiện (trên web nối tiếp bài toán mẫu)
+  // Kiểm tra nhanh: chép tl-quiz của theory.src.html (câu 1–7), không in đáp án; câu 7 viết lại đủ dữ kiện, in sau bài toán mẫu (như web)
   const ktn = ktnTu({
     1: { de: `Một học sinh ${u('50\\ \\mathrm{kg}')} chạy nước rút với tốc độ ${u('8\\ \\mathrm{m/s}')}. Động năng của học sinh đó là`, ops: [u('200\\ \\mathrm J'), u('3200\\ \\mathrm J'), u('400\\ \\mathrm J'), u('1600\\ \\mathrm J')] },
     2: { de: `Ô tô ${u('1000\\ \\mathrm{kg}')} đang chạy ${u('72\\ \\mathrm{km/h}')} thì phanh. Lực hãm không đổi ${u('5000\\ \\mathrm N')}. Quãng đường từ lúc phanh đến lúc dừng là`, ops: [u('40\\ \\mathrm m'), u('80\\ \\mathrm m'), u('518{,}4\\ \\mathrm m'), u('2\\ \\mathrm m')] },
@@ -122,15 +122,22 @@ ${head('THẾ NĂNG · CÔNG CỦA TRỌNG LỰC')}
 ${ktn([3])}
 ${foot(2)}</section>
 
-<!-- TRANG 3: ba cái bẫy + Kiểm tra nhanh 4–7 -->
+<!-- TRANG 3: ba cái bẫy, bài toán mẫu (mục V web) + Kiểm tra nhanh 4–7 -->
 <section class="page">
-${head('BA CÁI BẪY')}
+${head('BA CÁI BẪY · BÀI TOÁN MẪU')}
 <h3><i>1</i>Ba cái bẫy hay sập</h3>${tag('3·1')}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
 <div class="trap"><span><b>“Tốc độ gấp đôi thì động năng gấp đôi.”</b> Sai: ${Wd} và quãng phanh tỉ lệ với ${m('v^2')}. Lập tỉ số tốc độ rồi bình phương: xe đạp từ 10 lên 20 km/h thì quãng phanh từ 2 m thành 8 m, không phải 4 m.</span></div>
 <div class="trap"><span><b>“Thế năng là con số cố định của vật.”</b> Sai: đổi mốc thì ${Wt} đổi, ghi thế năng phải nói rõ mốc. Hiệu thế năng và công trọng lực thì không đổi.</span></div>
 <div class="trap"><span><b>“Định lí động năng chỉ tính công lực kéo.”</b> Sai: cộng công mọi ngoại lực, kể cả công âm của ma sát, lực cản, công trọng lực khi lên dốc; lực vuông góc đường đi có công bằng 0.</span></div></div>
-${ktn([4, 5, 6, 7])}
+${ktn([4, 5, 6])}
+<h3><i>2</i>Bài toán mẫu: toa tàu lượn ${u('400\\ \\mathrm{kg}')}</h3>${tag('3·2')}
+<div class="tt-ly">
+<p style="margin-top:0">Toa tàu lượn cùng hành khách nặng ${u('400\\ \\mathrm{kg}')} qua điểm ${m('A')} cao ${u('18\\ \\mathrm m')} so với mặt đất với tốc độ ${u('10\\ \\mathrm{m/s}')}, rồi lao xuống điểm ${m('B')} cao ${u('3\\ \\mathrm m')}. Bỏ qua ma sát và lực cản, ${g10}. a) Mốc thế năng ở mặt đất: tính thế năng tại ${m('A')}, ${m('B')}. b) Công của trọng lực từ ${m('A')} đến ${m('B')}. c) Tốc độ của toa tại ${m('B')}.</p>
+<p><b>Đáp số:</b> a) ${m('W_{\\mathrm tA}=mgz_A=72\\,000\\ \\mathrm J')}; ${m('W_{\\mathrm tB}=12\\,000\\ \\mathrm J')}. b) ${m('A_P=W_{\\mathrm tA}-W_{\\mathrm tB}=60\\,000\\ \\mathrm J')}.</p>
+<p>c) Định lí động năng: ${m('v_B^2=v_A^2+2g(z_A-z_B)=100+300=400')} ⇒ ${m('v_B=20\\ \\mathrm{m/s}')}. Đổi mốc thế năng thì ${m('A_P')} và ${m('v_B')} không đổi.</p>
+</div>
+${ktn([7])}
 ${foot(3)}</section>
 
 <!-- TRANG 4–5: ghi chú sau buổi học (Cornell) -->

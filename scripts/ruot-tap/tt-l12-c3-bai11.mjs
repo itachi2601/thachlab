@@ -16,11 +16,12 @@
 //           · tổng hợp Đ Đ S Đ (B = 1,02e-3·9,81/(2,0·0,05) = 0,1001 T; 3,0 A đảo chiều: −1,53 g; δ = 0,98 + 2,5 + 1,0 = 4,48 %).
 //   Ví dụ (không in đáp án): D1 B (cân giảm → nam châm bị kéo lên → lực lên dây hướng xuống) · D2 D · D3 1,80e-3·9,81/(3,0·0,06) = 0,0981 T → 98
 //           · D4 TB 0,120, Δ = 0,0015 T → 1,5 mT · D5 0,83 + 2,5 + 1,0 = 4,33 % → 4,3 · D6 k = 0,408 g/A → B = 0,1001 T → 100 · D7 Đ S Đ Đ.
+//   Bài toán mẫu (web mục V, thêm 19/12): F = 2,403·10⁻² N, B = 0,1202 T; δB = 0,41 + 1,25 + 1,0 = 2,66 % → ΔB = 0,003 T; 2,0 A → 1,225 ≈ 1,23 g.
 //   Thử thách: ★ 0,1185 → 0,119 T · ★★ 2,04 A ≈ 2,0 A · ★★★ F = 20·0,12·0,50·0,040 = 0,048 N → 4,89 g ≈ 4,9 g.
 //   Kiểm tra nhanh câu 4: 1,0 A: 2,0 + 5,0 + 1,25 ≈ 8,3 %; 5,0 A: 0,4 + 1,0 + 1,25 ≈ 2,7 %. Câu 6: sin 60° = 0,866.
 import { hinhL12c3b11 as H } from './hinh-l12-c3-bai11.mjs';
 
-export const traTT = 'dụng cụ 1·1 · cơ sở lí thuyết 1·2 · các bước 2·1 · giá đỡ riêng 2·2 · bảng số liệu 3·1 · xử lí, sai số 3·2 · bẫy 3·3 · dạng 1–3 → 7·1 · dạng 4–6 → 8·1 · dạng 7, tổng hợp → 9·1';
+export const traTT = 'dụng cụ 1·1 · cơ sở lí thuyết 1·2 · các bước 2·1 · giá đỡ riêng 2·2 · bảng số liệu 3·1 · xử lí, sai số 3·2 · bẫy 3·3 · bài toán mẫu 3·4 · dạng 1–3 → 7·1 · dạng 4–6 → 8·1 · dạng 7, tổng hợp → 9·1';
 
 export const tomTat = (K, T) => {
   const { m, head, foot, tag, off } = K;
@@ -130,6 +131,14 @@ ${ktn([4])}
 <div class="trap"><span><b>“Cân đo lực lên dây”.</b> Sai: dây không nằm trên cân; cân đo phản lực lên nam châm. Cân tăng thì nam châm bị ép xuống, lực từ lên dây hướng <b>lên</b>.</span></div>
 <div class="trap"><span><b>“Dây lệch một chút không sao”.</b> Dây hợp đường sức góc ${m('\\theta')}: ${nw(m('F=BIl\\sin\\theta'))}. Vẫn dùng công thức vuông góc thì ${Bm} tính ra <b>nhỏ hơn</b> thật.</span></div></div>${H.gocV('Dây hợp với đường sức góc θ.')}</div>
 ${ktn([5, 6])}
+<h3><i>4</i>Bài toán mẫu: tính ${Bm} và sai số</h3>${tag('3·4')}
+<div class="tt-ly">
+<p style="margin:0 0 1mm">Cân dòng điện, cạnh khung ${cm('l=5{,}0')}; với ${A_('I=4{,}0')} cân tăng ${G_('2{,}45')}; ${dc}; ${g981}. Tính ${Bm}, sai số tương đối và viết kết quả; giảm dòng xuống ${A_('2{,}0')} thì cân chỉ bao nhiêu?</p>
+<p style="margin:0"><b>Lời giải:</b></p>
+<ul style="margin-top:0"><li>${nw(m('F=\\Delta m\\,g=2{,}45\\cdot10^{-3}\\cdot9{,}81\\approx2{,}40\\cdot10^{-2}\\ \\mathrm N'))}; ${nw(m('B=\\dfrac{F}{Il}=\\dfrac{2{,}40\\cdot10^{-2}}{4{,}0\\cdot0{,}050}\\approx0{,}120\\ \\mathrm T'))}.</li>
+<li>${nw(m('\\delta B\\approx\\tfrac{0{,}01}{2{,}45}+\\tfrac{0{,}05}{4{,}0}+\\tfrac{0{,}5}{50}\\approx0{,}4\\,\\%+1{,}25\\,\\%+1{,}0\\,\\%\\approx2{,}7\\,\\%'))}; ${nw(m('\\Delta B\\approx0{,}003\\ \\mathrm T'))}: ${nw(m('B=(0{,}120\\pm0{,}003)\\ \\mathrm T'))}.</li>
+<li>${dm} tỉ lệ với ${I}: ở 2,0 A cân chỉ ${nw(m('2{,}45/2\\approx1{,}23\\ \\mathrm g'))}. Ra ${Bm} cỡ ${m('10^{2}')} T là quên đổi gam sang kilôgam.</li></ul>
+</div>
 ${foot(3)}</section>
 
 <!-- TRANG 4–5: ghi chú sau buổi học (Cornell) -->

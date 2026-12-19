@@ -2,7 +2,8 @@
 // Nội dung theo content/lesson-samples/l10-chuyen-dong-thang-bien-doi-deu/theory.src.html (bản khớp SGK KNTT 17/12: mở bài quãng phanh 36/72 km/h,
 // II.1–II.5, thí nghiệm xe lăn qua cổng quang điện, bảng quãng phanh, ba bẫy, bài toán mẫu ô tô đuổi xe máy) + scripts/data/bai-tap-mau/54.json (6 dạng).
 // Bài không có PhET → QR trỏ hai video thí nghiệm của bài (xe lăn qua cổng quang điện, hai xe cùng phanh).
-// Đáp số tự làm / tổng hợp / thử thách tính bằng Python 18/12/2026.
+// Đáp số tự làm / tổng hợp / thử thách tính bằng Python 18/12/2026. Ví dụ Dạng 1, 3, 4 đổi số theo 54.json 19/12/2026 (khớp lời giải web chiếu):
+// D1 tàu 20 m/s, 0,5 m/s², 30 s → s = 825 m (B); D3 54 km/h, vết 37,5 m → a = −3, t = 5 s, v(2 s) = 9, s(7 s) = 37,5 → Đ-S-Đ-S; D4 → a = 2, giây thứ 8: 18 m.
 // Dùng: RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/l10-bai9.mjs → out/ruot-tap-vl10-bai9-tomtat.pdf
 import { hinhL10b9 as H } from './hinh-l10-bai9.mjs';
 
@@ -164,8 +165,8 @@ ${foot(6)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU', 'Đề theo cấu trúc đề thi tốt nghiệp THPT: Phần I chọn A–D, Phần II Đúng/Sai, Phần III trả lời ngắn')}
 <h3><i>1</i>Dạng 1 · Tăng tốc đều: vận tốc và quãng đường ★</h3>${tag('7·1')}
-${vd('Phần I', `Một ô tô đang chạy thẳng với vận tốc ${ms(10)} thì tăng tốc đều với gia tốc ${ms2('0{,}8')} trong ${sec(10)}. Quãng đường ô tô đi được trong ${sec(10)} đó là`
-  + p1([mm(100), mm(140), mm(40), mm(180)]), 0)}
+${vd('Phần I', `Một đoàn tàu đang chạy thẳng với vận tốc ${ms(20)} thì tăng tốc đều với gia tốc ${ms2('0{,}5')} trong ${sec(30)}. Quãng đường tàu đi được trong ${sec(30)} đó là`
+  + p1([mm(600), mm(825), mm(225), mm(1050)]), 0)}
 ${tl('Phần III', `Đoàn tàu đang chạy thẳng với vận tốc ${kmh(36)} thì tăng tốc đều với gia tốc ${ms2('0{,}2')}. Quãng đường tàu đi được trong ${sec(20)} kể từ lúc tăng tốc là bao nhiêu mét?`, lines(3) + p3())}
 <h3><i>2</i>Dạng 2 · Đọc đồ thị ${m('v')}–${m('t')}: gia tốc và quãng đường ★</h3>${tag('7·2')}
 ${vd('Phần II', `<div class="fig-side" style="grid-template-columns:1fr 44mm"><div>Một xe chuyển động thẳng theo một chiều, đồ thị vận tốc – thời gian gồm ba đoạn thẳng như hình. Chọn chiều dương là chiều chuyển động.</div>${sm(H.d2(), 44)}</div>`
@@ -178,15 +179,15 @@ ${foot(7)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
 <h3><i>3</i>Dạng 3 · Phanh tới dừng: gia tốc, thời gian, quãng đường ★★</h3>${tag('8·1')}
-${vd('Phần II', `Một xe máy đang chạy thẳng với vận tốc ${kmh(54)} thì phanh gấp, chuyển động chậm dần đều và dừng lại sau khi để lại vết phanh dài ${mm('22{,}5')}. Chọn chiều dương là chiều chuyển động.`
-  + p2([`Gia tốc của xe là ${ms2(-5)}.`,
-        `Thời gian từ lúc phanh đến lúc dừng là ${sec('4{,}5')}.`,
-        `Sau ${sec(2)} kể từ lúc phanh, vận tốc của xe là ${ms(5)}.`,
-        `Quãng đường xe đi được trong ${sec(4)} kể từ lúc phanh là ${mm(20)}.`]), 6)}
+${vd('Phần II', `Một xe máy đang chạy thẳng với vận tốc ${kmh(54)} thì phanh gấp, chuyển động chậm dần đều và dừng lại sau khi để lại vết phanh dài ${mm('37{,}5')}. Chọn chiều dương là chiều chuyển động.`
+  + p2([`Gia tốc của xe là ${ms2(-3)}.`,
+        `Thời gian từ lúc phanh đến lúc dừng là ${sec('2{,}5')}.`,
+        `Sau ${sec(2)} kể từ lúc phanh, vận tốc của xe là ${ms(9)}.`,
+        `Quãng đường xe đi được trong ${sec(7)} kể từ lúc phanh là ${mm('31{,}5')}.`]), 6)}
 ${tl('Phần I', `Ô tô đang chạy thẳng với vận tốc ${kmh(72)} thì phanh, chuyển động chậm dần đều với gia tốc có độ lớn ${ms2(4)}. Quãng đường ô tô đi được trong ${sec(6)} kể từ lúc phanh là`
   + p1([mm(48), mm(50), mm(120), mm(192)]), wl('Lời giải ngắn:', 2) + chon())}
 <h3><i>4</i>Dạng 4 · Quãng đường trong giây thứ ${m('n')} ★★</h3>${tag('8·2')}
-${vd('Phần III', `Một vật chuyển động thẳng nhanh dần đều với vận tốc ban đầu ${ms(2)}. Trong giây thứ 3 (kể từ lúc bắt đầu chuyển động), vật đi được ${mm('4{,}5')}. Quãng đường vật đi được trong giây thứ 6 là bao nhiêu mét?`, 5)}
+${vd('Phần III', `Một vật chuyển động thẳng nhanh dần đều với vận tốc ban đầu ${ms(3)}. Trong giây thứ 5 (kể từ lúc bắt đầu chuyển động), vật đi được ${mm(12)}. Quãng đường vật đi được trong giây thứ 8 là bao nhiêu mét?`, 5)}
 ${tl('Phần III', `Một vật chuyển động thẳng nhanh dần đều từ trạng thái nghỉ. Trong giây thứ 4, vật đi được ${mm(5)}. Quãng đường vật đi được trong ${sec(5)} đầu là bao nhiêu mét (làm tròn kết quả đến chữ số hàng phần mười)?`, lines(4) + p3())}
 ${foot(8)}</section>
 <section class="page">

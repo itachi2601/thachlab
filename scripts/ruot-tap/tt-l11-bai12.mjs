@@ -83,7 +83,7 @@ ${head('ĐẾM CỰC ĐẠI, CỰC TIỂU · KHE YOUNG')}
 </ul><ul>
 <li><b>Vì sao có bất đẳng thức:</b> M nằm giữa A và B nên ${m('|d_2-d_1|\\lt AB')}; thay ${m('d_2-d_1=k\\lambda')} rồi chia cho ${L}.</li>
 </ul></div>${H.vanAB()}</div>
-<div class="fx"><div class="ten">Số cực đại, cực tiểu trên đoạn AB (cùng pha, không lấy hai đầu A, B)</div>
+<div class="fx"><div class="ten">Số cực đại, cực tiểu trên đoạn AB (mở rộng; cùng pha, không lấy hai đầu A, B)</div>
 <div class="fxl">Cực đại: ${m('-\\dfrac{AB}{\\lambda}\\lt k\\lt \\dfrac{AB}{\\lambda}')} &nbsp;&nbsp;·&nbsp;&nbsp; Cực tiểu: ${m('-\\dfrac{AB}{\\lambda}-\\dfrac12\\lt k\\lt \\dfrac{AB}{\\lambda}-\\dfrac12')}</div>
 <div class="fxg">${m('k')} nguyên; số giá trị ${m('k')} thoả bất đẳng thức là số điểm cực đại (cực tiểu) trên AB.</div></div>
 <div class="vd"><b>Ví dụ:</b> ${nw(m('AB=5\\ \\mathrm{cm}'))}, ${nw(m('\\lambda=2\\ \\mathrm{cm}'))} nên ${m('\\tfrac{AB}{\\lambda}=2{,}5')}. Cực đại: ${m('k=-2,\\dots,2')}, có 5 điểm. Cực tiểu: ${m('-3\\lt k\\lt 2')}, có 4 điểm.</div>

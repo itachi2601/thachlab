@@ -1,6 +1,6 @@
 // Ruột tập bố cục TÓM TẮT · VL10 Bài 31 · Động học của chuyển động tròn đều (lesson 76) — theo brief scripts/ruot-tap/BRIEF-tom-tat.md (18/12/2026),
 // mẫu bai14-tomtat.mjs (bài 17 VL12). Nội dung lấy từ content/lesson-samples/l10-chuyen-dong-tron-deu/theory.src.html (bản khớp SGK KNTT 17/12)
-// + scripts/data/bai-tap-mau/76.json (5 dạng). Bài không có PhET → QR trỏ hai clip thí nghiệm dựng lại của bài (đội hình xoay, giọt nước).
+// + scripts/data/bai-tap-mau/76.json (5 dạng). Bài không có PhET → QR trỏ hai clip thí nghiệm dựng lại của bài (đĩa xoay lò vi sóng, giọt nước); clip tn-l10-trondeu-01 đã gỡ khỏi web.
 // Đáp số tự làm / tổng hợp / thử thách tính bằng Python 18/12/2026:
 //   D1 θ = 100/50 = 2,0 rad (A) · D2 T = 0,25 s, ω = 8π, θ(0,10 s) = 0,8π rad = 144° · D3 ω = 40π, θ(10 ms) = 0,4π rad = 72°
 //   D4 ω = 6π ≈ 18,85 rad/s, v(0,30 m) ≈ 5,65 → 5,7 m/s · D5 n₂ = 3000·0,25/0,30 = 2500 vòng/phút
@@ -141,7 +141,7 @@ ${K.btvn()}
   ]))}${H.traiDat('Hà Nội (H) ở vĩ độ 21°, quay quanh trục Bắc–Nam.')}</div>
 <h3><i>3</i>Video thí nghiệm</h3>
 ${phet([
-    [clip('01-20261203'), 'Đội hình xoay một vòng', wl('Dự đoán: người cách tâm 6 m nhanh gấp mấy lần người cách tâm 4 m?', 1) + wl('Thấy:', 1)],
+    [clip('03-20261127'), 'Đĩa xoay lò vi sóng: đo chu kì', wl('Dự đoán: 3 vòng hết khoảng 30 s; băng dính đang ở ngay mốc, sau 5 s nó ở đâu?', 1) + wl('Thấy:', 1)],
     [clip('04-20261203'), 'Giọt nước trên bánh xe đạp đang quay', wl('Dự đoán: giọt rời vành bay hướng nào?', 1) + wl('Thấy:', 1)],
   ])}
 ${foot(6)}</section>

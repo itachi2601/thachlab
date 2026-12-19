@@ -48,10 +48,10 @@ ${H.sieuThi()}</div>
 <h3><i>3</i>Nhiễm điện và thuyết electron</h3>${tag('1·1')}
 <div class="tt-ly"><ul style="margin-top:0">
 <li>Quy ước dấu: thuỷ tinh cọ lụa nhiễm điện <b>dương</b>; nhựa cọ len nhiễm điện <b>âm</b>.</li>
-<li>Nguyên tử bình thường trung hoà (tổng điện tích bằng 0). Electron nhẹ, linh động, dễ rời nguyên tử.</li>
+<li><b>Thuyết electron</b> (mở rộng): nguyên tử bình thường trung hoà (tổng điện tích bằng 0). Electron nhẹ, linh động, dễ rời nguyên tử.</li>
 <li><b>Thừa electron: âm · thiếu electron: dương.</b> Điện tích luôn là bội của điện tích nguyên tố: ${nw(m('|q|=n|e|'))}, ${eC}.</li>
 </ul></div>
-<table class="gon"><tr><th style="width:30mm">Cách nhiễm điện</th><th>Kết quả</th><th>Electron</th></tr>
+<table class="gon"><tr><th style="width:40mm">Cách nhiễm điện (ngoài SGK)</th><th>Kết quả</th><th>Electron</th></tr>
 <tr><td>Cọ xát</td><td>hai vật nhiễm điện trái dấu</td><td>sang vật kia</td></tr>
 <tr><td>Tiếp xúc</td><td>cùng dấu vật đã nhiễm điện</td><td>qua chỗ chạm</td></tr>
 <tr><td>Hưởng ứng</td><td>đầu gần trái dấu vật kia, đầu xa cùng dấu</td><td>chỉ dời chỗ</td></tr></table>
@@ -67,7 +67,7 @@ ${foot(1)}</section>
 <!-- TRANG 2: bảo toàn điện tích, định luật Coulomb, cân điện tử -->
 <section class="page">
 ${head('BẢO TOÀN ĐIỆN TÍCH · ĐỊNH LUẬT COULOMB')}
-<h3><i>1</i>Bảo toàn điện tích</h3>${tag('2·1')}
+<h3><i>1</i>Bảo toàn điện tích (mở rộng)</h3>${tag('2·1')}
 <div class="tt-ly"><ul style="margin-top:0">
 <li><b>Hệ cô lập</b> (không trao đổi điện tích với bên ngoài): <b>tổng đại số</b> điện tích không đổi. Tổng đại số: cộng giữ nguyên dấu + và −.</li>
 </ul></div>
@@ -129,7 +129,7 @@ ${ktn([3])}
 <div class="trap"><span><b>Chạm rồi tách: cộng độ lớn.</b> Cộng có dấu: ${uC('+8')} chạm ${uC('-4')} → mỗi quả ${uC('+2')}, không phải ${uC('6')}.</span></div>
 <div class="trap"><span><b>“Điện tích lớn hơn đẩy mạnh hơn.”</b> Hai lực giữa ${q1}, ${q2} là cặp lực theo định luật III Newton: bằng độ lớn, ngược chiều.</span></div></div>
 ${ktn([4, 5, 6])}
-<h3><i>4</i>Bài toán mẫu: hai quả cầu treo</h3>${tag('3·4')}
+<h3><i>4</i>Bài toán mẫu: hai quả cầu treo (mở rộng)</h3>${tag('3·4')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 46mm"><div>
 <p style="margin-top:0">Hai quả cầu nhỏ giống nhau, mỗi quả ${nw('0,1 g')}, treo vào cùng một điểm bằng hai dây mảnh cách điện dài bằng nhau. Tích điện bằng nhau, chúng đẩy nhau; khi cân bằng hai dây hợp nhau ${m('90^\\circ')}, hai quả cách nhau ${cm('6')}; ${g10}. Tìm độ lớn điện tích mỗi quả.</p>
 <ul>

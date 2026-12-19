@@ -90,7 +90,7 @@ ${ktn([2])}
 <tr><td>${m('\\pm A\\sqrt3/2')}</td><td>${m('v_{\\max}/2')}</td><td>${m('a_{\\max}\\sqrt3/2')}</td></tr>
 <tr><td>${m('\\pm A')}</td><td>0</td><td>${m('a_{\\max}')}</td></tr></table></div>
 <div class="tt-ly"><ul><li>Dấu của ${m('v')} theo chiều chuyển động, không theo dấu ${m('x')}; ${m('a')} luôn trái dấu ${m('x')}. Trong bảng, ${m('a_{\\max}')} là độ lớn ${m('A\\omega^2')}.</li></ul></div>
-<h3><i>3</i>Hệ thức độc lập với thời gian</h3>${tag('2·3')}
+<h3><i>3</i>Hệ thức độc lập với thời gian (mở rộng)</h3>${tag('2·3')}
 <div class="fx"><div class="ten">Hệ thức không chứa t</div>
 <div class="fxl">${m('\\begin{aligned}A^2&=x^2+\\dfrac{v^2}{\\omega^2}\\\\ A^2&=\\dfrac{v^2}{\\omega^2}+\\dfrac{a^2}{\\omega^4}\\\\ a&=-\\omega^2x\\end{aligned}')}</div>
 <div class="fxg">Đồ thị ${m('x')}–${m('v')} và ${m('v')}–${m('a')} là elip; đồ thị ${m('a')}–${m('x')} là đoạn thẳng qua gốc. Gốc: hai đại lượng vuông pha, biên độ ${m('M')}, ${m('N')} thì ${m('(m/M)^2+(n/N)^2=1')}.</div></div>
@@ -101,7 +101,7 @@ ${foot(2)}</section>
 <!-- TRANG 3: thời gian tới mốc, bẫy, bài toán mẫu, đời sống -->
 <section class="page">
 ${head('THỜI GIAN TỚI MỐC · BẪY · BÀI TOÁN MẪU')}
-<h3><i>1</i>Thời gian tới vị trí đặc biệt</h3>${tag('3·1')}
+<h3><i>1</i>Thời gian tới vị trí đặc biệt (mở rộng)</h3>${tag('3·1')}
 <div class="tt-ly"><ul style="margin-top:0"><li>${m('x=A\\cos\\theta')}: tại O thì ${m('|\\theta|=\\pi/2')}, tại ${m('A/2')} thì ${m('|\\theta|=\\pi/3')}. Góc quét ${m('\\pi/2-\\pi/3=\\pi/6')}, nên ${m('\\Delta t=\\dfrac{\\pi/6}{2\\pi}T=\\dfrac{T}{12}')}.</li></ul></div>
 <div class="two"><table class="gon"><tr><th>Từ O tới</th><th>Thời gian ngắn nhất</th></tr>
 <tr><td>${m('\\pm A/2')}</td><td>${m('T/12')}</td></tr>

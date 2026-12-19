@@ -1,6 +1,6 @@
 // Ruột tập bố cục TÓM TẮT (thầy chốt 17–18/12/2026, mẫu bai14-tomtat.mjs, tt-l10-bai9.mjs) cho VL10 Bài 13 · Tổng hợp và phân tích lực. Cân bằng lực (lesson 58).
 // Nội dung theo content/lesson-samples/l10-tong-hop-phan-tich-luc/theory.src.html (bản khớp SGK KNTT 17/12: mở bài hai dây kéo xe, II.1–II.6,
-// thí nghiệm vòng nhẫn + bảng số liệu mẫu, thí nghiệm ván nghiêng, ba bẫy, bài toán mẫu đèn treo) + scripts/data/bai-tap-mau/58.json (6 dạng).
+// thí nghiệm vòng nhẫn + bảng số liệu mẫu, thí nghiệm ván nghiêng, ba bẫy, bài toán mẫu hai bạn kéo xe + đèn treo; Kiểm tra nhanh câu đèn và Thử thách ★ chép số web 19/12/2026) + scripts/data/bai-tap-mau/58.json (6 dạng).
 // Bài không có PhET → QR trỏ hai video thí nghiệm của bài (quả nặng trên ván nghiêng, treo vật bằng hai dây có lực kế).
 // Đáp số tự làm / tổng hợp / thử thách tính bằng Python 18/12/2026.
 // Dùng: RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/l10-bai13.mjs → out/ruot-tap-vl10-bai13-tomtat.pdf
@@ -30,8 +30,8 @@ export const tomTat = (K, T) => {
     5: { de: `Quyển sách nằm yên trên bàn. Lực nào là phản lực (định luật III) của trọng lực ${m('\\vec P')} (Trái Đất hút sách)?`,
       ops: [`Phản lực ${m('\\vec N')} của mặt bàn lên sách.`, 'Lực sách ép xuống mặt bàn.', 'Lực ma sát nghỉ giữa sách và bàn.', 'Lực sách hút Trái Đất.'], doc: true },
     6: { de: `Thùng ${kg(5)} đặt trên dốc nghiêng ${dg(30)}, lấy ${g10}. Thành phần trọng lực kéo thùng dọc theo dốc là`, ops: [N(25), N(50), N('43{,}3'), N(5)] },
-    7: { de: `Đèn ${N(30)} treo đối xứng bằng hai dây; đổi dây dài hơn nên góc giữa hai dây giảm từ ${dg(100)} còn ${dg(40)}. Lực căng mỗi dây`,
-      ops: ['tăng lên.', 'không đổi, vì trọng lượng đèn không đổi.', 'giảm xuống.', `luôn bằng ${N(15)}, vì mỗi dây đỡ một nửa.`], doc: true },
+    7: { de: `Đèn ${N(20)} vẫn treo đối xứng; đổi dây dài hơn nên góc giữa hai dây giảm từ ${dg(120)} còn ${dg(60)}. Lực căng mỗi dây`,
+      ops: ['tăng lên.', 'không đổi, vì trọng lượng đèn không đổi.', 'giảm xuống.', `luôn bằng ${N(10)}, vì mỗi dây đỡ một nửa.`], doc: true },
   });
 
   return `
@@ -132,9 +132,11 @@ ${ktn([3])}
 <div class="trap"><span><b>Nhầm cân bằng với lực – phản lực.</b> Hai lực cân bằng đặt lên <b>cùng một vật</b>. Lực – phản lực đặt lên <b>hai vật khác nhau</b> (“A lên B”, “B lên A”).</span></div>
 <div class="trap"><span><b>Nhầm sin, cos trên dốc.</b> Góc giữa ${m('\\vec P')} và phương vuông góc dốc bằng ${m('\\alpha')}; thành phần dọc dốc đối diện góc ấy.</span></div></div>
 ${ktn([4, 5, 6])}
-<h3><i>5</i>Bài toán mẫu: đèn treo bằng hai dây</h3>${tag('3·5')}
+<h3><i>5</i>Bài toán mẫu: hai bạn kéo xe · đèn treo bằng hai dây</h3>${tag('3·5')}
 <div class="tt-ly"><div>
-<p style="margin-top:0">Đèn khối lượng ${kg('2{,}0')} treo trần bằng hai dây đối xứng, hai dây hợp nhau góc ${dg(60)}. Lấy ${g10}. Tính lực căng của mỗi dây.</p>
+<p style="margin-top:0"><b>Bài 1.</b> Hai bạn kéo một xe đẩy trên sàn nhẵn: dây bạn A kéo ${N(30)} về phía đông, dây bạn B kéo ${N(40)} về phía bắc. Tìm độ lớn và hướng của hợp lực.</p>
+<ul style="margin-top:0"><li>Hai lực vuông góc: ${u('F=\\sqrt{30^2+40^2}=50\\ \\mathrm N')}; ${u('\\cos\\theta=\\dfrac{30}{50}=0{,}6')} nên ${u('\\theta\\approx53^\\circ')}, lệch từ hướng đông về phía bắc.</li></ul>
+<p style="margin-top:0"><b>Bài 2.</b> Đèn khối lượng ${kg('2{,}0')} treo trần bằng hai dây đối xứng, hai dây hợp nhau góc ${dg(60)}. Lấy ${g10}. Tính lực căng của mỗi dây.</p>
 <ul style="margin-top:0"><li>Đèn đứng yên: ${m('\\vec T_1+\\vec T_2+\\vec P=\\vec 0')}, ${u('P=mg=20\\ \\mathrm N')}; mỗi dây lệch ${dg(30)} so với phương thẳng đứng.</li>
 <li>Theo phương thẳng đứng: ${u('2T\\cos30^\\circ=20')} nên ${u('T=\\dfrac{20}{\\sqrt3}\\approx11{,}5\\ \\mathrm N')}, lớn hơn nửa trọng lượng vì dây kéo nghiêng.</li></ul>
 </div></div>
@@ -162,7 +164,7 @@ ${head('BÀI TẬP VỀ NHÀ · THỬ THÁCH')}
 ${K.btvn()}
 <h3><i>2</i>Thử thách phân tầng</h3>
 ${thuThach([
-    ['★', `Hai lực ${N(9)} và ${N(12)} đồng quy, vuông góc nhau. Tính độ lớn hợp lực.`, 2],
+    ['★', `Hai lực ${N(6)} và ${N(8)} đồng quy, vuông góc nhau. Tính độ lớn hợp lực.`, 2],
     ['★★', `Hai lực đồng quy ${u('F_1=F_2=12\\ \\mathrm N')} có hợp lực ${N(12)}. Tìm góc giữa hai lực.`, 3],
     ['★★★', `Thùng ${kg(10)} nằm yên trên dốc nghiêng ${dg(37)} (lấy ${u('\\sin37^\\circ=0{,}6')}, ${u('\\cos37^\\circ=0{,}8')}, ${g10}). Tính lực ma sát giữ thùng khỏi trượt và phản lực ${m('N')} của mặt dốc.`, 5],
   ])}

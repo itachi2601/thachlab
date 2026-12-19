@@ -83,7 +83,7 @@ ${foot(2)}</section>
 <!-- TRANG 3: Họ 4, bẫy, bài toán mẫu -->
 <section class="page">
 ${head('VÒNG TRÒN PHA · BẪY · BÀI TOÁN MẪU')}
-<h3><i>1</i>Họ 4: thời gian, quãng đường bằng vòng tròn pha</h3>${tag('3·1')}
+<h3><i>1</i>Họ 4: thời gian, quãng đường bằng vòng tròn pha (mở rộng)</h3>${tag('3·1')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 46mm"><div>
 <ul style="margin-top:0"><li>Điểm M chạy trên vòng tròn bán kính ${m('A')}, góc pha ${m('\\omega t+\\varphi')} đo từ bán trục ${m('Ox')} dương, quay ngược chiều kim đồng hồ.</li></ul>
 <ul><li>Hình chiếu của M lên ${m('Ox')} là li độ ${m('x')}. Pha ${m('\\pm\\dfrac{\\pi}{2}')}: vật qua O; pha ${m('0')} hoặc ${m('\\pi')}: vật ở biên. M ở nửa trên: ${m('v<0')}; nửa dưới: ${m('v>0')}.</li></ul>

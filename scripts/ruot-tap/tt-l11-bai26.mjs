@@ -1,8 +1,8 @@
 // Ruột tập bố cục TÓM TẮT (thầy chốt 17–18/12/2026, mẫu bai14-tomtat.mjs, tt-l11-bai24.mjs) cho VL11 Bài 26 · Thực hành: đo suất điện động
 // và điện trở trong của pin điện hoá (lesson 45). Bài THỰC HÀNH: lý thuyết đi theo mạch bài web (content/lesson-samples/l11-thuc-hanh-do-sdd-pin/
 // theory.src.html): cơ sở lí thuyết · dụng cụ + sơ đồ · các bước + an toàn · BẢNG SỐ LIỆU + LƯỚI ĐỒ THỊ cùng trang · xử lí kết quả + sai số ·
-// bài toán mẫu · lỗi thường gặp. Bài tập mẫu theo scripts/data/bai-tap-mau/45.json (3 dạng) thành 4 dạng: đọc đồ thị · hai cặp số ·
-// số chỉ đồng hồ + R0 + lỗi mắc mạch, U/I · bảng số liệu + sai số; tổng hợp dùng bảng pin sạc (số liệu dựng từ ℰ = 1,30 V, r = 0,15 Ω).
+// bài toán mẫu · lỗi thường gặp. Bài tập mẫu theo scripts/data/bai-tap-mau/45.json (3 dạng) (Dạng 1 ví dụ = đề hai cặp số của
+// 45.json Dạng 1, đổi 19/12/2026; hình đồ thị doThiSo không còn dùng): hai cặp số · số chỉ đồng hồ + R0 + lỗi mắc mạch, U/I · bảng số liệu + sai số; tổng hợp dùng bảng pin sạc (số liệu dựng từ ℰ = 1,30 V, r = 0,15 Ω).
 // PhET circuit-construction-kit-dc + ba clip thí nghiệm dựng lại của bài. Đáp số tự làm / tổng hợp tính bằng Python 18/12/2026
 // (bảng nhiều điểm: hai điểm xa nhất và hồi quy cho cùng kết quả sau làm tròn).
 // Dùng: RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/l11-bai26.mjs → out/ruot-tap-vl11-bai26-tomtat.pdf
@@ -180,11 +180,11 @@ ${foot(6)}</section>
 ${head('BÀI TẬP MẪU', 'Đề theo cấu trúc đề thi tốt nghiệp THPT: Phần I chọn A–D, Phần II Đúng/Sai, Phần III trả lời ngắn')}
 <div class="nd2">Các bài dưới đây: ampe kế, vôn kế lí tưởng; bỏ qua điện trở dây nối.</div>
 <h3><i>1</i>Dạng 1 · Hai điểm của đường ${U}–${I}: ${r} và ${E} ★</h3>${tag('7·1')}
-${vd('Phần II', `<div class="fig-side" style="${fs(62)}"><div>Đồ thị hiệu điện thế ${U} giữa hai cực một viên pin theo cường độ dòng điện ${I} qua pin có dạng như hình.</div>${H.doThiSo('')}</div>`
-  + p2([`Suất điện động của pin là ${V('1{,}50')}.`,
-        `Điện trở trong của pin là ${Om('2{,}4')}.`,
-        `Khi dòng điện qua pin là ${A('0{,}30')} thì hiệu điện thế hai cực pin là ${V('1{,}32')}.`,
-        `Nối tắt hai cực pin thì dòng điện qua pin là ${A('2{,}5')}.`]), 3)}
+${vd('Phần II', `Đo một viên pin: mắc pin với điện trở bảo vệ, biến trở, ampe kế nối tiếp và vôn kế ở hai cực pin. Vặn biến trở hai lần, đọc được: lần 1 ${A('I_1=0{,}20')}, ${V('U_1=1{,}36')}; lần 2 ${A('I_2=0{,}60')}, ${V('U_2=1{,}00')}. Hai lần đo cùng một pin, ${E} và ${r} không đổi.`
+  + p2([`Điện trở trong của pin là ${Om('0{,}90')}.`,
+        `Suất điện động của pin là ${V('1{,}36')}.`,
+        `Khi dòng điện qua pin là ${A('0{,}40')} thì hiệu điện thế hai cực pin là ${V('1{,}18')}.`,
+        `Nối tắt hai cực pin thì dòng điện qua pin khoảng ${A('1{,}7')}.`]), 3)}
 ${tl('Phần III', `Một viên pin khác cho hai cặp số khi đổi biến trở: lần 1 ${A('I_1=0{,}10')}, ${V('U_1=1{,}45')}; lần 2 ${A('I_2=0{,}50')}, ${V('U_2=1{,}13')} (${U} là số chỉ vôn kế ở hai cực pin). Suất điện động của pin bằng bao nhiêu vôn?`, lines(3) + p3())}
 <h3><i>2</i>Dạng 2 · Số chỉ đồng hồ, vai trò của ${R0}, lỗi mắc mạch ★★</h3>${tag('7·2')}
 ${vd('Phần II', `<div class="fig-side" style="${fs(48)}"><div>Mạch đo như hình: pin cũ có ${u('\\mathcal E=1{,}55\\ \\mathrm V')}, ${Om('r=0{,}60')}; điện trở bảo vệ ${Om('R_0=2{,}0')} nối tiếp biến trở đang ở ${Om('R_x=3{,}0')}; ampe kế thang ${A('2')}. Khoá K đóng.</div>${H.soDo('')}</div>`

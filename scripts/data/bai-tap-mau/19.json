@@ -9,12 +9,12 @@
  "dang_bai": [
   {
    "form": "ly_thuyet",
-   "label": "Dạng 1 · Dễ · Liều hấp thụ và liều tương đương của tia X",
+   "label": "Dạng 1 · Dễ · Liều hấp thụ và liều hấp thụ hiệu dụng của tia X",
    "topic": "Liều chiếu xạ và tác hại của phóng xạ",
-   "problem_html": "<p>Khi chụp X-quang ngực, khối mô vùng ngực bị chiếu có khối lượng $12\\ \\text{kg}$ và hấp thụ năng lượng $1{,}2\\ \\text{mJ}$ từ chùm tia X. Coi năng lượng chia đều trong khối mô; tia X có hệ số chất lượng $w_R = 1$.</p><ol type=\"a\"><li>Tính liều hấp thụ $D$ của khối mô, theo gray.</li><li>Tính liều tương đương $H$ của khối mô, theo mSv.</li></ol>",
-   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><strong>Khái niệm:</strong> liều hấp thụ là năng lượng mà mỗi kilôgam mô nhận được; liều tương đương cho biết mức nguy hiểm sinh học, quy về tia X.</li><li><strong>Quy ước:</strong> hệ số chất lượng $w_R=1$ với tia X, gamma, beta; $w_R=20$ với alpha.</li><li><strong>Công thức:</strong> $D=\\dfrac{E}{m}$ ($1\\ \\text{Gy}=1\\ \\text{J/kg}$) · $H=w_R\\,D$ (đơn vị sievert).</li><li>⚠ <strong>Điều kiện:</strong> $E$ tính bằng jun, $m$ bằng kilôgam; năng lượng chia đều trong khối mô.</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Liều hấp thụ (câu a)</span></p><p>Đổi năng lượng ra jun trước khi chia cho kilôgam:</p>$$E=1{,}2\\ \\text{mJ}=1{,}2\\cdot10^{-3}\\ \\text{J}$$$$D=\\dfrac{E}{m}$$$$D=\\dfrac{1{,}2\\cdot10^{-3}}{12}$$<div class=\"bt-ans\">$$D=1{,}0\\cdot10^{-4}\\ \\text{Gy}=0{,}10\\ \\text{mGy}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Liều tương đương (câu b)</span></p>$$H=w_R\\,D$$$$H=1\\cdot1{,}0\\cdot10^{-4}$$<div class=\"bt-ans\">$$H=1{,}0\\cdot10^{-4}\\ \\text{Sv}=0{,}10\\ \\text{mSv}$$</div><p>Với tia X ($w_R=1$) giá trị số của $H$ bằng $D$, chỉ đổi tên đơn vị từ Gy sang Sv.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Kiểm tra</span></p><p>Đơn vị: $\\text{J}/\\text{kg}=\\text{Gy}$, đúng.</p><p>Một lần chụp X-quang ngực cỡ $0{,}1\\ \\text{mSv}$ (mốc nêu trong bài): khớp.</p></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) $D=1{,}0\\cdot10^{-4}\\ \\text{Gy}=0{,}10\\ \\text{mGy}$</p><p>b) $H=0{,}10\\ \\text{mSv}$</p></div><p class=\"bt-note\">Nhận dạng: đề cho <strong>năng lượng hấp thụ và khối lượng mô</strong> → $D=\\dfrac{E}{m}$, rồi nhân $w_R$ để ra $H$.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
-   "analysis_html": "<p>Mỗi câu của đề: <strong>cho dữ liệu gì, gọi kiến thức nào?</strong> Hàng có ⚠ là <strong>điều kiện áp dụng</strong> — kiểm tra trước khi dùng công thức.</p><div class=\"table-scroll\"><table class=\"tl-table tl-table--data\"><thead><tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr></thead><tbody><tr><td>“khối lượng $12\\ \\text{kg}$”</td><td>$m=12\\ \\text{kg}$</td><td>Khối lượng mô hấp thụ</td></tr><tr><td>“hấp thụ năng lượng $1{,}2\\ \\text{mJ}$”</td><td>$E=1{,}2\\ \\text{mJ}$</td><td>Năng lượng mô hấp thụ; đơn vị năng lượng trong hệ SI là jun</td></tr><tr><td>“tia X có hệ số chất lượng $w_R = 1$”</td><td>$w_R=1$</td><td>Hệ số chất lượng: cho biết loại tia gây hại nhiều hay ít so với tia X</td></tr><tr><td>“Coi năng lượng chia đều trong khối mô”</td><td>Mọi phần của khối mô nhận như nhau</td><td>⚠ Năng lượng có chia đều cho cả khối không? Quyết định lấy một giá trị liều chung cho cả khối</td></tr><tr><td>“a) liều hấp thụ $D$, theo gray”</td><td>Đại lượng cần tìm: $D$ (Gy)</td><td>Khái niệm liều hấp thụ; đơn vị gray</td></tr><tr><td>“b) liều tương đương $H$, theo mSv”</td><td>Đại lượng cần tìm: $H$ (mSv)</td><td>Khái niệm liều tương đương; đơn vị sievert, ước mSv</td></tr></tbody></table></div>",
-   "nhan_dang": "Thấy <b>năng lượng hấp thụ và khối lượng mô</b> → nghĩ tới <b>$D=E/m$</b>, rồi nhân <b>$w_R$</b> để ra $H$.",
+   "problem_html": "<p>Khi chụp X-quang ngực, khối mô vùng ngực bị chiếu có khối lượng $12\\ \\text{kg}$ và hấp thụ năng lượng $1{,}2\\ \\text{mJ}$ từ chùm tia X. Coi năng lượng chia đều trong khối mô; tia X có trọng số bức xạ $W = 1$.</p><ol type=\"a\"><li>Tính liều hấp thụ $D$ của khối mô, theo gray.</li><li>Tính liều hấp thụ hiệu dụng $D_{hd}$ của khối mô, theo mSv.</li></ol>",
+   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><strong>Khái niệm:</strong> liều hấp thụ là năng lượng mà mỗi kilôgam mô nhận được; liều hấp thụ hiệu dụng $D_{hd}$ (còn gọi liều tương đương $H$) cho biết mức nguy hiểm sinh học, quy về tia X.</li><li><strong>Quy ước:</strong> trọng số bức xạ $W=1$ với tia X, gamma, beta; $W=20$ với alpha.</li><li><strong>Công thức:</strong> $D=\\dfrac{E}{m}$ ($1\\ \\text{Gy}=1\\ \\text{J/kg}$) · $D_{hd}=W\\,D$ (đơn vị sievert).</li><li>⚠ <strong>Điều kiện:</strong> $E$ tính bằng jun, $m$ bằng kilôgam; năng lượng chia đều trong khối mô.</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Liều hấp thụ (câu a)</span></p><p>Đổi năng lượng ra jun trước khi chia cho kilôgam:</p>$$E=1{,}2\\ \\text{mJ}=1{,}2\\cdot10^{-3}\\ \\text{J}$$$$D=\\dfrac{E}{m}$$$$D=\\dfrac{1{,}2\\cdot10^{-3}}{12}$$<div class=\"bt-ans\">$$D=1{,}0\\cdot10^{-4}\\ \\text{Gy}=0{,}10\\ \\text{mGy}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Liều hấp thụ hiệu dụng (câu b)</span></p>$$D_{hd}=W\\,D$$$$D_{hd}=1\\cdot1{,}0\\cdot10^{-4}$$<div class=\"bt-ans\">$$D_{hd}=1{,}0\\cdot10^{-4}\\ \\text{Sv}=0{,}10\\ \\text{mSv}$$</div><p>Với tia X ($W=1$) giá trị số của $D_{hd}$ bằng $D$, chỉ đổi tên đơn vị từ Gy sang Sv.</p></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Kiểm tra</span></p><p>Đơn vị: $\\text{J}/\\text{kg}=\\text{Gy}$, đúng.</p><p>Một lần chụp X-quang ngực cỡ $0{,}1\\ \\text{mSv}$ (mốc nêu trong bài): khớp.</p></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) $D=1{,}0\\cdot10^{-4}\\ \\text{Gy}=0{,}10\\ \\text{mGy}$</p><p>b) $D_{hd}=0{,}10\\ \\text{mSv}$</p></div><p class=\"bt-note\">Nhận dạng: đề cho <strong>năng lượng hấp thụ và khối lượng mô</strong> → $D=\\dfrac{E}{m}$, rồi nhân $W$ để ra $D_{hd}$.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
+   "analysis_html": "<p>Mỗi câu của đề: <strong>cho dữ liệu gì, gọi kiến thức nào?</strong> Hàng có ⚠ là <strong>điều kiện áp dụng</strong> — kiểm tra trước khi dùng công thức.</p><div class=\"table-scroll\"><table class=\"tl-table tl-table--data\"><thead><tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr></thead><tbody><tr><td>“khối lượng $12\\ \\text{kg}$”</td><td>$m=12\\ \\text{kg}$</td><td>Khối lượng mô hấp thụ</td></tr><tr><td>“hấp thụ năng lượng $1{,}2\\ \\text{mJ}$”</td><td>$E=1{,}2\\ \\text{mJ}$</td><td>Năng lượng mô hấp thụ; đơn vị năng lượng trong hệ SI là jun</td></tr><tr><td>“tia X có trọng số bức xạ $W = 1$”</td><td>$W=1$</td><td>Trọng số bức xạ: cho biết loại tia gây hại nhiều hay ít so với tia X</td></tr><tr><td>“Coi năng lượng chia đều trong khối mô”</td><td>Mọi phần của khối mô nhận như nhau</td><td>⚠ Năng lượng có chia đều cho cả khối không? Quyết định lấy một giá trị liều chung cho cả khối</td></tr><tr><td>“a) liều hấp thụ $D$, theo gray”</td><td>Đại lượng cần tìm: $D$ (Gy)</td><td>Khái niệm liều hấp thụ; đơn vị gray</td></tr><tr><td>“b) liều hấp thụ hiệu dụng $D_{hd}$, theo mSv”</td><td>Đại lượng cần tìm: $D_{hd}$ (mSv)</td><td>Khái niệm liều hấp thụ hiệu dụng; đơn vị sievert, ước mSv</td></tr></tbody></table></div>",
+   "nhan_dang": "Thấy <b>năng lượng hấp thụ và khối lượng mô</b> → nghĩ tới <b>$D=E/m$</b>, rồi nhân <b>$W$</b> để ra $D_{hd}$.",
    "cap_do": 1,
    "fading": "mo_het",
    "go_roi": {
@@ -30,15 +30,15 @@
      "loi_hay_gap": "Để nguyên mJ khi chia cho kg nên liều lớn gấp nghìn lần, hoặc ghi đơn vị là Sv vì coi Gy và Sv là một."
     },
     {
-     "tieu_de": "Liều tương đương",
-     "hoi": "Liều tương đương của khối mô là bao nhiêu mSv?",
+     "tieu_de": "Liều hấp thụ hiệu dụng",
+     "hoi": "Liều hấp thụ hiệu dụng của khối mô là bao nhiêu mSv?",
      "dap_so": 0.1,
      "sai_so": 0.005,
      "don_vi": "mSv",
-     "loi_hay_gap": "Quên đổi từ Sv sang mSv, hoặc dùng sai hệ số chất lượng của tia X.",
+     "loi_hay_gap": "Quên đổi từ Sv sang mSv, hoặc dùng sai trọng số bức xạ của tia X.",
      "chon_buoc_ke": [
       {
-       "text": "Nhân liều hấp thụ với hệ số chất lượng $w_R$ của tia X",
+       "text": "Nhân liều hấp thụ với trọng số bức xạ $W$ của tia X",
        "dung": true
       },
       {
@@ -59,11 +59,11 @@
    ],
    "tom_de": {
     "cho": [
-     "Khối mô $m=12\\ \\text{kg}$ hấp thụ $1{,}2\\ \\text{mJ}$ tia X; $w_R=1$"
+     "Khối mô $m=12\\ \\text{kg}$ hấp thụ $1{,}2\\ \\text{mJ}$ tia X; $W=1$"
     ],
     "tim": [
      "a) liều hấp thụ $D$ (Gy)",
-     "b) liều tương đương $H$ (mSv)"
+     "b) liều hấp thụ hiệu dụng $D_{hd}$ (mSv)"
     ]
    },
    "cong_cu": {
@@ -154,7 +154,7 @@
       "loai": "chu",
       "x": 7.2,
       "y": 1.6,
-      "text": "tia X, w_R = 1"
+      "text": "tia X, W = 1"
      },
      {
       "loai": "vung",
@@ -209,7 +209,7 @@
       "loai": "chu",
       "x": 14,
       "y": 7.5,
-      "text": "H = ?",
+      "text": "D_{hd} = ?",
       "het": 2
      }
     ],
@@ -232,12 +232,12 @@
        "loai": "chu",
        "x": 14,
        "y": 7.5,
-       "text": "H = 0,10 mSv",
+       "text": "D_{hd} = 0,10 mSv",
        "mau": "max"
       },
       {
        "loai": "ghi",
-       "text": "H = w_R·D = 1 · 0,10 = 0,10 mSv"
+       "text": "D_{hd} = W·D = 1 · 0,10 = 0,10 mSv"
       }
      ],
      []
@@ -248,11 +248,11 @@
      "cho": [
       "$m=12$ kg",
       "Hấp thụ $1{,}2$ mJ",
-      "Tia X: $w_R=1$"
+      "Tia X: $W=1$"
      ],
      "tim": [
       "a) $D=?$ (Gy)",
-      "b) $H=?$ (mSv)"
+      "b) $D_{hd}=?$ (mSv)"
      ]
     }
    }
@@ -261,10 +261,10 @@
    "form": "ly_thuyet",
    "label": "Dạng 2 · Trung bình · Cùng năng lượng hấp thụ, khác loại tia",
    "topic": "Liều chiếu xạ và tác hại của phóng xạ",
-   "problem_html": "<p>Hai mẫu mô giống nhau, mỗi mẫu có khối lượng $0{,}50\\ \\text{kg}$. Mẫu A bị chiếu tia gamma, mẫu B bị chiếu tia alpha. Mỗi mẫu hấp thụ cùng một năng lượng $2{,}0\\ \\text{mJ}$, coi năng lượng chia đều trong mẫu.</p><ol type=\"a\"><li>Tính liều hấp thụ của mỗi mẫu, theo mGy.</li><li>Tính liều tương đương của mỗi mẫu, theo mSv.</li><li>Mẫu nào chịu tác hại sinh học lớn hơn, và lớn hơn bao nhiêu lần?</li></ol>",
-   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><strong>Khái niệm:</strong> liều hấp thụ (Gy) đo năng lượng mỗi kilôgam mô nhận được, không phân biệt loại tia; liều tương đương (Sv) đo mức nguy hiểm sinh học.</li><li><strong>Quy ước:</strong> $w_R=1$ với tia gamma; $w_R=20$ với tia alpha.</li><li><strong>Công thức:</strong> $D=\\dfrac{E}{m}$ · $H=w_R\\,D$.</li><li>⚠ <strong>Điều kiện:</strong> so tác hại sinh học phải dùng $H$ (Sv), không so $D$ (Gy).</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Liều hấp thụ của mỗi mẫu (câu a)</span></p><p>Hai mẫu cùng $E=2{,}0\\cdot10^{-3}\\ \\text{J}$ và cùng $m=0{,}50\\ \\text{kg}$ nên cùng liều hấp thụ:</p>$$D=\\dfrac{E}{m}=\\dfrac{2{,}0\\cdot10^{-3}}{0{,}50}$$<div class=\"bt-ans\">$$D_A=D_B=4{,}0\\cdot10^{-3}\\ \\text{Gy}=4{,}0\\ \\text{mGy}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Liều tương đương của mỗi mẫu (câu b)</span></p><p>Mỗi mẫu nhân với hệ số chất lượng của loại tia chiếu vào nó:</p>$$H_A=w_{R,\\gamma}\\,D=1\\cdot4{,}0\\ \\text{mSv}$$$$H_B=w_{R,\\alpha}\\,D=20\\cdot4{,}0\\ \\text{mSv}$$<div class=\"bt-ans\">$$H_A=4{,}0\\ \\text{mSv}\\quad;\\quad H_B=80\\ \\text{mSv}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>So sánh tác hại (câu c)</span></p><p>Tác hại sinh học so bằng liều tương đương:</p>$$\\dfrac{H_B}{H_A}=\\dfrac{80}{4{,}0}$$<div class=\"bt-ans\"><p>Mẫu B chịu tác hại lớn hơn, gấp <strong>20 lần</strong> mẫu A.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Kiểm tra</span></p><p>Cùng liều hấp thụ nhưng $H$ khác nhau vì alpha dồn năng lượng vào một dải tế bào rất hẹp.</p><p>Tỉ số $\\dfrac{H_B}{H_A}$ đúng bằng tỉ số hai hệ số chất lượng $\\dfrac{20}{1}$: hợp lí.</p></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) $D_A=D_B=4{,}0\\ \\text{mGy}$</p><p>b) $H_A=4{,}0\\ \\text{mSv}$ ; $H_B=80\\ \\text{mSv}$</p><p>c) Mẫu B, gấp $20$ lần mẫu A</p></div><p class=\"bt-note\">Nhận dạng: đề cho <strong>cùng năng lượng hấp thụ, khác loại tia</strong> → cùng $D$ nhưng $H=w_R\\,D$ khác nhau; so tác hại bằng $H$.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
-   "analysis_html": "<p>Mỗi câu của đề: <strong>cho dữ liệu gì, gọi kiến thức nào?</strong> Hàng có ⚠ là <strong>điều kiện áp dụng</strong> — kiểm tra trước khi dùng công thức.</p><div class=\"table-scroll\"><table class=\"tl-table tl-table--data\"><thead><tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr></thead><tbody><tr><td>“khối lượng $0{,}50\\ \\text{kg}$”</td><td>$m=0{,}50\\ \\text{kg}$ (mỗi mẫu)</td><td>Khối lượng mô hấp thụ</td></tr><tr><td>“cùng một năng lượng $2{,}0\\ \\text{mJ}$”</td><td>$E=2{,}0\\ \\text{mJ}$ (mỗi mẫu)</td><td>Năng lượng mô hấp thụ; đơn vị jun</td></tr><tr><td>“mẫu A bị chiếu tia gamma”</td><td>$w_R=1$</td><td>Hệ số chất lượng của tia gamma (tra theo bài)</td></tr><tr><td>“mẫu B bị chiếu tia alpha”</td><td>$w_R=20$</td><td>Hệ số chất lượng của tia alpha (tra theo bài)</td></tr><tr><td>“Hai mẫu giống nhau … cùng một năng lượng”</td><td>Cùng $m$, cùng $E$ cho cả hai mẫu</td><td>⚠ Hai mẫu hấp thụ như nhau thì mức nguy hiểm có chắc như nhau không? Mức nguy hiểm còn phụ thuộc yếu tố nào?</td></tr><tr><td>“a) liều hấp thụ của mỗi mẫu”</td><td>Đại lượng cần tìm: $D_A$, $D_B$ (mGy)</td><td>Khái niệm liều hấp thụ</td></tr><tr><td>“b) liều tương đương của mỗi mẫu”</td><td>Đại lượng cần tìm: $H_A$, $H_B$ (mSv)</td><td>Khái niệm liều tương đương; hệ số chất lượng</td></tr><tr><td>“c) Mẫu nào chịu tác hại sinh học lớn hơn, lớn hơn bao nhiêu lần”</td><td>Đại lượng cần tìm: mẫu nào hại hơn và gấp mấy lần</td><td>Liều tương đương là thước đo mức nguy hiểm sinh học</td></tr></tbody></table></div>",
-   "nhan_dang": "Thấy <b>cùng năng lượng hấp thụ, khác loại tia</b> → nghĩ tới <b>$H=w_R\\,D$</b>, so tác hại bằng $H$, không bằng $D$.",
+   "problem_html": "<p>Hai mẫu mô giống nhau, mỗi mẫu có khối lượng $0{,}50\\ \\text{kg}$. Mẫu A bị chiếu tia gamma, mẫu B bị chiếu tia alpha. Mỗi mẫu hấp thụ cùng một năng lượng $2{,}0\\ \\text{mJ}$, coi năng lượng chia đều trong mẫu.</p><ol type=\"a\"><li>Tính liều hấp thụ của mỗi mẫu, theo mGy.</li><li>Tính liều hấp thụ hiệu dụng của mỗi mẫu, theo mSv.</li><li>Mẫu nào chịu tác hại sinh học lớn hơn, và lớn hơn bao nhiêu lần?</li></ol>",
+   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><strong>Khái niệm:</strong> liều hấp thụ (Gy) đo năng lượng mỗi kilôgam mô nhận được, không phân biệt loại tia; liều hấp thụ hiệu dụng (Sv) đo mức nguy hiểm sinh học.</li><li><strong>Quy ước:</strong> $W=1$ với tia gamma; $W=20$ với tia alpha.</li><li><strong>Công thức:</strong> $D=\\dfrac{E}{m}$ · $D_{hd}=W\\,D$.</li><li>⚠ <strong>Điều kiện:</strong> so tác hại sinh học phải dùng $D_{hd}$ (Sv), không so $D$ (Gy).</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Liều hấp thụ của mỗi mẫu (câu a)</span></p><p>Hai mẫu cùng $E=2{,}0\\cdot10^{-3}\\ \\text{J}$ và cùng $m=0{,}50\\ \\text{kg}$ nên cùng liều hấp thụ:</p>$$D=\\dfrac{E}{m}=\\dfrac{2{,}0\\cdot10^{-3}}{0{,}50}$$<div class=\"bt-ans\">$$D_A=D_B=4{,}0\\cdot10^{-3}\\ \\text{Gy}=4{,}0\\ \\text{mGy}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Liều hấp thụ hiệu dụng của mỗi mẫu (câu b)</span></p><p>Mỗi mẫu nhân với trọng số bức xạ của loại tia chiếu vào nó:</p>$$D_{hd,A}=W_{\\gamma}\\,D=1\\cdot4{,}0\\ \\text{mSv}$$$$D_{hd,B}=W_{\\alpha}\\,D=20\\cdot4{,}0\\ \\text{mSv}$$<div class=\"bt-ans\">$$D_{hd,A}=4{,}0\\ \\text{mSv}\\quad;\\quad D_{hd,B}=80\\ \\text{mSv}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>So sánh tác hại (câu c)</span></p><p>Tác hại sinh học so bằng liều hấp thụ hiệu dụng:</p>$$\\dfrac{D_{hd,B}}{D_{hd,A}}=\\dfrac{80}{4{,}0}$$<div class=\"bt-ans\"><p>Mẫu B chịu tác hại lớn hơn, gấp <strong>20 lần</strong> mẫu A.</p></div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Kiểm tra</span></p><p>Cùng liều hấp thụ nhưng $D_{hd}$ khác nhau vì alpha dồn năng lượng vào một dải tế bào rất hẹp.</p><p>Tỉ số $\\dfrac{D_{hd,B}}{D_{hd,A}}$ đúng bằng tỉ số hai trọng số bức xạ $\\dfrac{20}{1}$: hợp lí.</p></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) $D_A=D_B=4{,}0\\ \\text{mGy}$</p><p>b) $D_{hd,A}=4{,}0\\ \\text{mSv}$ ; $D_{hd,B}=80\\ \\text{mSv}$</p><p>c) Mẫu B, gấp $20$ lần mẫu A</p></div><p class=\"bt-note\">Nhận dạng: đề cho <strong>cùng năng lượng hấp thụ, khác loại tia</strong> → cùng $D$ nhưng $D_{hd}=W\\,D$ khác nhau; so tác hại bằng $D_{hd}$.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
+   "analysis_html": "<p>Mỗi câu của đề: <strong>cho dữ liệu gì, gọi kiến thức nào?</strong> Hàng có ⚠ là <strong>điều kiện áp dụng</strong> — kiểm tra trước khi dùng công thức.</p><div class=\"table-scroll\"><table class=\"tl-table tl-table--data\"><thead><tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr></thead><tbody><tr><td>“khối lượng $0{,}50\\ \\text{kg}$”</td><td>$m=0{,}50\\ \\text{kg}$ (mỗi mẫu)</td><td>Khối lượng mô hấp thụ</td></tr><tr><td>“cùng một năng lượng $2{,}0\\ \\text{mJ}$”</td><td>$E=2{,}0\\ \\text{mJ}$ (mỗi mẫu)</td><td>Năng lượng mô hấp thụ; đơn vị jun</td></tr><tr><td>“mẫu A bị chiếu tia gamma”</td><td>$W=1$</td><td>Trọng số bức xạ của tia gamma (tra theo bài)</td></tr><tr><td>“mẫu B bị chiếu tia alpha”</td><td>$W=20$</td><td>Trọng số bức xạ của tia alpha (tra theo bài)</td></tr><tr><td>“Hai mẫu giống nhau … cùng một năng lượng”</td><td>Cùng $m$, cùng $E$ cho cả hai mẫu</td><td>⚠ Hai mẫu hấp thụ như nhau thì mức nguy hiểm có chắc như nhau không? Mức nguy hiểm còn phụ thuộc yếu tố nào?</td></tr><tr><td>“a) liều hấp thụ của mỗi mẫu”</td><td>Đại lượng cần tìm: $D_A$, $D_B$ (mGy)</td><td>Khái niệm liều hấp thụ</td></tr><tr><td>“b) liều hấp thụ hiệu dụng của mỗi mẫu”</td><td>Đại lượng cần tìm: $D_{hd,A}$, $D_{hd,B}$ (mSv)</td><td>Khái niệm liều hấp thụ hiệu dụng; trọng số bức xạ</td></tr><tr><td>“c) Mẫu nào chịu tác hại sinh học lớn hơn, lớn hơn bao nhiêu lần”</td><td>Đại lượng cần tìm: mẫu nào hại hơn và gấp mấy lần</td><td>Liều hấp thụ hiệu dụng là thước đo mức nguy hiểm sinh học</td></tr></tbody></table></div>",
+   "nhan_dang": "Thấy <b>cùng năng lượng hấp thụ, khác loại tia</b> → nghĩ tới <b>$D_{hd}=W\\,D$</b>, so tác hại bằng $D_{hd}$, không bằng $D$.",
    "cap_do": 2,
    "fading": "giau_buoc_cuoi",
    "go_roi": {
@@ -280,26 +280,26 @@
      "loi_hay_gap": "Nhân thay vì chia cho khối lượng, hoặc để mJ khi chia cho kg nên liều lớn gấp nghìn lần."
     },
     {
-     "tieu_de": "Liều tương đương của mỗi mẫu",
-     "hoi": "Liều tương đương của mẫu B (tia alpha) là bao nhiêu mSv?",
+     "tieu_de": "Liều hấp thụ hiệu dụng của mỗi mẫu",
+     "hoi": "Liều hấp thụ hiệu dụng của mẫu B (tia alpha) là bao nhiêu mSv?",
      "dap_so": 80,
      "sai_so": 0.5,
      "don_vi": "mSv",
-     "loi_hay_gap": "Quên nhân hệ số chất lượng nên $H_B$ bằng $D$, hoặc chia $D$ cho $w_R$ thay vì nhân.",
+     "loi_hay_gap": "Quên nhân trọng số bức xạ nên $D_{hd,B}$ bằng $D$, hoặc chia $D$ cho $W$ thay vì nhân.",
      "chon_buoc_ke": [
       {
-       "text": "Nhân liều hấp thụ với hệ số chất lượng của tia alpha",
+       "text": "Nhân liều hấp thụ với trọng số bức xạ của tia alpha",
        "dung": true
       },
       {
-       "text": "Dùng hệ số chất lượng của tia gamma cho cả hai mẫu",
+       "text": "Dùng trọng số bức xạ của tia gamma cho cả hai mẫu",
        "dung": false,
-       "vi_sao": "Hệ số $w_R$ phụ thuộc loại tia; mẫu B bị chiếu tia alpha nên phải dùng $w_R$ của alpha."
+       "vi_sao": "Trọng số $W$ phụ thuộc loại tia; mẫu B bị chiếu tia alpha nên phải dùng $W$ của alpha."
       },
       {
-       "text": "Chia liều hấp thụ cho hệ số chất lượng",
+       "text": "Chia liều hấp thụ cho trọng số bức xạ",
        "dung": false,
-       "vi_sao": "Tia càng gây hại thì $H$ phải lớn hơn $D$; phép chia làm $H$ nhỏ hơn $D$."
+       "vi_sao": "Tia càng gây hại thì $D_{hd}$ phải lớn hơn $D$; phép chia làm $D_{hd}$ nhỏ hơn $D$."
       }
      ]
     },
@@ -314,18 +314,18 @@
       {
        "text": "Hai mẫu như nhau, vì cùng liều hấp thụ",
        "dung": false,
-       "vi_sao": "Cùng liều hấp thụ chưa cùng mức hại: $H=w_R\\,D$ nên phải xét loại tia."
+       "vi_sao": "Cùng liều hấp thụ chưa cùng mức hại: $D_{hd}=W\\,D$ nên phải xét loại tia."
       },
       {
        "text": "Mẫu A, gấp 20 lần mẫu B",
        "dung": false,
-       "vi_sao": "Đó là kết quả của việc chia cho $w_R$; alpha có $w_R$ lớn hơn gamma nên mẫu B mới là mẫu bị hại nhiều hơn."
+       "vi_sao": "Đó là kết quả của việc chia cho $W$; alpha có $W$ lớn hơn gamma nên mẫu B mới là mẫu bị hại nhiều hơn."
       }
      ],
      "loi_hay_gap": "Kết luận theo liều hấp thụ nên cho rằng hai mẫu như nhau, hoặc đảo chiều so sánh.",
      "chon_buoc_ke": [
       {
-       "text": "So hai liều tương đương $H_A$ và $H_B$",
+       "text": "So hai liều hấp thụ hiệu dụng $D_{hd,A}$ và $D_{hd,B}$",
        "dung": true
       },
       {
@@ -336,7 +336,7 @@
       {
        "text": "So khả năng đâm xuyên của hai loại tia",
        "dung": false,
-       "vi_sao": "Đâm xuyên là tính chất của tia; đại lượng đo mức nguy hiểm sinh học là $H$."
+       "vi_sao": "Đâm xuyên là tính chất của tia; đại lượng đo mức nguy hiểm sinh học là $D_{hd}$."
       }
      ]
     },
@@ -351,7 +351,7 @@
     ],
     "tim": [
      "a) liều hấp thụ mỗi mẫu (mGy)",
-     "b) liều tương đương mỗi mẫu (mSv)",
+     "b) liều hấp thụ hiệu dụng mỗi mẫu (mSv)",
      "c) mẫu nào hại hơn; gấp mấy lần"
     ]
    },
@@ -456,7 +456,7 @@
       "loai": "chu",
       "x": 5,
       "y": 8.5,
-      "text": "H = ?",
+      "text": "D_{hd} = ?",
       "het": 2
      },
      {
@@ -554,7 +554,7 @@
       "loai": "chu",
       "x": 15,
       "y": 8.5,
-      "text": "H = ?",
+      "text": "D_{hd} = ?",
       "het": 2
      }
     ],
@@ -584,25 +584,25 @@
        "loai": "chu",
        "x": 5,
        "y": 8.5,
-       "text": "H = 4,0 mSv",
+       "text": "D_{hd} = 4,0 mSv",
        "mau": "max"
       },
       {
        "loai": "chu",
        "x": 15,
        "y": 8.5,
-       "text": "H = 80 mSv",
+       "text": "D_{hd} = 80 mSv",
        "mau": "max"
       },
       {
        "loai": "ghi",
-       "text": "H = w_R·D; γ: w_R = 1, α: w_R = 20"
+       "text": "D_{hd} = W·D; γ: W = 1, α: W = 20"
       }
      ],
      [
       {
        "loai": "ghi",
-       "text": "H_B : H_A = 80 : 4,0 = 20 lần"
+       "text": "D_{hd,B} : D_{hd,A} = 80 : 4,0 = 20 lần"
       }
      ],
      []
@@ -617,7 +617,7 @@
      ],
      "tim": [
       "a) $D_A,\\ D_B=?$ (mGy)",
-      "b) $H_A,\\ H_B=?$ (mSv)",
+      "b) $D_{hd,A},\\ D_{hd,B}=?$ (mSv)",
       "c) Mẫu nào hại hơn? Gấp mấy lần?"
      ]
     }

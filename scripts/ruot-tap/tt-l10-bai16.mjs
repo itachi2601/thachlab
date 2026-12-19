@@ -165,7 +165,7 @@ ${thuThach([
   ])}
 <h3><i>3</i>Video thí nghiệm</h3>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:4mm">${phet([
-    ['https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-newton3-02-20261203.mp4', 'Hai lực kế móc nhau', wl('Dự đoán:', 1) + wl('Thấy:', 2)],
+    ['https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-newton3-01-20261127.mp4', 'Hai lực kế móc nhau', wl('Dự đoán:', 1) + wl('Thấy:', 2)],
     ['https://youtu.be/UH0gJ6YhQ-U', 'Hai người đẩy nhau trên ván trượt', wl('Dự đoán:', 1) + wl('Thấy:', 2)],
   ])}</div>
 ${foot(6)}</section>
@@ -205,8 +205,8 @@ ${tl('Phần II', 'Chiếc cặp sách treo vào móc trên tường bằng quai
 ${foot(8)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU (TIẾP)')}
-<h3><i>5</i>Bài tổng hợp: hai bạn đẩy nhau trên sân băng</h3>${tag('9·1')}
-${tl('Phần II · gộp dạng 1, 3, 4', `Hai bạn A (${kg(40)}) và B (${kg(50)}) đứng yên trên sân băng, đẩy tay nhau bằng lực không đổi có độ lớn ${N(100)} trong ${s_('0{,}4')}. Bỏ qua ma sát.`
+<h3><i>5</i>Bài tổng hợp: hai bạn đẩy nhau trên ván trượt</h3>${tag('9·1')}
+${tl('Phần II · gộp dạng 1, 3, 4', `Hai bạn A (${kg(40)}) và B (${kg(50)}) đứng yên trên hai ván trượt có bánh xe, đẩy tay nhau bằng lực không đổi có độ lớn ${N(100)} trong ${s_('0{,}4')}. Bỏ qua ma sát.`
   + p2(['Lực A đẩy B và lực B đẩy A là hai lực cân bằng nên hai bạn vẫn đứng yên.',
         `Gia tốc của A có độ lớn ${ms2('2{,}5')}.`,
         `Lúc buông tay, tốc độ của B là ${ms('0{,}8')}.`,

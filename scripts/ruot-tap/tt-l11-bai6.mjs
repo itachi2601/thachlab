@@ -6,7 +6,7 @@
 // Dùng: RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/l11-bai6.mjs → out/ruot-tap-vl11-bai6-tomtat.pdf
 import { hinhL11b6 as H } from './hinh-l11-bai6.mjs';
 
-export const traTT = 'tắt dần 1·1 · ba môi trường 1·2 · duy trì 2·1 · cưỡng bức 2·2 · cộng hưởng 2·3 · quét tần số 3·1 · ba loại 3·2 · bẫy 3·3 · dạng 1 7·1 · dạng 2 7·2 · dạng 3 8·1 · dạng 4 8·2 · dạng 5 9·1';
+export const traTT = 'tắt dần 1·1 · ba môi trường 1·2 · duy trì 2·1 · cưỡng bức 2·2 · cộng hưởng 2·3 · quét tần số 3·1 · ba loại 3·2 · bẫy 3·3 · bài toán mẫu 3·4 · dạng 1 7·1 · dạng 2 7·2 · dạng 3 8·1 · dạng 4 8·2 · dạng 5 9·1';
 
 export const tomTat = (K, T) => {
   const { m, head, foot, tag } = K;
@@ -119,6 +119,16 @@ ${ktn([3])}
 <div class="trap"><span><b>“Lực mạnh là cộng hưởng.”</b> Cộng hưởng do tần số (${m('f=f_0')}), không do lực mạnh; lệch tần số thì biên độ không cực đại.</span></div>
 <div class="trap"><span><b>“Tắt chậm vẫn là điều hoà.”</b> Chu kì gần như không đổi, nhưng biên độ giảm nên không còn điều hoà.</span></div></div>
 ${ktn([4, 5, 6])}
+<h3><i>4</i>Bài toán mẫu: tìm tần số riêng và so biên độ</h3>${tag('3·4')}
+<div class="tt-ly"><div>
+<p style="margin-top:0">Bệ máy chưa biết ${f0}, chịu lực ${nw(m('F=20\\cos(2\\pi ft)\\ \\mathrm N'))}; ${m('F_0')} và lực cản không đổi; sai số đọc ${nw(m('\\pm0{,}2\\ \\mathrm{cm}'))}. a) Tìm ${f0}. b) Ở ${u('16', 'Hz')}, bệ dao động với tần số nào? c) So ${m('A')} lúc ${u('16', 'Hz')} với lúc cộng hưởng.</p>
+${bangF(['8', '10', '12', '14', '16'], ['1,0', '2,4', '5,0', '2,4', '1,0'], ' ± 0,2')}
+<ul>
+<li>a) ${m('A')} lớn nhất ở ${u('12', 'Hz')} nên ${nw(m('f_0=12\\ \\mathrm{Hz}'))}; chỉnh lực tới ${u('12', 'Hz')} thì cộng hưởng.</li>
+<li>b) ${u('16', 'Hz')}: lúc ổn định, tần số vật bằng tần số lực.</li>
+<li>c) ${u('1,0', 'cm')} so với ${u('5,0', 'cm')}: hiệu ${u('4,0', 'cm')} vượt ${u('0,4', 'cm')} nên khác thật.</li>
+</ul></div></div>
+${ktn([7])}
 ${foot(3)}</section>
 
 <!-- TRANG 4–5: ghi chú sau buổi học (Cornell) -->

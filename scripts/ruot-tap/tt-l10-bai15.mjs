@@ -1,5 +1,5 @@
 // Ruột tập bố cục TÓM TẮT (thầy chốt 17–18/12/2026, mẫu bai14-tomtat.mjs, tt-l10-bai14.mjs) cho VL10 Bài 15 · Định luật 2 Newton (lesson 60).
-// Nội dung theo content/lesson-samples/l10-dinh-luat-2-newton/theory.src.html (bản khớp SGK KNTT 17/12: mở bài sân băng 40 kg/80 kg, hành trang H1–H2,
+// Nội dung theo content/lesson-samples/l10-dinh-luat-2-newton/theory.src.html (bản khớp SGK KNTT 17/12: mở bài bạn nhỏ 40 kg/chú bảo vệ 80 kg trên ván trượt có bánh xe — bản web bỏ trượt băng 19/12, hành trang H1–H2,
 // II.1 thí nghiệm a–F (bảng 4 lần đo), II.2 thí nghiệm a–m, II.3 phát biểu + công thức + 1 N, II.4 khối lượng là mức quán tính (xe con/xe tải),
 // II.5 các bước Vẽ – Kể – Viết – Chiếu, ba bẫy, bài toán mẫu xe đẩy siêu thị + đổi chiều, tl-quiz Câu 1–6).
 // Bài tập mẫu: 6 dạng theo scripts/data/bai-tap-mau/60.json, mỗi dạng một Ví dụ (số liệu web) + một Tự làm (số liệu mới), đề theo cấu trúc đề Bộ.
@@ -43,7 +43,7 @@ export const tomTat = (K, T) => {
   });
 
   return `
-<!-- TRANG 1: mục tiêu, dự đoán sân băng, hành trang, thí nghiệm a theo F -->
+<!-- TRANG 1: mục tiêu, dự đoán ván trượt, hành trang, thí nghiệm a theo F -->
 <section class="page">
 ${head('BÀI 15 · ĐỊNH LUẬT 2 NEWTON', K.sub)}
 <h3><i>1</i>Mục tiêu</h3>
@@ -54,11 +54,11 @@ ${head('BÀI 15 · ĐỊNH LUẬT 2 NEWTON', K.sub)}
 </div>
 <h3><i>2</i>Dự đoán trước khi học</h3>
 <div class="card fig-side" style="grid-template-columns:1fr 46mm"><div>
-<p style="margin:0 0 1mm">Trên sân băng, đẩy vào lưng một bạn nhỏ ${kg(40)} bằng lực ${N(80)}, rồi đẩy y hệt, cũng ${N(80)}, vào lưng chú huấn luyện viên ${kg(80)}. Ma sát coi bằng 0. Lúc đẩy, gia tốc hai người so với nhau thế nào?</p>
+<p style="margin:0 0 1mm">Trên sân trường, bạn nhỏ ${kg(40)} và chú bảo vệ ${kg(80)} cùng đứng trên ván trượt có bánh xe. Đẩy vào lưng mỗi người cùng một lực ${N(80)}; ma sát ở bánh xe coi bằng 0. Lúc đẩy, gia tốc hai người so với nhau thế nào?</p>
 <div class="opt"><span class="b">A</span><span>Bằng nhau, vì cùng một lực đẩy ${N(80)}.</span></div>
-<div class="opt"><span class="b">B</span><span>Bạn nhỏ có gia tốc gấp đôi chú huấn luyện viên.</span></div>
-<div class="opt"><span class="b">C</span><span>Chú huấn luyện viên tăng tốc nhanh hơn, vì “đà” lớn.</span></div>
-<div class="opt"><span class="b">D</span><span>Chú huấn luyện viên đứng yên, vì ${kg(80)} không nhỏ hơn ${N(80)}.</span></div>
+<div class="opt"><span class="b">B</span><span>Bạn nhỏ có gia tốc gấp đôi chú bảo vệ.</span></div>
+<div class="opt"><span class="b">C</span><span>Chú bảo vệ tăng tốc nhanh hơn, vì “đà” lớn.</span></div>
+<div class="opt"><span class="b">D</span><span>Chú bảo vệ đứng yên, vì ${kg(80)} không nhỏ hơn ${N(80)}.</span></div>
 <div class="ln"><b>Dự đoán:</b></div></div>
 ${H.sanBang()}</div>
 ${ktn([1, 2])}
@@ -141,7 +141,7 @@ ${ul(`<li>Xe đẩy chở đầy hàng, tổng khối lượng ${kg(60)}, đang 
 ${ul(`<li><b>Đổi chiều (biết chuyển động, tìm lực):</b> ô tô ${kg(1200)} chạy ${ms(15)} thì phanh, dừng sau ${mm(25)}: ${u('a=\\dfrac{0-15^2}{2\\cdot25}=-4{,}5\\ \\mathrm{m/s^2}')}; ${u('F=ma=-5400\\ \\mathrm N')}. Lực hãm ${N(5400)}, dấu trừ: ngược chiều chuyển động.</li>`)}
 ${ktn([8])}
 <h3><i>4</i>Đời sống</h3>
-${ul('<li><b>Trượt băng nghệ thuật:</b> vận động viên nhẹ tăng tốc, đổi hướng nhanh hơn với cùng lực đạp băng.</li>')}
+${ul('<li><b>Xe tải chở hàng:</b> cùng lực kéo của động cơ, xe chở đầy hàng tăng tốc chậm hơn hẳn lúc xe chạy không.</li>')}
 ${ul('<li><b>Xe đua, máy bay:</b> giảm khối lượng (vỏ sợi carbon) để cùng động cơ cho gia tốc lớn hơn.</li>')}
 ${ul('<li><b>Đai an toàn, túi khí:</b> kéo dài quãng dừng của người, giảm gia tốc nên giảm lực tác dụng lên người.</li>')}
 ${foot(3)}</section>

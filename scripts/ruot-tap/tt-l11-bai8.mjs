@@ -75,7 +75,7 @@ ${head('CÁC ĐẠI LƯỢNG ĐẶC TRƯNG · PHƯƠNG TRÌNH SÓNG')}
 </ul></div>
 <div class="vd"><b>Ví dụ:</b> sóng biển đập vào bờ cách nhau ${nw('5 s')} nên ${m('T=5\\ \\mathrm s')}; hai đỉnh liên tiếp cách nhau ${nw('12 m')} nên ${m('\\lambda=12\\ \\mathrm m')}, ${m('v=\\dfrac{\\lambda}{T}=2{,}4\\ \\mathrm{m/s}')}.</div>
 ${ktn([2])}
-<h3><i>2</i>Độ lệch pha và phương trình sóng</h3>${tag('2·2')}
+<h3><i>2</i>Độ lệch pha và phương trình sóng (mở rộng)</h3>${tag('2·2')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 44mm"><div><ul style="margin-top:0">
 <li>Nguồn O: ${m('u_O=A\\cos(\\omega t)')}; sóng truyền theo chiều dương tới M cách O đoạn ${m('d')} sau ${m('t_0=\\dfrac{d}{v}')} (trước lúc đó M đứng yên).</li>
 <li>M dao động chậm hơn O đúng ${m('t_0')}: <b>trễ pha</b> ${m('\\Delta\\varphi=\\dfrac{2\\pi d}{\\lambda}')}</li>

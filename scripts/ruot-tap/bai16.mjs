@@ -2,7 +2,7 @@
 // Chạy: node scripts/ruot-tap/bai16.mjs [file.pdf] → scripts/ruot-tap/out/ruot-tap-vl12-bai16.pdf
 import { khoiTao, m, lines, wl, fill as f, nw, exp, ck, box, opt, chon, rkHai, hinh, TOM_TAT } from './khung.mjs';
 import { tomTat, traTT } from './tt-bai16.mjs';
-const K = khoiTao({ bai: 19, baiDau: 17, lid: 17, gon: true, ten: 'PHÂN HẠCH · NHIỆT HẠCH' });
+const K = khoiTao({ bai: TOM_TAT ? 22 : 19, baiDau: 17, lid: 17, gon: true, ten: 'PHÂN HẠCH · NHIỆT HẠCH' });
 const { head, h3, foot } = K;
 const fs = (w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
 const tb = (s) => `<div><b>${s}</b><span class="ck" style="float:right;margin:0"></span></div>`;

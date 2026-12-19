@@ -1,5 +1,5 @@
-// Ruột tập VL12 Bài 20 · Hiện tượng phóng xạ — bố cục TÓM TẮT (mẫu bài 17: bai14-tomtat.mjs; quy tắc: skill sach-in-tu-web mục "Bố cục tóm tắt + chữ to").
-// Bật: RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/bai17.mjs → out/ruot-tap-vl12-bai20-tomtat.pdf
+// Ruột tập VL12 Bài 23 (SGK KNTT; bản cũ in Bài 20) · Hiện tượng phóng xạ — bố cục TÓM TẮT (mẫu bài 17: bai14-tomtat.mjs; quy tắc: skill sach-in-tu-web mục "Bố cục tóm tắt + chữ to").
+// Bật: RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/bai17.mjs → out/ruot-tap-vl12-bai23-tomtat.pdf
 // Nguồn: content/lesson-samples/l12-phong-xa/theory.src.html (mục, số liệu, câu tl-quiz, bẫy, thử thách, PhET) + scripts/data/bai-tap-mau/18.json (5 dạng).
 // Đáp số tự làm tính bằng Python 18/12/2026 (N_A = 6,022·10²³, ln2 = 0,693, 1 ngày = 86 400 s, 1 năm = 365 ngày, 1 Ci = 3,7·10¹⁰ Bq):
 //   D1 C · D2 S Đ S Đ · D3 0,628 → 0,63 µg · D4 31,1 → 31 Ci · D5 4362 năm → 4,4 · tổng hợp Đ Đ S Đ (λ = 1,28·10⁻⁵ s⁻¹, H₀ = 0,416 Ci).
@@ -27,7 +27,7 @@ export const tomTat = (K, T) => {
   return `
 <!-- TRANG 1: mục tiêu, dự đoán, phóng xạ là gì, bốn loại tia -->
 <section class="page">
-${head('BÀI 20 · HIỆN TƯỢNG PHÓNG XẠ', K.sub)}
+${head('BÀI 23 · HIỆN TƯỢNG PHÓNG XẠ', K.sub)}
 <h3><i>1</i>Mục tiêu</h3>
 <div class="card soft">
 <div style="margin:.3mm 0"><span class="ck"></span>Nêu được phóng xạ là gì và các tính chất của nó</div>

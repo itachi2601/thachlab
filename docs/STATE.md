@@ -61,6 +61,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - `.htaccess` thêm `Cache-Control: no-cache` cho HTML — chờ thầy gật.
 
 ## Nội dung đang treo
+- **Sửa lệch ruột tập ↔ web (19/12, nhánh `claude/project-thread-07mj89`, CHƯA vào main)**: 81 bài lý thuyết + 5 bài tập mẫu + 48 file ruột tập + SQL tiêu đề VL12. Đăng: `bash scripts/data/dang-sua-lech-ruot-tap-2026-12-19.sh --yes` (sau 22h) + chạy tay `scripts/data/doi-tieu-de-bai-vl12-theo-sgk-2026-12-19.sql`; dựng lại PDF tóm tắt. Bảng: `/mnt/project-files/ra-soat-ruot-tap/` (kênh ThachLab).
 - **Lý thuyết khớp SGK KNTT (17/12)**: 81 bài + 23 câu Kiểm tra nhanh đã đăng DB 17/12 ~13h. Treo: đề Kiểm tra nhanh/ruột tập/bản chiếu còn số cũ, 4 bài SGK L12 chưa có (B7, 13, 20, 25) — `project_thachlab_ra_soat_sgk_2026_12_17.md`.
 - **Phong cách đề Bộ L12 (7/12)**: đã ghi 2.539 câu; 512 câu còn treo giao trợ giảng duyệt trên web `/tro-giang/duyet-cau` (bảng `bank_review_items`, migration `20261207100000` ĐÃ CHẠY 7/12 09:19, deploy 7/12, đã báo 9 trợ giảng). Lấy kết quả: `scripts/duyet-cau-tro-giang.mts lay _quyet-nhom-l12` → `quyet-nhom-tach-phan-hoi.mts --ghi` → ap-dung (22h–6h) → `xong`. Memory `project_thachlab_phong_cach_de_bo_gd`.
 - Phong cách đề Bộ L11 (7/12): 51 đợt rà + kiem-code xong; 1.526 câu chắc ghi 22h 7/12 bằng `_l11-ghi-chac.sh` (tab terminal, worktree sample-presentation-size-b511d7) → kiểm log, rồi quyết theo nhóm như L12.

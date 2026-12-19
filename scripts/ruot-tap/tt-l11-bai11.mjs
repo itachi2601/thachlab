@@ -59,7 +59,7 @@ ${H.veTinh()}</div>
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 44mm"><div><ul style="margin-top:0">
 <li>Tại mỗi điểm ${E} <b>vuông góc</b> với ${B}; cả hai vuông góc với phương truyền: sóng điện từ là <b>sóng ngang</b>.</li>
 </ul><ul>
-<li>${E} và ${B} dao động <b>cùng pha, cùng tần số</b>.</li>
+<li>${E} và ${B} dao động <b>cùng pha, cùng tần số</b> (mở rộng).</li>
 </ul><ul>
 <li>Sóng điện từ <b>mang năng lượng</b> (nắng làm da nóng).</li>
 </ul></div>${H.eb()}</div>
@@ -129,13 +129,13 @@ ${ktn([3])}
 <li>Liên lạc dùng chủ yếu sóng vô tuyến (gồm cả vi sóng): ${m('\\lambda>1\\ \\mathrm m')} cho đài AM, FM; vi sóng cho 4G/5G, wifi, bluetooth, GPS, truyền hình vệ tinh.</li>
 </ul></div>
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 40mm"><div><ul style="margin-top:0">
-<li><b>Phát:</b> máy tạo <b>sóng mang</b> là sóng điện từ cao tần. <b>Biến điệu:</b> tín hiệu làm biên độ (AM) hoặc tần số (FM) của sóng mang biến đổi theo.</li>
+<li><b>Phát:</b> máy tạo <b>sóng mang</b> là sóng điện từ cao tần. <b>Biến điệu</b> (mở rộng): tín hiệu làm biên độ (AM) hoặc tần số (FM) của sóng mang biến đổi theo.</li>
 </ul><ul>
 <li><b>Thu:</b> ăng ten thu nhận sóng, máy tách lại tín hiệu. <b>Vệ tinh địa tĩnh</b> đứng yên so với mặt đất, nhận rồi phát lại sóng đi rất xa.</li>
 </ul><ul>
-<li><b>Ra-đa:</b> sóng đi tới vật rồi phản xạ về, quãng đường gấp đôi khoảng cách.</li>
+<li><b>Ra-đa</b> (mở rộng): sóng đi tới vật rồi phản xạ về, quãng đường gấp đôi khoảng cách.</li>
 </ul></div>${H.raDa('Xung đi tới máy bay rồi về; t tính từ lúc phát đến lúc thu.')}</div>
-<div class="fx"><div class="ten">Ra-đa đo khoảng cách</div>
+<div class="fx"><div class="ten">Ra-đa đo khoảng cách (mở rộng)</div>
 <div class="fxl">${m('s=\\dfrac{ct}{2}')}</div>
 <ul class="dn"><li><span class="ky">${m('t')}</span><span>thời gian từ lúc phát đến lúc thu sóng phản xạ (s)</span></li></ul></div>
 <div class="vd"><b>Ví dụ:</b> nhận sóng phản xạ sau ${m('t=2\\cdot10^{-4}\\ \\mathrm s')}: ${m('s=\\dfrac{3\\cdot10^{8}\\times2\\cdot10^{-4}}{2}=3\\cdot10^{4}\\ \\mathrm m=30\\ \\mathrm{km}')}.</div>
@@ -188,7 +188,7 @@ ${foot(6)}</section>
 <section class="page">
 ${head('BÀI TẬP MẪU', 'Đề theo cấu trúc đề thi tốt nghiệp THPT: Phần I chọn A–D, Phần II Đúng/Sai, Phần III trả lời ngắn')}
 <h3><i>1</i>Dạng 1 · Tính bước sóng hoặc tần số ★</h3>${tag('7·1')}
-${vd('Phần III', `Một đài phát thanh FM phát sóng điện từ có tần số ${nw('91 MHz')}. Coi sóng truyền trong không khí như trong chân không, lấy ${C8}. Bước sóng của sóng này bằng bao nhiêu mét? <i>(Kết quả làm tròn đến chữ số hàng phần trăm.)</i>`, 3)}
+${vd('Phần III', `Bộ đàm của đội cứu hộ phát sóng điện từ có tần số ${nw('150 MHz')}. Một trạm 4G phát sóng điện từ có bước sóng ${nw('15 cm')}. Coi hai sóng truyền trong không khí như trong chân không, lấy ${C8}. Bước sóng của sóng bộ đàm dài gấp bao nhiêu lần bước sóng của sóng trạm 4G? <i>(Kết quả làm tròn đến chữ số hàng phần mười.)</i>`, 3)}
 ${tl('Phần III', `Lò vi sóng phát sóng điện từ có bước sóng ${nw('12,2 cm')} trong không khí. Coi không khí như chân không, lấy ${C8}. Tần số của sóng này bằng bao nhiêu GHz? <i>(Kết quả làm tròn đến chữ số hàng phần trăm.)</i>`, lines(3) + p3())}
 <h3><i>2</i>Dạng 2 · Xác định vùng của bức xạ trên thang sóng điện từ ★★</h3>${tag('7·2')}
 ${vd('Phần II', `Một nguồn phát ra hai bức xạ điện từ trong chân không, có tần số ${nw(m('f_1=6{,}0\\cdot10^{14}\\ \\mathrm{Hz}'))} và ${nw(m('f_2=3{,}0\\cdot10^{12}\\ \\mathrm{Hz}'))}. Lấy ${C8}. Ánh sáng nhìn thấy có bước sóng từ ${nw('380 nm')} đến ${nw('760 nm')}; hồng ngoại từ ${nw('760 nm')} đến ${nw('1 mm')}; vi sóng từ ${nw('1 mm')} đến ${nw('1 m')}.`

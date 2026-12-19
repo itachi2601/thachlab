@@ -77,7 +77,7 @@ ${head('ĐIỆN TÍCH ĐIỂM · ĐƯỜNG SỨC ĐIỆN')}
 </ul></div>${H.quanhQ()}</div>
 <div class="fx"><div class="ten">Cường độ điện trường của điện tích điểm</div>
 <div class="fxl">${m('E=k\\dfrac{|Q|}{\\varepsilon r^2},\\quad k=9\\cdot10^{9}\\ \\mathrm{N\\cdot m^2/C^2}')}</div>
-<ul class="dn"><li><span class="ky">${m('Q')}</span><span>điện tích gây ra điện trường (C)</span></li><li><span class="ky">${m('r')}</span><span>khoảng cách tới ${m('Q')} (m); quả cầu tích điện đều: đo từ tâm</span></li><li><span class="ky">${m('\\varepsilon')}</span><span>hằng số điện môi (không khí ${m('\\approx1')}, dầu ăn ${m('\\approx3')})</span></li></ul></div>
+<ul class="dn"><li><span class="ky">${m('Q')}</span><span>điện tích gây ra điện trường (C)</span></li><li><span class="ky">${m('r')}</span><span>khoảng cách tới ${m('Q')} (m); quả cầu tích điện đều: đo từ tâm</span></li><li><span class="ky">${m('\\varepsilon')}</span><span>hằng số điện môi, mở rộng (không khí ${m('\\approx1')}, dầu ăn ${m('\\approx3')})</span></li></ul></div>
 <div class="vd"><b>Ví dụ:</b> ${m('Q=40\\ \\mathrm{nC}')} trong không khí, ${m('r=4\\ \\mathrm{cm}')}: ${m('E=9\\cdot10^9\\cdot\\dfrac{40\\cdot10^{-9}}{0{,}04^2}=2{,}25\\cdot10^5\\ \\mathrm{V/m}')}.</div>
 ${ktn([2])}
 <h3><i>2</i>Thí nghiệm: cân điện tử “cân” lực điện</h3>${tag('2·2')}

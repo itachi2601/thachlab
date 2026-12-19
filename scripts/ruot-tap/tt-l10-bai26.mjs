@@ -4,7 +4,7 @@
 // Bật: RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/l10-bai26.mjs → out/ruot-tap-vl10-bai26-tomtat.pdf
 import { hinh26 as H } from './hinh-l10-bai26.mjs';
 
-export const traTT = 'cơ năng 1·1 · bảo toàn 1·2 · con lắc 2·1 · ma sát 2·2 · bẫy 3·1 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1 · tổng hợp → 9·2';
+export const traTT = 'cơ năng 1·1 · bảo toàn 1·2 · con lắc 2·1 · ma sát 2·2 · bẫy 3·1 · bài toán mẫu 3·2 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1 · tổng hợp → 9·2';
 
 export const tomTat = (K, T) => {
   const { m, head, foot, tag } = K;
@@ -12,7 +12,7 @@ export const tomTat = (K, T) => {
   const { tl, p1, p2, p3, chon, vd, cot, ktnTu, phet, thuThach, wl, lines } = T;
   const g10 = `<span class="nw">${m('g=10\\ \\mathrm{m/s^2}')}</span>`;
   const u = (x, d) => `<span class="nw">${x}&nbsp;${d}</span>`;
-  // Kiểm tra nhanh: chép tl-quiz Câu 1–7 của theory.src.html (Câu 7 viết lại đủ dữ kiện vì trên web nó dựa vào bài toán mẫu); không in đáp án.
+  // Kiểm tra nhanh: chép tl-quiz Câu 1–7 của theory.src.html (Câu 7 viết lại đủ dữ kiện, in sau bài toán mẫu như web); không in đáp án.
   const ktn = ktnTu({
     1: { de: `Quả bóng ${u('0,5', 'kg')} đang bay ở độ cao ${u('4', 'm')} so với mặt đất với tốc độ ${u('6', 'm/s')}. Mốc thế năng ở mặt đất, ${g10}. Cơ năng của bóng là`, ops: [m('38\\ \\mathrm{J}'), m('11\\ \\mathrm{J}'), m('29\\ \\mathrm{J}'), m('20\\ \\mathrm{J}')] },
     2: { de: `Thả hòn bi không vận tốc đầu ở đỉnh máng nhẵn cao ${u('0,45', 'm')} so với chân máng. Bỏ qua ma sát, ${g10}. Tốc độ của bi ở chân máng là`, ops: [m('3\\ \\mathrm{m/s}'), m('9\\ \\mathrm{m/s}'), m('2{,}1\\ \\mathrm{m/s}'), 'Không tính được vì đề thiếu khối lượng'], doc: true },
@@ -83,7 +83,7 @@ ${head('KIỂM CHỨNG BẰNG CON LẮC · KHI CÓ MA SÁT')}
 <tr><td>${m('W_\\mathrm{d}')} đáy / ${m('W_\\mathrm{t}')} đầu (%)</td><td>96,0</td><td>96,6</td><td>96,3</td><td>97,0</td></tr></table>${H.conLacCong('')}</div></div>
 <h3><i>2</i>Khi có ma sát, lực cản</h3>${tag('2·2')}
 <div class="tt-ly">
-<div class="fx"><div class="ten">Biến thiên cơ năng</div>${m('\\Delta W=W_2-W_1=A_\\mathrm{c}')} &nbsp;<span class="hint">${m('A_\\mathrm{c}')}: công của ma sát, lực cản (J)</span></div>
+<div class="fx"><div class="ten">Biến thiên cơ năng (mở rộng)</div>${m('\\Delta W=W_2-W_1=A_\\mathrm{c}')} &nbsp;<span class="hint">${m('A_\\mathrm{c}')}: công của ma sát, lực cản (J)</span></div>
 </div>
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 46mm"><div><ul style="margin-top:0">
 <li>${m('A_\\mathrm{c}<0')} nên cơ năng <b>giảm</b>; phần mất thành nhiệt, âm thanh. Viết đúng thứ tự: sau trừ đầu.</li>
@@ -96,15 +96,22 @@ ${head('KIỂM CHỨNG BẰNG CON LẮC · KHI CÓ MA SÁT')}
 ${ktn([3])}
 ${foot(2)}</section>
 
-<!-- TRANG 3: ba cái bẫy -->
+<!-- TRANG 3: ba cái bẫy, bài toán mẫu (mục V web) -->
 <section class="page">
-${head('BA CÁI BẪY')}
+${head('BA CÁI BẪY · BÀI TOÁN MẪU')}
 <h3><i>1</i>Ba cái bẫy hay sập</h3>${tag('3·1')}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
 <div class="trap"><span><b>“Cơ năng lúc nào cũng bảo toàn”.</b> Sai: bảo toàn có điều kiện. Trước khi dùng ${m('W_1=W_2')}, kể hết các lực tác dụng lên vật và xem lực nào sinh công.</span></div>
 <div class="trap"><span><b>“Cơ năng bảo toàn thì động năng cũng không đổi”.</b> Sai: bảo toàn là giữ <b>tổng</b> ${m('W_\\mathrm{d}+W_\\mathrm{t}')}; từng phần vẫn đổi qua lại. Ở vị trí cao nhất của con lắc, vật dừng nhưng ${m('W=W_\\mathrm{t}\\neq0')}.</span></div>
 <div class="trap"><span><b>“Mỗi vị trí chọn một mốc thế năng cho tiện.”</b> Sai: chọn mốc một lần, giữ đến hết bài; mọi ${m('z')} đo từ mốc đó, dưới mốc thì ${m('z<0')}. Cơ năng tuỳ mốc, nhưng tốc độ tính ra thì không.</span></div></div>
-${ktn([4, 5, 6, 7])}
+${ktn([4, 5, 6])}
+<h3><i>2</i>Bài toán mẫu: Lan trượt lòng chảo</h3>${tag('3·2')}
+<div class="tt-ly">
+<p style="margin-top:0">Lan cùng ván trượt nặng ${u('50', 'kg')}, xuất phát không vận tốc đầu từ mép ${m('A')} của lòng chảo, cao ${u('3,2', 'm')} so với đáy ${m('O')}; ${g10}, mốc thế năng ở đáy. a) Bỏ qua ma sát: tính cơ năng và tốc độ tại ${m('O')}. b) Tốc độ tại ${m('M')} cao ${u('1,4', 'm')}. c) Thực tế Lan chỉ lên tới ${m('B')} cao ${u('2,8', 'm')} ở thành bên kia rồi dừng: tính công của ma sát và lực cản từ ${m('A')} đến ${m('B')}.</p>
+<p><b>Đáp số:</b> a) ${m('W=mgz_A=1600\\ \\mathrm J')}; ${m('v_O^2=2gz_A=64')} ⇒ ${m('v_O=8\\ \\mathrm{m/s}')}. b) ${m('v_M^2=2g(z_A-z_M)=36')} ⇒ ${m('v_M=6\\ \\mathrm{m/s}')}.</p>
+<p>c) ${m('A_\\mathrm c=W_B-W_A=1400-1600=-200\\ \\mathrm J')}: công cản âm, cơ năng giảm.</p>
+</div>
+${ktn([7])}
 ${foot(3)}</section>
 
 <!-- TRANG 4–5: ghi chú sau buổi học (Cornell) -->

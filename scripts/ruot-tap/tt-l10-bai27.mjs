@@ -99,7 +99,7 @@ ${ktn([2])}
 <li><b>Ghép nối tiếp:</b> máy sau nhận năng lượng ra của máy trước; đổi mỗi ${m('H')} ra số thập phân rồi nhân.</li>
 <li>Xe máy (hình bên): động cơ 30&nbsp;%, truyền động 90&nbsp;% nên ${nw(m('H=0{,}30\\cdot0{,}90=27\\,\\%'))}, thấp hơn mỗi khâu.</li>
 </ul></div>${H.noiTiep('Động cơ 30 %, truyền động 90 %. Khâu sau nhận phần ra của khâu trước.', '27 kJ', '3 kJ', 10.8)}</div>
-<div class="fx"><div class="ten">Hiệu suất khi ghép nối tiếp</div>${m('H=H_1\\cdot H_2\\cdots')} &nbsp;<span class="hint">(mỗi ${m('H')} viết dạng số thập phân)</span></div>
+<div class="fx"><div class="ten">Hiệu suất khi ghép nối tiếp (mở rộng)</div>${m('H=H_1\\cdot H_2\\cdots')} &nbsp;<span class="hint">(mỗi ${m('H')} viết dạng số thập phân)</span></div>
 <div class="tt-ly"><ul><li><b>Giảm hao phí:</b> bôi trơn, bảo dưỡng, cách nhiệt, bớt khâu truyền, dùng thiết bị hiệu suất cao.</li></ul></div>
 ${foot(2)}</section>
 

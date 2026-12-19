@@ -94,7 +94,7 @@ ${ktn([2])}
 <div class="vd"><b>Ví dụ:</b> tụ tự chế không khí, ${m('S=0{,}2\\cdot0{,}2=0{,}04\\ \\mathrm{m^2}')}, ${m('d=10^{-3}\\ \\mathrm m')}:<br>${u('C=\\dfrac{0{,}04}{9\\cdot10^{9}\\cdot4\\pi\\cdot10^{-3}}\\approx3{,}5\\cdot10^{-10}\\ \\mathrm F\\approx354\\ \\mathrm{pF}')}.</div>
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 46mm"><div><ul style="margin-top:0">
 <li>${m('S')} lớn, ${m('d')} nhỏ, ${m('\\varepsilon')} lớn thì ${m('C')} lớn.</li>
-<li><b>Loại tụ</b> theo điện môi: tụ không khí, giấy, mica, sứ, gốm, tụ hoá (lớp ôxit mỏng, điện dung lớn). <b>Tụ xoay:</b> điện dung đổi được khi xoay núm (dò đài radio).</li>
+<li>(Đọc thêm) <b>Loại tụ</b> theo điện môi: tụ không khí, giấy, mica, sứ, gốm, tụ hoá (lớp ôxit mỏng, điện dung lớn). <b>Tụ xoay:</b> điện dung đổi được khi xoay núm (dò đài radio).</li>
 <li>Điện trường giữa hai bản là đều, hướng từ bản + sang bản −: ${m('E=U/d')}. Điện môi chỉ chịu được ${m('E_{\\max}')} nên ${m('U_{\\max}=E_{\\max}d')}: đó là số vôn ghi trên vỏ.</li>
 <li><b>Tụ tự chế</b> hai tấm nhôm ${nw('20 cm × 20 cm')}, cách ${nw('1 mm')}: đo được ${nw('354 pF')}. Tăng ${m('d')} lên 2 mm hoặc trượt lệch nửa tấm: ${nw('177 pF')}; chèn nhựa ${m('\\varepsilon\\approx3')} kín khe: ${nw('1061 pF')}.</li>
 </ul></div>${H.tamNhom()}</div>

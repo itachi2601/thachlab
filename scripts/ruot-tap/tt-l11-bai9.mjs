@@ -107,11 +107,11 @@ ${head('SÓNG TRUYỀN NĂNG LƯỢNG · LỖI THƯỜNG GẶP')}
 <div class="tt-ly fig-side" style="grid-template-columns:1fr 42mm"><div><ul style="margin-top:0">
 <li><b>Năng lượng sóng:</b> năng lượng dao động của các phần tử có sóng truyền qua. Sóng tới đâu, phần tử ở đó nhận năng lượng và dao động, không đi theo sóng.</li>
 </ul><ul>
-<li>Trong cùng một môi trường, năng lượng (và công suất) sóng tỉ lệ ${m('A^2')} và ${m('f^2')}: mỗi phần tử có ${m('W=\\dfrac12 m\\omega^2A^2')}, ${m('\\omega=2\\pi f')}.</li>
+<li>Trong cùng một môi trường, năng lượng (và công suất) sóng tỉ lệ ${m('A^2')} và ${m('f^2')} (mở rộng): mỗi phần tử có ${m('W=\\dfrac12 m\\omega^2A^2')}, ${m('\\omega=2\\pi f')}.</li>
 </ul><ul>
 <li><b>Cường độ sóng</b> ${I}: năng lượng qua một đơn vị diện tích vuông góc phương truyền trong một giây (với âm: cường độ âm).</li>
 </ul></div>${H.matCau('Cùng công suất P trải trên mặt cầu bán kính r rồi 2r.')}</div>
-<div class="fx"><div class="ten">Cường độ sóng · nguồn nhỏ phát đều mọi hướng, không hấp thụ</div>
+<div class="fx"><div class="ten">Cường độ sóng · nguồn nhỏ phát đều mọi hướng, không hấp thụ (mở rộng)</div>
 <div class="fxl">${m('I=\\dfrac{P}{S}\\qquad I=\\dfrac{P}{4\\pi r^2}')}</div>
 <div class="fxg">${I} (W/m²); ${m('P')}: công suất (W); ${m('S')}: diện tích vuông góc phương truyền; ${m('r')}: khoảng cách tới nguồn</div></div>
 ${ktn([3])}

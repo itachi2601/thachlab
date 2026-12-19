@@ -6,10 +6,11 @@
 // Đáp số tính bằng Python 18/12/2026:
 //   Tự làm: D1 A · D2 Đ S Đ Đ · D3 (327 °C từ phút 4 đến 8) 4 · D4 (230 − 80)/(12 − 7) = 30 · D5 (720 − 660)/15 + 6 = 10
 //   Tổng hợp: Q = 0,60·10⁵ · 0,20 = 12 000 J trong 10 − 4 = 6 phút → 2 000 J/phút; a Đ · b S (6 phút, không phải 4) · c Đ · d Đ.
+//   Bài toán mẫu (web mục V, thêm 19/12): 80 °C băng phiến · 8 − 4 = 4 phút · (140 − 80)/(12 − 8) = 15 °C/phút.
 //   Ví dụ (không in đáp án): D1 A · D2 Đ Đ S Đ · D3 (232 °C từ phút 6 đến 11) 5 · D4 (200 − 60)/(12 − 7) = 28 · D5 (397 − 327)/14 + 4 = 9.
 import { hinhL12b1 as H } from './hinh-l12-bai1.mjs';
 
-export const traTT = 'động học phân tử 1·1 · ba thể 1·2 · sáu quá trình 2·1 · đun nước đá 2·2 · bay hơi, sôi 2·3 · nhiệt nóng chảy riêng 2·4 · đọc đồ thị 3·1 · bẫy 3·2 · kết tinh 3·3 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1';
+export const traTT = 'động học phân tử 1·1 · ba thể 1·2 · sáu quá trình 2·1 · đun nước đá 2·2 · bay hơi, sôi 2·3 · nhiệt nóng chảy riêng 2·4 · đọc đồ thị 3·1 · bẫy 3·2 · kết tinh 3·3 · bài toán mẫu 3·4 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1';
 
 export const tomTat = (K, T) => {
   const { m, head, foot, tag, off } = K;
@@ -126,6 +127,16 @@ ${ktn([5, 6])}
 <tr><td>Nóng chảy</td><td>Ở nhiệt độ xác định</td><td>Không xác định: mềm dần rồi chảy</td></tr>
 <tr><td>Ví dụ</td><td>Muối ăn, kim cương, kim loại</td><td>Thuỷ tinh, nhựa, cao su</td></tr></table>
 <div class="tt-ly"><ul><li><span class="hint">Đọc thêm:</span> đơn tinh thể (một tinh thể lớn, dị hướng: hạt muối, thạch anh); đa tinh thể (nhiều tinh thể nhỏ, đẳng hướng: hầu hết kim loại).</li></ul></div>
+<h3><i>12</i>Bài toán mẫu: đọc bảng đun một chất rắn kết tinh</h3>${tag('3·4')}
+<div class="tt-ly">
+<p style="margin:0 0 1mm">Đun nóng đều một chất rắn kết tinh, ghi nhiệt độ sau mỗi phút:</p>
+${bang([[0, 1, 2, 3, 4, 5, 6], [20, 35, 50, 65, 80, 80, 80]], [[7, 8, 9, 10, 11, 12], [80, 80, 95, 110, 125, 140]])}
+<p style="margin:1mm 0">${tra([['nước đá', 0], ['băng phiến', 80], ['nhôm', 660]])} a) Nhiệt độ nóng chảy là bao nhiêu, chất này là gì? b) Thời gian nóng chảy kéo dài bao lâu? c) Từ phút 8 đến phút 12, nhiệt độ tăng bao nhiêu độ mỗi phút?</p>
+<p style="margin:0"><b>Lời giải:</b></p>
+<ul style="margin-top:0"><li>a) Nhiệt độ đứng yên ở ${dC(80)} dù vẫn đun: chất là <b>băng phiến</b>.</li>
+<li>b) Từ phút 4 đến phút 8: ${m('8-4=4')} phút (hiệu hai mốc, không đếm 5 dòng cùng ${dC(80)}).</li>
+<li>c) ${m('\\dfrac{140-80}{12-8}=15')} °C mỗi phút.</li></ul>
+</div>
 ${foot(3)}</section>
 
 <!-- TRANG 4–5: ghi chú sau buổi học (Cornell) -->

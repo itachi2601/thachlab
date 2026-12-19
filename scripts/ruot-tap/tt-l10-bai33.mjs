@@ -4,7 +4,7 @@
 // Dựng: RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/l10-bai33.mjs → out/ruot-tap-vl10-bai33-tomtat.pdf
 import { hinhL10b33 as H, hinhTT as HT } from './hinh-l10-bai33.mjs';
 
-export const traTT = 'biến dạng 1·1 · bút bi 1·2 · lực đàn hồi 1·3 · định luật Hooke 2·1 · đo k 2·2 · bẫy 3·1 · dạng 1–2 → 7·1–7·2 · dạng 3–4 → 8·1–8·2 · dạng 5 → 9·1';
+export const traTT = 'biến dạng 1·1 · bút bi 1·2 · lực đàn hồi 1·3 · định luật Hooke 2·1 · đo k 2·2 · bẫy 3·1 · bài toán mẫu 3·2 · dạng 1–2 → 7·1–7·2 · dạng 3–4 → 8·1–8·2 · dạng 5 → 9·1';
 
 export const tomTat = (K, T) => {
   const { m, head, foot, tag, btvn, sub, off } = K;
@@ -104,16 +104,23 @@ ${ktn([3])}
 </ul></div>
 ${foot(2)}</section>
 
-<!-- TRANG 3: ba cái bẫy + kiểm tra nhanh 4–7 -->
+<!-- TRANG 3: ba cái bẫy, bài toán mẫu (mục V web) + kiểm tra nhanh 4–7 -->
 <section class="page">
-${head('BA CÁI BẪY')}
+${head('BA CÁI BẪY · BÀI TOÁN MẪU')}
 <h3><i>1</i>Ba cái bẫy hay sập</h3>${tag('3·1')}
 <div class="kc"><div class="bay"><div class="nhan">Lỗi thường gặp</div>
 <div class="trap"><span><b>Lấy chiều dài ${m('l')} thay cho độ biến dạng ${m('\\Delta l')}.</b> Lực đàn hồi tỉ lệ với phần dài thêm hoặc ngắn đi, không tỉ lệ với cả chiều dài: lò xo ${u('l_0=10\\ \\mathrm{cm}')} bị kéo thành ${u('13\\ \\mathrm{cm}')} thì ${u('|\\Delta l|=3\\ \\mathrm{cm}')}. Vạch chia trên cân treo cách đều vì ${m('\\Delta l')} tỉ lệ khối lượng.</span></div>
 <div class="trap"><span><b>“Kéo mạnh hơn thì ${m('k')} lớn hơn”.</b> Sai: ${m('F')} tăng thì ${m('\\Delta l')} tăng đúng tỉ lệ, thương ${m('F/|\\Delta l|')} giữ nguyên. ${m('k')} thuộc về lò xo; muốn đổi ${m('k')} phải đổi lò xo.</span></div>
 <div class="trap"><span><b>Dùng định luật Hooke cho mọi lực.</b> Sai: chỉ đúng trong giới hạn đàn hồi. Quá giới hạn, đồ thị ${m('F')} theo ${m('\\Delta l')} cong đi (sau điểm A), thôi lực lò xo không về chiều dài cũ.</span></div></div></div>
 <div class="chot"><div class="nhan">Đổi đơn vị trước khi thay số</div>${m('\\Delta l')} và ${m('l')} đổi ra mét; khối lượng đổi ra kilôgam rồi mới tính ${u('P=mg')}.</div>
-${ktn([4, 5, 6, 7])}
+${ktn([4, 5, 6])}
+<h3><i>2</i>Bài toán mẫu: lò xo treo vật</h3>${tag('3·2')}
+<div class="tt-ly">
+<p style="margin-top:0">Lò xo nhẹ treo thẳng đứng, chiều dài tự nhiên ${u('25\\ \\mathrm{cm}')}. Treo vật ${u('200\\ \\mathrm{g}')}, khi vật đứng yên lò xo dài ${u('29\\ \\mathrm{cm}')}; ${g10}, lò xo luôn trong giới hạn đàn hồi. a) Tính độ cứng. b) Treo thêm vật ${u('300\\ \\mathrm{g}')} nữa thì lò xo dài bao nhiêu? c) Muốn lò xo dài ${u('32\\ \\mathrm{cm}')} phải treo tổng cộng bao nhiêu gam?</p>
+<p><b>Đáp số:</b> a) ${m('k=mg/|\\Delta l|=2/0{,}04=50\\ \\mathrm{N/m}')}. b) Tổng ${u('500\\ \\mathrm{g}')}: ${m('|\\Delta l|=5/50=0{,}10\\ \\mathrm m')} ⇒ ${u('l=35\\ \\mathrm{cm}')}.</p>
+<p>c) ${m('|\\Delta l|=7\\ \\mathrm{cm}')}: ${m('F=50\\cdot0{,}07=3{,}5\\ \\mathrm N')} ⇒ tổng ${u('350\\ \\mathrm{g}')}.</p>
+</div>
+${ktn([7])}
 ${foot(3)}</section>
 
 <!-- TRANG 4–5: ghi chú sau buổi học (Cornell) -->

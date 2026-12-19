@@ -2499,9 +2499,9 @@
    "form": "bai_tap",
    "label": "Dạng 6 · Khó · Năng lượng của cả lượng hạt nhân, so với than đá",
    "topic": "Tính độ hụt khối và năng lượng liên kết",
-   "problem_html": "<p>Hạt nhân cacbon $^{12}_{6}\\text{C}$ có độ hụt khối $\\Delta m = 0{,}098940\\ \\text{u}$. Lấy $1\\ \\text{u} = 931{,}5\\ \\text{MeV}/c^2$, $1\\ \\text{MeV} = 1{,}6\\cdot10^{-13}\\ \\text{J}$, $N_A = 6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$; khối lượng mol của cacbon-12 là $12\\ \\text{g/mol}$.</p><ol type=\"a\"><li>Tính năng lượng toả ra khi tạo thành $3{,}0\\ \\text{g}$ cacbon-12 từ các nuclôn rời, theo đơn vị jun.</li><li>Năng lượng đó bằng năng lượng toả ra khi đốt bao nhiêu kilôgam than đá? Năng suất toả nhiệt của than là $2{,}9\\cdot10^{7}\\ \\text{J/kg}$.</li></ol>",
-   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><strong>Khái niệm:</strong> năng lượng liên kết một hạt nhân toả ra khi nuclôn rời kết hợp lại; mẫu có rất nhiều hạt nhân.</li><li><strong>Định luật:</strong> $E=\\Delta m\\,c^2$ cho MỘT hạt nhân; các hạt nhân toả năng lượng độc lập, cộng lại được.</li><li><strong>Công thức:</strong> $N=\\dfrac{m}{M}N_A$ · $E=N\\cdot E_1$ · $m_{than}=\\dfrac{E}{q}$.</li><li>⚠ <strong>Điều kiện:</strong> $\\Delta m$ đề cho là của một hạt nhân; $1\\ \\text{MeV}=1{,}6\\cdot10^{-13}\\ \\text{J}$ mới ra jun.</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Số hạt nhân trong mẫu</span></p><p>Số mol, rồi đổi sang số hạt nhân bằng $N_A$:</p>$$n=\\dfrac{m}{M}=\\dfrac{3{,}0}{12}=0{,}25\\ \\text{mol}$$$$N=n\\cdot N_A=0{,}25\\cdot6{,}02\\cdot10^{23}$$<div class=\"bt-ans\">$$N=1{,}505\\cdot10^{23}\\ \\text{hạt nhân}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Năng lượng của một hạt nhân</span></p>$$E_1=\\Delta m\\cdot931{,}5=0{,}098940\\cdot931{,}5$$<div class=\"bt-ans\">$$E_1\\approx92{,}16\\ \\text{MeV}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Năng lượng của cả mẫu, theo jun (câu a)</span></p>$$E=N\\cdot E_1=1{,}505\\cdot10^{23}\\cdot92{,}16\\approx1{,}387\\cdot10^{25}\\ \\text{MeV}$$$$E=1{,}387\\cdot10^{25}\\cdot1{,}6\\cdot10^{-13}$$<div class=\"bt-ans\">$$E\\approx2{,}22\\cdot10^{12}\\ \\text{J}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Khối lượng than tương đương (câu b)</span></p>$$m_{than}=\\dfrac{E}{q}=\\dfrac{2{,}22\\cdot10^{12}}{2{,}9\\cdot10^{7}}$$<div class=\"bt-ans\">$$m_{than}\\approx7{,}65\\cdot10^{4}\\ \\text{kg}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">5</span><span>Kiểm tra</span></p><p>Cỡ $76$ tấn than cho chỉ $3{,}0\\ \\text{g}$ cacbon: đúng cỡ so với $1\\ \\text{g}$ heli-4 ở bài lý thuyết (cỡ $23$ tấn than).</p><p>Đơn vị: $\\text{J}\\ /\\ (\\text{J/kg})=\\text{kg}$, đúng.</p></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) $E\\approx2{,}22\\cdot10^{12}\\ \\text{J}$</p><p>b) $m_{than}\\approx7{,}65\\cdot10^{4}\\ \\text{kg}$ (khoảng $76$ tấn)</p></div><p class=\"bt-note\">Nhận dạng: đề cho <strong>khối lượng chất (gam)</strong> và hỏi năng lượng → $N=\\dfrac{m}{M}N_A$, rồi nhân năng lượng một hạt nhân.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
-   "analysis_html": "<p>Mỗi câu của đề: <strong>cho dữ liệu gì, gọi kiến thức nào?</strong> Hàng có ⚠ là <strong>điều kiện áp dụng</strong> — kiểm tra trước khi dùng công thức.</p><div class=\"table-scroll\"><table class=\"tl-table tl-table--data\"><thead><tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr></thead><tbody><tr><td>\"độ hụt khối $\\Delta m = 0{,}098940\\ \\text{u}$\" của hạt nhân $^{12}_{6}\\text{C}$</td><td>$\\Delta m=0{,}098940\\ \\text{u}$</td><td>⚠ Số này ứng với MỘT hạt nhân hay cả mẫu? Quyết định có phải đếm số hạt nhân hay không</td></tr><tr><td>\"$1\\ \\text{u} = 931{,}5\\ \\text{MeV}/c^2$, $1\\ \\text{MeV} = 1{,}6\\cdot10^{-13}\\ \\text{J}$\"</td><td>Hai hệ số đổi</td><td>Hệ thức khối lượng – năng lượng; đổi MeV sang jun</td></tr><tr><td>\"$N_A = 6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$; $12\\ \\text{g/mol}$\"</td><td>$N_A$; $M=12\\ \\text{g/mol}$</td><td>Số mol, hằng số Avôgađrô, số hạt trong một lượng chất</td></tr><tr><td>\"tạo thành $3{,}0\\ \\text{g}$ cacbon-12\"</td><td>$m=3{,}0\\ \\text{g}$</td><td>Lượng chất cho bằng khối lượng</td></tr><tr><td>\"a) năng lượng toả ra, theo đơn vị jun\"</td><td>Cần $E$ (J)</td><td>Năng lượng toả ra khi các nuclôn kết hợp thành hạt nhân</td></tr><tr><td>\"b) bao nhiêu kilôgam than đá\"</td><td>Cần $m_{than}$; $q=2{,}9\\cdot10^{7}\\ \\text{J/kg}$</td><td>Năng suất toả nhiệt của nhiên liệu</td></tr></tbody></table></div>",
+   "problem_html": "<p>Hạt nhân cacbon $^{12}_{6}\\text{C}$ có độ hụt khối $\\Delta m = 0{,}098940\\ \\text{u}$. Lấy $1\\ \\text{u} = 931{,}5\\ \\text{MeV}/c^2$, $1\\ \\text{MeV} = 1{,}6\\cdot10^{-13}\\ \\text{J}$, $N_A = 6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$; khối lượng mol của cacbon-12 là $12\\ \\text{g/mol}$.</p><ol type=\"a\"><li>Tính năng lượng toả ra khi tạo thành $3{,}0\\ \\text{g}$ cacbon-12 từ các nuclôn rời, theo đơn vị jun.</li><li>Năng lượng đó bằng năng lượng toả ra khi đốt bao nhiêu kilôgam than đá? Năng suất toả nhiệt của than là $2{,}7\\cdot10^{7}\\ \\text{J/kg}$.</li></ol>",
+   "solution_html": "<div class=\"bt-sol\"><div class=\"tl-box\"><p class=\"tl-label\">Kiến thức cần gọi lại</p><ol><li><strong>Khái niệm:</strong> năng lượng liên kết một hạt nhân toả ra khi nuclôn rời kết hợp lại; mẫu có rất nhiều hạt nhân.</li><li><strong>Định luật:</strong> $E=\\Delta m\\,c^2$ cho MỘT hạt nhân; các hạt nhân toả năng lượng độc lập, cộng lại được.</li><li><strong>Công thức:</strong> $N=\\dfrac{m}{M}N_A$ · $E=N\\cdot E_1$ · $m_{than}=\\dfrac{E}{q}$.</li><li>⚠ <strong>Điều kiện:</strong> $\\Delta m$ đề cho là của một hạt nhân; $1\\ \\text{MeV}=1{,}6\\cdot10^{-13}\\ \\text{J}$ mới ra jun.</li></ol></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">1</span><span>Số hạt nhân trong mẫu</span></p><p>Số mol, rồi đổi sang số hạt nhân bằng $N_A$:</p>$$n=\\dfrac{m}{M}=\\dfrac{3{,}0}{12}=0{,}25\\ \\text{mol}$$$$N=n\\cdot N_A=0{,}25\\cdot6{,}02\\cdot10^{23}$$<div class=\"bt-ans\">$$N=1{,}505\\cdot10^{23}\\ \\text{hạt nhân}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">2</span><span>Năng lượng của một hạt nhân</span></p>$$E_1=\\Delta m\\cdot931{,}5=0{,}098940\\cdot931{,}5$$<div class=\"bt-ans\">$$E_1\\approx92{,}16\\ \\text{MeV}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">3</span><span>Năng lượng của cả mẫu, theo jun (câu a)</span></p>$$E=N\\cdot E_1=1{,}505\\cdot10^{23}\\cdot92{,}16\\approx1{,}387\\cdot10^{25}\\ \\text{MeV}$$$$E=1{,}387\\cdot10^{25}\\cdot1{,}6\\cdot10^{-13}$$<div class=\"bt-ans\">$$E\\approx2{,}22\\cdot10^{12}\\ \\text{J}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">4</span><span>Khối lượng than tương đương (câu b)</span></p>$$m_{than}=\\dfrac{E}{q}=\\dfrac{2{,}22\\cdot10^{12}}{2{,}7\\cdot10^{7}}$$<div class=\"bt-ans\">$$m_{than}\\approx8{,}22\\cdot10^{4}\\ \\text{kg}$$</div></div><div class=\"bt-step\"><p class=\"bt-step-title\"><span class=\"bt-step-n\">5</span><span>Kiểm tra</span></p><p>Cỡ $82$ tấn than cho chỉ $3{,}0\\ \\text{g}$ cacbon: đúng cỡ so với $1\\ \\text{g}$ heli-4 ở bài lý thuyết (cỡ $25$ tấn than).</p><p>Đơn vị: $\\text{J}\\ /\\ (\\text{J/kg})=\\text{kg}$, đúng.</p></div><div class=\"bt-final\"><p><strong>Đáp số</strong></p><p>a) $E\\approx2{,}22\\cdot10^{12}\\ \\text{J}$</p><p>b) $m_{than}\\approx8{,}22\\cdot10^{4}\\ \\text{kg}$ (khoảng $82$ tấn)</p></div><p class=\"bt-note\">Nhận dạng: đề cho <strong>khối lượng chất (gam)</strong> và hỏi năng lượng → $N=\\dfrac{m}{M}N_A$, rồi nhân năng lượng một hạt nhân.</p><p class=\"bt-note\">3 ngày sau che lời giải và giải lại từ đầu.</p></div>",
+   "analysis_html": "<p>Mỗi câu của đề: <strong>cho dữ liệu gì, gọi kiến thức nào?</strong> Hàng có ⚠ là <strong>điều kiện áp dụng</strong> — kiểm tra trước khi dùng công thức.</p><div class=\"table-scroll\"><table class=\"tl-table tl-table--data\"><thead><tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr></thead><tbody><tr><td>\"độ hụt khối $\\Delta m = 0{,}098940\\ \\text{u}$\" của hạt nhân $^{12}_{6}\\text{C}$</td><td>$\\Delta m=0{,}098940\\ \\text{u}$</td><td>⚠ Số này ứng với MỘT hạt nhân hay cả mẫu? Quyết định có phải đếm số hạt nhân hay không</td></tr><tr><td>\"$1\\ \\text{u} = 931{,}5\\ \\text{MeV}/c^2$, $1\\ \\text{MeV} = 1{,}6\\cdot10^{-13}\\ \\text{J}$\"</td><td>Hai hệ số đổi</td><td>Hệ thức khối lượng – năng lượng; đổi MeV sang jun</td></tr><tr><td>\"$N_A = 6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$; $12\\ \\text{g/mol}$\"</td><td>$N_A$; $M=12\\ \\text{g/mol}$</td><td>Số mol, hằng số Avôgađrô, số hạt trong một lượng chất</td></tr><tr><td>\"tạo thành $3{,}0\\ \\text{g}$ cacbon-12\"</td><td>$m=3{,}0\\ \\text{g}$</td><td>Lượng chất cho bằng khối lượng</td></tr><tr><td>\"a) năng lượng toả ra, theo đơn vị jun\"</td><td>Cần $E$ (J)</td><td>Năng lượng toả ra khi các nuclôn kết hợp thành hạt nhân</td></tr><tr><td>\"b) bao nhiêu kilôgam than đá\"</td><td>Cần $m_{than}$; $q=2{,}7\\cdot10^{7}\\ \\text{J/kg}$</td><td>Năng suất toả nhiệt của nhiên liệu</td></tr></tbody></table></div>",
    "nhan_dang": "Thấy <b>khối lượng chất (gam)</b> và hỏi năng lượng → nghĩ tới <b>$N=\\dfrac{m}{M}N_A$</b>, rồi nhân năng lượng một hạt nhân.",
    "cap_do": 4,
    "fading": "giau_het",
@@ -2568,7 +2568,7 @@
     {
      "tieu_de": "Khối lượng than tương đương",
      "hoi": "Khối lượng than đá cho cùng năng lượng là bao nhiêu (đơn vị $10^{4}$ kg)?",
-     "dap_so": 7.65,
+     "dap_so": 8.22,
      "sai_so": 0.1,
      "don_vi": "×10⁴ kg",
      "loi_hay_gap": "Nhân thay vì chia cho năng suất toả nhiệt, hoặc đọc tấn thành kilôgam.",
@@ -2596,7 +2596,7 @@
    "tom_de": {
     "cho": [
      "$^{12}_{6}\\text{C}$: $\\Delta m=0{,}098940\\ \\text{u}$; $m=3{,}0\\ \\text{g}$ ($M=12\\ \\text{g/mol}$)",
-     "$1\\ \\text{MeV}=1{,}6\\cdot10^{-13}\\ \\text{J}$, $N_A=6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$; than: $2{,}9\\cdot10^{7}\\ \\text{J/kg}$"
+     "$1\\ \\text{MeV}=1{,}6\\cdot10^{-13}\\ \\text{J}$, $N_A=6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$; than: $2{,}7\\cdot10^{7}\\ \\text{J/kg}$"
     ],
     "tim": [
      "a) năng lượng toả ra khi tạo $3{,}0\\ \\text{g}$ C-12 (J)",
@@ -2769,7 +2769,7 @@
       "loai": "chu",
       "x": 0.4,
       "y": 12.6,
-      "text": "than: 2,9·10⁷ J/kg",
+      "text": "than: 2,7·10⁷ J/kg",
       "a": "start"
      },
      {
@@ -2853,19 +2853,19 @@
        "loai": "chu",
        "x": 8.2,
        "y": 9.4,
-       "text": "m_{than} ≈ 7,65·10⁴ kg",
+       "text": "m_{than} ≈ 8,22·10⁴ kg",
        "a": "start",
        "mau": "max"
       },
       {
        "loai": "ghi",
-       "text": "m = 2,22·10¹² : 2,9·10⁷ ≈ 7,65·10⁴ kg"
+       "text": "m = 2,22·10¹² : 2,7·10⁷ ≈ 8,22·10⁴ kg"
       }
      ],
      [
       {
        "loai": "ghi",
-       "text": "Khoảng 76 tấn than cho 3,0 g cacbon ✓"
+       "text": "Khoảng 82 tấn than cho 3,0 g cacbon ✓"
       }
      ]
     ]
@@ -2878,7 +2878,7 @@
       "$1\\ \\text{MeV}=1{,}6\\cdot10^{-13}$ J",
       "$N_A=6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$",
       "$M=12$ g/mol",
-      "Than: $2{,}9\\cdot10^{7}$ J/kg"
+      "Than: $2{,}7\\cdot10^{7}$ J/kg"
      ],
      "tim": [
       "a) $W=?$ (J) khi tạo $3{,}0$ g C-12",

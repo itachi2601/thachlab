@@ -74,7 +74,7 @@ ${H.chai()}</div>
 ${ktn([1])}
 <h3><i>4</i>Tốc độ truyền âm</h3>${tag('1·2')}
 <div class="fx"><div class="ten">Trong một chu kì sóng đi được một bước sóng</div>
-<div class="fxl">${m('v=\\lambda f')} &nbsp;&nbsp;·&nbsp;&nbsp; không khí: ${m('v\\approx331+0{,}6\\,t')}</div>
+<div class="fxl">${m('v=\\lambda f')} &nbsp;&nbsp;·&nbsp;&nbsp; không khí (mở rộng): ${m('v\\approx331+0{,}6\\,t')}</div>
 <div class="fxg">${v}: m/s · ${lam}: m · ${m('f')}: Hz · ${m('t')}: nhiệt độ không khí (°C)</div></div>
 <div class="tt-ly"><ul style="margin-top:0">
 <li><b>Thay số:</b> ở ${dC('20')}, ${m('v\\approx331+0{,}6\\cdot20=343')} m/s; âm thoa ${hz('440')} cho ${m('\\lambda=\\tfrac{343}{440}\\approx0{,}78')} m.</li>

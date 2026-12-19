@@ -13,6 +13,8 @@ import { ttCss, ttPages } from './bai14-tuongtu.mjs';
 import { tomTatCss, tomTatPages } from './bai14-tomtat.mjs';
 // RUOT_TAP_BO_CUC=tom-tat (bản thử 17/12/2026): trang 1–9 thay bằng lý thuyết viết đủ + ghi chú Cornell + bài tập mẫu cặp mẫu/tự làm (bai14-tomtat.mjs)
 const TOM_TAT = process.env.RUOT_TAP_BO_CUC === 'tom-tat';
+// Số bài in: bản tóm tắt theo SGK KNTT (Bài 21 · Cấu trúc hạt nhân, docs/ra-soat-sgk-2026-12-17/L12-C.md); bản cũ giữ Bài 17 (đánh liền sau Ch.3).
+const SO = TOM_TAT ? 21 : 17;
 import { hinh } from './hinh.mjs';
 import { TRANG_DAU, CHU_TO, MOC, tachTrang, tieuDeThuong } from './khung.mjs';
 const TRANG_BAI = process.env.RUOT_TAP_TRANG_BAI ? Number(process.env.RUOT_TAP_TRANG_BAI) : null;
@@ -31,7 +33,7 @@ const qrSvg = qr.createSvgTag({ cellSize: 3, margin: 0, scalable: true });
 const qrOf = (url) => { const q = qrcode(0, 'M'); q.addData(url); q.make(); return q.createSvgTag({ cellSize: 3, margin: 0, scalable: true }); };
 // Ô cuối tập (thầy chốt 25/10 tối; 10/11: chỉ MỘT mã QR của bài học liên quan — hai mã cạnh nhau, máy quét dễ trúng nhầm): chỉ hướng dẫn xem lại bài trên web, không giới thiệu/quảng cáo.
 const gioiThieu = `<div class="gt"><div class="gtq"><div class="qr">${qrSvg}</div></div><div>
-<b>Xem lại bài 17 trên thachlab.id.vn:</b> quét mã bên để mở đúng bài này (lý thuyết, thí nghiệm, tự kiểm tra, bài tập mẫu).</div></div>`;
+<b>Xem lại bài ${SO} trên thachlab.id.vn:</b> quét mã bên để mở đúng bài này (lý thuyết, thí nghiệm, tự kiểm tra, bài tập mẫu).</div></div>`;
 // Source Sans 3 (OFL, thầy chốt 25/10 để tiết kiệm trang): hẹp hơn Noto Sans ~10%, x-height cao nên hạ cỡ chữ xuống 3,3 mm vẫn dễ đọc;
 // có dấu tiếng Việt. Mỗi tệp con PHẢI có unicode-range, nếu không tệp sau đè tệp trước và chữ in đậm rơi về Helvetica.
 const F = resolve(HERE, 'fonts') + '/source-sans-3-';
@@ -48,7 +50,7 @@ const wl = (label, n) => `<div class="ln"><b>${label}</b></div>` + lines(n - 1);
 
 // Nhãn góc phải: mã "trang·ô" trùng nhãn "✍ Tập: trang · ô" khi trình chiếu (data-tap trong theory.src.html).
 const tag = (t) => `<span class="tag">${MOC ? '' : 'Tập '}${String(t).replace(/^(\d+)/, (_, a) => Number(a) + OFF)}</span>`;
-const foot = (n) => `<div class="foot"><span></span><span>Bài 17 · tr. ${n + OFF}</span></div>`;
+const foot = (n) => `<div class="foot"><span></span><span>Bài ${SO} · tr. ${n + OFF}</span></div>`;
 // Không Ngày/Tên (các tờ đóng thành sách — thầy chốt 25/10); phụ đề chỉ khi thật cần, thầy tự điều phối nhịp buổi.
 const head = (t, s = '') => `<div class="top"><div><b>${MOC ? tieuDeThuong(t) : t}</b>${s ? `<small>${s}</small>` : ''}</div></div>`;
 const yn = `<td style="white-space:nowrap;padding:.2mm 1.8mm"><span class="ck"></span>Có &nbsp;<span class="ck"></span>Không</td>`;
@@ -73,7 +75,7 @@ ${lap ? '<div class="card soft" style="padding:1mm 3mm;margin-top:1.5mm"><b>Kế
 ${traNhanh}
 ${foot(n)}</section>`;
 
-const html = `<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>Ruột tập Vật lí 12 – Bài 17</title>
+const html = `<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>Ruột tập Vật lí 12 – Bài ${SO}</title>
 <link rel="stylesheet" href="${pathToFileURL(BOOK + 'node_modules/katex/dist/katex.min.css').href}">
 <style>
 ${fonts}
@@ -313,7 +315,7 @@ if (CHU_TO && TOM_TAT) await p.evaluate(() => document.querySelectorAll('.tt-ly.
   b.classList.replace('fig-side', 'fl'); b.removeAttribute('style'); fig.style.cssText += `;float:right;width:${w};margin:0 0 1mm 3mm`;
   b.prepend(fig); if (txt.tagName === 'DIV') txt.replaceWith(...txt.childNodes);
 }));
-if (CHU_TO) console.log(await p.evaluate(tachTrang, { start: OFF + 1, bai: 17, gon: true, ghiSau: 5, ...(TOM_TAT ? { nhom: [0, 4, 5, 6, 9, 10, 11, 12], catDong: [5, 10, 11, 12], noi: [1, 4], nhanGhi: false } : { nhom: [5, 7, 9, 10, 11, 12], catDong: [10, 11, 12] }) }));
+if (CHU_TO) console.log(await p.evaluate(tachTrang, { start: OFF + 1, bai: SO, gon: true, ghiSau: 5, ...(TOM_TAT ? { nhom: [0, 4, 5, 6, 9, 10, 11, 12], catDong: [5, 10, 11, 12], noi: [1, 4], nhanGhi: false } : { nhom: [5, 7, 9, 10, 11, 12], catDong: [10, 11, 12] }) }));
 const diag = await p.evaluate(() => [...document.querySelectorAll('.page')].map((pg, i) => {
   const gt = pg.querySelector('.page>.gt');   // ô QR đặt tuyệt đối ở đáy → nội dung phải dừng trên mép ô ≥ 1 mm
   const lim = gt ? gt.getBoundingClientRect().top - 3.7795 : pg.getBoundingClientRect().bottom - 14 * 3.7795;

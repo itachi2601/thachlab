@@ -1,4 +1,4 @@
-// Ruột tập bố cục TÓM TẮT cho VL12 Bài 18 (SGK) · Năng lượng liên kết hạt nhân (file bai15.mjs, lesson 16) — theo brief BRIEF-tom-tat.md, mẫu bai14-tomtat.mjs.
+// Ruột tập bố cục TÓM TẮT cho VL12 Bài 22 mục II (SGK KNTT; bản cũ in Bài 18) · Năng lượng liên kết hạt nhân (file bai15.mjs, lesson 16) — theo brief BRIEF-tom-tat.md, mẫu bai14-tomtat.mjs.
 // Nguồn: content/lesson-samples/l12-nang-luong-lien-ket/theory.src.html (mục 1–6, bẫy, tl-quiz câu 2–8, thử thách) + scripts/data/bai-tap-mau/16.json (6 dạng).
 // Bài không có PhET → QR trỏ clip thí nghiệm "hai nam châm vòng và chiếc đai" của bài. Đáp số tự làm tính bằng Python (m_p, m_n, m_e, 931,5 như bài).
 export const tomTat = (K, T) => {
@@ -24,7 +24,7 @@ export const tomTat = (K, T) => {
   return `
 <!-- TRANG 1: mục tiêu, dự đoán, lực hạt nhân, phổ kế khối lượng -->
 <section class="page">
-${head('BÀI 18 · NĂNG LƯỢNG LIÊN KẾT HẠT NHÂN', K.sub)}
+${head('Bài 22 (mục II). Năng lượng liên kết hạt nhân', K.sub)}
 <h3><i>1</i>Mục tiêu</h3>
 <div class="card soft">
 <div style="margin:.3mm 0"><span class="ck"></span>Nêu được đặc điểm của <b>lực hạt nhân</b></div>
@@ -99,7 +99,7 @@ ${head('NĂNG LƯỢNG HẠT NHÂN · BA CÁI BẪY')}
 <div class="tt-ly"><ul>
 <li>Phản ứng hoá học (đốt cháy) chỉ đổi lớp êlectron ngoài: cỡ <b>vài eV</b> mỗi phân tử.</li>
 <li>Liên kết hạt nhân cỡ <b>vài MeV</b> mỗi nuclôn: gấp khoảng một triệu lần.</li>
-<li>Tạo thành 1 g heli-4 từ nuclôn rời (${m('E_{lk}=28{,}3\\ \\mathrm{MeV}')} mỗi hạt nhân):<span class="vrk"><span>${m('N=\\tfrac{1}{4}\\cdot6{,}02\\cdot10^{23}\\approx1{,}5\\cdot10^{23}')} hạt nhân</span><span>${m('E\\approx1{,}5\\cdot10^{23}\\cdot28{,}3\\cdot1{,}6\\cdot10^{-13}\\approx6{,}8\\cdot10^{11}\\ \\mathrm{J}')}</span></span>bằng năng lượng đốt khoảng 23 tấn than (${m('2{,}9\\cdot10^{7}\\ \\mathrm{J/kg}')}).</li>
+<li>Tạo thành 1 g heli-4 từ nuclôn rời (${m('E_{lk}=28{,}3\\ \\mathrm{MeV}')} mỗi hạt nhân):<span class="vrk"><span>${m('N=\\tfrac{1}{4}\\cdot6{,}02\\cdot10^{23}\\approx1{,}5\\cdot10^{23}')} hạt nhân</span><span>${m('E\\approx1{,}5\\cdot10^{23}\\cdot28{,}3\\cdot1{,}6\\cdot10^{-13}\\approx6{,}8\\cdot10^{11}\\ \\mathrm{J}')}</span></span>bằng năng lượng đốt khoảng 25 tấn than (${m('2{,}7\\cdot10^{7}\\ \\mathrm{J/kg}')}).</li>
 </ul></div>
 <h3><i>2</i>Ba cái bẫy hay sập</h3>${tag('3·2')}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
@@ -180,14 +180,14 @@ ${head('BÀI TẬP MẪU (TIẾP)')}
 ${tl('Phần III', `Hạt nhân lưu huỳnh ${hn(32, 16, 'S')} có năng lượng liên kết riêng 8,49 MeV/nuclôn. Cho ${MP}, ${U}. Khối lượng hạt nhân lưu huỳnh nhỏ hơn tổng khối lượng các nuclôn rời tạo nên nó bao nhiêu phần trăm? <i>(Kết quả làm tròn đến chữ số hàng phần trăm.)</i>`, lines(4) + p3())}
 <h3><i>6</i>Dạng 6 · Năng lượng tạo thành cả một mẫu chất ★★★</h3>${tag('9·2')}
 ${vd('Phần III', `Hạt nhân cacbon ${hn(12, 6, 'C')} có độ hụt khối ${m('\\Delta m=0{,}098940\\ \\mathrm{u}')}; khối lượng mol của cacbon-12 là 12 g/mol. Lấy ${U}, ${J}. Năng lượng toả ra khi tạo thành 3,0 g cacbon-12 từ các nuclôn rời là ${m('x\\cdot10^{12}\\ \\mathrm{J}')}. Tìm ${m('x')} <i>(làm tròn kết quả đến chữ số hàng phần trăm)</i>.`, 5)}
-${tl('Phần III', `Hạt nhân neon ${hn(20, 10, 'Ne')} có độ hụt khối ${m('\\Delta m=0{,}172460\\ \\mathrm{u}')}; khối lượng mol của neon-20 là 20 g/mol. Lấy ${U}, ${J}. Năng lượng toả ra khi tạo thành 4,0 g neon-20 từ các nuclôn rời bằng năng lượng toả ra khi đốt bao nhiêu tấn than? Biết năng suất toả nhiệt của than là ${m('2{,}9\\cdot10^{7}\\ \\mathrm{J/kg}')}. <i>(Kết quả làm tròn đến số nguyên.)</i>`, lines(4) + p3())}
+${tl('Phần III', `Hạt nhân neon ${hn(20, 10, 'Ne')} có độ hụt khối ${m('\\Delta m=0{,}172460\\ \\mathrm{u}')}; khối lượng mol của neon-20 là 20 g/mol. Lấy ${U}, ${J}. Năng lượng toả ra khi tạo thành 4,0 g neon-20 từ các nuclôn rời bằng năng lượng toả ra khi đốt bao nhiêu tấn than? Biết năng suất toả nhiệt của than là ${m('2{,}7\\cdot10^{7}\\ \\mathrm{J/kg}')}. <i>(Kết quả làm tròn đến số nguyên.)</i>`, lines(4) + p3())}
 <h3><i>7</i>Bài tổng hợp: heli-4</h3>${tag('9·3')}
 ${tl('Phần II · gộp dạng 2, 4, 6', `Nguyên tử heli ${hn(4, 2, 'He')} có khối lượng nguyên tử ${m('m_{nt}=4{,}002603\\ \\mathrm{u}')}; khối lượng mol 4 g/mol. Cho ${MP}, ${ME}, ${U}, ${J}. Năng lượng liên kết riêng của ${hn(16, 8, 'O')} là 7,98 MeV/nuclôn.`
   + p2(['Độ hụt khối của hạt nhân heli-4 xấp xỉ 0,0304 u.',
         'Năng lượng liên kết riêng của hạt nhân heli-4 xấp xỉ 28,3 MeV/nuclôn.',
         'Hạt nhân heli-4 bền vững hơn hạt nhân oxi-16.',
         `Tạo thành 1,0 g heli-4 từ các nuclôn rời toả ra năng lượng khoảng ${m('6{,}8\\cdot10^{11}\\ \\mathrm{J}')}.`]), lines(5))}
-<div class="dap"><b>Đáp án phần tự làm (in ngược):</b> D1: 39,2 &nbsp;|&nbsp; D2: a) Đúng · b) Đúng · c) Sai · d) Đúng &nbsp;|&nbsp; D3: C &nbsp;|&nbsp; D4: 225 &nbsp;|&nbsp; D5: 0,90 &nbsp;|&nbsp; D6: 107 &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Sai · c) Sai · d) Đúng</div>
+<div class="dap"><b>Đáp án phần tự làm (in ngược):</b> D1: 39,2 &nbsp;|&nbsp; D2: a) Đúng · b) Đúng · c) Sai · d) Đúng &nbsp;|&nbsp; D3: C &nbsp;|&nbsp; D4: 225 &nbsp;|&nbsp; D5: 0,90 &nbsp;|&nbsp; D6: 115 &nbsp;|&nbsp; Tổng hợp: a) Đúng · b) Sai · c) Sai · d) Đúng</div>
 ${foot(9)}</section>`;
 };
 

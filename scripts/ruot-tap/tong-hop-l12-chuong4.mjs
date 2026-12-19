@@ -1,11 +1,11 @@
 // Trang TỔNG HỢP KIẾN THỨC TRỌNG TÂM cuối quyển ruột tập VL12 Chương 4 (16/12/2026, chép khuôn tong-hop-l11-chuong3.mjs).
 //   node scripts/ruot-tap/tong-hop-l12-chuong4.mjs <out.pdf> <trang đầu> "<17:1,18:16,…>"   (số trang mở đầu từng bài trong quyển)
-// Nội dung theo công thức/kí hiệu đã in trong bai14…18.mjs (in là bài 17–21). Chữ thân 10,5 pt như quyển chữ to.
+// Nội dung theo công thức/kí hiệu đã in trong bai14…18.mjs (in là bài 17–21; bản tóm tắt in số bài SGK 21–24, xem SO_SGK). Chữ thân 10,5 pt như quyển chữ to.
 import { createRequire } from 'node:module';
 import { existsSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { fonts, m } from './khung.mjs';
+import { fonts, m, TOM_TAT } from './khung.mjs';
 import { chuanHoa } from './ky-tu-in.mjs';
 
 const [out, dau = '61', ds = ''] = process.argv.slice(2);
@@ -15,6 +15,9 @@ const require = createRequire(BOOK + 'package.json');
 const puppeteer = require('puppeteer-core');
 const trBai = Object.fromEntries(ds.split(',').filter(Boolean).map((x) => x.split(':').map(Number)));
 const tr = (b) => (trBai[b] ? ` <span class="tr">tr. ${trBai[b]}</span>` : '');
+// Bản tóm tắt (RUOT_TAP_BO_CUC=tom-tat) in số bài theo SGK KNTT như tiêu đề tt-bai*.mjs; khoá 17–21 vẫn là khoá trang của dung-chuong4.sh.
+const SO_SGK = { 17: 'Bài 21', 18: 'Bài 22 (mục II)', 19: 'Bài 22 (IV) và Bài 24', 20: 'Bài 23', 21: 'Bài 23 (III–IV) và Bài 24' };
+const nhanBai = (b) => (TOM_TAT ? SO_SGK[b] : `Bài ${b}`);
 
 const BAI = [
   [17, 'Hạt nhân và nguyên tử', [
@@ -43,7 +46,7 @@ const BAI = [
   ]],
 ];
 
-const khoi = (ds) => ds.map(([b, ten, y]) => `<div class="b"><h3>Bài ${b}. ${ten}${tr(b)}</h3><ul>${y.map((x) => `<li>${x}</li>`).join('')}</ul></div>`).join('');
+const khoi = (ds) => ds.map(([b, ten, y]) => `<div class="b"><h3>${nhanBai(b)}. ${ten}${tr(b)}</h3><ul>${y.map((x) => `<li>${x}</li>`).join('')}</ul></div>`).join('');
 const trang = (so, noiDung) => `<section class="page${so % 2 === 0 ? ' chan' : ''}"><div class="top"><b>Tổng hợp kiến thức trọng tâm${so > Number(dau) ? ' (tiếp)' : ''}</b><small>Vật lí 12 · Chương 4: Vật lí hạt nhân</small></div>
 ${noiDung}<div class="ghi">Ghi chép</div><div class="foot">Tổng hợp · tr. ${so}</div></section>`;
 const html = `<!doctype html><html lang="vi"><head><meta charset="utf-8">

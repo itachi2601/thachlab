@@ -6,10 +6,11 @@
 //   Tự làm: D1 B (Δt = 520/(0,20·130) = 20 K) · D2 20 (160 − 140) · D3 30 (Q = ΔU − A = −20 + 50 = +30 J) · D4 2,2 (6000 − 0,3·4200·3 = 2220 J)
 //   · D5 1,6 (toả 800 J, 1,2·10⁶/600 = 2000 chu trình, 1,6 MJ) · tổng hợp Đ S Đ Đ (ΔU nén 250, giãn 200, thải −450).
 //   Ví dụ (không in đáp án): D1 Đ Đ S Đ · D2 90 · D3 Đ S Đ S · D4 2250 · D5 27.
+//   Bài toán mẫu bơm xe đạp (web mục V, thêm 19/12): A = +60 J, Q = −15 J → ΔU = +45 J.
 //   Bảng: Joule n = 20 → 7840/(0,4·4,5) = 4 356; bếp điện τ = 80 s → 40 000/(0,5·18,1) = 4 420. Thử thách: 378 000 J · 46 °C · 3,34·10⁵ J/kg.
 import { hinhL12b3 as H } from './hinh-l12-bai3.mjs';
 
-export const traTT = 'nội năng 1·1 · hai cách 1·2 · bơm xe 2·1 · Joule 2·2 · nhiệt lượng 2·3 · định luật 1 3·1 · bếp điện 3·2 · bẫy 3·3 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1 · tổng hợp → 9·2';
+export const traTT = 'nội năng 1·1 · hai cách 1·2 · bơm xe 2·1 · Joule 2·2 · nhiệt lượng 2·3 · định luật 1 3·1 · bếp điện 3·2 · bẫy 3·3 · bài toán mẫu 3·4 · dạng 1–2 → 7·1 · dạng 3–4 → 8·1 · dạng 5 → 9·1 · tổng hợp → 9·2';
 
 export const tomTat = (K, T) => {
   const { m, head, foot, tag } = K;
@@ -125,6 +126,13 @@ ${ktn([4])}
 <div class="trap"><span><b>“Vật có nhiệt lượng 500 J”.</b> Sai: vật có <b>nội năng</b>; nhiệt lượng chỉ có trong lúc truyền nhiệt.</span></div>
 <div class="trap"><span><b>Dấu của ${A}.</b> “Khí sinh công 80 J” là ${m('A=-80')} J, không phải ${m('+80')} J. Hệ nhận vào thì dương, mất đi thì âm.</span></div></div>
 ${ktn([5])}
+<h3><i>4</i>Bài toán mẫu: bơm xe đạp</h3>${tag('3·4')}
+<div class="tt-ly">
+<p style="margin:0 0 1mm">Một lần ấn pit-tông bơm tay, người bơm thực hiện công 60 J lên khối khí trong bơm; cùng lúc khối khí truyền ra ngoài 15 J nhiệt lượng qua thành ống bơm. a) Tính độ biến thiên nội năng của khối khí. b) Khí nóng lên hay lạnh đi?</p>
+<p style="margin:0"><b>Lời giải:</b> hệ là khối khí trong bơm.</p>
+<ul style="margin-top:0"><li>Khí nhận công: ${m('A=+60')} J; khí toả nhiệt: ${m('Q=-15')} J.</li>
+<li>a) ${m('\\Delta U=A+Q=60+(-15)=+45')} J. b) ${m('\\Delta U>0')}: nội năng tăng, khí nóng lên. Ra 75 J là đã quên dấu âm của ${Q}.</li></ul>
+</div>
 ${foot(3)}</section>
 
 <!-- TRANG 4–5: ghi chú sau buổi học (Cornell) -->

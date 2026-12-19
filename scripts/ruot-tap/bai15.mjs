@@ -2,7 +2,7 @@
 // Chạy: node scripts/ruot-tap/bai15.mjs [file.pdf] → scripts/ruot-tap/out/ruot-tap-vl12-bai15.pdf
 import { khoiTao, m, lines, wl, fill as f, nw, exp, ck, box, opt, chon, rkHai, rkRow, rkTable, hinh, TOM_TAT } from './khung.mjs';
 import { tomTat, traTT } from './tt-bai15.mjs';
-const K = khoiTao({ bai: 18, baiDau: 17, lid: 16, gon: true, ten: 'NĂNG LƯỢNG LIÊN KẾT HẠT NHÂN' });
+const K = khoiTao({ bai: TOM_TAT ? 22 : 18, baiDau: 17, lid: 16, gon: true, ten: 'NĂNG LƯỢNG LIÊN KẾT HẠT NHÂN' });
 const { head, h3, card, foot } = K;
 const fs = (fig, w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
 
@@ -124,7 +124,7 @@ ${h3(3, 'Thử thách phân tầng')}
 ${h3(4, 'Câu 8 và ví dụ 1 gam heli-4')}
 ${box(wl('Câu 8: D + T → He + n, khối lượng giảm 0,018883 u; năng lượng toả ra cho MỘT phản ứng = …', 2)
  + wl('Tạo 1 g He-4 từ nuclôn rời (M = 4 g/mol; N<sub>A</sub> = 6,02·10²³/mol; 1 MeV = 1,6·10⁻¹³ J): N = … hạt; năng lượng toả ra E = N·28,3 MeV = … J', 2)
- + wl('So với đốt than (2,9·10⁷ J/kg): … kg', 2))}
+ + wl('So với đốt than (2,7·10⁷ J/kg): … kg', 2))}
 ${foot(5)}</section>`;
 
 // ----- Bài tập mẫu: 6 dạng (scripts/data/bai-tap-mau/16.json) -----
@@ -145,7 +145,7 @@ const dang = [
     de: `${m('{}^{84}_{36}\\mathrm{Kr}')}, ${m('E_{lkr}=8{,}72\\ \\mathrm{MeV}')}/nuclôn:<br><b>a)</b> độ hụt khối<br><b>b)</b> khối lượng hạt nhân`,
     nd: `Cho ${m('E_{lkr}')}, hỏi khối lượng → ${m('E_{lk}=')} ${f(8)}·${m('A')}, chia ${f(10)}, lấy tổng nuclôn rời trừ ${f(8)}`, a: ['a', 'b'], gi: 4, fig: 'hutKhoiKr' },
   { t: 'Dạng 6 · Nâng cao · Năng lượng tạo thành cả mẫu',
-    de: `${m('{}^{12}_{6}\\mathrm{C}')}, ${m('\\Delta m=0{,}098940\\ \\mathrm{u}')}; mẫu ${m('3{,}0\\ \\mathrm{g}')}, ${m('M=12\\ \\mathrm{g/mol}')}; ${nw(m('N_A=6{,}02\\cdot10^{23}\\ \\mathrm{mol^{-1}}'))}; ${nw(m('1\\ \\mathrm{MeV}=1{,}6\\cdot10^{-13}\\ \\mathrm{J}'))}:<br><b>a)</b> năng lượng toả ra (J) khi tạo thành từ nuclôn rời<br><b>b)</b> bằng đốt bao nhiêu kg than (${m('2{,}9\\cdot10^{7}\\ \\mathrm{J/kg}')})?`,
+    de: `${m('{}^{12}_{6}\\mathrm{C}')}, ${m('\\Delta m=0{,}098940\\ \\mathrm{u}')}; mẫu ${m('3{,}0\\ \\mathrm{g}')}, ${m('M=12\\ \\mathrm{g/mol}')}; ${nw(m('N_A=6{,}02\\cdot10^{23}\\ \\mathrm{mol^{-1}}'))}; ${nw(m('1\\ \\mathrm{MeV}=1{,}6\\cdot10^{-13}\\ \\mathrm{J}'))}:<br><b>a)</b> năng lượng toả ra (J) khi tạo thành từ nuclôn rời<br><b>b)</b> bằng đốt bao nhiêu kg than (${m('2{,}7\\cdot10^{7}\\ \\mathrm{J/kg}')})?`,
     nd: `Cho khối lượng chất, hỏi năng lượng → ${m('N=')} ${f(8)} ${m('\\cdot N_A')}, nhân năng lượng ${f(10)}`, a: ['a', 'b'], gi: 3 },
 ];
 
@@ -179,12 +179,12 @@ const tuongTu = {
     { t: 'Dạng 4 · Bài 2', de: `Nguyên tử ${m('{}^{27}_{13}\\mathrm{Al}')} có khối lượng nguyên tử ${nw(`${m('m_{nt}=26{,}981538\\ \\mathrm u')}.`)} ${PNE}<br><b>a)</b> độ hụt khối của hạt nhân<br><b>b)</b> ${m('E_{lk}')} và ${m('E_{lkr}')}`, o: ['a', 'b<sub>1</sub>', 'b<sub>2</sub>'] },
     { t: 'Dạng 5 · Bài 1', de: `Hạt nhân ${m('{}^{32}_{16}\\mathrm{S}')} có ${nw(`${m('E_{lkr}=8{,}49\\ \\mathrm{MeV}')}/nuclôn.`)} ${PN}<br><b>a)</b> độ hụt khối<br><b>b)</b> khối lượng hạt nhân (u)`, o: ['a', 'b'], ow: 30 },
     { t: 'Dạng 5 · Bài 2', de: `Hạt nhân ${m('{}^{107}_{\\ 47}\\mathrm{Ag}')} có ${nw(`${m('E_{lkr}=8{,}55\\ \\mathrm{MeV}')}/nuclôn.`)} ${PN}<br><b>a)</b> độ hụt khối<br><b>b)</b> khối lượng hạt nhân (u)`, o: ['a', 'b'], ow: 30 },
-    { t: 'Dạng 6 · Bài 1', de: `Hạt nhân ${m('{}^{20}_{10}\\mathrm{Ne}')} có ${nw(`${m('\\Delta m=0{,}172460\\ \\mathrm u')};`)} mẫu ${nw(`${m('4{,}0\\ \\mathrm g')},`)} ${nw(`${m('M=20\\ \\mathrm{g/mol}')}.`)} Lấy ${J6}<br><b>a)</b> năng lượng toả ra (J) khi tạo thành mẫu từ nuclôn rời<br><b>b)</b> bằng đốt bao nhiêu kg than (${nw(`${m('2{,}9\\cdot10^{7}\\ \\mathrm{J/kg}')})?`)}`, o: ['a', 'b'], ow: 30 },
+    { t: 'Dạng 6 · Bài 1', de: `Hạt nhân ${m('{}^{20}_{10}\\mathrm{Ne}')} có ${nw(`${m('\\Delta m=0{,}172460\\ \\mathrm u')};`)} mẫu ${nw(`${m('4{,}0\\ \\mathrm g')},`)} ${nw(`${m('M=20\\ \\mathrm{g/mol}')}.`)} Lấy ${J6}<br><b>a)</b> năng lượng toả ra (J) khi tạo thành mẫu từ nuclôn rời<br><b>b)</b> bằng đốt bao nhiêu kg than (${nw(`${m('2{,}7\\cdot10^{7}\\ \\mathrm{J/kg}')})?`)}`, o: ['a', 'b'], ow: 30 },
     { t: 'Dạng 6 · Bài 2', de: `Hạt nhân ${m('{}^{9}_{4}\\mathrm{Be}')} có ${nw(`${m('\\Delta m=0{,}062442\\ \\mathrm u')};`)} mẫu ${nw(`${m('1{,}8\\ \\mathrm g')},`)} ${nw(`${m('M=9\\ \\mathrm{g/mol}')}.`)} Lấy ${J6}<br><b>a)</b> năng lượng toả ra (J) khi tạo thành mẫu từ nuclôn rời<br><b>b)</b> đủ cho đèn ${m('100\\ \\mathrm W')} sáng liên tục bao nhiêu năm (1 năm = 365 ngày)?`, o: ['a', 'b'], ow: 30 },
   ]],
   dap: [
     `D1·1: a) 0,1370 u · b) 127,6 MeV &nbsp;|&nbsp; D1·2: a) 0,0421 u · b) 39,2 MeV · ${nw('c) 6,28·10<sup>−12</sup> J')} &nbsp;|&nbsp; D2·1: a) 8,26 MeV/nuclôn · b) bền hơn He-4, kém Fe-56 &nbsp;|&nbsp; D2·2: a) 7,59 MeV/nuclôn · b) kém bền hơn Fe-56 &nbsp;|&nbsp; D3·1: a) 2,57 · 8,45 · 8,79 · 7,57 · b) He-3 &lt; U-238 &lt; Si-28 &lt; Ni-62 &nbsp;|&nbsp; D3·2: a) 1,11 · 8,11 · 8,71 · 7,85 · b) H-2 &lt; Bi-209 &lt; Na-23 &lt; Zr-90`,
-    `D4·1: a) 0,5285 u · b<sub>1</sub>) 492,3 MeV · b<sub>2</sub>) 8,79 MeV/nuclôn &nbsp;|&nbsp; D4·2: a) 0,2415 u · b<sub>1</sub>) 225,0 MeV · b<sub>2</sub>) 8,33 MeV/nuclôn &nbsp;|&nbsp; D5·1: a) 0,2917 u · b) 31,9634 u &nbsp;|&nbsp; D5·2: a) 0,9821 u · b) 106,8797 u &nbsp;|&nbsp; D6·1: ${nw('a) 3,09·10<sup>12</sup> J')} · ${nw('b) 1,07·10<sup>5</sup> kg')} &nbsp;|&nbsp; D6·2: ${nw('a) 1,12·10<sup>12</sup> J')} · b) 355 năm`,
+    `D4·1: a) 0,5285 u · b<sub>1</sub>) 492,3 MeV · b<sub>2</sub>) 8,79 MeV/nuclôn &nbsp;|&nbsp; D4·2: a) 0,2415 u · b<sub>1</sub>) 225,0 MeV · b<sub>2</sub>) 8,33 MeV/nuclôn &nbsp;|&nbsp; D5·1: a) 0,2917 u · b) 31,9634 u &nbsp;|&nbsp; D5·2: a) 0,9821 u · b) 106,8797 u &nbsp;|&nbsp; D6·1: ${nw('a) 3,09·10<sup>12</sup> J')} · ${nw('b) 1,15·10<sup>5</sup> kg')} &nbsp;|&nbsp; D6·2: ${nw('a) 1,12·10<sup>12</sup> J')} · b) 355 năm`,
   ],
 };
 

@@ -11,9 +11,10 @@
 //   Ví dụ (không in đáp án): D1 B · D2 150·300/(0,3·73) = 2054,8 → 2,05 · D3 L = 400·1150/0,2 = 2,30·10⁶ → 2,30 · D4 TB 4210, Δ = 20, δ = 0,475 % → 0,48.
 //   Thử thách: ★ 300·420/(0,5·60) = 4200 · ★★ 252 000/0,75/1000 = 336 s · ★★★ 1 517 500 J → 3035 s ≈ 50,6 phút (hoá hơi 74 %).
 //   Lý thuyết: ba lần c 4221/4202/4198 → TB 4207, Δc = 9,3 ≈ 9, δ = 0,22 %.
+//   Bài toán mẫu (web mục V, thêm 19/12): m = 0,050 kg, Q = 130 200 J, L = 2,604·10⁶ ≈ 2,60·10⁶ J/kg (lớn hơn 2,26·10⁶ khoảng 15 %).
 import { hinhL12b4 as H } from './hinh-l12-bai4.mjs';
 
-export const traTT = 'dụng cụ, Q = Pτ 1·1 · đồ thị t–τ 1·2 · các bước đo 2·1 · phễu hai giai đoạn 2·2 · bảng số liệu 3·1 · xử lí, sai số 3·2 · bẫy 3·3 · dạng 1–2 → 7·1 · dạng 3 → 8·1 · dạng 4 → 8·2 · tổng hợp → 9·1';
+export const traTT = 'dụng cụ, Q = Pτ 1·1 · đồ thị t–τ 1·2 · các bước đo 2·1 · đo λ, L theo SGK, phễu (mở rộng) 2·2 · bài toán mẫu L 2·3 · bảng số liệu 3·1 · xử lí, sai số 3·2 · bẫy 3·3 · dạng 1–2 → 7·1 · dạng 3 → 8·1 · dạng 4 → 8·2 · tổng hợp → 9·1';
 
 export const tomTat = (K, T) => {
   const { m, head, foot, tag } = K;
@@ -84,12 +85,21 @@ ${head('CÁC BƯỚC TIẾN HÀNH')}
 </div>
 <h3><i>2</i>Đo nhiệt nóng chảy riêng, nhiệt hoá hơi riêng</h3>${tag('2·2')}
 <div class="tt-ly">
-<ul style="margin-top:0"><li><b>Phễu nước đá</b> (dây điện trở vùi trong đá, cốc hứng trên cân). <b>Giai đoạn 1</b> (chưa cấp điện, thời gian ${tau}): đá tan do môi trường, hứng ${m('m_1')}.</li></ul>
+<ul style="margin-top:0"><li><b>Cách SGK, đo ${lam}:</b> đá với ít nước lạnh, đun và đọc ${m('t')} mỗi 2 phút; kẻ hai đường thẳng sát các điểm (đoạn gần ngang, đoạn dốc), lấy giao điểm M: ${m('\\lambda=\\dfrac{P\\tau_M}{m}')}.</li></ul>
+<ul><li><b>Phễu nước đá</b> (mở rộng, ngoài SGK; dây điện trở vùi trong đá, cốc hứng trên cân). <b>Giai đoạn 1</b> (chưa cấp điện, thời gian ${tau}): đá tan do môi trường, hứng ${m('m_1')}.</li></ul>
 <ul><li><b>Giai đoạn 2</b> (cấp điện ${m('U')}, ${m('I')}, cùng ${tau}): tan do dây và môi trường, hứng ${m('m_2')}.</li></ul>
 <ul><li>Coi rằng phần tan do môi trường ở hai giai đoạn như nhau: ${m('\\lambda=\\dfrac{UI\\tau}{m_2-m_1}')}.</li></ul>
-<ul><li><b>Đo ${L}:</b> ấm nước <b>đang sôi</b> trên cân: khối lượng ${m('m_0')}, đun thêm ${tau}, còn ${m('m\\prime')}: ${m('L=\\dfrac{P\\tau}{m_0-m\\prime}')} (chỉ phần đã hoá hơi).</li></ul>
+<ul><li><b>Đo ${L}:</b> ấm nước <b>đang sôi</b> trên cân: khối lượng ${m('m_0')}, đun thêm ${tau}, còn ${m('m\\prime')}: ${m('L=\\dfrac{P\\tau}{m_0-m\\prime}')} (chỉ phần đã hoá hơi). Cách SGK: vẽ ${m('m')} theo ${tau} (đường thẳng đi xuống), chọn hai điểm P, Q: ${m('L=\\dfrac{P(\\tau_Q-\\tau_P)}{m_P-m_Q}')}.</li></ul>
 </div>
 ${ktn([2])}
+<h3><i>3</i>Bài toán mẫu: nhiệt hoá hơi riêng của nước</h3>${tag('2·3')}
+<div class="tt-ly">
+<p style="margin:0 0 1mm">Đun ${nw(m('0{,}150')+' kg')} nước đã sôi ở 100 °C bằng bếp có oát kế chỉ ${nw(m('420')+' W')}. Sau ${nw(m('310')+' s')} nước còn lại ${nw(m('0{,}100')+' kg')}. Tính nhiệt lượng bếp truyền, nhiệt hoá hơi riêng của nước và so với ${nw(m('2{,}26\\cdot10^6')+' J/kg')}.</p>
+<p style="margin:0"><b>Lời giải:</b></p>
+<ul style="margin-top:0"><li>Khối lượng đã hoá hơi: ${m('m=0{,}150-0{,}100=0{,}050')} kg (không dùng ${m('m_0')} hay ${m('m\\prime')}).</li>
+<li>${m('Q=P\\tau=420\\cdot310=130\\,200')} J; ${m('L=\\dfrac{Q}{m}=\\dfrac{130\\,200}{0{,}050}\\approx2{,}60\\cdot10^6')} J/kg.</li>
+<li>Lớn hơn tra bảng khoảng 15 %: nhiệt mất ra không khí và thành bình, nước nhận ít hơn ${m('P\\tau')}.</li></ul>
+</div>
 ${foot(2)}</section>
 
 <!-- TRANG 3: bảng số liệu, xử lí, sai số, bẫy -->

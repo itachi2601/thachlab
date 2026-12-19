@@ -5,7 +5,7 @@
 // Dựng: RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/l10-bai29.mjs
 import { hinhBai29 as H } from './hinh-l10-bai29.mjs';
 
-export const traTT = 'hệ kín 1·1 · định luật, thí nghiệm 1·2 · mềm/đàn hồi 2·1 · phản lực 2·2 · bẫy 3·1 · dạng 1–2 → 7·1–7·2 · dạng 3–4 → 8·1–8·2 · dạng 5 → 9·1';
+export const traTT = 'hệ kín 1·1 · định luật, thí nghiệm 1·2 · mềm/đàn hồi 2·1 · phản lực 2·2 · bẫy 3·1 · bài toán mẫu 3·2 · dạng 1–2 → 7·1–7·2 · dạng 3–4 → 8·1–8·2 · dạng 5 → 9·1';
 
 export const tomTat = (K, T) => {
   const { m, head, foot, tag } = K;
@@ -100,15 +100,22 @@ ${ktn([2])}
 ${ktn([3])}
 ${foot(2)}</section>
 
-<!-- TRANG 3: bẫy + kiểm tra nhanh -->
+<!-- TRANG 3: bẫy, bài toán mẫu (mục V web) + kiểm tra nhanh -->
 <section class="page">
-${head('BA CÁI BẪY')}
+${head('BA CÁI BẪY · BÀI TOÁN MẪU')}
 <h3><i>1</i>Ba cái bẫy hay sập</h3>${tag('3·1')}
 <div class="bay"><div class="nhan">Lỗi thường gặp</div>
 <div class="trap"><span><b>Quên dấu của vận tốc.</b> Chọn chiều dương trước; vật chạy ngược chiều dương thì thế ${m('v<0')} dù đề chỉ cho tốc độ. Dấu của kết quả cho biết chiều.</span></div>
 <div class="trap"><span><b>“Động lượng giữ nguyên thì động năng cũng giữ nguyên”.</b> Sai: va chạm mềm (dính, cắm vào) làm động năng giảm; động lượng vẫn bảo toàn.</span></div>
 <div class="trap"><span><b>Dùng bảo toàn cho cả quãng trượt dài.</b> Chỉ dùng từ ngay trước đến ngay sau va chạm; trượt lâu thì ma sát làm động lượng giảm về 0.</span></div></div>
-${ktn([4, 5, 6, 7])}
+${ktn([4, 5, 6])}
+<h3><i>2</i>Bài toán mẫu: hai cầu thủ ôm nhau</h3>${tag('3·2')}
+<div class="tt-ly">
+<p style="margin-top:0">Trên sân bóng, cầu thủ A ${u('80', 'kg')} chạy ${u('6', 'm/s')}, cầu thủ B ${u('100', 'kg')} chạy ${u('3', 'm/s')} ngược chiều trên cùng một đường thẳng; va chạm xong hai người ôm dính lấy nhau. Bỏ qua ma sát trong lúc va chạm. Tìm vận tốc ngay sau va chạm và phần động năng đã mất.</p>
+<p><b>Đáp số:</b> chiều dương theo A: ${m('80\\cdot6+100\\cdot(-3)=180\\,v')} ⇒ ${m('v=1\\ \\mathrm{m/s}')}, theo chiều chạy của A.</p>
+<p>Động năng mất: ${m('1890-90=1800\\ \\mathrm J')} (khoảng ${m('95\\,\\%')}); va chạm mềm.</p>
+</div>
+${ktn([7])}
 ${foot(3)}</section>
 
 <!-- TRANG 4–5: ghi chú sau buổi học (Cornell) -->

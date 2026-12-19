@@ -4,9 +4,9 @@
 // + thí nghiệm hai hộp, II.4 hai vật nối dây, II.5 đo thử xe lăn (bảng số liệu minh hoạ), bốn bẫy, Trả bài, bài toán mẫu V, đời sống, thử thách).
 // Không có scripts/data/bai-tap-mau/65.json → 4 dạng theo bài tập mẫu ruột tập cũ (mặt ngang/kéo xiên, mặt nghiêng, bài toán ngược, hai vật nối dây),
 // mỗi dạng một Ví dụ + một Tự làm (số liệu mới), đề theo cấu trúc đề Bộ; tổng hợp Phần II gộp dạng 3, 4.
-// Soát chéo số liệu cùng trang: Câu 3 (web Câu 1) đổi sang hộp 15 kg/60 N để khác ví dụ thùng 20 kg/80 N của mục mặt ngang; ví dụ hai vật trên sàn
-// đổi F = 50 N (a = 3) để khác a = 2 của bài toán mẫu và thí nghiệm xe lăn; ví dụ trong hộp bẫy (bóng sút, tung bóng, hộp 10 kg/30 N) khác
-// các câu Kiểm tra nhanh ngay sau (hộp lên dốc, ván 20°→40°, tủ 50 kg/120 N). Thử thách ★★ đổi số (20 m/s, 50 m) để khác Dạng 3.
+// 19/12/2026 (thầy duyệt): trả về số web để HS cầm đề khớp màn chiếu — Câu 3 (web Câu 1) thùng sách 20 kg/100 N chếch 30° (→ 30 N);
+// ví dụ hai vật trên sàn F = 40 N (a = 2 m/s², T = 24 N); Thử thách ★★ 20 m/s, trượt 40 m (a = −5 m/s², 5000 N, μ = 0,5).
+// Ví dụ trong hộp bẫy (bóng sút, tung bóng, hộp 10 kg/30 N) khác các câu Kiểm tra nhanh ngay sau (hộp lên dốc, ván 20°→40°, tủ 50 kg/120 N).
 // Bài không có PhET → trang 6 QR hai video thí nghiệm (hai hộp trên ván nghiêng, xe lăn – quả nặng).
 // Đáp số tự làm / tổng hợp / thử thách tính bằng Python 18/12/2026.
 // Dùng: RUOT_TAP_DO=1 RUOT_TAP_CHU=to RUOT_TAP_KIEU=moc RUOT_TAP_BO_CUC=tom-tat node scripts/ruot-tap/l10-bai20.mjs → out/ruot-tap-vl10-bai20-tomtat.pdf
@@ -40,8 +40,8 @@ export const tomTat = (K, T) => {
       ops: [m('P\\cos\\alpha'), m('P\\tan\\alpha'), m('P\\sin\\alpha'), m('P')] },
     2: { de: `Vật trượt trên sàn, phản lực của sàn ${N(50)}, hệ số ma sát trượt ${u('\\mu=0{,}2')}. Lực ma sát trượt là`,
       ops: [N(10), N(250), N('0{,}004'), N('50{,}2')] },
-    3: { de: `Kéo hộp ${kg(15)} trên sàn ngang bằng lực ${N(60)}, dây chếch lên ${u('30^\\circ')} so với sàn; ${u('\\mu=0{,}2')}; ${g10}. Lực ma sát trượt là`,
-      ops: [N(30), N(24), N(36), N('10{,}4')] },
+    3: { de: `Kéo thùng sách ${kg(20)} bằng lực ${N(100)}, dây chếch lên ${u('30^\\circ')} so với sàn; ${u('\\mu=0{,}2')}; ${g10}. Lực ma sát trượt là`,
+      ops: [N(40), N(30), N(50), N('17{,}3')] },
     4: { de: `Hộp trượt xuống dốc nghiêng ${u('30^\\circ')}, ${u('\\mu=0{,}2')}, ${g10}. Gia tốc của hộp xấp xỉ`,
       ops: [ms2('5{,}0'), ms2('3{,}0'), ms2('6{,}7'), ms2('3{,}3')] },
     5: { de: `Với chiều (+) đi vòng theo dây như hình ở Tình huống 3, phương trình đúng cho vật treo ${m('m_2')} là`,
@@ -131,9 +131,9 @@ ${ktn([4])}
 <li>Viết định luật II cho <b>từng vật</b> rồi cộng lại: ${m('T')} triệt tiêu.</li>
 </ul></div>${H.rrDuong()}</div>
 ${ktn([5])}
-${ul(`<li><b>Ví dụ trên sàn ngang:</b> lực ngang ${N(50)} kéo vật ${u('m_1=4\\ \\mathrm{kg}')}; dây không dãn nối ${m('m_1')} với ${u('m_2=6\\ \\mathrm{kg}')} phía sau; ${u('\\mu=0{,}2')} cho cả hai; ${g10}.</li>`)}
-${ul(`<li>${m('m_1')}: ${u('F-T-\\mu m_1g=m_1a')}. ${m('m_2')}: ${u('T-\\mu m_2g=m_2a')}. Cộng lại: ${u('50-0{,}2\\cdot100=10a')}, nên ${u('a=3\\ \\mathrm{m/s^2}')}.</li>`)}
-${ul(`<li>Từ ${m('m_2')}: ${u('T=6\\cdot3+0{,}2\\cdot60=30\\ \\mathrm N')}. Kiểm ${m('m_1')}: ${u('50-30-8=12=4\\cdot3')}.</li>`)}
+${ul(`<li><b>Ví dụ trên sàn ngang:</b> lực ngang ${N(40)} kéo vật ${u('m_1=4\\ \\mathrm{kg}')}; dây không dãn nối ${m('m_1')} với ${u('m_2=6\\ \\mathrm{kg}')} phía sau; ${u('\\mu=0{,}2')} cho cả hai; ${g10}.</li>`)}
+${ul(`<li>${m('m_1')}: ${u('F-T-\\mu m_1g=m_1a')}. ${m('m_2')}: ${u('T-\\mu m_2g=m_2a')}. Cộng lại: ${u('40-0{,}2\\cdot100=10a')}, nên ${u('a=2\\ \\mathrm{m/s^2}')}.</li>`)}
+${ul(`<li>Từ ${m('m_2')}: ${u('T=6\\cdot2+0{,}2\\cdot60=24\\ \\mathrm N')}. Kiểm ${m('m_1')}: ${u('40-24-8=8=4\\cdot2')}.</li>`)}
 <h3><i>4</i>Đo thử: xe lăn kéo bởi quả nặng</h3>${tag('2·4')}
 ${ul(`<li><b>Làm:</b> xe lăn ${u('m_1=0{,}40\\ \\mathrm{kg}')} trên máng ngang, nối dây qua ròng rọc với quả nặng ${u('m_2=0{,}10\\ \\mathrm{kg}')}. Thả từ nghỉ, đo thời gian ${m('t')} xe đi ${mm('0{,}80')} bằng cổng quang; làm 5 lần, tính ${u('a=2s/t^2')}.</li>`)}
 ${ul(`<li><b>Quan sát</b> (số liệu minh hoạ): điền các ô trống.</li>`)}
@@ -192,7 +192,7 @@ ${K.btvn()}
 <h3><i>2</i>Thử thách phân tầng</h3>
 ${thuThach([
     ['★', `Vật trượt không ma sát, từ nghỉ, trên dốc ${u('30^\\circ')}; ${g10}. Tính gia tốc và tốc độ sau ${ss(2)}.`, 3],
-    ['★★', `<b>Bài toán ngược.</b> Ô tô ${kg(1000)} đang chạy ${ms(20)} trên đường ngang thì phanh gấp, trượt ${mm(50)} rồi dừng; ${g10}. Tính lực hãm (chỉ là ma sát trượt) và hệ số ma sát trượt.`, 4],
+    ['★★', `<b>Bài toán ngược.</b> Ô tô ${kg(1000)} đang chạy ${ms(20)} trên đường ngang thì phanh gấp, trượt ${mm(40)} rồi dừng; ${g10}. Tính lực hãm (chỉ là ma sát trượt) và hệ số ma sát trượt.`, 4],
   ])}
 <div class="fig-side" style="grid-template-columns:1fr 44mm"><div>${thuThach([
     ['★★★', `<b>Vật chồng.</b> Ván ${kg(2)} trên sàn nhẵn, khối ${kg(1)} đặt trên ván, hệ số ma sát khối – ván ${u('0{,}3')} (nghỉ và trượt như nhau); ${g10}. Kéo ván ngang bằng ${N(6)}: khối có trượt trên ván không? Kéo ${N(12)} thì sao?`, 5],
