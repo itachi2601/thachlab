@@ -7,6 +7,7 @@
 - [Chiến lược chuyển đổi tuyển sinh](user_thach_chien_luoc_chuyen_doi_tuyen_sinh.md)
 - [Thương hiệu cá nhân trong + ngoài trường](user_thach_thuong_hieu_ca_nhan.md) — chờ 9 câu hỏi, cổng 3/1
 - [Định hướng học lên](user_thach_dinh_huong_hoc_len.md) — ThS PPDH Vật lý 2027: bằng SP Kỹ thuật đủ ĐK, học bổ sung tháng 6
+- [Chiến lược 2027–2029](user_thach_chien_luoc_2027_2029.md) — thachlab là công cụ; đóng băng soạn mới tới G0
 ## Cách làm việc (feedback)
 - [Token discipline](feedback_token_discipline.md) — ảnh vào subagent
 - [Giảm token](project_thachlab_token_hygiene.md) — 87k/request cố định
