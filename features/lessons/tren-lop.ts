@@ -18,7 +18,7 @@ export const BAN_CHIEU_TREN_LOP: BanChieuTrenLop[] = [
   { lessonId: 65, slug: "l10-giai-bai-toan-dong-luc-hoc", ten: "Vật lí 10 · Bài 20 · Giải bài toán động lực học", ghiChu: "24 màn · cuối tiết đề 1241 (QR)" },
   { lessonId: 66, slug: "l10-moment-luc", ten: "Vật lí 10 · Bài 21 · Moment lực. Cân bằng của vật rắn", ghiChu: "24 màn · cuối tiết đề 1242 (QR)" },
   { lessonId: 67, slug: "l10-thuc-hanh-tong-hop-luc", ten: "Vật lí 10 · Bài 22 · Thực hành: Tổng hợp lực", ghiChu: "29 màn · cuối tiết đề 1243 (QR)" },
-  { lessonId: 23, slug: "l10-nang-luong-cong-co-hoc", ten: "Vật lí 10 · Bài 23 · Năng lượng. Công cơ học", ghiChu: "22 màn · cuối tiết đề 1244 (QR)" },
+  { lessonId: 68, slug: "l10-nang-luong-cong-co-hoc", ten: "Vật lí 10 · Bài 23 · Năng lượng. Công cơ học", ghiChu: "22 màn · cuối tiết đề 1244 (QR)" },
   { lessonId: 35, slug: "l11-luc-coulomb", ten: "Vật lí 11 · Bài 16 · Lực tương tác giữa hai điện tích", ghiChu: "24 màn · cuối tiết đề 1211 (QR)" },
   { lessonId: 39, slug: "l11-dien-the", ten: "Vật lí 11 · Bài 20 · Điện thế", ghiChu: "22 màn · cuối tiết đề 1215 (QR)" },
   { lessonId: 40, slug: "l11-tu-dien", ten: "Vật lí 11 · Bài 21 · Tụ điện", ghiChu: "23 màn · cuối tiết đề 1216 (QR)" },
