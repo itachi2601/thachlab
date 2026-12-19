@@ -1,4 +1,4 @@
-# Sơ đồ dữ liệu Supabase (schema public) — sinh tự động 2026-12-16
+# Sơ đồ dữ liệu Supabase (schema public) — sinh tự động 2026-12-19
 
 Sinh bằng `node scripts/gen-database-doc.mjs` (chỉ đọc `pg_class`/`pg_attribute`). **Không sửa
 tay** — chạy lại sau khi migration mới đã chạy trên production. Danh sách hàm/RPC ở
@@ -38,7 +38,7 @@ Xương sống CTTC: `course_offerings` → `course_enrollments`, điểm danh `
 - **parent_link_requests** (~-1): id:int8*, parent_id:uuid>profiles, child_name:text, child_birth:date, parent_phone:text, note:text, matched_student_id:uuid>profiles, status:text, reviewed_by:uuid>profiles, reviewed_at:ts, created_at:ts
 - **parent_links** (~137): id:uuid*, code:text, student_id:uuid>profiles, parent_id:uuid>profiles, label:text, created_by:uuid>profiles, created_at:ts, claimed_at:ts
 - **password_reset_codes** (~27): id:uuid*, code:text, student_id:uuid>profiles, method:text, created_by:uuid>profiles, created_at:ts, expires_at:ts, used_at:ts
-- **profiles** (~810): id:uuid*>users, created_at:ts, full_name:text, class_name:text, role:text, student_code:text, admin_area:text, birth_date:date, track:text, display_title_code:text>rank_titles, display_title_level:text, avatar_url:text, honor_visibility:text, is_test:bool
+- **profiles** (~848): id:uuid*>users, created_at:ts, full_name:text, class_name:text, role:text, student_code:text, admin_area:text, birth_date:date, track:text, display_title_code:text>rank_titles, display_title_level:text, avatar_url:text, honor_visibility:text, is_test:bool
 - **staff_invites** (~7): id:uuid*, email:text, full_name:text, role:text, admin_area:text, class_id:int8>classes, course_id:int8>course_offerings, tier:text, invited_by:uuid>profiles, invited_at:ts, claimed_at:ts, claimed_user_id:uuid>users, code:text
 - **staff_week_plans** (~-1): user_id:uuid*>profiles, week_start:date*, events:jsonb, warnings:jsonb, updated_at:ts
 - **thpt_attendance_records** (~-1): session_id:int8*>thpt_attendance_sessions, student_id:uuid*>profiles, status:text, note:text, marked_by:uuid>profiles, marked_at:ts
@@ -63,7 +63,7 @@ Xương sống CTTC: `course_offerings` → `course_enrollments`, điểm danh `
 - **lesson_clip_choices** (~107): student_id:uuid*>profiles, tn_id:text*, lesson_id:int8>lessons, choice:smallint, correct:bool, occurred_at:ts
 - **lesson_clip_view_rollups** (~-1): thang:date*, tn_id:text*, ban_clip:text*, so_luot:int, so_hs:int, du_doan_tra_loi:int, du_doan_dung:int, du_doan_bo_qua:int, chot_co:int, chot_tra_loi:int, chot_dung:int, chot_bo_qua:int, xem_het:int
 - **lesson_clip_views** (~134): luot_id:uuid*, student_id:uuid>profiles, tn_id:text, lesson_id:int8>lessons, ban_clip:text, co_cau_chot:bool, du_doan:smallint, du_doan_bo_qua:bool, du_doan_dung:bool, chot:smallint, chot_bo_qua:bool, chot_dung:bool, so_xem_lai:smallint, xem_het:bool, giay_max:numeric(6,1), bat_dau:ts, cap_nhat:ts, so_lan_gui:int
-- **lesson_items** (~539): id:int8*, created_at:ts, lesson_id:int8>lessons, kind:text, title:text, subtitle:text, body_html:text, video_url:text, pdf_url:text, sort_order:int, exam_ids:bigint[], questions:jsonb, due_at:ts, quiz_min_correct:int, practice_pass_score:numeric(4,2), required:bool, published_at:ts, draft_payload:jsonb, draft_saved_at:ts, summary_html:text
+- **lesson_items** (~560): id:int8*, created_at:ts, lesson_id:int8>lessons, kind:text, title:text, subtitle:text, body_html:text, video_url:text, pdf_url:text, sort_order:int, exam_ids:bigint[], questions:jsonb, due_at:ts, quiz_min_correct:int, practice_pass_score:numeric(4,2), required:bool, published_at:ts, draft_payload:jsonb, draft_saved_at:ts, summary_html:text
 - **lesson_notes** (~-1): user_id:uuid*>users, lesson_id:int8*>lessons, heading_id:text*, heading_text:text, body:text, updated_at:ts
 - **lesson_progress** (~1463): user_id:uuid*>profiles, item_id:int8*>lesson_items, done_at:ts, course_id:int8>course_offerings
 - **lesson_read_depth** (~4616): student_id:uuid*>profiles, item_id:int8*>lesson_items, read_date:date*, lesson_id:int8>lessons, h3_max:smallint, h3_total:smallint, quiz_done:smallint, quiz_total:smallint, sends:int, first_at:ts, last_at:ts
@@ -74,19 +74,19 @@ Xương sống CTTC: `course_offerings` → `course_enrollments`, điểm danh `
 ## Đề · câu hỏi · bài làm — 33 bảng
 
 - **bug_reports** (~226): id:int8*, created_at:ts, updated_at:ts, user_id:uuid>profiles, reporter_name:text, reporter_email:text, page_url:text, category:text, description:text, screenshot_path:text, status:text, admin_note:text, exam_id:int8>exams, question_index:int
-- **exam_attempts** (~6418): id:int8*, client_token:uuid, student_id:uuid>profiles, exam_id:int8>exams, item_id:int8>lesson_items, started_at:ts, submitted_at:ts, exam_result_id:int8>exam_results, responses:jsonb, seconds_left:int, saved_at:ts
+- **exam_attempts** (~6631): id:int8*, client_token:uuid, student_id:uuid>profiles, exam_id:int8>exams, item_id:int8>lesson_items, started_at:ts, submitted_at:ts, exam_result_id:int8>exam_results, responses:jsonb, seconds_left:int, saved_at:ts
 - **exam_classes** (~1266): exam_id:int8*>exams, class_id:int8*>classes
 - **exam_group_assignments** (~-1): group_id:int8*>exam_groups, student_id:uuid*>profiles, exam_id:int8>exams, assigned_at:ts
 - **exam_groups** (~-1): id:int8*, code:text, title:text, exam_ids:bigint[], next_index:int, active:bool, created_by:uuid>profiles, created_at:ts
 - **exam_question_results** (~130369): exam_result_id:int8*>exam_results, question_index:int*, student_id:uuid>profiles, exam_id:int8>exams, topic_id:int8>question_topics, topic_name:text, form:text, qtype:text, earned:numeric(4,2), max:numeric(4,2), is_correct:bool, estimated:bool, created_at:ts, manual_earned:numeric(4,2), manual_max:numeric(4,2), graded_by:uuid>profiles, graded_at:ts, difficulty:text
 - **exam_results** (~5615): id:int8*, created_at:ts, student_id:uuid>profiles, exam_id:int8>exams, score:numeric(4,2), detail:jsonb, duration_seconds:int, course_id:int8>course_offerings, violation_count:int, violations:jsonb, client_token:uuid, results_rolled_up_at:ts
 - **exam_ta_previews** (~-1): exam_id:int8*>exams, class_id:int8*>classes, sent_by:uuid>users, sent_at:ts
-- **exams** (~1470): id:int8*, created_at:ts, title:text, duration_minutes:int, published:bool, questions:jsonb, question_count:int, topic:text, difficulty:text, type_counts:jsonb, subject_code:text>academic_subjects, cnc_key:text, pass_score:numeric(4,2)
+- **exams** (~1527): id:int8*, created_at:ts, title:text, duration_minutes:int, published:bool, questions:jsonb, question_count:int, topic:text, difficulty:text, type_counts:jsonb, subject_code:text>academic_subjects, cnc_key:text, pass_score:numeric(4,2)
 - **exams_bk_avcn_tv_20261210** (~-1): id:int8, title:text, questions:jsonb, saved_at:ts
 - **exams_bk_avcn_tv_20261210b** (~-1): id:int8, title:text, questions:jsonb, saved_at:ts
 - **practice_question_results** (~16360): session_id:int8*>practice_sessions, question_index:int*, student_id:uuid>profiles, exam_id:int8>exams, source_index:int, topic_id:int8>question_topics, topic_name:text, form:text, qtype:text, earned:numeric(4,2), max:numeric(4,2), is_correct:bool, created_at:ts, difficulty:text, bank_id:int8
 - **practice_sessions** (~1232): id:int8*, created_at:ts, student_id:uuid>profiles, lesson_id:int8>lessons, item_id:int8>lesson_items, question_count:int, correct_count:int, score:numeric(5,2), duration_seconds:int, timed_out:bool, client_token:uuid, results_rolled_up_at:ts
-- **question_bank** (~37644): id:int8*, created_at:ts, updated_at:ts, subject_code:text, grade:text, topic_id:int8>question_topics, topic_name:text, form:text, qtype:text, difficulty:text, question:jsonb, content_hash:text, source_exam_id:int8>exams, source_index:int, archived:bool, note:text, figure_not_needed:bool, ai_figure:jsonb, difficulty_source:text, lint_flags:text[]
+- **question_bank** (~37716): id:int8*, created_at:ts, updated_at:ts, subject_code:text, grade:text, topic_id:int8>question_topics, topic_name:text, form:text, qtype:text, difficulty:text, question:jsonb, content_hash:text, source_exam_id:int8>exams, source_index:int, archived:bool, note:text, figure_not_needed:bool, ai_figure:jsonb, difficulty_source:text, lint_flags:text[]
 - **question_bank_audit_de_hong_20261009** (~599): id:int8, archived:bool, note:text
 - **question_bank_backup_20260930** (~12984): id:int8, created_at:ts, updated_at:ts, subject_code:text, grade:text, topic_id:int8, topic_name:text, form:text, qtype:text, difficulty:text, question:jsonb, content_hash:text, source_exam_id:int8, source_index:int, archived:bool, note:text, figure_not_needed:bool, ai_figure:jsonb, difficulty_source:text
 - **question_bank_backup_20261006_topic** (~158): id:int8, topic_id:int8, topic_name:text
@@ -112,10 +112,10 @@ Xương sống CTTC: `course_offerings` → `course_enrollments`, điểm danh `
 - **rank_fix_attempts** (~8): id:int8*, student_id:uuid>profiles, season_id:int8>rank_seasons, exam_result_id:int8>exam_results, exam_id:int8>exams, topic_id:int8>question_topics, question_ids:bigint[], total:int, correct:int, pct:int, passed:bool, status:text, created_at:ts, submitted_at:ts, responses:jsonb
 - **rank_fix_attempts_backup_20260930** (~-1): id:int8, question_ids:bigint[]
 - **rank_gate_attempts** (~50): id:int8*, season_id:int8>rank_seasons, student_id:uuid>profiles, tier_code:text, status:text, question_ids:bigint[], answers:jsonb, pool_ids:bigint[], level_cur:text, correct:int, total:int, hard_correct:int, pct:int, passed:bool, level_end:text, created_at:ts, submitted_at:ts
-- **rank_gate_passes** (~232): season_id:int8*>rank_seasons, student_id:uuid*>profiles, tier_code:text*, passed_at:ts, evidence:jsonb
-- **rank_rp_awards** (~7483): season_id:int8*>rank_seasons, student_id:uuid*>profiles, source_kind:text*, source_ref:text*, awarded:int, best_value:numeric(6,2), updated_at:ts
+- **rank_gate_passes** (~261): season_id:int8*>rank_seasons, student_id:uuid*>profiles, tier_code:text*, passed_at:ts, evidence:jsonb
+- **rank_rp_awards** (~7894): season_id:int8*>rank_seasons, student_id:uuid*>profiles, source_kind:text*, source_ref:text*, awarded:int, best_value:numeric(6,2), updated_at:ts
 - **rank_rp_awards_backup_20261010** (~79): season_id:int8, student_id:uuid, source_kind:text, source_ref:text, awarded:int, best_value:numeric(6,2), updated_at:ts, new_awarded:int, note:text, backed_up_at:ts
-- **rank_rp_ledger** (~7787): id:int8*, season_id:int8>rank_seasons, student_id:uuid>profiles, source_kind:text, source_ref:text, amount:int, reason:text, ref_result_id:int8, actor:uuid>profiles, created_at:ts
+- **rank_rp_ledger** (~8424): id:int8*, season_id:int8>rank_seasons, student_id:uuid>profiles, source_kind:text, source_ref:text, amount:int, reason:text, ref_result_id:int8, actor:uuid>profiles, created_at:ts
 - **rank_season_results** (~284): season_id:int8*>rank_seasons, student_id:uuid*>profiles, rp:int, tier_code:text, division:int, titles_count:int, closed_at:ts, tier_sort:int, tier_name:text, class_names:text, season_titles:jsonb, weeks_goal_met:int, weekly_rp:jsonb, mastered_topic_ids:bigint[], mastered_count:int, snapshot_at:ts
 - **rank_seasons** (~2): id:int8*, created_at:ts, created_by:uuid>profiles, name:text, starts_on:date, ends_on:date, class_ids:bigint[], status:text, config:jsonb, boss_exam_id:int8>exams, boss_pass_score:numeric(4,2), closed_at:ts
 - **rank_sources** (~1850): season_id:int8*>rank_seasons, source_kind:text*, source_id:int8*, max_rp:int, enabled:bool
@@ -123,23 +123,23 @@ Xương sống CTTC: `course_offerings` → `course_enrollments`, điểm danh `
 - **rank_sources_backup_20261017** (~364): season_id:int8, source_kind:text, source_id:int8, max_rp:int, backed_up_at:ts
 - **rank_sources_backup_20261017b** (~-1): season_id:int8, source_kind:text, source_id:int8, max_rp:int, backed_up_at:ts
 - **rank_sources_backup_20261020** (~-1): season_id:int8, source_kind:text, source_id:int8, max_rp:int, backed_up_at:ts
-- **rank_student_seasons** (~625): season_id:int8*>rank_seasons, student_id:uuid*>profiles, rp:int, tier_code:text, tier_sort:int, division:int, tier_reached_at:ts, joined_at:ts, updated_at:ts
+- **rank_student_seasons** (~593): season_id:int8*>rank_seasons, student_id:uuid*>profiles, rp:int, tier_code:text, tier_sort:int, division:int, tier_reached_at:ts, joined_at:ts, updated_at:ts
 - **rank_tier_floor** (~-1): season_id:int8*>rank_seasons, student_id:uuid*>profiles, tier_code:text, tier_sort:int, reason:text, created_at:ts
 - **rank_tiers** (~42): season_id:int8*>rank_seasons, code:text*, sort:int, name:text, min_rp:int, has_divisions:bool, required_title_count:int, required_title_level:text, challenge_exam_id:int8>exams, challenge_pass_score:numeric(4,2), gate_pass_pct:int, gate_min_hard_correct:int, gate_min_level_held:text
 - **rank_tiers_backup_20261017** (~-1): season_id:int8, code:text, min_rp:int, backed_up_at:ts
-- **rank_title_awards** (~2134): id:int8*, student_id:uuid>profiles, title_code:text>rank_titles, level:text, season_id:int8>rank_seasons, evidence:jsonb, awarded_at:ts
+- **rank_title_awards** (~2479): id:int8*, student_id:uuid>profiles, title_code:text>rank_titles, level:text, season_id:int8>rank_seasons, evidence:jsonb, awarded_at:ts
 - **rank_title_topics** (~71): title_code:text*>rank_titles, topic_id:int8*>question_topics
 - **rank_titles** (~45): code:text*, group_code:text, kind:text, name:text, description:text, sort:int, min_questions:int, awaken_accuracy:int, master_accuracy:int, legend_challenge_exam_id:int8>exams, legend_accuracy:int, requires:jsonb, enabled:bool, min_de:int, min_tb:int, min_kho:int
 
 ## Phụ đạo · thông báo · bài đăng — 13 bảng
 
 - **messages** (~-1): id:int8*, created_at:ts, sender_id:uuid>profiles, recipient_id:uuid>profiles, class_name:text, subject:text, body:text
-- **notifications** (~5071): id:int8*, user_id:uuid>profiles, kind:text, title:text, body:text, href:text, created_at:ts, read_at:ts, pushed_at:ts
+- **notifications** (~5660): id:int8*, user_id:uuid>profiles, kind:text, title:text, body:text, href:text, created_at:ts, read_at:ts, pushed_at:ts
 - **post_classes** (~-1): post_id:int8*>posts, class_id:int8*>classes
 - **post_courses** (~-1): post_id:int8*>posts, course_id:int8*>course_offerings
 - **posts** (~1): id:int8*, created_at:ts, title:text, body:text, video_url:text, published:bool, topic:text, content_type:text, subject_code:text>academic_subjects
-- **student_alerts** (~743): id:int8*, student_id:uuid>profiles, class_id:int8>classes, kind:text, severity:text, reason:text, assessment_ids:bigint[], status:text, assigned_to:uuid>profiles, handled_by:uuid>profiles, handled_note:text, created_at:ts, updated_at:ts
-- **tutoring_needs** (~1320): id:int8*, student_id:uuid>profiles, class_id:int8>classes, topic_id:int8>question_topics, form:text, wrong:int, total:int, pct:int, source:text, status:text, assigned_to:uuid>profiles, note:text, first_seen_at:ts, last_seen_at:ts, tutored_at:ts, cleared_at:ts, updated_at:ts
+- **student_alerts** (~858): id:int8*, student_id:uuid>profiles, class_id:int8>classes, kind:text, severity:text, reason:text, assessment_ids:bigint[], status:text, assigned_to:uuid>profiles, handled_by:uuid>profiles, handled_note:text, created_at:ts, updated_at:ts
+- **tutoring_needs** (~1373): id:int8*, student_id:uuid>profiles, class_id:int8>classes, topic_id:int8>question_topics, form:text, wrong:int, total:int, pct:int, source:text, status:text, assigned_to:uuid>profiles, note:text, first_seen_at:ts, last_seen_at:ts, tutored_at:ts, cleared_at:ts, updated_at:ts
 - **tutoring_needs_backup_20261011** (~174): id:int8*, status:text, cleared_at:ts, note:text
 - **tutoring_registrations** (~-1): id:int8*, slot_id:int8>tutoring_slots, student_id:uuid>profiles, created_at:ts, topic_ids:bigint[], attended:bool, attended_at:ts
 - **tutoring_session_topics** (~323): id:int8*, session_id:uuid>ta_sessions, student_id:uuid>profiles, topic_id:int8>question_topics, need_id:int8>tutoring_needs, note:text, created_at:ts
@@ -151,7 +151,7 @@ Xương sống CTTC: `course_offerings` → `course_enrollments`, điểm danh `
 
 - **attendance_machine_photos** (~-1): id:int8*, session_id:int8>attendance_sessions, machine_code:text, checkpoint:text, storage_path:text, note:text, uploaded_by:uuid>profiles, created_at:ts
 - **attendance_machine_scores** (~3): session_id:int8*>attendance_sessions, machine_code:text*, bonus_points:int, note:text, updated_at:ts, sang_loc:bool, sap_xep:bool, sach_se:bool, san_soc:bool, san_sang:bool, equipment_status:text
-- **attendance_records** (~1249): session_id:int8*>attendance_sessions, student_id:uuid*>profiles, status:text, checked_in_at:ts, note:text, marked_by:uuid>profiles, updated_at:ts, bonus_points:int, machine_code:text, machine_selected_at:ts
+- **attendance_records** (~1349): session_id:int8*>attendance_sessions, student_id:uuid*>profiles, status:text, checked_in_at:ts, note:text, marked_by:uuid>profiles, updated_at:ts, bonus_points:int, machine_code:text, machine_selected_at:ts
 - **attendance_session_machines** (~8): session_id:int8*>attendance_sessions, machine_code:text*>machines
 - **attendance_sessions** (~14): id:int8*, course_id:int8>course_offerings, created_by:uuid>profiles, created_at:ts, title:text, session_date:date, starts_at:ts, late_after:ts, closes_at:ts, code:text, status:text, note:text, machine_selection_open:bool, machine_edit_override:bool, workshop:text, period:text
 - **checklist_attempts** (~-1): id:int8*, session_id:int8>checklist_sessions, course_id:int8>course_offerings, lesson_id:text, student_id:uuid>profiles, grader_id:uuid>profiles, grader_role:text, item_results:jsonb, score:num, total:num, critical_ok:bool, zero_tolerance_ok:bool, passed:bool, created_at:ts, started_at:ts, duration_seconds:int
@@ -175,19 +175,19 @@ Xương sống CTTC: `course_offerings` → `course_enrollments`, điểm danh `
 - **homeroom_reading_answers** (~-1): lesson_key:text*>homeroom_reading_questions, student_id:uuid*>profiles, ket_qua:jsonb, so_lan_chua_khop:int, started_at:ts, passed_at:ts, updated_at:ts
 - **homeroom_reading_questions** (~-1): lesson_key:text*, questions:jsonb, updated_at:ts
 - **homeroom_term_records** (~-1): course_id:int8*>course_offerings, student_id:uuid*>profiles, term:text*, exam_score:numeric(4,2), conduct:text, note:text, updated_by:uuid>profiles, updated_at:ts
-- **homeroom_week_video_reads** (~36): session_id:int8*>homeroom_weekly_sessions, student_id:uuid*>profiles, started_at:ts, watched_end_at:ts, attempts:int, last_correct:int, total:int, passed_at:ts, last_answers:jsonb, updated_at:ts
+- **homeroom_week_video_reads** (~84): session_id:int8*>homeroom_weekly_sessions, student_id:uuid*>profiles, started_at:ts, watched_end_at:ts, attempts:int, last_correct:int, total:int, passed_at:ts, last_answers:jsonb, updated_at:ts
 - **homeroom_week_videos** (~-1): session_id:int8*>homeroom_weekly_sessions, video_url:text, poster_url:text, duration_s:numeric(6,1), questions:jsonb, created_at:ts, updated_at:ts
 - **homeroom_weekly_sessions** (~3): id:int8*, course_id:int8>course_offerings, week_no:int, met_on:date, announcements:jsonb, ethics_topic:text, ethics_taught:jsonb, headcount:int, present_count:int, created_by:uuid>profiles, created_at:ts, updated_at:ts, lesson_key:text
 - **machine_status_log** (~104): id:int8*, machine_code:text>machines, status:text, note:text, created_by:uuid>profiles, updated_by:uuid>profiles, created_at:ts, updated_at:ts
 - **machines** (~92): code:text*, label:text, machine_type:text, is_active:bool, created_at:ts, workshop:text, status:text, note:text
 - **student_learning_presence** (~1): student_id:uuid*>profiles, lesson_id:int8>lessons, activity_type:text, lesson_opened_at:ts, last_seen_at:ts
 
-## Trợ giảng — 19 bảng
+## Trợ giảng — 21 bảng
 
 - **ta_assistant_classes** (~7): assistant_id:uuid*>ta_assistants, class_id:int8*>classes, assigned_by:uuid>profiles, assigned_at:ts
 - **ta_assistants** (~6): id:uuid*, user_id:uuid>users, full_name:text, short_name:text, tier:text, retained_rate:int, bank_name:text, bank_account:text, active:bool, started_at:date, created_at:ts, qr_account:text, qr_extra:text
 - **ta_flags** (~-1): id:uuid*, assistant_id:uuid>ta_assistants, flag_date:date, note:text, created_at:ts
-- **ta_homework_assignments** (~53): id:int8*, class_id:int8>classes, student_id:uuid>profiles, exam_id:int8>exams, note:text, due_at:ts, assigned_by:uuid>profiles, created_at:ts
+- **ta_homework_assignments** (~1455): id:int8*, class_id:int8>classes, student_id:uuid>profiles, exam_id:int8>exams, note:text, due_at:ts, assigned_by:uuid>profiles, created_at:ts
 - **ta_interviews** (~-1): id:uuid*, assistant_id:uuid>ta_assistants, code:text, grp:text, answers:jsonb, barrier:text, wish:text, created_at:ts, updated_at:ts
 - **ta_leads** (~-1): id:uuid*, student_name:text, source:text, attributed_session_id:uuid>ta_sessions, registered_at:date, created_by:uuid>users, created_at:ts
 - **ta_month_appeals** (~-1): id:int8*, assistant_id:uuid>ta_assistants, month:date, body:text, created_at:ts, reply:text, resolved_at:ts, resolved_by:uuid>users
@@ -195,16 +195,18 @@ Xương sống CTTC: `course_offerings` → `course_enrollments`, điểm danh `
 - **ta_month_extras** (~-1): assistant_id:uuid*>ta_assistants, month:date*, amount:int8, note:text, updated_by:uuid>users, updated_at:ts
 - **ta_month_payouts** (~-1): assistant_id:uuid*>ta_assistants, month:date*, amount:int8, review_closed_at:ts, note:text, paid_at:ts, paid_by:uuid>users
 - **ta_month_reviews** (~-1): assistant_id:uuid*>ta_assistants, month:date*, scores:jsonb, hourly_rate:int, note:text, closed_at:ts, snapshot:jsonb, updated_by:uuid>users, updated_at:ts
-- **ta_policy_audit** (~437): id:int8*, assistant_id:uuid, month:date, actor_id:uuid, action:text, before_value:jsonb, after_value:jsonb, created_at:ts
+- **ta_perf_review_runs** (~-1): period_key:date*, period_from:date, period_to:date, built_at:ts, admin_notified_at:ts, auto_sent_at:ts
+- **ta_perf_reviews** (~-1): id:int8*, period_key:date>ta_perf_review_runs, assistant_id:uuid>ta_assistants, verdict:text, metrics:jsonb, praises:jsonb, items:jsonb, flags:jsonb, title:text, body:text, status:text, notification_id:int8>notifications, created_at:ts, sent_at:ts
+- **ta_policy_audit** (~531): id:int8*, assistant_id:uuid, month:date, actor_id:uuid, action:text, before_value:jsonb, after_value:jsonb, created_at:ts
 - **ta_rates** (~3): id:uuid*, tier:text, effective_from:date, base_rate:int
 - **ta_reminders** (~-1): id:int8*, assistant_id:uuid>ta_assistants, week_start:date, level:smallint, items:jsonb, title:text, body:text, notification_id:int8>notifications, created_at:ts
-- **ta_sessions** (~210): id:uuid*, assistant_id:uuid>ta_assistants, work_date:date, session_type:text, class_label:text, start_time:time without time zone, end_time:time without time zone, hours:num, student_touches:int, touch_names:text[], error_note:text, error_note_at:ts, homework_given:text, student_recap_ok:bool, papers_graded:int, video_url:text, video_tier:text, published_at:ts, topic_source_id:uuid>ta_sessions, note:text, status:text, reject_reason:text, created_at:ts, approved_at:ts, phudao_students:text[], policy:jsonb, class_id:int8>classes, phudao_student_ids:uuid[], slot_id:int8>tutoring_slots
-- **ta_settings** (~1): id:bool*, course_hours_cap:int, updated_at:ts, reopen_month:date, reopen_until:ts
+- **ta_sessions** (~263): id:uuid*, assistant_id:uuid>ta_assistants, work_date:date, session_type:text, class_label:text, start_time:time without time zone, end_time:time without time zone, hours:num, student_touches:int, touch_names:text[], error_note:text, error_note_at:ts, homework_given:text, student_recap_ok:bool, papers_graded:int, video_url:text, video_tier:text, published_at:ts, topic_source_id:uuid>ta_sessions, note:text, status:text, reject_reason:text, created_at:ts, approved_at:ts, phudao_students:text[], policy:jsonb, class_id:int8>classes, phudao_student_ids:uuid[], slot_id:int8>tutoring_slots
+- **ta_settings** (~1): id:bool*, course_hours_cap:int, updated_at:ts, reopen_month:date, reopen_until:ts, perf_review_mode:text
 - **ta_student_handoffs** (~-1): student_id:uuid*>profiles, assistant_id:uuid>ta_assistants, assigned_by:uuid>profiles, created_at:ts
 - **ta_video_rates** (~1): id:uuid*, effective_from:date, price_don_gian:int, price_dung_ky:int, view_threshold_1:int, view_bonus_1:int, view_threshold_2:int, view_bonus_2:int, lead_bonus:int, monthly_budget_cap:int
 - **ta_video_stats** (~-1): id:uuid*, session_id:uuid>ta_sessions, checked_at:date, views:int, saves:int, comments:int, created_at:ts
 
-## Khác — 67 bảng
+## Khác — 68 bảng
 
 - **_bak_exam_classes_avcn_20261013** (~-1): exam_id:int8, class_id:int8
 - **_bak_profiles_birth_20261015** (~142): id:uuid*, copied_at:ts
@@ -222,6 +224,7 @@ Xương sống CTTC: `course_offerings` → `course_enrollments`, điểm danh `
 - **bk_bo11cau_20261122_exams** (~-1): id:int8, questions:jsonb, question_count:int, type_counts:jsonb, published:bool
 - **bk_chu_de_701_638_20261115_bank** (~-1): id:int8, created_at:ts, updated_at:ts, subject_code:text, grade:text, topic_id:int8, topic_name:text, form:text, qtype:text, difficulty:text, question:jsonb, content_hash:text, source_exam_id:int8, source_index:int, archived:bool, note:text, figure_not_needed:bool, ai_figure:jsonb, difficulty_source:text, lint_flags:text[]
 - **bk_chu_de_701_638_20261115_exams** (~-1): id:int8, questions:jsonb
+- **bk_gop_tk_20261219** (~6051): id:int8*, vai:text, bang:text, cot:text, phu_id:uuid, chinh_id:uuid, row:jsonb, saved_at:ts
 - **bk_sua_2_cau_20261211_bank** (~-1): id:int8, created_at:ts, updated_at:ts, subject_code:text, grade:text, topic_id:int8, topic_name:text, form:text, qtype:text, difficulty:text, question:jsonb, content_hash:text, source_exam_id:int8, source_index:int, archived:bool, note:text, figure_not_needed:bool, ai_figure:jsonb, difficulty_source:text, lint_flags:text[]
 - **bk_sua_2_cau_20261211_exams** (~-1): id:int8, questions:jsonb
 - **bk_sua_9_cau_l11_20261211_bank** (~-1): id:int8, created_at:ts, updated_at:ts, subject_code:text, grade:text, topic_id:int8, topic_name:text, form:text, qtype:text, difficulty:text, question:jsonb, content_hash:text, source_exam_id:int8, source_index:int, archived:bool, note:text, figure_not_needed:bool, ai_figure:jsonb, difficulty_source:text, lint_flags:text[]
@@ -261,12 +264,12 @@ Xương sống CTTC: `course_offerings` → `course_enrollments`, điểm danh `
 - **quiz_players** (~-1): id:int8*, room_id:int8>quiz_rooms, nickname:text, token:uuid, joined_at:ts
 - **quiz_rooms** (~-1): id:int8*, created_at:ts, pin:text, set_id:int8>quiz_sets, host_id:uuid>profiles, title:text, questions:jsonb, time_limit_sec:int, status:text, current_index:int, question_started_at:ts
 - **quiz_sets** (~-1): id:int8*, created_at:ts, updated_at:ts, owner_id:uuid>profiles, title:text, grade:text, questions:jsonb, banked_at:ts
-- **rate_hits** (~113): id:int8*, key:text, hit_at:ts
+- **rate_hits** (~97): id:int8*, key:text, hit_at:ts
 - **referrals** (~-1): id:int8*, created_at:ts, referrer_user_id:uuid>profiles, referred_request_id:int8>trial_requests, status:text
 - **review_sessions** (~24): id:int8*, created_at:ts, class_id:int8>classes, created_by:uuid>profiles, title:text, threshold:int, stages:jsonb, current_stage:int, stage_started_at:ts, extra_seconds:int, status:text, mode:text, due_at:ts, sequential:bool
 - **similar_practice_attempts** (~-1): id:int8*, user_id:uuid>users, lesson_id:int8>lessons, dang_no:int, topic_id:int8>question_topics, form:text, nguon:text, luot:smallint, co_meo:bool, mo_meo:bool, dung_lan_dau:smallint, tong:smallint, created_at:ts
-- **student_mistake_review_attempts** (~252): id:int8*, student_id:uuid>profiles, season_id:int8>rank_seasons, mistake_ids:bigint[], answers:jsonb, correct_count:int, total:int, rp_awarded:int, status:text, created_at:ts, submitted_at:ts, ok_items:jsonb
-- **student_mistakes** (~26516): id:int8*, student_id:uuid>profiles, exam_id:int8>exams, question_index:int, topic_id:int8>question_topics, form:text, difficulty:text, mistake_count:int, consecutive_correct:int, stage:int, cleared:bool, last_wrong_at:ts, last_reviewed_at:ts, next_review_at:ts, created_at:ts
+- **student_mistake_review_attempts** (~258): id:int8*, student_id:uuid>profiles, season_id:int8>rank_seasons, mistake_ids:bigint[], answers:jsonb, correct_count:int, total:int, rp_awarded:int, status:text, created_at:ts, submitted_at:ts, ok_items:jsonb
+- **student_mistakes** (~28162): id:int8*, student_id:uuid>profiles, exam_id:int8>exams, question_index:int, topic_id:int8>question_topics, form:text, difficulty:text, mistake_count:int, consecutive_correct:int, stage:int, cleared:bool, last_wrong_at:ts, last_reviewed_at:ts, next_review_at:ts, created_at:ts
 - **teacher_lesson_notes** (~-1): id:int8*, created_at:ts, updated_at:ts, user_id:uuid>profiles, lesson_id:int8>lessons, item_id:int8>lesson_items, page_key:text, page_heading:text, tag:text, body:text, status:text, resolution:text
 - **theory_quiz_keys** (~93): item_id:int8*>lesson_items, enabled:bool, answers:jsonb, challenge:jsonb, est_read_seconds:int, updated_at:ts
 - **theory_reviews** (~41): student_id:uuid*>profiles, item_id:int8*>lesson_items, round:int*, opened_at:ts, submitted_at:ts, correct:int, total:int, awarded:int, result:text
