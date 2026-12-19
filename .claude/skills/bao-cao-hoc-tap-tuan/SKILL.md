@@ -13,6 +13,8 @@ npx tsx scripts/bao-cao-tuan.mts --tuan 2026-12-14     # ngày bất kỳ trong 
 ```
 Chỉ đọc DB (mỗi bảng một lượt quét theo cột, vài nghìn dòng — chạy giờ nào cũng được). Ghi `scripts/logs/hoc-tap-<thứ Hai>.md` + `.json` (gitignore, có tên HS — không commit, không gửi ra ngoài). Dòng cuối stderr `BA SỐ<TAB>…` để dán bảng điều hành. `--json` in JSON thay Markdown. Worktree thiếu `node_modules` → `cp -c -R ~/Projects/thachlab/node_modules .`.
 
+Lịch tự động `bao-cao-hoc-tap-tuan-thu-2` (Thứ Hai ~6:45–7:00, Auto mode) chạy tuần vừa xong, ghi Sheet và báo thầy; sửa prompt ở `~/.claude/scheduled-tasks/bao-cao-hoc-tap-tuan-thu-2/SKILL.md`.
+
 ### Ghi ba số vào Sheet bảng điều hành (thầy chốt 19/12/2026)
 Sheet `1VVj1Blb_Qu6evEnFf2HoKqWFXDqO5oYzL8ZbLdgzM_g`, tab **Ba số tuần**, mỗi tuần một dòng (tuần đã có dòng thì ghi đè dòng đó, không thêm dòng trùng). Lấy `sheetRow` trong `.json` (hoặc dòng `SHEET` ở stderr): ghi `A:H`, `L:P`, `R` bằng connector Google Sheets (`update_values`, số để dạng số). Cột I, J, K, Q là công thức — chép công thức dòng trên xuống, Sheet locale vi nên **dấu phân cách là `;`** (`=IF(J2=0;0;I2/J2)`), dấu `,` ra `#ERROR!`. Đọc lại dòng sau khi ghi. Không ghi tên/điểm từng HS vào Sheet.
 
