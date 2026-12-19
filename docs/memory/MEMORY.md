@@ -2,12 +2,10 @@
 ## Về thầy Thạch
 - [Phong cách học & dạy](user_thach_phong_cach_hoc_va_day.md) — nguồn AI tutor
 - [Phong cách đối thoại](user_thach_phong_cach_doi_thoai.md) — ngắn, tự quyết
-- [Chuyển đổi tự tuyển sinh](user_thach_chuyen_doi_tu_tuyen_sinh.md)
-- [Kế hoạch tự tuyển sinh + phòng thuê](user_thach_ke_hoach_tu_tuyen_sinh.md)
 - [Chiến lược chuyển đổi tuyển sinh](user_thach_chien_luoc_chuyen_doi_tuyen_sinh.md) — tạm gác 19/12, chỉ dự phòng
 - [Thương hiệu cá nhân trong + ngoài trường](user_thach_thuong_hieu_ca_nhan.md) — chờ 9 câu hỏi, cổng 3/1
-- [Định hướng học lên](user_thach_dinh_huong_hoc_len.md) — ThS PPDH Vật lý 2027: bằng SP Kỹ thuật đủ ĐK, học bổ sung tháng 6
-- [Chiến lược 2027–2029](user_thach_chien_luoc_2027_2029.md) — chốt 19/12: chỉ dạy trung tâm, không lớp riêng; thachlab là công cụ; đóng băng soạn mới
+- [Định hướng học lên](user_thach_dinh_huong_hoc_len.md) — ThS PPDH Vật lý 2027
+- [Chiến lược 2027–2029](user_thach_chien_luoc_2027_2029.md) — chốt 19/12
 ## Cách làm việc (feedback)
 - [Token discipline](feedback_token_discipline.md) — ảnh vào subagent
 - [Giảm token](project_thachlab_token_hygiene.md) — 87k/request cố định
@@ -51,27 +49,11 @@
 - [Skill đăng bài học](project_thachlab_dang_bai_hoc_skill.md) — upload-lesson.mts
 - [Skill latex](project_thachlab_latex_skill.md) — cache công thức
 - [Cập nhật chỉ lý thuyết](project_thachlab_cap_nhat_ly_thuyet.md) — cap-nhat-ly-thuyet.sh
-- [Cập nhật bài theo Gemini](project_thachlab_cap_nhat_bai_theo_gemini.md) — treo duyệt
 - [Bài lý thuyết tương tác](project_thachlab_bai_ly_thuyet_tuong_tac.md) — skill + kho thi-nghiem
 - [Thí nghiệm theo khung đề thi](project_thachlab_thi_nghiem_khung_de_thi.md) — chờ merge data-tap
-- [Bài tập mẫu: quét dạng → đăng](project_thachlab_btm_quet_dang.md) — treo 38/43/45, L10 đợt B
-- [Giải cùng hình + một dạng một hình](project_thachlab_giai_cung_hinh.md) — 46 bài chờ đăng
-- [Sách in đồng bộ web](project_thachlab_sach_in_chuong2.md) — treo chặng C–E, bản 7
-- [Chống đề mất hình](project_thachlab_missing_figures.md) — treo duyệt 80 hình AI
-- [Ảnh xấu ngân hàng → SVG](project_thachlab_anh_xau_ngan_hang.md) — 20 câu chờ thầy
 - [Sửa đề đã đăng](project_thachlab_sua_de_admin.md) — treo deploy 8 điểm UI
 - [Ngân hàng câu hỏi](project_thachlab_question_bank.md) — Dễ/TB/Khó
-- [Đề thi thử trường/sở](project_thachlab_de_thi_thu_truong_so.md) — CK1 25-26: 27 đề đã Hiện 3/12
-- [Đề MapStudy VL10–12](project_thachlab_de_mapstudy.md) — 33 đề 1512–1544 đã sửa, Hiện 13/12; treo 1532 c10
-- [Đề thi thử MapStudy 2026](project_thachlab_mapstudy_thi_thu_2026.md) — 26 đề đã Hiện (1505–1511, 1547–1565)
-- [Đề VL10 24-25](project_thachlab_de_lop10_24_25.md) — 167 bộ chưa đăng
-- [Đề lớp 11 GHK/HK](project_thachlab_de_lop11_ghk_hk.md) — 40 bộ cần vá tay
-- [Đề ôn cuối HK1 L11](project_thachlab_de_on_cuoi_hk1_l11.md) — Đề 1–6 (1572–1577) + Đề 7–12 (1644–1649, 16/12) đã Hiện; Đề 1–6 gửi BTVN hạn 20/12
-- [Đề ôn cuối HK1 L10, L12](project_thachlab_de_on_cuoi_hk1_l10_l12.md) — Đề 1–6 (1601–1612) + Đề 7–12 (L10 1638–1643, L12 1650–1655) đã Hiện; Đề 7–12 chưa gửi HS
 - [Mã QR cho đề](project_thachlab_ma_qr_de_thi.md) — treo thử
-- [Khoá HSG KHTN 9 Vật lí](project_thachlab_khoa_hsg9_vat_ly.md) — còn Âm, Nhiệt, Quang
-- [Phong cách đề HSG 9 thật](project_hsg9_phong_cach_de_that.md) — bối cảnh thực, đọc hình
-- [KHTN 9 Vật lí](project_thachlab_khtn9_ly_skill_dang_bai.md) — yêu cầu 24/9, chưa làm
 ## Hệ động lực (rank/danh hiệu/phụ đạo)
 - [Rank + danh hiệu](project_thachlab_rank_system.md) — RP 7 bậc
 - [Rank thi thăng hạng thích ứng](project_thachlab_rank_gate_adaptive.md) — spec
@@ -83,60 +65,41 @@
 - [Chữa bài mobile + TA](project_thachlab_chua_bai_mobile_ta.md) — treo thử máy thật
 - [Kiểm tra hiểu bài](project_thachlab_kiem_tra_hieu_bai.md) — chờ ví dụ
 ## Giao diện & sản phẩm
-- [Bẫy của lớp](project_thachlab_bay_cua_lop.md) — DB + web đã deploy 14/12; GV đã thử, chưa thử TK HS
+- [Bẫy của lớp](project_thachlab_bay_cua_lop.md) — DB + web đã deploy 14/12
 - [Câu tương tự đúng dạng](project_thachlab_cau_tuong_tu_dung_dang.md) — chờ xem bài 18
 - [Ôn tập theo chặng](project_thachlab_on_tap_theo_chang.md) — deploy, chưa thử HS thật
-- [Ôn 5 phút + rút bài toán mẫu](project_thachlab_on_5_phut.md) — chưa deploy; chờ triển khai 81 bài
+- [Ôn 5 phút + rút bài toán mẫu](project_thachlab_on_5_phut.md) — chưa deploy
 - [UI phụ huynh 45–60](project_thachlab_phu_huynh_ui.md) — treo migration 20261003130000
 - [AI Tutor GĐ 4](project_thachlab_ai_tutor.md) — sau Q2/2027
-- [Đề xuất từ nghiên cứu HS 14–22](project_thachlab_de_xuat_nghien_cuu_hs_14_22.md) — chờ chốt
 - [Pháp lý & bản quyền](project_thachlab_phap_ly_ban_quyen.md) — treo nhãn nguồn câu
-- [KHTN 9 cơ học 129–131](project_thachlab_l9_co_hoc_129_131.md) — chờ duyệt
 - [TA giao BTVN riêng](project_thachlab_ta_giao_btvn_rieng.md) — chưa thử thật
 - [Đồng bộ portal GVCN](project_thachlab_dong_bo_portal_gvcn.md) — /dong-bo-portal-gvcn
-- [Sổ lên lớp tự ghi](project_thachlab_so_len_lop_portal.md) — đã gỡ lịch 11/12, chuyển sang ck.thachlab
 - [Tab CTTC + hộp thư](project_thachlab_cttc_tab_hop_thu.md) — chưa kiểm đăng nhập
 - [Quy chế + bảng việc TA](project_thachlab_ta_policy.md) — chưa tự tính
 ## Việc đang làm
 - [CNC lớp đảo ngược](project_thachlab_cnc_flipped.md) — treo G41/H11, cổng G5, N4
 - [Giải lại + gọn ngân hàng](project_thachlab_giai_lai_ngan_hang.md) — chờ duyệt ~850 câu
 - [Thống kê câu hỏi từ bài làm](project_thachlab_thong_ke_cau_hoi.md) — 18 nghi sai khoá, chờ thầy xem báo cáo
-- [Nạp ngân hàng VL10 (Word)](project_thachlab_nap_ngan_hang_vl10.md) — còn Ch.I, VII + Cơ năng
 - [Kiểm định ngân hàng 2 tầng](project_thachlab_kiem_dinh_ngan_hang_2_tang.md) — 231 câu nghi sai chờ duyệt
 - [Bảng điều hành + 4 Project claude.ai](project_dieu_hanh_4_project_claude_ai.md) — Sheets
-- [Phong cách đề Bộ GD](project_thachlab_phong_cach_de_bo_gd.md) — L12: 512 câu chờ trang duyệt
-- [Nạp ngân hàng VL12 VnTeach](project_thachlab_nap_ngan_hang_vl12_vnteach.md) — còn Đ–S, Ch.3–4
-- [Ruột tập: quy ước + bài 14](project_thachlab_ruot_tap_bai14.md) — tóm tắt chữ to đủ 3 lớp (79 bài), chờ thầy in thử
+- [Ruột tập: quy ước + bài 14](project_thachlab_ruot_tap_bai14.md) — tóm tắt chữ to đủ 3 lớp (79 bài), chờ thầy…
 - [Ruột tập cả 3 lớp](project_thachlab_ruot_tap_con_lai.md) — 65/65 bài, chờ in thử
-- [Video thí nghiệm tự dựng](project_thachlab_video_thi_nghiem_tu_dung.md) — 2 YouTube nghi sai chờ thầy
-- [Mẹo từ khoá 🧠](project_thachlab_meo_tu_khoa.md) — đợt 2 chờ số liệu Trả bài
-- [Mẹo nhìn 💡 bài tập mẫu](project_thachlab_meo_nhin_giai_bai.md) — 3/12: 0 lượt chạm mẹo; bản thử 💡 ở câu sai khi chữa bài chưa deploy
-- [Khung chương ↔ bài + màn rộng](project_thachlab_khung_chuong_bai.md) — màn ≥1280; chưa deploy
-- [Chương 4 hạt nhân L12](project_thachlab_chuong4_hat_nhan_ly_thuyet.md) — lịch đăng DB 22h05
-- [Rà soát Ch.2 Sóng L11](project_thachlab_ra_soat_ch2_l11.md) — chờ duyệt ảnh
-- [L10 Ch.2 Động học rà soát](project_thachlab_l10_ly_thuyet_ch2.md) — chờ duyệt
-- [L11 Ch.4 Dòng điện rà soát](project_thachlab_l11_chuong4_ly_thuyet.md) — đã đăng; treo 2 điểm
-- [Rà soát L10/L11 31/10](project_thachlab_ra_soat_l10_l11_con_lai.md) — chờ duyệt ảnh
-- [Rà soát Ch.3 L12 31/10](project_thachlab_l12_ra_soat_ch3_2026_10_31.md) — chưa đăng
-- [Rà soát Ch.1 L12 31/10](project_thachlab_l12_ra_soat_ch1_2026_10_31.md) — chờ deploy; treo video iốt
+- [Khung chương ↔ bài + màn rộng](project_thachlab_khung_chuong_bai.md) — màn ≥1280
 - [SHCN 3 năm](project_shcn_3_nam.md) — chờ thầy kiểm mục [GV kiểm tra]
-- [Clip nền Dấu chân phía trước](project_thachlab_video_dau_chan_phia_truoc.md) — bản 4 chờ duyệt
 - [CNC lớp CĐT 24A + mở lớp](project_thachlab_cnc_mo_lop_cdt24a.md) — treo Hộp thư lọc tin
-- [Chấm điểm CTTC theo quy chế](project_thachlab_cham_diem_quy_che.md) — điểm tính lại + deploy 10/12; ca TH: [giang_vien](project_thachlab_giang_vien_ca_thuc_hanh.md)
+- [Chấm điểm CTTC theo quy chế](project_thachlab_cham_diem_quy_che.md) — điểm tính lại + deploy 10/12
 - [Ngân hàng tự soạn theo dạng web](project_thachlab_ngan_hang_tu_soan_web.md) — VL12 Ch.4 35 câu đang Hiện
 - [WorldSkills 2026 dịch](project_worldskills_2026_dich.md) — chờ soát bậc 1
 - [Sức khỏe + ứng dụng tập A/B/C](project_thachlab_tap_luyen.md) — /suc-khoe, bản thử
 - [Trang lộ trình admin](project_thachlab_lo_trinh_admin.md) — chưa thử trình duyệt
-- [Rà soát website 18/11](project_thachlab_ra_soat_website_2026_11_18.md) — đợt 2, 3 chờ chọn
 - [Quy ước mũi tên](feedback_quy_uoc_mui_ten.md) — đầu V nhọn, cạnh nhỏ 30° với thân
-- [Hồ sơ CBQL-BNL](project_ho_so_cbql_bnl.md) — ngoài repo; chờ gia đình + tài sản
-- [Rà quiz + độ dài theo chương](project_thachlab_ra_soat_quiz_do_dai.md) — L12 Ch.3 xong; 8 câu mới chờ duyệt
+- [Hồ sơ CBQL-BNL](project_ho_so_cbql_bnl.md) — ngoài repo
+- [Rà quiz + độ dài theo chương](project_thachlab_ra_soat_quiz_do_dai.md) — L12 Ch.3 xong
 - [CNC thi tiện + bảng điểm SV](project_thachlab_cnc_thi_tien_diem.md) — chấm web trên điện thoại, đã deploy 28/11
-- [Website Khoa Cơ khí mới](project_ck_caothang_website.md) — ~/Projects/ck-caothang; bản thử chờ thầy tạo repo + tên miền
-- [ABET thu dữ liệu PI](project_abet_thu_du_lieu_pi.md) — ĐÃ CHUYỂN sang ck-caothang 01/12/2026; thachlab chỉ còn trang chuyển hướng
+- [Website Khoa Cơ khí mới](project_ck_caothang_website.md) — ~/Projects/ck-caothang
 - [Ca thực hành /giang-vien](project_thachlab_giang_vien_ca_thuc_hanh.md) — DB đã chạy, chưa deploy, chưa thử TK thật
 - [Trình chiếu chữ to + clip ngang 16:9](project_thachlab_trinh_chieu_video_ngang.md) — 2 nhánh chưa vào main, chờ thầy thử tivi
-- [Bản chiếu 11 bước](project_thachlab_ban_chieu_11_buoc.md) — đợt 0 xong; đợt 1–4 xem docs/BAN-GIAO-BAN-CHIEU-11-BUOC.md
-- [Thư giáo viên khoa + nhóm AVCN](feedback_thu_giang_vien_khoa_co_khi.md) — chỉ email Khoa CK; 3 cô; nhóm AVCN = GV TACN lớp CĐ CK
-- [Lý thuyết khớp SGK 17/12](project_thachlab_ra_soat_sgk_2026_12_17.md) — 81 bài đăng 22h05; treo đề/ruột tập số cũ
-- [Đối chiếu nền tảng luyện thi](project_thachlab_doi_chieu_nen_tang_luyen_thi.md) — A1 L12: 4 chương (96 câu chùm) đã Hiện 16/12
+- [Bản chiếu 11 bước](project_thachlab_ban_chieu_11_buoc.md) — đợt 0 xong
+- [Thư giáo viên khoa + nhóm AVCN](feedback_thu_giang_vien_khoa_co_khi.md) — chỉ email Khoa CK
+- [Lý thuyết khớp SGK 17/12](project_thachlab_ra_soat_sgk_2026_12_17.md) — 81 bài đăng 22h05
+- [Đối chiếu nền tảng luyện thi](project_thachlab_doi_chieu_nen_tang_luyen_thi.md) — A1 L12

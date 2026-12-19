@@ -101,3 +101,34 @@ Dev server Turbopack có lúc giữ CSS cũ sau khi sửa file (27/10/2026): s�
 
 # Worktree thiếu .env.local → "Hệ thống đang được cấu hình" (lặp 2 lần, 29/10/2026)
 `.env.local` gitignore nên worktree mới không có. Đã chặn tận gốc: `.worktreeinclude` (chép khi tạo worktree) + `scripts/link-env-local.mjs` chạy ở `predev`/`prebuild` (symlink về checkout chính). Thấy lại lỗi này: chạy `npm run dev` (không gọi `next dev` trực tiếp).
+
+<!-- Chuyển nguyên văn từ AGENTS.md 19/12/2026 để giảm token -->
+
+# Lệnh chạy trên hosting — không bao giờ đưa dạng khối bash trần (sự cố 17/10/2026)
+Lệnh cron hosting `git fetch && git reset --hard origin/deploy && git clean -fdx` đã bị chạy nhầm trong repo trên Mac: xoá `.env.local`,
+memory `feedback_*`/`user_*`, script chưa commit, `scripts/logs/` (sao lưu DB), `node_modules`. Không có Time Machine; phải dựng lại từ transcript Claude.
+- Lệnh phá huỷ (`reset --hard`, `clean -fdx`, `rm -rf`) dành cho máy khác: chỉ mô tả bằng lời hoặc kèm `cd <đường dẫn trên máy đó> &&` + cảnh báo "KHÔNG chạy trên Mac"; không đặt trong khối ```bash``` (app có nút Run).
+- Commit sớm, kể cả ghi chú/memory; file chỉ có ở Mac (`.env.local`, `feedback_*`) nên có bản sao ngoài repo.
+
+# Sửa hàng loạt câu trong đề/ngân hàng
+**Sửa hàng loạt câu trong đề/ngân hàng**: luôn qua SQL giao dịch (tắt `trg_exams_sync_bank`, sao lưu, đếm dòng trước/sau). Chi tiết: `docs/AGENTS-CHUYEN-DE.md`. Sửa CẢ `question_bank` LẪN `exams.questions` bằng cùng một hàm và tính lại `content_hash` — chỉ sửa ngân hàng thì lần lưu đề sau trigger chép lỗi ngược lại (lỗi độ C/số mũ quay lại 18–21/10; mẫu: `lib/sua-dinh-dang.ts` + `scripts/sua-dinh-dang-hang-loat.mts`). File `supabase db query -f` ≤0,8 MB (413).
+- Mỗi lần ghi `exams.questions` (kể cả qua RPC `bank_apply_question_fix`), trigger `sync_exam_to_bank` chép lại các câu KHÁC của đề đã bị dọn khỏi ngân hàng (2–3/12/2026: 4 câu mỗi lượt) → cuối script lưu trữ dòng `question_bank` có `source_exam_id` thuộc đề vừa sửa và `created_at` ≥ giờ bắt đầu (mẫu: `scripts/thay-anh-hong-tu-word.mts`).
+- Đăng đề KHÔNG phải Vật lí (AVCN, CNC…) bằng SQL: tắt cả `trg_exams_sync_bank` lẫn `trg_exam_classes_sync_bank` (gán lớp cũng chép câu vào ngân hàng môn `vat-ly`; 3/12/2026 lọt 1.194 câu, đã archived).
+- Hình vẽ OLE/EMF trong Word mà LibreOffice xuất PNG ra trắng: chuyển EMF → SVG bằng `soffice --convert-to svg`, thay glyph Symbol (U+F02D → −, U+F03D → =), render bằng sharp rồi `trim` (mẫu: `scripts/data/thay-anh-hong-tu-word/`).
+- Ảnh nền xám (3/12/2026): quét `scripts/kiem-anh-nen-xam.mts`; ~2/3 là ảnh chụp → giữ nguyên. Hình vẽ nền tô phẳng dùng "màu nền → trong suốt" (`scripts/lam-sach-nen-anh.mts --chi`), không kéo mức sáng; cho agent soát bản trước/sau rồi chỉ ghi ca đạt.
+
+# Worktree thiếu .env.local → "Hệ thống đang được cấu hình" (29/10/2026)
+Chạy `npm run dev` (không `next dev` trực tiếp) — `predev` symlink `.env.local` về checkout chính.
+Worktree thiếu `node_modules` → `cp -c -R ~/Projects/thachlab/node_modules .` (APFS clone, ~7 giây, không tốn ổ); KHÔNG symlink — Turbopack báo 500 "Could not find the Next.js package" (7/12/2026).
+
+# Ổ Mac đầy vì worktree (19/11/2026: còn 2 GB, ~210 worktree ≈ 240 GB)
+Mỗi worktree ≈ 0,6 GB mã + `.next` ~0,6 GB/lần build. Hook đầu phiên cảnh báo khi trống <40 GB → đề xuất `bash scripts/don-worktree.sh` (xem trước) rồi `--yes` (gỡ worktree sạch bỏ ≥7 ngày, xoá `.next` ở worktree bỏ còn thay đổi). Việc xong thì commit hết để worktree sạch, dọn được. `du` trên APFS đếm trùng bản clone — đo số lấy lại bằng `df`.
+Script không gỡ được worktree của phiên chưa lưu trữ (tiến trình `claude` còn giữ) → dùng skill `/don-worktree` (lưu trữ phiên có worktree sạch đã vào main; 30/11).
+
+# Giọng văn chữ giao diện & thông báo hệ thống (thầy chốt 1/12/2026)
+Viết như văn bản hướng dẫn của trường (đối chiếu e-learning ĐH Cần Thơ, ĐH Luật TP.HCM, Khoa Tự động hoá Cao Thắng; web Khoa Cơ khí đã áp):
+ngôi thứ ba ("Học sinh…", "Giáo viên…", "Phụ huynh…") hoặc lược chủ ngữ; **không xưng "em"/"bạn"**, không "thầy" thay cho "giáo viên"; câu ngắn, chỉ dẫn; lịch sự bằng "Vui lòng…", "Liên hệ…"; thuật ngữ LMS quen (ghi danh, mã lớp, Khoá học của tôi, nộp bài, hạn nộp); không kể chuyện nội bộ ("đang được nối…", "đang đưa lên…", "sẽ có sớm") → "tạm thời chưa sẵn sàng", "thời gian mở sẽ được thông báo". "Của em" → "của tôi" (nhãn mục) hoặc bỏ.
+- "Em nhập sai quá nhiều lần. Chờ 15 phút…" → "Nhập sai quá số lần cho phép. Vui lòng thử lại sau 15 phút."
+- "Phần sinh hoạt lớp đang được đưa lên web khoa; giáo viên chủ nhiệm sẽ báo khi mở." → "Mục Sinh hoạt lớp tạm thời chưa sẵn sàng. Thời gian mở sẽ được thông báo."
+- "Mã lớp thầy cô đưa cho em" → "Mã lớp (do giáo viên cung cấp)"; "Chưa em nào nộp" → "Chưa có học sinh nộp bài".
+Áp cho chuỗi trong `app/`, `components/`, `lib/`, `features/`, `services/` và `raise exception` trong hàm CSDL (chỉ qua migration mới). **Không áp** (thầy quyết riêng): nội dung bài học/bài tập/lý thuyết, mô phỏng trong bài, prompt/giọng AI Tutor, lời nhắc trợ giảng giọng "thầy – con", blog/tin tức, nội dung lưu DB.

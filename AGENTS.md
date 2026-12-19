@@ -156,20 +156,13 @@ Mọi chỗ HS làm/xem câu hỏi (kiểm tra, luyện tập, thăng hạng, xe
 **Rà lỗi hàng loạt ngân hàng câu**: ca chắc sửa bằng script (dry-run → `--apply`), ca nghi ngờ đưa thầy duyệt qua `lap-duyet-html.mts`. Chi tiết: `docs/AGENTS-CHUYEN-DE.md`.
 
 # Lệnh chạy trên hosting — không bao giờ đưa dạng khối bash trần (sự cố 17/10/2026)
-Lệnh cron hosting `git fetch && git reset --hard origin/deploy && git clean -fdx` đã bị chạy nhầm trong repo trên Mac: xoá `.env.local`,
-memory `feedback_*`/`user_*`, script chưa commit, `scripts/logs/` (sao lưu DB), `node_modules`. Không có Time Machine; phải dựng lại từ transcript Claude.
-- Lệnh phá huỷ (`reset --hard`, `clean -fdx`, `rm -rf`) dành cho máy khác: chỉ mô tả bằng lời hoặc kèm `cd <đường dẫn trên máy đó> &&` + cảnh báo "KHÔNG chạy trên Mac"; không đặt trong khối ```bash``` (app có nút Run).
-- Commit sớm, kể cả ghi chú/memory; file chỉ có ở Mac (`.env.local`, `feedback_*`) nên có bản sao ngoài repo.
+**Lệnh phá huỷ cho máy khác** (`reset --hard`, `clean -fdx`, `rm -rf`): không đặt trong khối ```bash``` (có nút Run; 17/10 xoá `.env.local` trên Mac) — mô tả bằng lời hoặc `cd <máy đó> &&` + "KHÔNG chạy trên Mac". Commit sớm. Chi tiết: `docs/AGENTS-CHUYEN-DE.md`.
 
 # Lời giải trắc nghiệm trong ngân hàng
 **Lời giải trắc nghiệm**: theo `docs/QUY-TAC-LOI-GIAI.md`; ghi hàng loạt chỉ vào `question_bank`.
 
 # Sửa hàng loạt câu trong đề/ngân hàng
-**Sửa hàng loạt câu trong đề/ngân hàng**: luôn qua SQL giao dịch (tắt `trg_exams_sync_bank`, sao lưu, đếm dòng trước/sau). Chi tiết: `docs/AGENTS-CHUYEN-DE.md`. Sửa CẢ `question_bank` LẪN `exams.questions` bằng cùng một hàm và tính lại `content_hash` — chỉ sửa ngân hàng thì lần lưu đề sau trigger chép lỗi ngược lại (lỗi độ C/số mũ quay lại 18–21/10; mẫu: `lib/sua-dinh-dang.ts` + `scripts/sua-dinh-dang-hang-loat.mts`). File `supabase db query -f` ≤0,8 MB (413).
-- Mỗi lần ghi `exams.questions` (kể cả qua RPC `bank_apply_question_fix`), trigger `sync_exam_to_bank` chép lại các câu KHÁC của đề đã bị dọn khỏi ngân hàng (2–3/12/2026: 4 câu mỗi lượt) → cuối script lưu trữ dòng `question_bank` có `source_exam_id` thuộc đề vừa sửa và `created_at` ≥ giờ bắt đầu (mẫu: `scripts/thay-anh-hong-tu-word.mts`).
-- Đăng đề KHÔNG phải Vật lí (AVCN, CNC…) bằng SQL: tắt cả `trg_exams_sync_bank` lẫn `trg_exam_classes_sync_bank` (gán lớp cũng chép câu vào ngân hàng môn `vat-ly`; 3/12/2026 lọt 1.194 câu, đã archived).
-- Hình vẽ OLE/EMF trong Word mà LibreOffice xuất PNG ra trắng: chuyển EMF → SVG bằng `soffice --convert-to svg`, thay glyph Symbol (U+F02D → −, U+F03D → =), render bằng sharp rồi `trim` (mẫu: `scripts/data/thay-anh-hong-tu-word/`).
-- Ảnh nền xám (3/12/2026): quét `scripts/kiem-anh-nen-xam.mts`; ~2/3 là ảnh chụp → giữ nguyên. Hình vẽ nền tô phẳng dùng "màu nền → trong suốt" (`scripts/lam-sach-nen-anh.mts --chi`), không kéo mức sáng; cho agent soát bản trước/sau rồi chỉ ghi ca đạt.
+**Sửa hàng loạt câu**: SQL giao dịch, tắt `trg_exams_sync_bank` (đề không phải Vật lí: tắt cả `trg_exam_classes_sync_bank`), sao lưu, đếm trước/sau; sửa CẢ `question_bank` lẫn `exams.questions` cùng một hàm + tính lại `content_hash`; cuối script lưu trữ câu trigger chép lại. Mẹo EMF/ảnh nền xám, file ≤0,8 MB: `docs/AGENTS-CHUYEN-DE.md`.
 
 # Script ghi hàng loạt vào DB chỉ chạy sau 22h (sự cố 23/10/2026: Supabase cạn Disk IO budget)
 Script/migration ghi hoặc quét hàng chục nghìn dòng (`question_bank`, `exams.questions`, quét trùng `question_bank_plain_text`, backfill) ăn hết ngân sách IO burst của gói compute, cả ngày sau đó DB chậm cho học sinh. Chỉ chạy sau 22h hoặc trước 6h; chia mẻ ≤2.000 dòng, nghỉ giữa mẻ; ghi giờ chạy vào STATE.md. Tra nhanh khi nghi DB chậm: `pg_stat_statements` sắp theo `shared_blks_read` và `wal_bytes` (file mẫu: memory `project_thachlab_hosting`).
@@ -179,23 +172,14 @@ Lightning CSS gộp khối `@media` sát nhau; Turbopack có lúc giữ CSS cũ 
 # Làm theo trang mẫu: chụp trang thật CẠNH mẫu rồi mới báo xong (thầy chốt 26/10/2026)
 Đọc CSS mẫu (số đo thật), lập danh sách điểm so; chụp cùng cỡ 1280·1024·768·375 sáng+tối, đo `getComputedStyle`; lệch cố ý thì ghi lý do. Chi tiết: `docs/AGENTS-CHUYEN-DE.md`.
 # Worktree thiếu .env.local → "Hệ thống đang được cấu hình" (29/10/2026)
-Chạy `npm run dev` (không `next dev` trực tiếp) — `predev` symlink `.env.local` về checkout chính.
-Worktree thiếu `node_modules` → `cp -c -R ~/Projects/thachlab/node_modules .` (APFS clone, ~7 giây, không tốn ổ); KHÔNG symlink — Turbopack báo 500 "Could not find the Next.js package" (7/12/2026).
-# Ổ Mac đầy vì worktree (19/11/2026: còn 2 GB, ~210 worktree ≈ 240 GB)
-Mỗi worktree ≈ 0,6 GB mã + `.next` ~0,6 GB/lần build. Hook đầu phiên cảnh báo khi trống <40 GB → đề xuất `bash scripts/don-worktree.sh` (xem trước) rồi `--yes` (gỡ worktree sạch bỏ ≥7 ngày, xoá `.next` ở worktree bỏ còn thay đổi). Việc xong thì commit hết để worktree sạch, dọn được. `du` trên APFS đếm trùng bản clone — đo số lấy lại bằng `df`.
-Script không gỡ được worktree của phiên chưa lưu trữ (tiến trình `claude` còn giữ) → dùng skill `/don-worktree` (lưu trữ phiên có worktree sạch đã vào main; 30/11).
+**Worktree**: chạy `npm run dev` (symlink `.env.local`); thiếu `node_modules` → `cp -c -R ~/Projects/thachlab/node_modules .` (không symlink). Ổ đầy → `/don-worktree`. Chi tiết: `docs/AGENTS-CHUYEN-DE.md`.
 # Báo cáo: không tin nhắn quá trình, chỉ báo cáo tổng hợp cuối (thầy chốt 2/11/2026)
 Trong lúc làm không viết tin nhắn tiến độ/"đang làm X"; làm im lặng tới khi xong. Chỉ MỘT báo cáo tổng hợp cuối phiên: đã làm gì, kết quả đã kiểm, file/nhánh đã đụng, việc còn treo. Chỉ dừng giữa chừng khi bị chặn bởi quyết định của thầy.
 **Lô chờ duyệt → kèm link mở xem ngay** (thầy chốt 6/11/2026): mỗi mục một dòng `tên · link (URL Storage / trang /dev / file) · điều cần quyết`; link đã kiểm mở được.
 # Route mới cần đăng nhập phải có `layout.tsx` bọc `AuthedShell` (30/11/2026)
 Layout gốc không có AuthProvider; thiếu layout thì `useAuth()` rỗng → trang luôn báo "Em cần đăng nhập" dù đã đăng nhập, không gửi request Supabase nào. Chép `app/thong-bao/layout.tsx`.
 # Giọng văn chữ giao diện & thông báo hệ thống (thầy chốt 1/12/2026)
-Viết như văn bản hướng dẫn của trường (đối chiếu e-learning ĐH Cần Thơ, ĐH Luật TP.HCM, Khoa Tự động hoá Cao Thắng; web Khoa Cơ khí đã áp):
-ngôi thứ ba ("Học sinh…", "Giáo viên…", "Phụ huynh…") hoặc lược chủ ngữ; **không xưng "em"/"bạn"**, không "thầy" thay cho "giáo viên"; câu ngắn, chỉ dẫn; lịch sự bằng "Vui lòng…", "Liên hệ…"; thuật ngữ LMS quen (ghi danh, mã lớp, Khoá học của tôi, nộp bài, hạn nộp); không kể chuyện nội bộ ("đang được nối…", "đang đưa lên…", "sẽ có sớm") → "tạm thời chưa sẵn sàng", "thời gian mở sẽ được thông báo". "Của em" → "của tôi" (nhãn mục) hoặc bỏ.
-- "Em nhập sai quá nhiều lần. Chờ 15 phút…" → "Nhập sai quá số lần cho phép. Vui lòng thử lại sau 15 phút."
-- "Phần sinh hoạt lớp đang được đưa lên web khoa; giáo viên chủ nhiệm sẽ báo khi mở." → "Mục Sinh hoạt lớp tạm thời chưa sẵn sàng. Thời gian mở sẽ được thông báo."
-- "Mã lớp thầy cô đưa cho em" → "Mã lớp (do giáo viên cung cấp)"; "Chưa em nào nộp" → "Chưa có học sinh nộp bài".
-Áp cho chuỗi trong `app/`, `components/`, `lib/`, `features/`, `services/` và `raise exception` trong hàm CSDL (chỉ qua migration mới). **Không áp** (thầy quyết riêng): nội dung bài học/bài tập/lý thuyết, mô phỏng trong bài, prompt/giọng AI Tutor, lời nhắc trợ giảng giọng "thầy – con", blog/tin tức, nội dung lưu DB.
+**Giọng văn giao diện** (chuỗi trong `app/ components/ lib/ features/ services/`, `raise exception`): ngôi thứ ba hoặc lược chủ ngữ, không "em"/"bạn", "Vui lòng…", không kể chuyện nội bộ → "tạm thời chưa sẵn sàng". Không áp nội dung bài học, AI Tutor, blog, DB. Ví dụ: `docs/AGENTS-CHUYEN-DE.md`.
 
 # Chấm điểm CTTC phải theo Quy chế đào tạo trường (thầy chốt 10/12/2026)
 Mọi phiếu chấm/rubric/công thức/bảng điểm SV CTTC: đối chiếu `docs/QUY-CHE-CHAM-DIEM-CTTC.md` (bài TH = Kỹ thuật 6 + Thành phần 4, ngưỡng 3; chuyên cần theo bảng, nghỉ >20% không dự thi; không điểm cộng; làm tròn 1 chữ số; xếp loại Điều 8.4), dùng `services/quy-che-diem.ts`, ghi số Điều vào commit. Đổi cách tính điểm đã gửi SV: bảng cũ ↔ mới, thầy duyệt rồi mới ghi.

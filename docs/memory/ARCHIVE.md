@@ -119,3 +119,42 @@ Chuyển ra khỏi MEMORY.md 28/9/2026 để giảm ~40% token index mỗi phiê
 - [Rà quiz + độ dài theo chương](project_thachlab_ra_soat_quiz_do_dai.md) — L12 Ch.3 xong
 - [CNC thi tiện + bảng điểm SV](project_thachlab_cnc_thi_tien_diem.md) — đã deploy 28/11
 - [Website Khoa Cơ khí mới](project_ck_caothang_website.md) — chờ thầy tạo repo + tên miền
+
+## Gác theo đóng băng 19/12/2026 (soạn nội dung) hoặc đã xong — chuyển từ MEMORY.md
+- [Chuyển đổi tự tuyển sinh](user_thach_chuyen_doi_tu_tuyen_sinh.md)
+- [Kế hoạch tự tuyển sinh + phòng thuê](user_thach_ke_hoach_tu_tuyen_sinh.md)
+- [Cập nhật bài theo Gemini](project_thachlab_cap_nhat_bai_theo_gemini.md) — treo duyệt
+- [Bài tập mẫu: quét dạng → đăng](project_thachlab_btm_quet_dang.md) — treo 38/43/45, L10 đợt B
+- [Giải cùng hình + một dạng một hình](project_thachlab_giai_cung_hinh.md) — 46 bài chờ đăng
+- [Sách in đồng bộ web](project_thachlab_sach_in_chuong2.md) — treo chặng C–E, bản 7
+- [Chống đề mất hình](project_thachlab_missing_figures.md) — treo duyệt 80 hình AI
+- [Ảnh xấu ngân hàng → SVG](project_thachlab_anh_xau_ngan_hang.md) — 20 câu chờ thầy
+- [Đề thi thử trường/sở](project_thachlab_de_thi_thu_truong_so.md) — CK1 25-26
+- [Đề MapStudy VL10–12](project_thachlab_de_mapstudy.md) — 33 đề 1512–1544 đã sửa, Hiện 13/12
+- [Đề thi thử MapStudy 2026](project_thachlab_mapstudy_thi_thu_2026.md) — 26 đề đã Hiện (1505–1511, 1547–1565)
+- [Đề VL10 24-25](project_thachlab_de_lop10_24_25.md) — 167 bộ chưa đăng
+- [Đề lớp 11 GHK/HK](project_thachlab_de_lop11_ghk_hk.md) — 40 bộ cần vá tay
+- [Đề ôn cuối HK1 L11](project_thachlab_de_on_cuoi_hk1_l11.md) — Đề 1–6 (1572–1577) + Đề 7–12 (1644–1649,…
+- [Đề ôn cuối HK1 L10, L12](project_thachlab_de_on_cuoi_hk1_l10_l12.md) — Đề 1–6 (1601–1612) + Đề 7–12 (L10 1638–1643,…
+- [Khoá HSG KHTN 9 Vật lí](project_thachlab_khoa_hsg9_vat_ly.md) — còn Âm, Nhiệt, Quang
+- [Phong cách đề HSG 9 thật](project_hsg9_phong_cach_de_that.md) — bối cảnh thực, đọc hình
+- [KHTN 9 Vật lí](project_thachlab_khtn9_ly_skill_dang_bai.md) — yêu cầu 24/9, chưa làm
+- [Đề xuất từ nghiên cứu HS 14–22](project_thachlab_de_xuat_nghien_cuu_hs_14_22.md) — chờ chốt
+- [KHTN 9 cơ học 129–131](project_thachlab_l9_co_hoc_129_131.md) — chờ duyệt
+- [Sổ lên lớp tự ghi](project_thachlab_so_len_lop_portal.md) — đã gỡ lịch 11/12, chuyển sang ck.thachlab
+- [Nạp ngân hàng VL10 (Word)](project_thachlab_nap_ngan_hang_vl10.md) — còn Ch.I, VII + Cơ năng
+- [Phong cách đề Bộ GD](project_thachlab_phong_cach_de_bo_gd.md) — L12
+- [Nạp ngân hàng VL12 VnTeach](project_thachlab_nap_ngan_hang_vl12_vnteach.md) — còn Đ–S, Ch.3–4
+- [Video thí nghiệm tự dựng](project_thachlab_video_thi_nghiem_tu_dung.md) — 2 YouTube nghi sai chờ thầy
+- [Mẹo từ khoá 🧠](project_thachlab_meo_tu_khoa.md) — đợt 2 chờ số liệu Trả bài
+- [Mẹo nhìn 💡 bài tập mẫu](project_thachlab_meo_nhin_giai_bai.md) — 3/12
+- [Chương 4 hạt nhân L12](project_thachlab_chuong4_hat_nhan_ly_thuyet.md) — lịch đăng DB 22h05
+- [Rà soát Ch.2 Sóng L11](project_thachlab_ra_soat_ch2_l11.md) — chờ duyệt ảnh
+- [L10 Ch.2 Động học rà soát](project_thachlab_l10_ly_thuyet_ch2.md) — chờ duyệt
+- [L11 Ch.4 Dòng điện rà soát](project_thachlab_l11_chuong4_ly_thuyet.md) — đã đăng
+- [Rà soát L10/L11 31/10](project_thachlab_ra_soat_l10_l11_con_lai.md) — chờ duyệt ảnh
+- [Rà soát Ch.3 L12 31/10](project_thachlab_l12_ra_soat_ch3_2026_10_31.md) — chưa đăng
+- [Rà soát Ch.1 L12 31/10](project_thachlab_l12_ra_soat_ch1_2026_10_31.md) — chờ deploy
+- [Clip nền Dấu chân phía trước](project_thachlab_video_dau_chan_phia_truoc.md) — bản 4 chờ duyệt
+- [Rà soát website 18/11](project_thachlab_ra_soat_website_2026_11_18.md) — đợt 2, 3 chờ chọn
+- [ABET thu dữ liệu PI](project_abet_thu_du_lieu_pi.md) — ĐÃ CHUYỂN sang ck-caothang 01/12/2026
